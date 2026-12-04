@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Fredoka, Nunito } from "next/font/google";
 import { OceanBackground } from "@/components/ocean";
+import { ToastProvider } from "@/components/ui";
 import "./globals.css";
 
 const fredoka = Fredoka({
@@ -38,7 +39,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="flex min-h-full flex-col">
         <OceanBackground />
-        <div className="relative z-10 flex flex-1 flex-col">{children}</div>
+        <ToastProvider>
+          <div className="relative z-10 flex flex-1 flex-col">{children}</div>
+        </ToastProvider>
       </body>
     </html>
   );

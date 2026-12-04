@@ -1,20 +1,142 @@
 @import "tailwindcss";
 
-/* Minimal base for the scaffold. Full design tokens arrive in phase 2. */
+/*
+ * Design tokens: "Pinkki meri" (claude/PROJECT.md, Design direction).
+ * Everything is drawn from the main colour #FFAAD3. Light only, no purple or lilac.
+ * Reference: claude/design/pink-ocean-preview.html
+ */
 @theme {
   --font-sans: var(--font-nunito), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-fredoka), ui-rounded, var(--font-sans);
+
+  /* Main colour and what sits on it */
+  --color-main: #ffaad3;
+  --color-main-soft: #ffd9ec;
+  --color-on-main: #5c2134;
+
+  /* Text */
   --color-ink: #5c2134;
-  --color-soft: #9b5a6f;
+  --color-soft: #8f4c64;
+  /* Pink for text and small marks: #FFAAD3 is too light to read on white */
+  --color-acc: #ad2d6c;
+
+  /* Sea */
+  --color-top: #ffdcec;
+  --color-end: #ffaad3;
+
+  /* Surfaces */
+  --color-card: rgb(255 255 255 / 0.8);
+  --color-card-solid: #fffafc;
+  --color-chip: rgb(255 255 255 / 0.75);
+  --color-line: rgb(255 170 211 / 0.55);
+  --color-line-strong: #f08cbd;
+
+  /* States (warm, never purple) */
+  --color-danger: #b82a45;
+  --color-danger-soft: #ffe1e7;
+  --color-success: #2f7d55;
+
+  --radius-field: 16px;
+  --radius-card: 22px;
+  --radius-sheet: 26px;
 }
 
-:root {
-  color-scheme: light;
+/*
+ * Base styles live in the base layer so Tailwind utilities can always override them.
+ * (Unlayered CSS would beat every utility class.) Tailwind's preflight already makes
+ * buttons and inputs inherit font and colour.
+ */
+@layer base {
+  :root {
+    color-scheme: light;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    /* Fallback under the ocean (and for the first paint). */
+    background: var(--color-top);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.55;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    line-height: 1.05;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+
+  /* 16px or more stops iOS Safari from zooming in on focus. Keep inputs at text-base or larger. */
+  input,
+  textarea,
+  select {
+    font-size: max(16px, 1em);
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-acc);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background: var(--color-main);
+    color: var(--color-on-main);
+  }
 }
 
-body {
-  background: linear-gradient(#ffdcec, #ffaad3) fixed;
-  color: var(--color-ink);
-  font-family: var(--font-sans);
-  font-size: 16px;
+/* Safe areas: the app runs full-screen under the notch and the home bar. */
+@utility pt-safe {
+  padding-top: max(16px, env(safe-area-inset-top));
+}
+
+@utility pb-safe {
+  padding-bottom: max(16px, env(safe-area-inset-bottom));
+}
+
+@utility px-safe {
+  padding-left: max(16px, env(safe-area-inset-left));
+  padding-right: max(16px, env(safe-area-inset-right));
+}
+
+/* Frosted card surface used by cards, chips and the search field. */
+@utility frosted {
+  background: var(--color-card);
+  border: 1px solid var(--color-line);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+
+@utility scrollbar-none {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Small entrance animations (used with motion-safe: so Reduce Motion skips them). */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes pop-in {
+  from {
+    opacity: 0;
+    transform: scale(0.94);
+  }
+}
+
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
 }
