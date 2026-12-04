@@ -1,0 +1,192 @@
+/*
+ * Pink ocean background (claude/design/pink-ocean-preview.html is the reference).
+ * Performance rules: animate only transform and opacity, no filters.
+ * The root <html> element carries two flags:
+ *   data-ocean-calm   recipe and editor pages: jellyfish and most bubbles fade out, waves slow down
+ *   data-ocean-paused page hidden: every animation pauses
+ */
+
+.sea {
+  --ocean-top: #ffdcec;
+  --ocean-end: #ffaad3;
+  --ocean-jelly-light: #ffe8f4;
+  --ocean-jelly: #ffaad3;
+  --ocean-face: #5c2134;
+  --ocean-blush: #ff7fbd;
+
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background: linear-gradient(180deg, var(--ocean-top) 0%, var(--ocean-end) 100%);
+}
+
+.defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+}
+
+/* Soft white light drifting slowly over the water. */
+.glow {
+  position: absolute;
+  width: 90vmax;
+  height: 90vmax;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgb(255 255 255 / 0.8), transparent);
+  opacity: 0.4;
+  animation: drift 26s ease-in-out infinite alternate;
+}
+
+.glowA {
+  left: -30vmax;
+  top: -40vmax;
+}
+
+.glowB {
+  right: -40vmax;
+  top: 10vh;
+  opacity: 0.3;
+  animation-duration: 34s;
+  animation-direction: alternate-reverse;
+}
+
+@keyframes drift {
+  to {
+    transform: translate(12vmax, 8vmax) scale(1.1);
+  }
+}
+
+/* Waves: each SVG is 200% wide and slides left by half, which is exactly one loop. */
+.waves {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 24vh;
+  min-height: 130px;
+}
+
+.wave {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 200%;
+  animation: slide linear infinite;
+}
+
+@keyframes slide {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Bubbles rise from below the screen and wobble sideways. */
+.bubbles > * {
+  position: absolute;
+  bottom: -40px;
+  animation: rise linear infinite;
+  transition: opacity 1.2s ease;
+}
+
+.bubble {
+  display: block;
+  border-radius: 50%;
+  border: 1.5px solid rgb(255 255 255 / 0.85);
+  background: radial-gradient(
+    circle at 32% 30%,
+    rgb(255 255 255 / 0.9) 0 18%,
+    rgb(255 255 255 / 0.18) 22%,
+    rgb(255 255 255 / 0.06) 70%
+  );
+  animation: wobble 3.2s ease-in-out infinite alternate;
+}
+
+@keyframes rise {
+  to {
+    transform: translateY(-118vh);
+  }
+}
+
+@keyframes wobble {
+  to {
+    transform: translateX(14px);
+  }
+}
+
+/* Jellyfish drift upwards across the screen while their bell pulses and tentacles sway. */
+.jelly {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: var(--jelly-width);
+  animation: swim var(--jelly-duration) linear var(--jelly-delay) infinite;
+  transition: opacity 1.2s ease;
+}
+
+.jelly svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.bell {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: pulse 2.6s ease-in-out infinite;
+}
+
+.tentacles {
+  transform-box: fill-box;
+  transform-origin: 50% 0;
+  animation: sway 2.6s ease-in-out infinite alternate;
+}
+
+@keyframes swim {
+  from {
+    transform: translate(var(--jelly-x0), 108vh) rotate(8deg);
+  }
+  to {
+    transform: translate(var(--jelly-x1), -40vh) rotate(-6deg);
+  }
+}
+
+@keyframes pulse {
+  50% {
+    transform: scale(1.07, 0.86);
+  }
+}
+
+@keyframes sway {
+  from {
+    transform: rotate(-5deg) scaleY(1.04);
+  }
+  to {
+    transform: rotate(5deg) scaleY(0.94);
+  }
+}
+
+/* Calm mode: quiet enough to read a recipe. Waves are slowed in OceanController. */
+:global(html[data-ocean-calm]) .jelly,
+:global(html[data-ocean-calm]) .bubbles > :nth-child(n + 5) {
+  opacity: 0;
+}
+
+/* Paused while the page is hidden, to save battery. */
+:global(html[data-ocean-paused]) .sea *,
+:global(html[data-ocean-paused]) .sea *::before {
+  animation-play-state: paused;
+}
+
+/* iPhone "Reduce Motion": a still sea, no jellyfish. */
+@media (prefers-reduced-motion: reduce) {
+  .sea * {
+    animation: none !important;
+  }
+
+  .jelly {
+    display: none;
+  }
+}

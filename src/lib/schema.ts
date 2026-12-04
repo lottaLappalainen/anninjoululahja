@@ -1,0 +1,153 @@
+import { z } from "zod";
+
+/**
+ * The single source of truth for recipe data. Mirrors the data model in
+ * claude/PROJECT.md. Keep claude/recipe.schema.json in sync with it: the unit
+ * test in tests/unit/schema.test.ts checks that both accept the same example.
+ */
+
+export const LIMITS = {
+  titleMax: 120,
+  sourceNameMax: 80,
+  tagsMax: 10,
+  tagMax: 30,
+  ingredientsMax: 100,
+  ingredientIdMax: 20,
+  amountMax: 40,
+  ingredientNameMax: 120,
+  productNameMax: 120,
+  packageSizeMax: 40,
+  priceMax: 1000,
+  stepsMax: 50,
+  stepMax: 2000,
+  notesMax: 5000,
+  recipesMax: 1000,
+  recipeIdMax: 140,
+} as const;
+
+export const MEAL_TYPES = [
+  "aamupala",
+  "lounas",
+  "paivallinen",
+  "iltapala",
+  "jalkiruoka",
+] as const;
+export const MealType = z.enum(MEAL_TYPES);
+
+export const STORE_KEYS = ["K", "S"] as const;
+export const StoreKey = z.enum(STORE_KEYS);
+
+const httpUrl = z.string().regex(/^https?:\/\//, "Linkin pitää alkaa http:// tai https://");
+const isoDateTime = z
+  .string()
+  .regex(/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(\.\d+)?Z$/, "Aika ISO-muodossa (UTC)");
+const isoDate = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, "Päivämäärä muodossa VVVV-KK-PP");
+const nullableNumber = (max: number) => z.number().min(0).max(max).nullable();
+const nullableInt = (min: number, max: number) => z.number().int().min(min).max(max).nullable();
+
+export const RecipeId = z
+  .string()
+  .max(LIMITS.recipeIdMax)
+  .regex(/^[a-z0-9]+(-[a-z0-9]+)*-[a-z0-9]{4}$/, "Virheellinen reseptin tunniste");
+
+export const Product = z.strictObject({
+  name: z.string().min(1).max(LIMITS.productNameMax),
+  url: httpUrl.nullable(),
+  packageSize: z.string().max(LIMITS.packageSizeMax),
+  priceEur: z.number().min(0).max(LIMITS.priceMax),
+  priceCheckedAt: isoDate,
+});
+
+export const Ingredient = z
+  .strictObject({
+    id: z.string().min(1).max(LIMITS.ingredientIdMax),
+    amount: z.string().max(LIMITS.amountMax),
+    name: z.string().min(1).max(LIMITS.ingredientNameMax),
+    staple: z.boolean(),
+    products: z.strictObject({ K: Product.nullable(), S: Product.nullable() }),
+  })
+  .refine((i) => !i.staple || (i.products.K === null && i.products.S === null), {
+    message: "Perustarvikkeella ei ole tuotteita",
+    path: ["products"],
+  });
+
+const recipeFields = {
+  id: RecipeId,
+  title: z.string().trim().min(1, "Nimi puuttuu").max(LIMITS.titleMax),
+  source: z
+    .strictObject({
+      name: z.string().min(1).max(LIMITS.sourceNameMax),
+      url: httpUrl.nullable(),
+    })
+    .nullable(),
+  image: z.string().regex(/^https:\/\//).nullable(),
+  mealTypes: z
+    .array(MealType)
+    .refine((a) => new Set(a).size === a.length, "Sama ateria kahdesti"),
+  tags: z
+    .array(z.string().min(1).max(LIMITS.tagMax))
+    .max(LIMITS.tagsMax)
+    .refine((a) => new Set(a).size === a.length, "Sama tunniste kahdesti"),
+  vegan: z.boolean(),
+  preWorkout: z.boolean(),
+  totalTimeMin: nullableInt(1, 1440),
+  servings: nullableInt(1, 100),
+  proteinPerServingG: nullableNumber(300),
+  carbsPerServingG: nullableNumber(500),
+  nutritionEstimated: z.boolean(),
+  ingredients: z.array(Ingredient).max(LIMITS.ingredientsMax),
+  priceOverrideEur: z.strictObject({
+    K: nullableNumber(LIMITS.priceMax),
+    S: nullableNumber(LIMITS.priceMax),
+  }),
+  steps: z.array(z.string().min(1).max(LIMITS.stepMax)).max(LIMITS.stepsMax),
+  notes: z.string().max(LIMITS.notesMax),
+  cooked: z.boolean(),
+  rating: z.number().int().min(1).max(5).nullable(),
+  createdAt: isoDateTime,
+  updatedAt: isoDateTime,
+};
+
+type RatingFields = { cooked: boolean; rating: number | null };
+const ratingNeedsCooked = <T extends RatingFields>(r: T) => r.cooked || r.rating === null;
+const ratingMessage = { message: "Arvion voi antaa vain kokatulle reseptille", path: ["rating"] };
+
+const uniqueIngredientIds = (r: { ingredients: { id: string }[] }) =>
+  new Set(r.ingredients.map((i) => i.id)).size === r.ingredients.length;
+const ingredientIdMessage = { message: "Ainesten tunnisteet toistuvat", path: ["ingredients"] };
+
+const RecipeObject = z.strictObject(recipeFields);
+
+export const Recipe = RecipeObject.refine(ratingNeedsCooked, ratingMessage).refine(
+  uniqueIngredientIds,
+  ingredientIdMessage,
+);
+
+/** A recipe as sent by the form or an import: the server sets the timestamps, and a new recipe gets its id there. */
+export const RecipeInput = RecipeObject.omit({ createdAt: true, updatedAt: true })
+  .extend({ id: RecipeId.optional() })
+  .refine(ratingNeedsCooked, ratingMessage)
+  .refine(uniqueIngredientIds, ingredientIdMessage);
+
+export const RecipesDocument = z
+  .strictObject({
+    version: z.literal(1),
+    updatedAt: isoDateTime,
+    recipes: z.array(Recipe).max(LIMITS.recipesMax),
+  })
+  .refine((d) => new Set(d.recipes.map((r) => r.id)).size === d.recipes.length, {
+    message: "Reseptien tunnisteet toistuvat",
+    path: ["recipes"],
+  });
+
+export type MealType = z.infer<typeof MealType>;
+export type StoreKey = z.infer<typeof StoreKey>;
+export type Product = z.infer<typeof Product>;
+export type Ingredient = z.infer<typeof Ingredient>;
+export type Recipe = z.infer<typeof Recipe>;
+export type RecipeInput = z.infer<typeof RecipeInput>;
+export type RecipesDocument = z.infer<typeof RecipesDocument>;
+
+export function emptyDocument(now: string): RecipesDocument {
+  return { version: 1, updatedAt: now, recipes: [] };
+}

@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+/* Minimal base for the scaffold. Full design tokens arrive in phase 2. */
+@theme {
+  --font-sans: var(--font-nunito), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-fredoka), ui-rounded, var(--font-sans);
+  --color-ink: #5c2134;
+  --color-soft: #9b5a6f;
+}
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background: linear-gradient(#ffdcec, #ffaad3) fixed;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 16px;
+}
