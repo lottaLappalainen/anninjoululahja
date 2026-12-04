@@ -43,7 +43,7 @@ next-env.d.ts
 # project
 claude/
 .env*.local
-data/recipes.dev.json
+data/dev/
 test-results/
 playwright-report/
 /blob-report/
