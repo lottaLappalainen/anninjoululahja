@@ -10,11 +10,13 @@ export const CALM_WAVE_RATE = 0.35;
 
 /** Sets the wave speed without restarting the loop, so the waves never jump. */
 function setWaveRate(rate: number) {
-  document.querySelectorAll<HTMLElement>("[data-ocean-wave]").forEach((wave) => {
-    wave.getAnimations?.().forEach((animation) => {
-      animation.updatePlaybackRate(rate);
+  document
+    .querySelectorAll<HTMLElement>("[data-ocean-wave]")
+    .forEach((wave) => {
+      wave.getAnimations?.().forEach((animation) => {
+        animation.updatePlaybackRate(rate);
+      });
     });
-  });
 }
 
 /**
@@ -37,7 +39,10 @@ export function OceanController() {
     syncCalm();
     document.addEventListener("visibilitychange", syncPaused);
     const calmObserver = new MutationObserver(syncCalm);
-    calmObserver.observe(root, { attributes: true, attributeFilter: [CALM_ATTR] });
+    calmObserver.observe(root, {
+      attributes: true,
+      attributeFilter: [CALM_ATTR],
+    });
 
     return () => {
       document.removeEventListener("visibilitychange", syncPaused);

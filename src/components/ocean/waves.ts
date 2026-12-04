@@ -20,9 +20,27 @@ export type WaveLayer = {
 
 /** Back to front. All colours come from the main colour #FFAAD3; nothing is darker than it. */
 export const WAVE_LAYERS: readonly WaveLayer[] = [
-  { color: "rgba(255, 170, 211, 0.5)", baseline: 70, amplitude: 26, durationS: 18, heightShare: 1 },
-  { color: "rgba(255, 170, 211, 0.75)", baseline: 80, amplitude: 20, durationS: 13, heightShare: 0.8 },
-  { color: "#ffaad3", baseline: 90, amplitude: 16, durationS: 9, heightShare: 0.58 },
+  {
+    color: "rgba(255, 170, 211, 0.5)",
+    baseline: 70,
+    amplitude: 26,
+    durationS: 18,
+    heightShare: 1,
+  },
+  {
+    color: "rgba(255, 170, 211, 0.75)",
+    baseline: 80,
+    amplitude: 20,
+    durationS: 13,
+    heightShare: 0.8,
+  },
+  {
+    color: "#ffaad3",
+    baseline: 90,
+    amplitude: 16,
+    durationS: 9,
+    heightShare: 0.58,
+  },
 ];
 
 /**

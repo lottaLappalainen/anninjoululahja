@@ -19,7 +19,11 @@
   z-index: 0;
   overflow: hidden;
   pointer-events: none;
-  background: linear-gradient(180deg, var(--ocean-top) 0%, var(--ocean-end) 100%);
+  background: linear-gradient(
+    180deg,
+    var(--ocean-top) 0%,
+    var(--ocean-end) 100%
+  );
 }
 
 .defs {
@@ -34,7 +38,11 @@
   width: 90vmax;
   height: 90vmax;
   border-radius: 50%;
-  background: radial-gradient(closest-side, rgb(255 255 255 / 0.8), transparent);
+  background: radial-gradient(
+    closest-side,
+    rgb(255 255 255 / 0.8),
+    transparent
+  );
   opacity: 0.4;
   animation: drift 26s ease-in-out infinite alternate;
 }

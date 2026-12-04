@@ -15,7 +15,13 @@ type JellyfishProps = {
 };
 
 /** A cute pink jellyfish with a face and blush. Purely decorative. */
-export function Jellyfish({ width, fromX, toX, durationS, delayS }: JellyfishProps) {
+export function Jellyfish({
+  width,
+  fromX,
+  toX,
+  durationS,
+  delayS,
+}: JellyfishProps) {
   const style = {
     "--jelly-width": width,
     "--jelly-x0": fromX,
@@ -63,8 +69,20 @@ export function Jellyfish({ width, fromX, toX, durationS, delayS }: JellyfishPro
             fill="none"
             strokeLinecap="round"
           />
-          <circle cx="33" cy="46" r="4" fill="var(--ocean-blush)" opacity="0.5" />
-          <circle cx="67" cy="46" r="4" fill="var(--ocean-blush)" opacity="0.5" />
+          <circle
+            cx="33"
+            cy="46"
+            r="4"
+            fill="var(--ocean-blush)"
+            opacity="0.5"
+          />
+          <circle
+            cx="67"
+            cy="46"
+            r="4"
+            fill="var(--ocean-blush)"
+            opacity="0.5"
+          />
         </g>
       </svg>
     </div>

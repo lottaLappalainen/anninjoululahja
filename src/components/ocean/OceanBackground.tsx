@@ -3,13 +3,30 @@ import { createBubbles } from "./bubbles";
 import { JELLY_GRADIENT_ID, Jellyfish } from "./Jellyfish";
 import { OceanController } from "./OceanController";
 import styles from "./Ocean.module.css";
-import { WAVE_LAYERS, WAVE_VIEWBOX_HEIGHT, WAVE_VIEWBOX_WIDTH, wavePath } from "./waves";
+import {
+  WAVE_LAYERS,
+  WAVE_VIEWBOX_HEIGHT,
+  WAVE_VIEWBOX_WIDTH,
+  wavePath,
+} from "./waves";
 
 const bubbles = createBubbles();
 
 const jellies = [
-  { width: "clamp(70px, 16vw, 120px)", fromX: "8vw", toX: "30vw", durationS: 38, delayS: -6 },
-  { width: "clamp(46px, 10vw, 78px)", fromX: "78vw", toX: "56vw", durationS: 52, delayS: -30 },
+  {
+    width: "clamp(70px, 16vw, 120px)",
+    fromX: "8vw",
+    toX: "30vw",
+    durationS: 38,
+    delayS: -6,
+  },
+  {
+    width: "clamp(46px, 10vw, 78px)",
+    fromX: "78vw",
+    toX: "56vw",
+    durationS: 52,
+    delayS: -30,
+  },
 ];
 
 /**
@@ -24,7 +41,10 @@ export function OceanBackground() {
         <defs>
           <radialGradient id={JELLY_GRADIENT_ID} cx="50%" cy="30%" r="70%">
             <stop offset="0" style={{ stopColor: "#fff", stopOpacity: 0.95 }} />
-            <stop offset="0.45" style={{ stopColor: "var(--ocean-jelly-light)" }} />
+            <stop
+              offset="0.45"
+              style={{ stopColor: "var(--ocean-jelly-light)" }}
+            />
             <stop offset="1" style={{ stopColor: "var(--ocean-jelly)" }} />
           </radialGradient>
         </defs>
@@ -44,7 +64,10 @@ export function OceanBackground() {
               animationDelay: `${bubble.delayS}s`,
             }}
           >
-            <i className={styles.bubble} style={{ width: bubble.sizePx, height: bubble.sizePx }} />
+            <i
+              className={styles.bubble}
+              style={{ width: bubble.sizePx, height: bubble.sizePx }}
+            />
           </span>
         ))}
       </div>
@@ -69,7 +92,10 @@ export function OceanBackground() {
               } as CSSProperties
             }
           >
-            <path d={wavePath(layer.baseline, layer.amplitude)} fill={layer.color} />
+            <path
+              d={wavePath(layer.baseline, layer.amplitude)}
+              fill={layer.color}
+            />
           </svg>
         ))}
       </div>
