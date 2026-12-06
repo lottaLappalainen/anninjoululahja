@@ -21,6 +21,13 @@ const nunito = Nunito({
 export const metadata: Metadata = {
   title: "Reseptit",
   description: "Omat reseptit, ostoslistat ja kokkausmuistiinpanot.",
+  // Anyone with the link can edit, so the app must never show up in search results.
+  robots: {
+    index: false,
+    follow: false,
+    nocache: true,
+    googleBot: { index: false, follow: false },
+  },
 };
 
 export const viewport: Viewport = {

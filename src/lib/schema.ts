@@ -23,6 +23,8 @@ export const LIMITS = {
   notesMax: 5000,
   recipesMax: 1000,
   recipeIdMax: 140,
+  urlMax: 2000,
+  imageUrlMax: 300,
 } as const;
 
 export const MEAL_TYPES = [
@@ -37,18 +39,34 @@ export const MealType = z.enum(MEAL_TYPES);
 export const STORE_KEYS = ["K", "S"] as const;
 export const StoreKey = z.enum(STORE_KEYS);
 
-const httpUrl = z.string().regex(/^https?:\/\//, "Linkin pitää alkaa http:// tai https://");
+const httpUrl = z
+  .string()
+  .max(LIMITS.urlMax)
+  .regex(/^https?:\/\//, "Linkin pitää alkaa http:// tai https://");
+
+/** Photos must be in this app's own Blob store, under images/ (uploads go through /api/upload). */
+export const IMAGE_URL_PATTERN =
+  /^https:\/\/[a-z0-9-]+\.(public|private)\.blob\.vercel-storage\.com\/images\/[A-Za-z0-9._-]+$/;
 const isoDateTime = z
   .string()
-  .regex(/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(\.\d+)?Z$/, "Aika ISO-muodossa (UTC)");
-const isoDate = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, "Päivämäärä muodossa VVVV-KK-PP");
+  .regex(
+    /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(\.\d+)?Z$/,
+    "Aika ISO-muodossa (UTC)",
+  );
+const isoDate = z
+  .string()
+  .regex(/^\d{4}-\d{2}-\d{2}$/, "Päivämäärä muodossa VVVV-KK-PP");
 const nullableNumber = (max: number) => z.number().min(0).max(max).nullable();
-const nullableInt = (min: number, max: number) => z.number().int().min(min).max(max).nullable();
+const nullableInt = (min: number, max: number) =>
+  z.number().int().min(min).max(max).nullable();
 
 export const RecipeId = z
   .string()
   .max(LIMITS.recipeIdMax)
-  .regex(/^[a-z0-9]+(-[a-z0-9]+)*-[a-z0-9]{4}$/, "Virheellinen reseptin tunniste");
+  .regex(
+    /^[a-z0-9]+(-[a-z0-9]+)*-[a-z0-9]{4}$/,
+    "Virheellinen reseptin tunniste",
+  );
 
 export const Product = z.strictObject({
   name: z.string().min(1).max(LIMITS.productNameMax),
@@ -66,10 +84,13 @@ export const Ingredient = z
     staple: z.boolean(),
     products: z.strictObject({ K: Product.nullable(), S: Product.nullable() }),
   })
-  .refine((i) => !i.staple || (i.products.K === null && i.products.S === null), {
-    message: "Perustarvikkeella ei ole tuotteita",
-    path: ["products"],
-  });
+  .refine(
+    (i) => !i.staple || (i.products.K === null && i.products.S === null),
+    {
+      message: "Perustarvikkeella ei ole tuotteita",
+      path: ["products"],
+    },
+  );
 
 const recipeFields = {
   id: RecipeId,
@@ -80,7 +101,14 @@ const recipeFields = {
       url: httpUrl.nullable(),
     })
     .nullable(),
-  image: z.string().regex(/^https:\/\//).nullable(),
+  image: z
+    .string()
+    .max(LIMITS.imageUrlMax)
+    .regex(
+      IMAGE_URL_PATTERN,
+      "Kuvan pitää olla sovelluksen omassa kuvavarastossa",
+    )
+    .nullable(),
   mealTypes: z
     .array(MealType)
     .refine((a) => new Set(a).size === a.length, "Sama ateria kahdesti"),
@@ -109,22 +137,32 @@ const recipeFields = {
 };
 
 type RatingFields = { cooked: boolean; rating: number | null };
-const ratingNeedsCooked = <T extends RatingFields>(r: T) => r.cooked || r.rating === null;
-const ratingMessage = { message: "Arvion voi antaa vain kokatulle reseptille", path: ["rating"] };
+const ratingNeedsCooked = <T extends RatingFields>(r: T) =>
+  r.cooked || r.rating === null;
+const ratingMessage = {
+  message: "Arvion voi antaa vain kokatulle reseptille",
+  path: ["rating"],
+};
 
 const uniqueIngredientIds = (r: { ingredients: { id: string }[] }) =>
   new Set(r.ingredients.map((i) => i.id)).size === r.ingredients.length;
-const ingredientIdMessage = { message: "Ainesten tunnisteet toistuvat", path: ["ingredients"] };
+const ingredientIdMessage = {
+  message: "Ainesten tunnisteet toistuvat",
+  path: ["ingredients"],
+};
 
 const RecipeObject = z.strictObject(recipeFields);
 
-export const Recipe = RecipeObject.refine(ratingNeedsCooked, ratingMessage).refine(
-  uniqueIngredientIds,
-  ingredientIdMessage,
-);
+export const Recipe = RecipeObject.refine(
+  ratingNeedsCooked,
+  ratingMessage,
+).refine(uniqueIngredientIds, ingredientIdMessage);
 
 /** A recipe as sent by the form or an import: the server sets the timestamps, and a new recipe gets its id there. */
-export const RecipeInput = RecipeObject.omit({ createdAt: true, updatedAt: true })
+export const RecipeInput = RecipeObject.omit({
+  createdAt: true,
+  updatedAt: true,
+})
   .extend({ id: RecipeId.optional() })
   .refine(ratingNeedsCooked, ratingMessage)
   .refine(uniqueIngredientIds, ingredientIdMessage);
@@ -135,10 +173,13 @@ export const RecipesDocument = z
     updatedAt: isoDateTime,
     recipes: z.array(Recipe).max(LIMITS.recipesMax),
   })
-  .refine((d) => new Set(d.recipes.map((r) => r.id)).size === d.recipes.length, {
-    message: "Reseptien tunnisteet toistuvat",
-    path: ["recipes"],
-  });
+  .refine(
+    (d) => new Set(d.recipes.map((r) => r.id)).size === d.recipes.length,
+    {
+      message: "Reseptien tunnisteet toistuvat",
+      path: ["recipes"],
+    },
+  );
 
 export type MealType = z.infer<typeof MealType>;
 export type StoreKey = z.infer<typeof StoreKey>;
