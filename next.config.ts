@@ -6,6 +6,12 @@ const nextConfig: NextConfig = {
   experimental: { agentUpgrade: false },
   cacheComponents: true,
   partialPrefetching: true,
+  images: {
+    // Recipe photos are stored in Vercel Blob.
+    remotePatterns: [
+      { protocol: "https", hostname: "*.public.blob.vercel-storage.com" },
+    ],
+  },
   turbopack: {
     rules: {
       "*.css": {

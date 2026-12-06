@@ -16,6 +16,9 @@ export function getStorage(): Storage {
   const token = process.env.BLOB_READ_WRITE_TOKEN;
   cached = token
     ? createBlobStorage(token, process.env.BLOB_ACCESS === "private" ? "private" : "public")
-    : createLocalStorage(path.resolve(process.env.LOCAL_DATA_DIR ?? "data/dev"));
+    : // Local files are for development only; keep the bundler from tracing the whole project.
+      createLocalStorage(
+        path.resolve(/*turbopackIgnore: true*/ process.env.LOCAL_DATA_DIR ?? "data/dev"),
+      );
   return cached;
 }

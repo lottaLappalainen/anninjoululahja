@@ -1,0 +1,175 @@
+"use client";
+
+import type { ReactNode } from "react";
+import { Button, Chip, Sheet } from "@/components/ui";
+import {
+  PROTEIN_STEPS,
+  RATING_STEPS,
+  TIME_STEPS,
+  countActiveFilters,
+  type FilterState,
+} from "@/lib/filters";
+import { MEAL_LABELS } from "@/lib/labels";
+import { MEAL_TYPES } from "@/lib/schema";
+
+type FilterSheetProps = {
+  open: boolean;
+  onOpenChange: (open: boolean) => void;
+  state: FilterState;
+  onChange: (next: FilterState) => void;
+  onClear: () => void;
+  resultCount: number;
+};
+
+function Group({ title, children }: { title: string; children: ReactNode }) {
+  return (
+    <fieldset className="flex flex-col gap-2">
+      <legend className="mb-2 font-display text-lg font-semibold">
+        {title}
+      </legend>
+      <div className="flex flex-wrap gap-2">{children}</div>
+    </fieldset>
+  );
+}
+
+/** Choosing the same option again clears a single-choice filter. */
+const toggleValue = <T,>(current: T | null, value: T): T | null =>
+  current === value ? null : value;
+
+export const resultLabel = (n: number) =>
+  `${n} ${n === 1 ? "resepti" : "reseptiä"}`;
+
+/** All filters in one bottom sheet. Changes apply at once; the button just closes it. */
+export function FilterSheet({
+  open,
+  onOpenChange,
+  state,
+  onChange,
+  onClear,
+  resultCount,
+}: FilterSheetProps) {
+  const set = (patch: Partial<FilterState>) => onChange({ ...state, ...patch });
+
+  return (
+    <Sheet
+      open={open}
+      onOpenChange={onOpenChange}
+      title="Suodattimet"
+      footer={
+        <>
+          <Button
+            variant="secondary"
+            onClick={onClear}
+            disabled={countActiveFilters(state) === 0}
+          >
+            Tyhjennä
+          </Button>
+          <Button fullWidth onClick={() => onOpenChange(false)}>
+            {resultCount === 0
+              ? "Ei osumia"
+              : `Näytä ${resultLabel(resultCount)}`}
+          </Button>
+        </>
+      }
+    >
+      <div className="flex flex-col gap-6">
+        <Group title="Pikavalinnat">
+          <Chip
+            icon="bolt"
+            pressed={state.preWorkout}
+            onPressedChange={(v) => set({ preWorkout: v })}
+          >
+            Treeniä ennen
+          </Chip>
+          <Chip
+            icon="leaf"
+            pressed={state.vegan}
+            onPressedChange={(v) => set({ vegan: v })}
+          >
+            Vegaaninen
+          </Chip>
+          <Chip
+            pressed={state.tried === "yes"}
+            onPressedChange={() =>
+              set({ tried: toggleValue(state.tried, "yes") })
+            }
+          >
+            Kokeiltu
+          </Chip>
+          <Chip
+            pressed={state.tried === "no"}
+            onPressedChange={() =>
+              set({ tried: toggleValue(state.tried, "no") })
+            }
+          >
+            Ei vielä kokeiltu
+          </Chip>
+        </Group>
+
+        <Group title="Ateria">
+          {MEAL_TYPES.map((meal) => (
+            <Chip
+              key={meal}
+              pressed={state.meals.includes(meal)}
+              onPressedChange={(on) =>
+                set({
+                  meals: on
+                    ? [...state.meals, meal]
+                    : state.meals.filter((m) => m !== meal),
+                })
+              }
+            >
+              {MEAL_LABELS[meal]}
+            </Chip>
+          ))}
+        </Group>
+
+        <Group title="Proteiini / annos">
+          {PROTEIN_STEPS.map((g) => (
+            <Chip
+              key={g}
+              pressed={state.protein === g}
+              onPressedChange={() =>
+                set({ protein: toggleValue(state.protein, g) })
+              }
+            >
+              {g} g+
+            </Chip>
+          ))}
+        </Group>
+
+        <Group title="Valmistusaika">
+          {TIME_STEPS.map((min) => (
+            <Chip
+              key={min}
+              pressed={state.time === min}
+              onPressedChange={() =>
+                set({ time: toggleValue(state.time, min) })
+              }
+            >
+              Alle {min} min
+            </Chip>
+          ))}
+        </Group>
+
+        <Group title="Arvio">
+          {RATING_STEPS.map((stars) => (
+            <Chip
+              key={stars}
+              icon="star"
+              pressed={state.rating === stars}
+              onPressedChange={() =>
+                set({ rating: toggleValue(state.rating, stars) })
+              }
+              aria-label={
+                stars === 5 ? "5 tähteä" : `${stars} tähteä tai enemmän`
+              }
+            >
+              {stars === 5 ? "5" : `${stars}+`}
+            </Chip>
+          ))}
+        </Group>
+      </div>
+    </Sheet>
+  );
+}

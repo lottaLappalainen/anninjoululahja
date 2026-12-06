@@ -1,10 +1,20 @@
-export default function Home() {
+import { Suspense } from "react";
+import {
+  RecipeBrowser,
+  RecipeBrowserFromUrl,
+} from "@/features/list/RecipeBrowser";
+import { toListItem } from "@/lib/listItem";
+import { getRecipes } from "@/lib/recipes";
+
+/**
+ * Home: every recipe, searchable and filterable. Recipes come from the cached data
+ * layer; the filters live in the URL, which only the browser reads.
+ */
+export default async function Home() {
+  const items = (await getRecipes()).map(toListItem);
   return (
-    <main className="mx-auto flex w-full max-w-[520px] flex-1 flex-col items-center justify-center gap-3 px-6 py-16 text-center">
-      <h1 className="font-display text-4xl font-semibold">Reseptit</h1>
-      <p className="text-lg text-soft">
-        Täällä on pian kaikki suosikkireseptisi. Rakennus on käynnissä!
-      </p>
-    </main>
+    <Suspense fallback={<RecipeBrowser items={items} syncUrl={false} />}>
+      <RecipeBrowserFromUrl items={items} />
+    </Suspense>
   );
 }

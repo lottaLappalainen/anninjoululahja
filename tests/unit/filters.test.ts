@@ -1,0 +1,245 @@
+import { describe, expect, test } from "vitest";
+import {
+  DEFAULT_FILTERS,
+  applyFilters,
+  clearFilters,
+  countActiveFilters,
+  parseFilters,
+  serializeFilters,
+  sortItems,
+  type FilterState,
+} from "@/lib/filters";
+import { toListItem, type RecipeListItem } from "@/lib/listItem";
+import { buildSearchText, matchesSearch, normalizeSearch } from "@/lib/search";
+import { loadSeed, makeRecipe, product } from "./fixtures";
+
+const ingredient = (name: string, priceK?: number) => ({
+  id: name.slice(0, 8),
+  amount: "1",
+  name,
+  staple: false,
+  products: { K: priceK === undefined ? null : product(priceK), S: null },
+});
+
+const items: RecipeListItem[] = [
+  toListItem(
+    makeRecipe({
+      id: "puuro-aaaa",
+      title: "Proteiinipuuro",
+      mealTypes: ["aamupala", "iltapala"],
+      vegan: true,
+      preWorkout: true,
+      totalTimeMin: 10,
+      proteinPerServingG: 31,
+      ingredients: [ingredient("kaurahiutaleita", 2)],
+      createdAt: "2026-12-03T10:00:00Z",
+    }),
+  ),
+  toListItem(
+    makeRecipe({
+      id: "kanapasta-bbbb",
+      title: "Kana-pestopasta",
+      mealTypes: ["lounas", "paivallinen"],
+      totalTimeMin: 25,
+      proteinPerServingG: 42,
+      cooked: true,
+      rating: 5,
+      tags: ["pasta"],
+      ingredients: [ingredient("kananrintafileetä", 12)],
+      createdAt: "2026-12-01T10:00:00Z",
+    }),
+  ),
+  toListItem(
+    makeRecipe({
+      id: "kakku-cccc",
+      title: "Mustikkakakku",
+      mealTypes: ["jalkiruoka"],
+      totalTimeMin: null,
+      proteinPerServingG: null,
+      cooked: true,
+      rating: 3,
+      createdAt: "2026-12-02T10:00:00Z",
+    }),
+  ),
+];
+
+const ids = (list: RecipeListItem[]) => list.map((i) => i.id);
+const run = (patch: Partial<FilterState>) =>
+  ids(applyFilters(items, { ...DEFAULT_FILTERS, ...patch }));
+
+describe("search", () => {
+  test("normalises with Finnish rules and keeps ä/ö", () => {
+    expect(normalizeSearch("  Päivällinen   ÖLJY ")).toBe("päivällinen öljy");
+  });
+
+  test("every word must match (AND), in title, ingredients, tags or meal names", () => {
+    const text = buildSearchText([
+      "Kana-pestopasta",
+      "kananrintafileetä",
+      "pasta",
+      "Lounas",
+    ]);
+    expect(matchesSearch(text, "kana pasta")).toBe(true);
+    expect(matchesSearch(text, "KANA lounas")).toBe(true);
+    expect(matchesSearch(text, "kana tofu")).toBe(false);
+    expect(matchesSearch(text, "")).toBe(true);
+  });
+
+  test("ä is not the same as a", () => {
+    const text = buildSearchText(["Päivällinen"]);
+    expect(matchesSearch(text, "paivallinen")).toBe(false);
+  });
+
+  test("finds recipes by ingredient and by the playful meal name", () => {
+    expect(run({ q: "kaura" })).toEqual(["puuro-aaaa"]);
+    expect(run({ q: "iltsukka" })).toEqual(["puuro-aaaa"]);
+  });
+});
+
+describe("filters", () => {
+  test("default shows everything, newest first", () => {
+    expect(run({})).toEqual(["puuro-aaaa", "kakku-cccc", "kanapasta-bbbb"]);
+  });
+
+  test("meal types are OR within the group", () => {
+    expect(run({ meals: ["aamupala", "jalkiruoka"] }).sort()).toEqual([
+      "kakku-cccc",
+      "puuro-aaaa",
+    ]);
+  });
+
+  test("groups combine with AND", () => {
+    expect(run({ meals: ["aamupala", "lounas"], vegan: true })).toEqual([
+      "puuro-aaaa",
+    ]);
+    expect(run({ meals: ["lounas"], preWorkout: true })).toEqual([]);
+  });
+
+  test("quick toggles", () => {
+    expect(run({ preWorkout: true })).toEqual(["puuro-aaaa"]);
+    expect(run({ vegan: true })).toEqual(["puuro-aaaa"]);
+    expect(run({ tried: "yes" }).sort()).toEqual([
+      "kakku-cccc",
+      "kanapasta-bbbb",
+    ]);
+    expect(run({ tried: "no" })).toEqual(["puuro-aaaa"]);
+  });
+
+  test("protein is a minimum and leaves out recipes without a value", () => {
+    expect(run({ protein: 30 }).sort()).toEqual([
+      "kanapasta-bbbb",
+      "puuro-aaaa",
+    ]);
+    expect(run({ protein: 40 })).toEqual(["kanapasta-bbbb"]);
+    expect(run({ protein: 10 })).not.toContain("kakku-cccc");
+  });
+
+  test("time is a maximum and leaves out recipes without a value", () => {
+    expect(run({ time: 15 })).toEqual(["puuro-aaaa"]);
+    expect(run({ time: 30 }).sort()).toEqual(["kanapasta-bbbb", "puuro-aaaa"]);
+  });
+
+  test("rating is a minimum and needs a rating", () => {
+    expect(run({ rating: 3 }).sort()).toEqual(["kakku-cccc", "kanapasta-bbbb"]);
+    expect(run({ rating: 5 })).toEqual(["kanapasta-bbbb"]);
+  });
+
+  test("counting and clearing keep search and sort", () => {
+    const state: FilterState = {
+      ...DEFAULT_FILTERS,
+      q: "kana",
+      sort: "protein",
+      meals: ["lounas", "aamupala"],
+      vegan: true,
+      rating: 4,
+    };
+    expect(countActiveFilters(state)).toBe(4);
+    expect(clearFilters(state)).toEqual({
+      ...DEFAULT_FILTERS,
+      q: "kana",
+      sort: "protein",
+    });
+  });
+});
+
+describe("sorting", () => {
+  test("missing values go last", () => {
+    expect(ids(sortItems(items, "protein"))).toEqual([
+      "kanapasta-bbbb",
+      "puuro-aaaa",
+      "kakku-cccc",
+    ]);
+    expect(ids(sortItems(items, "fastest"))).toEqual([
+      "puuro-aaaa",
+      "kanapasta-bbbb",
+      "kakku-cccc",
+    ]);
+    expect(ids(sortItems(items, "rating"))).toEqual([
+      "kanapasta-bbbb",
+      "kakku-cccc",
+      "puuro-aaaa",
+    ]);
+    expect(ids(sortItems(items, "cheapest"))).toEqual([
+      "puuro-aaaa",
+      "kanapasta-bbbb",
+      "kakku-cccc",
+    ]);
+  });
+
+  test("does not change the original order", () => {
+    const before = ids(items);
+    sortItems(items, "protein");
+    expect(ids(items)).toEqual(before);
+  });
+});
+
+describe("URL", () => {
+  test("round-trips every filter", () => {
+    const state: FilterState = {
+      q: "kana pasta",
+      meals: ["paivallinen", "aamupala"],
+      preWorkout: true,
+      vegan: true,
+      tried: "no",
+      protein: 20,
+      time: 30,
+      rating: 4,
+      sort: "cheapest",
+    };
+    const parsed = parseFilters(new URLSearchParams(serializeFilters(state)));
+    expect(parsed).toEqual({ ...state, meals: ["aamupala", "paivallinen"] });
+  });
+
+  test("defaults give an empty query", () => {
+    expect(serializeFilters(DEFAULT_FILTERS)).toBe("");
+  });
+
+  test("ignores unknown and broken values", () => {
+    const parsed = parseFilters(
+      new URLSearchParams(
+        "meal=aamupala,pizza&protein=25&time=abc&rating=9&tried=maybe&sort=x&pw=yes",
+      ),
+    );
+    expect(parsed).toEqual({ ...DEFAULT_FILTERS, meals: ["aamupala"] });
+  });
+});
+
+describe("list items", () => {
+  test("every seed recipe becomes a list item without steps or products", () => {
+    const seed = loadSeed();
+    const list = seed.recipes.map(toListItem);
+    expect(list).toHaveLength(seed.recipes.length);
+    for (const item of list) {
+      expect(item).not.toHaveProperty("steps");
+      expect(item).not.toHaveProperty("ingredients");
+      expect(item.searchText).toBe(item.searchText.toLocaleLowerCase("fi"));
+    }
+  });
+
+  test("cheapest price is the lower of K and S", () => {
+    const item = toListItem(
+      makeRecipe({ priceOverrideEur: { K: 14, S: 11.6 } }),
+    );
+    expect(item.cheapestEur).toBe(12);
+  });
+});
