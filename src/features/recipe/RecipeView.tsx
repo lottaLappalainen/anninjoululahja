@@ -1,13 +1,15 @@
 import Image from "next/image";
 import Link from "next/link";
 import { CalmMode } from "@/components/ocean";
-import { buttonClasses, Icon, StarsDisplay, Tag } from "@/components/ui";
+import { buttonClasses, Icon, Tag } from "@/components/ui";
 import { BowlArt, paletteFor } from "@/features/list/RecipeThumb";
+import { cookStateOf } from "@/lib/cookLog";
 import { estimatePrice } from "@/lib/derive";
 import { MEAL_LABELS } from "@/lib/labels";
 import { recipeFacts } from "@/lib/recipeView";
 import type { Recipe } from "@/lib/schema";
 import { BackButton } from "./BackButton";
+import { CookedPanel } from "./CookedPanel";
 import { PriceFact } from "./PriceFact";
 import { ShoppingList } from "./ShoppingList";
 import { Steps } from "./Steps";
@@ -65,17 +67,11 @@ export function RecipeView({ recipe }: { recipe: Recipe }) {
             </p>
           )}
 
-          {recipe.cooked && (
-            <p className="mt-4 flex items-center gap-2.5">
-              <Tag>
-                <Icon name="check" size={13} />
-                Kokattu
-              </Tag>
-              {recipe.rating !== null && (
-                <StarsDisplay value={recipe.rating} size={18} />
-              )}
-            </p>
-          )}
+          <CookedPanel
+            key={recipe.id}
+            id={recipe.id}
+            initial={cookStateOf(recipe)}
+          />
 
           <ShoppingList
             recipe={{
