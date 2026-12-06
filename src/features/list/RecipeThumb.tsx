@@ -9,7 +9,7 @@ const PALETTES = [
   ["#fff7fb", "#ffd9ec"],
 ] as const;
 
-function paletteFor(id: string) {
+export function paletteFor(id: string) {
   let hash = 0;
   for (const ch of id) hash = (hash * 31 + ch.charCodeAt(0)) >>> 0;
   return PALETTES[hash % PALETTES.length];
@@ -53,36 +53,31 @@ export function RecipeThumb({
         background: `linear-gradient(135deg, ${from}, ${to})`,
       }}
     >
-      <svg
-        width={size * 0.6}
-        height={size * 0.6}
-        viewBox="0 0 60 60"
-        focusable="false"
-      >
-        <path
-          d="M22 14c-3 4 3 6 0 10M30 11c-3 4 3 6 0 10M38 14c-3 4 3 6 0 10"
-          stroke="#fff"
-          strokeWidth="2.4"
-          strokeLinecap="round"
-          fill="none"
-          opacity="0.9"
-        />
-        <path d="M7 30h46c0 13-10 21-23 21S7 43 7 30Z" fill="#fff" />
-        <path
-          d="M7 30h46"
-          stroke="#ffaad3"
-          strokeWidth="3"
-          strokeLinecap="round"
-        />
-        <ellipse
-          cx="30"
-          cy="53"
-          rx="13"
-          ry="2.4"
-          fill="#ffaad3"
-          opacity="0.45"
-        />
-      </svg>
+      <BowlArt size={size * 0.6} />
     </div>
+  );
+}
+
+/** The steaming bowl drawn on recipes without a photo. */
+export function BowlArt({ size }: { size: number }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 60 60" focusable="false">
+      <path
+        d="M22 14c-3 4 3 6 0 10M30 11c-3 4 3 6 0 10M38 14c-3 4 3 6 0 10"
+        stroke="#fff"
+        strokeWidth="2.4"
+        strokeLinecap="round"
+        fill="none"
+        opacity="0.9"
+      />
+      <path d="M7 30h46c0 13-10 21-23 21S7 43 7 30Z" fill="#fff" />
+      <path
+        d="M7 30h46"
+        stroke="#ffaad3"
+        strokeWidth="3"
+        strokeLinecap="round"
+      />
+      <ellipse cx="30" cy="53" rx="13" ry="2.4" fill="#ffaad3" opacity="0.45" />
+    </svg>
   );
 }

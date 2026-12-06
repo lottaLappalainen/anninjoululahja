@@ -1,10 +1,11 @@
 import Link from "next/link";
 import { Icon, StarsDisplay, Tag } from "@/components/ui";
+import { markOpenedFromList } from "@/features/recipe/BackButton";
 import { MEAL_LABELS } from "@/lib/labels";
 import type { RecipeListItem } from "@/lib/listItem";
 import { RecipeThumb } from "./RecipeThumb";
 
-/** One recipe in the list. The whole card is a link to the recipe page. */
+/** One recipe in the list. The whole card is a link to the recipe page. Rendered inside the client list. */
 export function RecipeCard({
   item,
   eager,
@@ -23,6 +24,7 @@ export function RecipeCard({
   return (
     <Link
       href={`/resepti/${item.id}`}
+      onClick={() => markOpenedFromList(item.id)}
       className="grid grid-cols-[84px_minmax(0,1fr)] items-center gap-3.5 rounded-card p-2.5 frosted transition-transform duration-150 active:scale-[0.985]"
     >
       <RecipeThumb id={item.id} image={item.image} eager={eager} />
