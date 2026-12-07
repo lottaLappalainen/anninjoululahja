@@ -1,7 +1,6 @@
 import Image from "next/image";
-import Link from "next/link";
 import { CalmMode } from "@/components/ocean";
-import { buttonClasses, Icon, Tag } from "@/components/ui";
+import { Icon, Tag } from "@/components/ui";
 import { BowlArt, paletteFor } from "@/features/list/RecipeThumb";
 import { cookStateOf } from "@/lib/cookLog";
 import { estimatePrice } from "@/lib/derive";
@@ -10,6 +9,7 @@ import { recipeFacts } from "@/lib/recipeView";
 import type { Recipe } from "@/lib/schema";
 import { BackButton } from "./BackButton";
 import { CookedPanel } from "./CookedPanel";
+import { EditLink } from "./EditLink";
 import { PriceFact } from "./PriceFact";
 import { ShoppingList } from "./ShoppingList";
 import { Steps } from "./Steps";
@@ -32,13 +32,7 @@ export function RecipeView({ recipe }: { recipe: Recipe }) {
         className="flex items-center justify-between gap-3 pt-2 pb-3"
       >
         <BackButton id={recipe.id} />
-        <Link
-          href={`/resepti/${recipe.id}/muokkaa`}
-          className={buttonClasses({ variant: "secondary" })}
-        >
-          <Icon name="edit" size={18} />
-          Muokkaa
-        </Link>
+        <EditLink id={recipe.id} />
       </nav>
 
       <article className="overflow-hidden rounded-sheet frosted">

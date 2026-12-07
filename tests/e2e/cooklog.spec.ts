@@ -32,9 +32,11 @@ function countSaves(page: Page) {
 
 async function openFirstRecipe(page: Page) {
   await page.goto("/");
+  await page.waitForLoadState("networkidle");
   const href = await cards(page).first().getAttribute("href");
   expect(href).toBeTruthy();
   await page.goto(href!);
+  await page.waitForLoadState("networkidle");
   return href!;
 }
 
@@ -71,6 +73,7 @@ test("rapid taps end in the right saved state", async ({ page }) => {
 
   await expect.poll(saves).toBe(3);
   await page.reload();
+  await page.waitForLoadState("networkidle");
   await expect(page.getByRole("button", { name: "Kokattu" })).toHaveAttribute(
     "aria-pressed",
     "true",
@@ -88,6 +91,7 @@ test("rapid taps end in the right saved state", async ({ page }) => {
   await expect.poll(more).toBe(1);
 
   await page.reload();
+  await page.waitForLoadState("networkidle");
   await expect(
     page.getByRole("button", { name: "Merkitse kokatuksi" }),
   ).toBeVisible();
@@ -95,6 +99,7 @@ test("rapid taps end in the right saved state", async ({ page }) => {
 
 test("the list shows the new state after going back", async ({ page }) => {
   await page.goto("/");
+  await page.waitForLoadState("networkidle");
   const card = cards(page).first();
   const title = (await card.locator("h2").innerText()).trim();
   await card.click();
@@ -133,6 +138,7 @@ test("a failed save rolls back and offers a retry", async ({
   await expect(page.getByRole("button", { name: "Kokattu" })).toBeVisible();
   await expect.poll(saves).toBe(1);
   await page.reload();
+  await page.waitForLoadState("networkidle");
   await expect(page.getByRole("button", { name: "Kokattu" })).toBeVisible();
 
   await resetCooked(page);

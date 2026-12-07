@@ -1,4 +1,4 @@
-import { cacheLife, cacheTag, revalidateTag } from "next/cache";
+import { cacheLife, cacheTag, updateTag } from "next/cache";
 import type { Mutation } from "./mutations";
 import type { Recipe } from "./schema";
 import { getStorage } from "./storage";
@@ -26,9 +26,12 @@ export async function getRecipe(id: string): Promise<Recipe | null> {
 /**
  * Saves one change as a new version and expires the cache, so the next read
  * (and, in a Server Action, the refreshed page) shows it. Call from Server Actions.
+ * updateTag is Next's API for this in Server Actions (expires the data at once and
+ * refreshes the client). Note: prerendered pages (list, recipe) are still served old once
+ * on the first full load after a change, while they regenerate; see PROGRESS.md.
  */
 export async function applyMutation(mutation: Mutation): Promise<CommitResult> {
   const result = await commit(getStorage(), [mutation]);
-  if (result.ok) revalidateTag(RECIPES_TAG, { expire: 0 });
+  if (result.ok) updateTag(RECIPES_TAG);
   return result;
 }
