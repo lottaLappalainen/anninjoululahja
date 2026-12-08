@@ -114,10 +114,14 @@ function upsertRecipe(
     ? doc.recipes.find((r) => r.id === input.id)
     : undefined;
   if (existing) {
-    // Full edit: the id and creation time stay.
+    // Full edit: the id and creation time stay. Cooked and rating also stay as saved:
+    // they change only through setCooked/setRating, so an edit form opened earlier (or a
+    // restored draft) can never undo a "Kokattu" tap or stars given in the meantime.
     const recipe: Recipe = {
       ...input,
       id: existing.id,
+      cooked: existing.cooked,
+      rating: existing.rating,
       createdAt: existing.createdAt,
       updatedAt: now,
     };

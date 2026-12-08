@@ -184,10 +184,10 @@ describe("form validation", () => {
       },
     };
     expect(messages(valid({ ingredients: [row] }))).toEqual([
+      "ingredients.0.name: Kirjoita aines.",
       "ingredients.0.products.K.url: Linkin pitää alkaa http:// tai https://",
       "ingredients.0.products.K.name: Kirjoita tuotteen nimi.",
       "ingredients.0.products.K.priceEur: Kirjoita hinta.",
-      "ingredients.0.name: Kirjoita aines.",
     ]);
   });
 

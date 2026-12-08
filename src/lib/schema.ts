@@ -44,18 +44,31 @@ const httpUrl = z
   .max(LIMITS.urlMax)
   .regex(/^https?:\/\//, "Linkin pitää alkaa http:// tai https://");
 
-/** Photos must be in this app's own Blob store, under images/ (uploads go through /api/upload). */
+/**
+ * Photos must be in this app's own Blob store, under images/ (uploads go through /api/upload).
+ * Only public links: uploads are public, and a private link would not show in the browser.
+ */
 export const IMAGE_URL_PATTERN =
-  /^https:\/\/[a-z0-9-]+\.(public|private)\.blob\.vercel-storage\.com\/images\/[A-Za-z0-9._-]+$/;
+  /^https:\/\/[a-z0-9-]+\.public\.blob\.vercel-storage\.com\/images\/[A-Za-z0-9._-]+$/;
+
+/** True if the date part names a real calendar day (no 2026-02-30 or month 13). */
+function isRealDay(text: string): boolean {
+  const day = text.slice(0, 10);
+  const d = new Date(`${day}T00:00:00Z`);
+  return !Number.isNaN(d.getTime()) && d.toISOString().slice(0, 10) === day;
+}
+
 const isoDateTime = z
   .string()
   .regex(
-    /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(\.\d+)?Z$/,
+    /^\d{4}-\d{2}-\d{2}T([01]\d|2[0-3]):[0-5]\d:[0-5]\d(\.\d+)?Z$/,
     "Aika ISO-muodossa (UTC)",
-  );
+  )
+  .refine(isRealDay, "Päivää ei ole olemassa");
 const isoDate = z
   .string()
-  .regex(/^\d{4}-\d{2}-\d{2}$/, "Päivämäärä muodossa VVVV-KK-PP");
+  .regex(/^\d{4}-\d{2}-\d{2}$/, "Päivämäärä muodossa VVVV-KK-PP")
+  .refine(isRealDay, "Päivää ei ole olemassa");
 const nullableNumber = (max: number) => z.number().min(0).max(max).nullable();
 const nullableInt = (min: number, max: number) =>
   z.number().int().min(min).max(max).nullable();

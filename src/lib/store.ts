@@ -33,6 +33,24 @@ export type CommitResult =
   | { ok: false; error: "too_large"; bytes: number };
 
 /**
+ * Brings a stored document up to the current format before it is validated.
+ * Every read of a saved version goes through here (reading the latest, restore),
+ * so when the recipe format changes, the conversion of old versions is added in this
+ * one place and old backups stay restorable. Today's format is the only one so far.
+ */
+export function migrateDocument(raw: unknown): unknown {
+  return raw;
+}
+
+/** Reads and parses one saved version, migrated to the current format (not yet validated). */
+export async function readVersionData(
+  storage: Storage,
+  name: string,
+): Promise<unknown> {
+  return migrateDocument(JSON.parse(await storage.readVersion(name)));
+}
+
+/**
  * The newest saved document, or an empty one if nothing has been saved yet.
  * A newest version that fails validation throws instead of being treated as empty,
  * so a broken file can never lead to saving over all recipes.
@@ -42,9 +60,7 @@ export async function readLatestDocument(
 ): Promise<RecipesDocument> {
   const [latest] = await storage.listVersions();
   if (!latest) return emptyDocument(new Date().toISOString());
-  return RecipesDocument.parse(
-    JSON.parse(await storage.readVersion(latest.name)),
-  );
+  return RecipesDocument.parse(await readVersionData(storage, latest.name));
 }
 
 /**
@@ -140,7 +156,7 @@ export async function restoreVersion(
   name: string,
   now: () => string = () => new Date().toISOString(),
 ): Promise<CommitResult> {
-  const old: unknown = JSON.parse(await storage.readVersion(name));
+  const old = await readVersionData(storage, name);
   const doc =
     typeof old === "object" && old !== null
       ? { ...old, updatedAt: now() }

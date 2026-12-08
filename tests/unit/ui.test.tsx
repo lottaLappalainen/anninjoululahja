@@ -143,21 +143,45 @@ describe("NumberField", () => {
     expect(screen.getByTestId("value").textContent).toBe("3.49");
   });
 
-  test("reports null and shows an error for something that is not a number", () => {
+  test("reports NaN, not empty, and shows an error for something that is not a number", () => {
     render(<Demo decimal />);
     fireEvent.change(screen.getByLabelText("Hinta"), {
       target: { value: "1,2,3" },
     });
-    expect(screen.getByTestId("value").textContent).toBe("null");
+    // NaN fails the form's number check, so the old value can't be saved over as empty.
+    expect(screen.getByTestId("value").textContent).toBe("NaN");
     expect(screen.getByText("Tarkista numero.")).toBeDefined();
   });
 
-  test("integer fields drop letters and decimal separators", () => {
+  test("integer fields drop letters but keep the comma, so 1,5 is not read as 15", () => {
     render(<Demo />);
     const input = screen.getByLabelText("Hinta") as HTMLInputElement;
-    fireEvent.change(input, { target: { value: "2a5,5" } });
-    expect(input.value).toBe("255");
-    expect(screen.getByTestId("value").textContent).toBe("255");
+    fireEvent.change(input, { target: { value: "2a5" } });
+    expect(input.value).toBe("25");
+    expect(screen.getByTestId("value").textContent).toBe("25");
+    fireEvent.change(input, { target: { value: "1,5" } });
+    expect(input.value).toBe("1,5");
+    expect(screen.getByTestId("value").textContent).toBe("NaN");
+    expect(screen.getByText("Kirjoita kokonaisluku.")).toBeDefined();
+  });
+
+  test("its own message wins over the form's", () => {
+    function WithFormError() {
+      const [value, setValue] = useState<number | null>(null);
+      return (
+        <NumberField
+          label="Aika"
+          value={value}
+          onValueChange={setValue}
+          error="Tarkista numero."
+        />
+      );
+    }
+    render(<WithFormError />);
+    fireEvent.change(screen.getByLabelText("Aika"), {
+      target: { value: "1,5" },
+    });
+    expect(screen.getByText("Kirjoita kokonaisluku.")).toBeDefined();
   });
 
   test("empty means null", () => {
@@ -169,6 +193,7 @@ describe("NumberField", () => {
   test("shows numbers with a comma", () => {
     expect(formatNumberInput(3.49)).toBe("3,49");
     expect(formatNumberInput(null)).toBe("");
+    expect(formatNumberInput(NaN)).toBe("");
   });
 });
 

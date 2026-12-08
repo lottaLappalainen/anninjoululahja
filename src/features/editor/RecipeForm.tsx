@@ -2,7 +2,7 @@
 
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useRouter } from "next/navigation";
-import { useCallback, useState, type ReactNode } from "react";
+import { useCallback, useRef, useState, type ReactNode } from "react";
 import {
   Controller,
   FormProvider,
@@ -23,9 +23,11 @@ import {
   TextField,
   Toggle,
   useToast,
+  useToastOffset,
 } from "@/components/ui";
 import { takeEditOrigin } from "@/features/recipe/editOrigin";
-import { estimatePrice } from "@/lib/derive";
+import { estimatePrice, missingProducts } from "@/lib/derive";
+import { newRecipeId } from "@/lib/ids";
 import { formatApproxEur, formatDate } from "@/lib/format";
 import { MEAL_LABELS } from "@/lib/labels";
 import {
@@ -68,7 +70,13 @@ export function RecipeForm({ recipe }: { recipe: Recipe | null }) {
   const draft = useDraft(form, recipe?.id ?? null, recipe?.updatedAt ?? null);
   const guard = useLeaveGuard(formState.isDirty && !saving);
   const keyboard = useKeyboardInset();
+  const bottomBar = useRef<HTMLDivElement>(null);
+  useToastOffset(bottomBar);
   const backHref = recipe ? `/resepti/${recipe.id}` : "/";
+  // A new recipe gets its id on the first save attempt and keeps it for every retry, so
+  // a save that went through but whose answer was lost updates the recipe on retry
+  // instead of creating a second copy.
+  const newId = useRef<string | null>(null);
 
   /** Leaves the form after a save or delete without asking. */
   const leaveTo = (href: string) => {
@@ -83,6 +91,7 @@ export function RecipeForm({ recipe }: { recipe: Recipe | null }) {
     if (!recipe) {
       form.reset(toFormValues(null));
       draft.restart();
+      newId.current = null;
     }
     setSaving(false);
   };
@@ -90,7 +99,9 @@ export function RecipeForm({ recipe }: { recipe: Recipe | null }) {
   const onValid = async (values: RecipeFormValues) => {
     setSaving(true);
     try {
-      const result = await saveRecipe(toRecipeInput(values, recipe));
+      const input = toRecipeInput(values, recipe);
+      if (!recipe) input.id = newId.current ??= newRecipeId(input.title);
+      const result = await saveRecipe(input);
       if (result.ok && result.recipe) {
         show({ message: "Tallennettu", tone: "success" });
         leaveTo(`/resepti/${result.recipe.id}`);
@@ -292,6 +303,7 @@ export function RecipeForm({ recipe }: { recipe: Recipe | null }) {
       </FormProvider>
 
       <div
+        ref={bottomBar}
         className="fixed inset-x-0 bottom-0 z-30 border-t border-line bg-card-solid/95 pt-3 px-safe pb-safe backdrop-blur-sm"
         style={
           keyboard ? { transform: `translateY(-${keyboard}px)` } : undefined
@@ -353,7 +365,7 @@ export function RecipeForm({ recipe }: { recipe: Recipe | null }) {
         open={askDelete}
         onOpenChange={setAskDelete}
         title="Poistetaanko resepti?"
-        description="Resepti poistuu listalta. Se löytyy vielä varmuuskopioista."
+        description="Resepti ja sen kuva poistuvat. Poistoa ei voi perua itse, mutta tekstit voidaan vielä palauttaa varmuuskopiosta."
         confirmLabel="Poista"
         tone="danger"
         onConfirm={() => void onDelete()}
@@ -499,6 +511,10 @@ function PriceEstimate() {
             { ingredients: computed, priceOverrideEur: { K: null, S: null } },
             store,
           );
+          const missing = missingProducts(
+            { ingredients: computed },
+            store,
+          ).length;
           return (
             <NumberInput
               key={store}
@@ -509,7 +525,7 @@ function PriceEstimate() {
               hint={
                 estimate === null
                   ? "Ei tuotteita"
-                  : `Tuotteista ${formatApproxEur(estimate)}`
+                  : `Tuotteista ${formatApproxEur(estimate)}${missing > 0 ? ` (${missing} puuttuu)` : ""}`
               }
             />
           );

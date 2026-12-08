@@ -3,13 +3,15 @@
  * npm run restore -- <number>     saves that version again as the newest one
  * npm run restore -- <name>       the same, by version name (recipes/v-….json)
  *
- * Uses local files, or Vercel Blob when BLOB_READ_WRITE_TOKEN is set (.env.local).
+ * Add --blob to work on the real recipes in Vercel Blob (needs BLOB_READ_WRITE_TOKEN);
+ * without it, local files. Restoring to the real recipes asks for confirmation (or --yes).
  * Nothing is deleted: the versions in between stay in the history.
  */
-import { getStorage, type VersionInfo } from "../src/lib/storage";
+import type { Storage, VersionInfo } from "../src/lib/storage";
 import { RecipesDocument } from "../src/lib/schema";
-import { restoreVersion } from "../src/lib/store";
+import { readVersionData, restoreVersion } from "../src/lib/store";
 import { formatIssues } from "./issues";
+import { confirmWrite, positionalArgs, targetStorage } from "./target";
 
 const time = (d: Date) =>
   d.toLocaleString("fi-FI", {
@@ -18,13 +20,10 @@ const time = (d: Date) =>
     timeStyle: "medium",
   });
 
-async function describe(
-  storage: ReturnType<typeof getStorage>,
-  v: VersionInfo,
-): Promise<string> {
+async function describe(storage: Storage, v: VersionInfo): Promise<string> {
   try {
     const parsed = RecipesDocument.safeParse(
-      JSON.parse(await storage.readVersion(v.name)),
+      await readVersionData(storage, v.name),
     );
     return parsed.success
       ? `${parsed.data.recipes.length} reseptiä`
@@ -35,9 +34,9 @@ async function describe(
 }
 
 async function main() {
-  const storage = getStorage();
+  const storage = targetStorage();
   const versions = await storage.listVersions();
-  const arg = process.argv[2];
+  const [arg] = positionalArgs();
 
   if (!arg) {
     if (versions.length === 0) {
@@ -54,7 +53,9 @@ async function main() {
         `${String(i + 1).padStart(3)}. ${time(v.uploadedAt)}  ${details[i].padEnd(14)} ${v.name}${mark}`,
       );
     });
-    console.log("\nPalauta: npm run restore -- <numero>");
+    console.log(
+      `\nPalauta: npm run restore -- ${storage.kind === "blob" ? "--blob " : ""}<numero>`,
+    );
     return;
   }
 
@@ -73,6 +74,15 @@ async function main() {
     return;
   }
 
+  if (
+    !(await confirmWrite(
+      storage,
+      `${time(target.uploadedAt)} tallennettu versio palautetaan uusimmaksi`,
+    ))
+  ) {
+    console.log("Peruttu: mitään ei muutettu.");
+    process.exit(1);
+  }
   const result = await restoreVersion(storage, target.name);
   if (!result.ok) {
     const why =

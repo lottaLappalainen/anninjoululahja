@@ -180,7 +180,13 @@ export function sortItems(
     rating: by((i) => i.rating, -1),
     protein: by((i) => i.proteinPerServingG, -1),
     fastest: by((i) => i.totalTimeMin, 1),
-    cheapest: by((i) => i.cheapestEur, 1),
+    // A partial price (some products missing) looks cheaper than it is: such recipes come
+    // after every recipe with a complete price, then recipes with no price at all.
+    cheapest: (a: RecipeListItem, b: RecipeListItem) => {
+      const rank = (i: RecipeListItem) =>
+        i.cheapestEur === null ? 2 : i.priceComplete ? 0 : 1;
+      return rank(a) - rank(b) || by((i) => i.cheapestEur, 1)(a, b);
+    },
   }[sort];
   return [...items].sort(compare);
 }

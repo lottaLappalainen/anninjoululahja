@@ -1,9 +1,9 @@
 import Image from "next/image";
 import { CalmMode } from "@/components/ocean";
-import { Icon, Tag } from "@/components/ui";
+import { buttonClasses, Icon, Tag } from "@/components/ui";
 import { BowlArt, paletteFor } from "@/features/list/RecipeThumb";
 import { cookStateOf } from "@/lib/cookLog";
-import { estimatePrice } from "@/lib/derive";
+import { estimatePrice, priceIsComplete } from "@/lib/derive";
 import { MEAL_LABELS } from "@/lib/labels";
 import { recipeFacts } from "@/lib/recipeView";
 import type { Recipe } from "@/lib/schema";
@@ -21,6 +21,10 @@ export function RecipeView({ recipe }: { recipe: Recipe }) {
   const estimates = {
     K: estimatePrice(recipe, "K"),
     S: estimatePrice(recipe, "S"),
+  };
+  const partial = {
+    K: !priceIsComplete(recipe, "K"),
+    S: !priceIsComplete(recipe, "S"),
   };
 
   return (
@@ -57,7 +61,7 @@ export function RecipeView({ recipe }: { recipe: Recipe }) {
                   {f.label && ` ${f.label}`}
                 </span>
               ))}
-              <PriceFact estimates={estimates} />
+              <PriceFact estimates={estimates} partial={partial} />
             </p>
           )}
 
@@ -73,6 +77,10 @@ export function RecipeView({ recipe }: { recipe: Recipe }) {
               priceOverrideEur: recipe.priceOverrideEur,
             }}
           />
+
+          {recipe.ingredients.length === 0 && recipe.steps.length === 0 && (
+            <NoInstructions source={recipe.source} />
+          )}
 
           <Steps steps={recipe.steps} />
           {recipe.steps.length > 0 && <WakeLockToggle />}
@@ -161,6 +169,40 @@ function Tags({ recipe }: { recipe: Recipe }) {
         </li>
       ))}
     </ul>
+  );
+}
+
+/**
+ * For a recipe that has no ingredients or steps yet (e.g. imported as a link only):
+ * a clear way to the original instructions instead of an empty page.
+ */
+export function NoInstructions({ source }: { source: Recipe["source"] }) {
+  return (
+    <section
+      aria-labelledby="ohje-puuttuu"
+      className="mt-7 rounded-field bg-main-soft/60 px-4 py-4"
+    >
+      <h2 id="ohje-puuttuu" className="text-[22px]">
+        Ohje
+      </h2>
+      <p className="mt-1 font-semibold text-soft">
+        {source?.url
+          ? "Tämän reseptin ainekset ja ohje löytyvät alkuperäiseltä sivulta."
+          : "Aineksia ja ohjetta ei ole vielä lisätty. Voit lisätä ne kohdasta Muokkaa."}
+      </p>
+      {source?.url && (
+        <a
+          href={source.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          className={buttonClasses({ className: "mt-3" })}
+        >
+          Avaa alkuperäinen ohje
+          <Icon name="external" size={18} />
+          <span className="sr-only"> (avautuu uuteen välilehteen)</span>
+        </a>
+      )}
+    </section>
   );
 }
 

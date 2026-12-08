@@ -24,7 +24,7 @@ export function Chip({
       aria-pressed={pressed}
       onClick={() => onPressedChange(!pressed)}
       className={cn(
-        "inline-flex min-h-10 flex-none items-center gap-1.5 rounded-full px-3.5 text-sm font-bold transition-colors duration-150 select-none",
+        "inline-flex min-h-11 flex-none items-center gap-1.5 rounded-full px-3.5 text-sm font-bold transition-colors duration-150 select-none",
         pressed
           ? "border border-transparent bg-main text-on-main"
           : "text-ink frosted hover:bg-white/90",

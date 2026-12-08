@@ -8,6 +8,7 @@ import {
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { ToastProvider } from "@/components/ui";
 import { PriceFact } from "@/features/recipe/PriceFact";
+import { NoInstructions } from "@/features/recipe/RecipeView";
 import { ShoppingList } from "@/features/recipe/ShoppingList";
 import { Steps } from "@/features/recipe/Steps";
 import {
@@ -161,6 +162,20 @@ describe("shopping view", () => {
   });
 });
 
+describe("price fact", () => {
+  it("says when the price is only part of the cost", () => {
+    render(
+      <PriceFact
+        estimates={{ K: 3, S: null }}
+        partial={{ K: true, S: false }}
+      />,
+    );
+    expect(screen.getByText(/kaupassa/).textContent?.replace(/\s+/g, " ")).toBe(
+      "yli 3 € K-kaupassa (osa tuotteista puuttuu)",
+    );
+  });
+});
+
 describe("shopping list", () => {
   it("switches store, updates prices and the price fact, and remembers the choice", () => {
     render(
@@ -242,5 +257,25 @@ describe("steps", () => {
   it("renders nothing without steps", () => {
     const { container } = render(<Steps steps={[]} />);
     expect(container.innerHTML).toBe("");
+  });
+});
+
+describe("recipe without instructions", () => {
+  it("links to the original page when there is one", () => {
+    render(
+      <NoInstructions
+        source={{ name: "Valio", url: "https://www.valio.fi/reseptit/puuro/" }}
+      />,
+    );
+    const link = screen.getByRole("link", { name: /Avaa alkuperäinen ohje/ });
+    expect(link.getAttribute("href")).toBe(
+      "https://www.valio.fi/reseptit/puuro/",
+    );
+  });
+
+  it("points to editing when there is no link", () => {
+    render(<NoInstructions source={null} />);
+    expect(screen.queryByRole("link")).toBeNull();
+    expect(screen.getByText(/kohdasta Muokkaa/)).toBeTruthy();
   });
 });

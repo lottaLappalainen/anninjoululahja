@@ -215,7 +215,9 @@ describe("CookedPanel", () => {
 
     // Rated, so unmarking asks first.
     fireEvent.click(kokattu);
-    fireEvent.click(await screen.findByRole("button", { name: "Poista" }));
+    fireEvent.click(
+      await screen.findByRole("button", { name: "Poista merkintä" }),
+    );
     expect(
       screen.getByRole("button", { name: "Merkitse kokatuksi" }),
     ).toBeTruthy();
@@ -239,7 +241,7 @@ describe("CookedPanel", () => {
     server.doc.recipes[0] = { ...server.doc.recipes[0]!, cooked: true };
     renderPanel({ cooked: true, rating: null });
     fireEvent.click(screen.getByRole("button", { name: "Kokattu" }));
-    expect(screen.queryByText("Poistetaanko myös arvio?")).toBeNull();
+    expect(screen.queryByText("Poistetaanko kokattu-merkintä?")).toBeNull();
     await waitFor(() => expect(saved()).toEqual(notCooked));
   });
 

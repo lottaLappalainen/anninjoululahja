@@ -51,7 +51,10 @@ export function Toggle({
         aria-hidden="true"
         className={cn(
           "relative h-[31px] w-[51px] flex-none rounded-full transition-colors duration-200",
-          checked ? "bg-main" : "bg-[#f3d5e3]",
+          // Off: a darker edge, so "off" is visible without telling colours apart.
+          checked
+            ? "bg-main"
+            : "bg-[#f3d5e3] shadow-[inset_0_0_0_1.5px_rgb(143_76_100/0.6)]",
         )}
       >
         <span

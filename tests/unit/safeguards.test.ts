@@ -118,9 +118,10 @@ describe("photo URLs", () => {
         "https://abc123.public.blob.vercel-storage.com/images/puuro-aaaa-Xy12.webp",
       ),
     ).toBe(true);
+    // A private link would not show in the browser, and uploads are always public.
     expect(
       image("https://abc123.private.blob.vercel-storage.com/images/puuro.jpg"),
-    ).toBe(true);
+    ).toBe(false);
     expect(image("https://example.com/images/puuro.webp")).toBe(false);
     expect(
       image("https://abc123.public.blob.vercel-storage.com/recipes/v-1.json"),
@@ -133,6 +134,19 @@ describe("photo URLs", () => {
     expect(
       image("http://abc123.public.blob.vercel-storage.com/images/a.webp"),
     ).toBe(false);
+  });
+});
+
+describe("dates", () => {
+  const recipeAt = (createdAt: string) =>
+    Recipe.safeParse(makeRecipe({ createdAt })).success;
+
+  it("accepts only real days and times", () => {
+    expect(recipeAt("2026-12-08T10:15:00.000Z")).toBe(true);
+    expect(recipeAt("2024-02-29T00:00:00Z")).toBe(true);
+    expect(recipeAt("2026-02-30T10:15:00Z")).toBe(false);
+    expect(recipeAt("2026-13-01T10:15:00Z")).toBe(false);
+    expect(recipeAt("2026-12-08T25:00:00Z")).toBe(false);
   });
 });
 

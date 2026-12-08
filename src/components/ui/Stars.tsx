@@ -28,9 +28,9 @@ export function StarsDisplay({
       {STEPS.map((n) => (
         <Icon
           key={n}
-          name="star"
+          name={n <= value ? "star" : "star-outline"}
           size={size}
-          className={n <= value ? "" : "text-main/45"}
+          className={n <= value ? "" : "text-soft/70"}
         />
       ))}
     </span>
@@ -52,7 +52,7 @@ type StarRatingProps = {
 export function StarRating({
   value,
   onChange,
-  label = "Arvio",
+  label = "Arvosana",
   className,
 }: StarRatingProps) {
   const refs = useRef<Array<HTMLButtonElement | null>>([]);
@@ -94,10 +94,10 @@ export function StarRating({
             onKeyDown={(event) => onKeyDown(event, n)}
             className={cn(
               "grid size-11 place-items-center rounded-full transition-transform duration-150 active:scale-90",
-              active ? "text-acc" : "text-main/45 hover:text-main",
+              active ? "text-acc" : "text-soft/70 hover:text-acc",
             )}
           >
-            <Icon name="star" size={28} />
+            <Icon name={active ? "star" : "star-outline"} size={28} />
           </button>
         );
       })}

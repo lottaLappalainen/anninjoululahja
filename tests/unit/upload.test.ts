@@ -21,6 +21,7 @@ const loadRoute = async () => (await import("@/app/api/upload/route")).POST;
 beforeEach(() => {
   vi.resetModules();
   vi.stubEnv("BLOB_READ_WRITE_TOKEN", FAKE_TOKEN);
+  vi.stubEnv("STORAGE", "blob");
 });
 afterEach(() => {
   vi.unstubAllEnvs();
@@ -89,6 +90,18 @@ describe("/api/upload", () => {
 
   it("is off without a Blob token", async () => {
     vi.stubEnv("BLOB_READ_WRITE_TOKEN", "");
+    const POST = await loadRoute();
+    expect((await POST(tokenRequest("images/a.webp"))).status).toBe(503);
+  });
+
+  it("is off locally when there is a token but the real store wasn't asked for", async () => {
+    vi.stubEnv("STORAGE", "");
+    const POST = await loadRoute();
+    expect((await POST(tokenRequest("images/a.webp"))).status).toBe(503);
+  });
+
+  it("is off in e2e runs even when the real store is asked for", async () => {
+    vi.stubEnv("E2E_TESTS", "1");
     const POST = await loadRoute();
     expect((await POST(tokenRequest("images/a.webp"))).status).toBe(503);
   });

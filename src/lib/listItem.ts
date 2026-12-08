@@ -1,6 +1,6 @@
-import { estimatePrice } from "./derive";
+import { estimatePrice, priceIsComplete } from "./derive";
 import { MEAL_LABELS } from "./labels";
-import type { MealType, Recipe } from "./schema";
+import { STORE_KEYS, type MealType, type Recipe } from "./schema";
 import { buildSearchText } from "./search";
 
 /**
@@ -20,17 +20,26 @@ export type RecipeListItem = {
   cooked: boolean;
   rating: number | null;
   createdAt: string;
-  /** Lower of the K and S estimates, for "Edullisimmat". */
+  /**
+   * Lower of the K and S estimates, for "Edullisimmat". A complete estimate (every product
+   * chosen, or set by hand) is preferred over a partial one, which would look too cheap.
+   */
   cheapestEur: number | null;
+  /** False when cheapestEur is a partial sum (some products missing). */
+  priceComplete: boolean;
   /** Pre-normalised text for search. */
   searchText: string;
 };
 
 export function toListItem(recipe: Recipe): RecipeListItem {
-  const prices = [
-    estimatePrice(recipe, "K"),
-    estimatePrice(recipe, "S"),
-  ].filter((p): p is number => p !== null);
+  const prices = STORE_KEYS.map((store) => ({
+    value: estimatePrice(recipe, store),
+    complete: priceIsComplete(recipe, store),
+  })).filter(
+    (p): p is { value: number; complete: boolean } => p.value !== null,
+  );
+  const complete = prices.filter((p) => p.complete);
+  const pool = complete.length > 0 ? complete : prices;
   return {
     id: recipe.id,
     title: recipe.title,
@@ -44,7 +53,8 @@ export function toListItem(recipe: Recipe): RecipeListItem {
     cooked: recipe.cooked,
     rating: recipe.rating,
     createdAt: recipe.createdAt,
-    cheapestEur: prices.length ? Math.min(...prices) : null,
+    cheapestEur: pool.length ? Math.min(...pool.map((p) => p.value)) : null,
+    priceComplete: complete.length > 0,
     searchText: buildSearchText([
       recipe.title,
       ...recipe.ingredients.map((i) => i.name),

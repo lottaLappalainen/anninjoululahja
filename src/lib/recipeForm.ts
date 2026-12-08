@@ -168,7 +168,8 @@ function productFromForm(p: ProductFormValues, now: string): Product | null {
     name: p.name.trim(),
     url: orNull(p.url),
     packageSize: p.packageSize.trim(),
-    priceEur: p.priceEur ?? 0,
+    // NaN (an unreadable price) never reaches a save: validation stops it first.
+    priceEur: Number.isFinite(p.priceEur) ? (p.priceEur as number) : 0,
     priceCheckedAt: p.priceCheckedAt ?? now,
   };
 }
@@ -240,6 +241,17 @@ const httpUrlOrEmpty = z
   .max(LIMITS.urlMax, tooLong(LIMITS.urlMax))
   .refine((s) => blank(s) || /^https?:\/\/\S+$/.test(s.trim()), urlMessage);
 
+/** The shape of one store's product fields, without any rules (see ProductForm). */
+const ProductShape = z.object({
+  name: z.string(),
+  url: z.string(),
+  packageSize: z.string(),
+  // NaN = the price field holds something that isn't a number (see NumberField).
+  priceEur: z.number().or(z.nan()).nullable(),
+  priceCheckedAt: z.string().nullable(),
+});
+
+/** The rules for one store's product, checked only for ingredients that aren't staples. */
 const ProductForm = z
   .object({
     name: z.string().max(LIMITS.productNameMax, tooLong(LIMITS.productNameMax)),
@@ -248,7 +260,7 @@ const ProductForm = z
       .string()
       .max(LIMITS.packageSizeMax, tooLong(LIMITS.packageSizeMax)),
     priceEur: z
-      .number()
+      .number({ error: "Tarkista hinta." })
       .min(0, "Hinta ei voi olla negatiivinen.")
       .max(LIMITS.priceMax, `Enintään ${LIMITS.priceMax} €.`)
       .nullable(),
@@ -278,7 +290,7 @@ const IngredientForm = z
       .string()
       .max(LIMITS.ingredientNameMax, tooLong(LIMITS.ingredientNameMax)),
     staple: z.boolean(),
-    products: z.object({ K: ProductForm, S: ProductForm }),
+    products: z.object({ K: ProductShape, S: ProductShape }),
   })
   .superRefine((i, ctx) => {
     if (!isIngredientEmpty(i) && blank(i.name))
@@ -287,11 +299,26 @@ const IngredientForm = z
         path: ["name"],
         message: "Kirjoita aines.",
       });
+    // A staple's products are dropped on save and its product fields are hidden, so a
+    // half-typed product there must not block saving with an error she can't see.
+    if (i.staple) return;
+    for (const store of STORE_KEYS) {
+      const result = ProductForm.safeParse(i.products[store]);
+      if (result.success) continue;
+      for (const issue of result.error.issues) {
+        ctx.addIssue({
+          code: "custom",
+          path: ["products", store, ...issue.path.map(String)],
+          message: issue.message,
+        });
+      }
+    }
   });
 
 const optionalNumber = (min: number, max: number, int: boolean) => {
+  // NumberField reports NaN for text that isn't a number, so it can't be saved as empty.
   const base = z
-    .number()
+    .number({ error: "Tarkista numero." })
     .min(min, `Vähintään ${min}.`)
     .max(max, `Enintään ${max}.`);
   return (int ? base.int("Kirjoita kokonaisluku.") : base).nullable();

@@ -211,7 +211,7 @@ function RowSummary({
       const p = row.products[store];
       if (isProductEmpty(p)) continue;
       parts.push(
-        `${store}: ${p.name.trim() || "tuote"}${p.priceEur !== null ? ` ${formatEur(p.priceEur)}` : ""}`,
+        `${store}: ${p.name.trim() || "tuote"}${p.priceEur !== null && Number.isFinite(p.priceEur) ? ` ${formatEur(p.priceEur)}` : ""}`,
       );
     }
   }

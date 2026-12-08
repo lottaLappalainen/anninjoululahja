@@ -162,12 +162,27 @@ export function Textarea({
 
 /** Shows a number the Finnish way: 3.49 → "3,49". */
 export function formatNumberInput(value: number | null): string {
-  return value === null ? "" : String(value).replace(".", ",");
+  return value === null || !Number.isFinite(value)
+    ? ""
+    : String(value).replace(".", ",");
+}
+
+/**
+ * What a number field reports for its text: null when empty, the number when it is a
+ * valid one, and NaN when the text is something else ("3,4,9", or "1,5" in a whole-number
+ * field). NaN fails the form's number check, so a mistyped value is never saved as empty.
+ */
+export function numberFromText(text: string, decimal: boolean): number | null {
+  if (text.trim() === "") return null;
+  const n = parseDecimal(text);
+  if (n === null || (!decimal && !Number.isInteger(n))) return NaN;
+  return n;
 }
 
 type NumberFieldProps = {
   label: string;
   value: number | null;
+  /** null = empty, NaN = not a valid number (see numberFromText). */
   onValueChange: (value: number | null) => void;
   /** Allow decimals (prices, grams). Integers only otherwise (minutes, servings). */
   decimal?: boolean;
@@ -175,7 +190,7 @@ type NumberFieldProps = {
   unit?: string;
   optional?: boolean;
   hint?: string;
-  /** Error from the form; shown instead of the field's own "check the number" message. */
+  /** Error from the form; the field's own "check the number" message wins over it. */
   error?: string;
   placeholder?: string;
   className?: string;
@@ -183,7 +198,9 @@ type NumberFieldProps = {
 
 /**
  * Number input that accepts a Finnish decimal comma ("3,49") as well as a dot, opens the
- * number keyboard on iPhone, and reports null for an empty field.
+ * number keyboard on iPhone, and reports null for an empty field and NaN for text that
+ * isn't a valid number. The comma is kept in whole-number fields too, so "1,5" shows
+ * "Kirjoita kokonaisluku." instead of quietly turning into 15.
  */
 export function NumberField({
   label,
@@ -201,9 +218,11 @@ export function NumberField({
   const [lastValue, setLastValue] = useState(value);
 
   // The parent changed the value (e.g. a draft was restored): show it.
-  if (value !== lastValue) {
+  // Object.is, because NaN !== NaN would repeat this on every render.
+  if (!Object.is(value, lastValue)) {
     setLastValue(value);
-    if (parseDecimal(text) !== value) setText(formatNumberInput(value));
+    if (!Object.is(numberFromText(text, decimal), value))
+      setText(formatNumberInput(value));
   }
 
   const parsed = parseDecimal(text);
@@ -220,7 +239,7 @@ export function NumberField({
       label={label}
       optional={optional}
       hint={hint}
-      error={error ?? ownError}
+      error={ownError ?? error}
       className={className}
     >
       {({ id, describedBy, invalid }) => (
@@ -236,14 +255,10 @@ export function NumberField({
             aria-invalid={invalid || undefined}
             value={text}
             onChange={(event) => {
-              const next = event.target.value.replace(
-                decimal ? /[^\d,.\s-]/g : /[^\d\s-]/g,
-                "",
-              );
+              // Letters are dropped; separators stay so a typo is shown, not hidden.
+              const next = event.target.value.replace(/[^\d,.\s-]/g, "");
               setText(next);
-              const n = parseDecimal(next);
-              const ok = n === null || decimal || Number.isInteger(n);
-              const reported = ok ? n : null;
+              const reported = numberFromText(next, decimal);
               setLastValue(reported);
               onValueChange(reported);
             }}

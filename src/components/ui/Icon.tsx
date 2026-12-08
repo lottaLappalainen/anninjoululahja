@@ -25,6 +25,14 @@ const paths = {
       stroke="none"
     />
   ),
+  /** An empty star: the outline shows where a star is missing without relying on a pale colour. */
+  "star-outline": (
+    <path
+      d="m12 3 2.7 5.6 6.1.8-4.5 4.2 1.1 6L12 16.7 6.6 19.6l1.1-6L3.2 9.4l6.1-.8z"
+      fill="none"
+      strokeWidth="1.6"
+    />
+  ),
   edit: (
     <>
       <path d="M4 20h4L19 9l-4-4L4 16z" />

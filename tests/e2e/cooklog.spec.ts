@@ -10,7 +10,8 @@ import { expect, test, type Page } from "@playwright/test";
 test.describe.configure({ mode: "serial" });
 
 /** The 1–5 stars (the K/S switch is a radio group too). */
-const stars = (page: Page) => page.getByRole("radiogroup", { name: "Arvio" });
+const stars = (page: Page) =>
+  page.getByRole("radiogroup", { name: "Arvosana" });
 
 /**
  * Recipe cards on the list. Cache Components keeps the previous page mounted but hidden,
@@ -51,7 +52,8 @@ async function resetCooked(page: Page) {
     const rated =
       (await stars(page).getByRole("radio", { checked: true }).count()) > 0;
     await cooked.click();
-    if (rated) await page.getByRole("button", { name: "Poista" }).click();
+    if (rated)
+      await page.getByRole("button", { name: "Poista merkintä" }).click();
     await expect.poll(saves).toBe(1);
   }
   await expect(
@@ -85,8 +87,8 @@ test("rapid taps end in the right saved state", async ({ page }) => {
   // Unmarking a rated recipe asks first, then clears the rating too.
   const more = countSaves(page);
   await page.getByRole("button", { name: "Kokattu" }).click();
-  await expect(page.getByText("Poistetaanko myös arvio?")).toBeVisible();
-  await page.getByRole("button", { name: "Poista" }).click();
+  await expect(page.getByText("Poistetaanko kokattu-merkintä?")).toBeVisible();
+  await page.getByRole("button", { name: "Poista merkintä" }).click();
   await expect(stars(page)).toHaveCount(0);
   await expect.poll(more).toBe(1);
 

@@ -186,6 +186,23 @@ describe("sorting", () => {
     ]);
   });
 
+  test("cheapest puts partial prices (missing products) after complete ones", () => {
+    const partial = toListItem(
+      makeRecipe({
+        id: "osittain-dddd",
+        // 1 € linked, but the second ingredient has no product: really more than 1 €.
+        ingredients: [ingredient("tofua", 1), ingredient("riisiä")],
+      }),
+    );
+    expect(partial).toMatchObject({ cheapestEur: 1, priceComplete: false });
+    expect(ids(sortItems([partial, ...items], "cheapest"))).toEqual([
+      "puuro-aaaa",
+      "kanapasta-bbbb",
+      "osittain-dddd",
+      "kakku-cccc",
+    ]);
+  });
+
   test("does not change the original order", () => {
     const before = ids(items);
     sortItems(items, "protein");
@@ -241,5 +258,16 @@ describe("list items", () => {
       makeRecipe({ priceOverrideEur: { K: 14, S: 11.6 } }),
     );
     expect(item.cheapestEur).toBe(12);
+    expect(item.priceComplete).toBe(true);
+  });
+
+  test("a complete price wins over a lower partial one", () => {
+    const item = toListItem(
+      makeRecipe({
+        ingredients: [ingredient("tofua", 2), ingredient("riisiä")],
+        priceOverrideEur: { K: null, S: 9 },
+      }),
+    );
+    expect(item).toMatchObject({ cheapestEur: 9, priceComplete: true });
   });
 });

@@ -112,7 +112,7 @@ export function CookedPanel({
         </Button>
         {shown.cooked && (
           <StarRating
-            label="Arvio"
+            label="Arvosana"
             value={shown.rating}
             onChange={(rating) => change({ type: "rating", rating })}
             className="-ml-1.5"
@@ -123,9 +123,9 @@ export function CookedPanel({
       <ConfirmDialog
         open={confirmUnmark}
         onOpenChange={setConfirmUnmark}
-        title="Poistetaanko myös arvio?"
-        description="Kun kokattu-merkintä poistetaan, myös tähdet poistuvat."
-        confirmLabel="Poista"
+        title="Poistetaanko kokattu-merkintä?"
+        description="Samalla poistuvat myös reseptin tähdet."
+        confirmLabel="Poista merkintä"
         tone="danger"
         onConfirm={() => change({ type: "cooked", cooked: false })}
       />

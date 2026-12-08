@@ -1,4 +1,5 @@
 export { Button, IconButton, buttonClasses } from "./Button";
+export { useToastOffset } from "./useToastOffset";
 export type { ButtonSize, ButtonVariant } from "./Button";
 export { Card } from "./Card";
 export { Chip, Tag } from "./Chip";

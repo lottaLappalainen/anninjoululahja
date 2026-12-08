@@ -87,10 +87,11 @@ export function ToastProvider({ children }: { children: ReactNode }) {
   return (
     <ToastContext.Provider value={api}>
       {children}
+      {/* Raised above a fixed bottom bar when a page sets --toast-offset (useToastOffset). */}
       <div
         role="status"
         aria-live="polite"
-        className="pointer-events-none fixed inset-x-0 bottom-0 z-[60] flex flex-col items-center gap-2 px-safe pb-safe"
+        className="pointer-events-none fixed inset-x-0 bottom-[var(--toast-offset,0px)] z-[60] flex flex-col items-center gap-2 px-safe pb-safe"
       >
         {toasts.map((toast) => (
           <ToastView
@@ -114,6 +115,8 @@ function ToastView({
   const isError = toast.tone === "error";
   return (
     <div
+      // Errors are announced right away by screen readers; others wait politely.
+      role={isError ? "alert" : undefined}
       className={cn(
         "pointer-events-auto flex w-full max-w-[440px] items-center gap-3 rounded-[18px] border px-4 py-2.5 shadow-[0_8px_24px_rgb(92_33_52/0.14)] motion-safe:animate-[toast-in_200ms_ease-out]",
         isError

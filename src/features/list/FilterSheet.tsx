@@ -152,7 +152,7 @@ export function FilterSheet({
           ))}
         </Group>
 
-        <Group title="Arvio">
+        <Group title="Arvosana">
           {RATING_STEPS.map((stars) => (
             <Chip
               key={stars}

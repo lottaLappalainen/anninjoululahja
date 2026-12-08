@@ -1,5 +1,6 @@
 import { handleUpload, type HandleUploadBody } from "@vercel/blob/client";
 import { clientIp, writeRateLimiter } from "@/lib/rateLimit";
+import { blobToken } from "@/lib/storage";
 import {
   IMAGE_CONTENT_TYPES,
   isAllowedImagePath,
@@ -19,7 +20,9 @@ export async function POST(request: Request): Promise<Response> {
   if (!writeRateLimiter().take(clientIp(request.headers))) {
     return error(429, "Liian monta pyyntöä. Odota hetki ja yritä uudelleen.");
   }
-  if (!process.env.BLOB_READ_WRITE_TOKEN) {
+  // Same rule as the recipes: locally a token alone doesn't open the real store.
+  const token = blobToken();
+  if (!token) {
     return error(
       503,
       "Kuvien lataus ei ole käytössä ilman Vercel Blob -yhteyttä.",
@@ -44,6 +47,7 @@ export async function POST(request: Request): Promise<Response> {
     const result = await handleUpload({
       body,
       request,
+      token,
       onBeforeGenerateToken: async (pathname) => {
         if (!isAllowedImagePath(pathname)) throw new Error(BAD_PATH);
         return {
