@@ -1,17 +1,10 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { connection } from "next/server";
+import { Suspense } from "react";
+import { PageSkeleton } from "@/components/ui/PageSkeleton";
 import { RecipeView } from "@/features/recipe/RecipeView";
-import { getRecipe, getRecipes } from "@/lib/recipes";
-
-/**
- * Every recipe is prerendered at build time; recipes added later render on first visit.
- * Cache Components needs at least one value, so an empty collection gets a placeholder
- * id that simply shows "not found".
- */
-export async function generateStaticParams() {
-  const ids = (await getRecipes()).map((r) => ({ id: r.id }));
-  return ids.length > 0 ? ids : [{ id: "ei-reseptia-0000" }];
-}
+import { getRecipe } from "@/lib/recipes";
 
 export async function generateMetadata({
   params,
@@ -22,10 +15,21 @@ export async function generateMetadata({
   };
 }
 
-export default async function RecipePage({
-  params,
-}: PageProps<"/resepti/[id]">) {
+/**
+ * Rendered on each visit from the cached data layer (not prerendered), so marking cooked
+ * or editing shows on the very next load; the data itself stays cached until a save.
+ */
+async function Recipe({ params }: Pick<PageProps<"/resepti/[id]">, "params">) {
+  await connection();
   const recipe = await getRecipe((await params).id);
   if (!recipe) notFound();
   return <RecipeView recipe={recipe} />;
+}
+
+export default function RecipePage({ params }: PageProps<"/resepti/[id]">) {
+  return (
+    <Suspense fallback={<PageSkeleton calm blocks={[56, 420, 260]} />}>
+      <Recipe params={params} />
+    </Suspense>
+  );
 }
