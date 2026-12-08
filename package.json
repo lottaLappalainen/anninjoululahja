@@ -15,7 +15,8 @@
     "format:check": "prettier --check .",
     "seed": "tsx --env-file-if-exists=.env.local scripts/seed.ts",
     "import-recipes": "tsx --env-file-if-exists=.env.local scripts/import-recipes.ts",
-    "restore": "tsx --env-file-if-exists=.env.local scripts/restore.ts"
+    "restore": "tsx --env-file-if-exists=.env.local scripts/restore.ts",
+    "clean-photos": "tsx --env-file-if-exists=.env.local scripts/clean-photos.ts"
   },
   "dependencies": {
     "@hookform/resolvers": "^7.0.10",

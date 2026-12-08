@@ -48,7 +48,7 @@ export async function confirmWrite(
   const rl = createInterface({ input: process.stdin, output: process.stdout });
   try {
     const answer = await rl.question(
-      `${what} OIKEISIIN resepteihin. Kirjoita "kyllä" jatkaaksesi: `,
+      `${what} (kohde: OIKEAT RESEPTIT). Kirjoita "kyllä" jatkaaksesi: `,
     );
     return answer.trim().toLocaleLowerCase("fi") === "kyllä";
   } finally {

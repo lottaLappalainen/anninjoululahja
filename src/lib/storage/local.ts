@@ -17,7 +17,11 @@ import {
 export function createLocalStorage(baseDir: string): Storage {
   const versionsDir = path.join(baseDir, VERSION_PREFIX);
   const fileOf = (name: string) => {
-    if (!name.startsWith(VERSION_PREFIX) || name.includes("..") || !name.endsWith(".json")) {
+    if (
+      !name.startsWith(VERSION_PREFIX) ||
+      name.includes("..") ||
+      !name.endsWith(".json")
+    ) {
       throw new Error(`Virheellinen version nimi: ${name}`);
     }
     return path.join(baseDir, name);
@@ -62,6 +66,10 @@ export function createLocalStorage(baseDir: string): Storage {
     async deleteImage(url) {
       // Photos live only in Vercel Blob; locally just record what would be deleted.
       console.info("[paikallinen] poistettaisiin kuva", url);
+    },
+
+    async listImages() {
+      return [];
     },
   };
 }
