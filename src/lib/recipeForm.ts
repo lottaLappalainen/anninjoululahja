@@ -1,6 +1,7 @@
 import { z } from "zod";
 import { newIngredientId } from "./ids";
 import {
+  IMAGE_URL_PATTERN,
   LIMITS,
   MEAL_TYPES,
   STORE_KEYS,
@@ -39,6 +40,8 @@ export type IngredientFormValues = {
 
 export type RecipeFormValues = {
   title: string;
+  /** Photo URL in Blob storage, or null. */
+  image: string | null;
   mealTypes: MealType[];
   vegan: boolean;
   preWorkout: boolean;
@@ -90,6 +93,7 @@ export function toFormValues(recipe: Recipe | null): RecipeFormValues {
   if (!recipe) {
     return {
       title: "",
+      image: null,
       mealTypes: [],
       vegan: false,
       preWorkout: false,
@@ -108,6 +112,7 @@ export function toFormValues(recipe: Recipe | null): RecipeFormValues {
   }
   return {
     title: recipe.title,
+    image: recipe.image,
     mealTypes: [...recipe.mealTypes],
     vegan: recipe.vegan,
     preWorkout: recipe.preWorkout,
@@ -188,7 +193,7 @@ export function ingredientFromForm(
 }
 
 /**
- * The recipe to save. Fields the form doesn't edit (photo, cooked, rating,
+ * The recipe to save. Fields the form doesn't edit (cooked, rating,
  * nutritionEstimated) come from the recipe being edited. `now` is "YYYY-MM-DD".
  */
 export function toRecipeInput(
@@ -205,7 +210,7 @@ export function toRecipeInput(
       sourceName || sourceUrl
         ? { name: sourceName || "Lähde", url: sourceUrl }
         : null,
-    image: existing?.image ?? null,
+    image: values.image,
     mealTypes: [...new Set(values.mealTypes)],
     tags: [...new Set(values.tags.map((t) => t.trim()).filter(Boolean))],
     vegan: values.vegan,
@@ -293,6 +298,13 @@ const optionalNumber = (min: number, max: number, int: boolean) => {
 };
 
 export const RecipeFormSchema = z.object({
+  image: z
+    .string()
+    .regex(
+      IMAGE_URL_PATTERN,
+      "Kuvan pitää olla sovelluksen omassa kuvavarastossa.",
+    )
+    .nullable(),
   title: z
     .string()
     .refine((s) => !blank(s), "Anna reseptille nimi.")

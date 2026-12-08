@@ -2,7 +2,7 @@
 
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useRouter } from "next/navigation";
-import { useState, type ReactNode } from "react";
+import { useCallback, useState, type ReactNode } from "react";
 import {
   Controller,
   FormProvider,
@@ -38,6 +38,7 @@ import {
 } from "@/lib/recipeForm";
 import { MEAL_TYPES, STORE_KEYS, type Recipe } from "@/lib/schema";
 import { IngredientsEditor } from "./IngredientsEditor";
+import { PhotoField } from "./PhotoField";
 import { StepsEditor } from "./StepsEditor";
 import { TagsInput } from "./TagsInput";
 import { useDraft } from "./useDraft";
@@ -62,6 +63,8 @@ export function RecipeForm({ recipe }: { recipe: Recipe | null }) {
   const { register, control, handleSubmit, formState } = form;
   const [saving, setSaving] = useState(false);
   const [askDelete, setAskDelete] = useState(false);
+  const [photoBusy, setPhotoBusy] = useState(false);
+  const onPhotoBusy = useCallback((busy: boolean) => setPhotoBusy(busy), []);
   const draft = useDraft(form, recipe?.id ?? null, recipe?.updatedAt ?? null);
   const guard = useLeaveGuard(formState.isDirty && !saving);
   const keyboard = useKeyboardInset();
@@ -172,6 +175,20 @@ export function RecipeForm({ recipe }: { recipe: Recipe | null }) {
               enterKeyHint="next"
               error={errors.title?.message}
               {...register("title")}
+            />
+            <Controller
+              control={control}
+              name="image"
+              render={({ field }) => (
+                <PhotoField
+                  value={field.value}
+                  onChange={field.onChange}
+                  nameSeed={
+                    recipe?.id ?? (form.getValues("title") || "resepti")
+                  }
+                  onBusyChange={onPhotoBusy}
+                />
+              )}
             />
             <MealTypes />
             <Controller
@@ -295,10 +312,14 @@ export function RecipeForm({ recipe }: { recipe: Recipe | null }) {
             form="reseptilomake"
             size="lg"
             fullWidth
-            disabled={saving}
-            aria-busy={saving || undefined}
+            disabled={saving || photoBusy}
+            aria-busy={saving || photoBusy || undefined}
           >
-            {saving ? "Tallennetaan…" : "Tallenna"}
+            {saving
+              ? "Tallennetaan…"
+              : photoBusy
+                ? "Kuva latautuu…"
+                : "Tallenna"}
           </Button>
         </div>
       </div>

@@ -59,8 +59,9 @@ export function createLocalStorage(baseDir: string): Storage {
       await Promise.all(names.map((n) => rm(fileOf(n), { force: true })));
     },
 
-    async deleteImage() {
-      // Local development has no photo storage yet (phase 10).
+    async deleteImage(url) {
+      // Photos live only in Vercel Blob; locally just record what would be deleted.
+      console.info("[paikallinen] poistettaisiin kuva", url);
     },
   };
 }
