@@ -1,6 +1,6 @@
 "use client";
 
-import { Reorder, useDragControls } from "motion/react";
+import { MotionConfig, Reorder, useDragControls } from "motion/react";
 import { useState, type KeyboardEvent } from "react";
 import {
   useFieldArray,
@@ -62,30 +62,33 @@ export function IngredientsEditor() {
         <span className="w-[86px] flex-none">Määrä</span>
         <span>Aines</span>
       </div>
-      <Reorder.Group
-        as="ol"
-        axis="y"
-        values={fields.map((f) => f.id)}
-        onReorder={(ids) => {
-          const m = findMove(
-            fields.map((f) => f.id),
-            ids,
-          );
-          if (m) move(m.from, m.to);
-        }}
-        className="flex flex-col gap-2.5"
-      >
-        {fields.map((field, index) => (
-          <IngredientRow
-            key={field.id}
-            rowKey={field.id}
-            index={index}
-            isLast={index === fields.length - 1}
-            onAddRow={addRow}
-            onOpen={() => setOpen(index)}
-          />
-        ))}
-      </Reorder.Group>
+      {/* Reduce Motion: rows still follow the finger, but others jump instead of gliding. */}
+      <MotionConfig reducedMotion="user">
+        <Reorder.Group
+          as="ol"
+          axis="y"
+          values={fields.map((f) => f.id)}
+          onReorder={(ids) => {
+            const m = findMove(
+              fields.map((f) => f.id),
+              ids,
+            );
+            if (m) move(m.from, m.to);
+          }}
+          className="flex flex-col gap-2.5"
+        >
+          {fields.map((field, index) => (
+            <IngredientRow
+              key={field.id}
+              rowKey={field.id}
+              index={index}
+              isLast={index === fields.length - 1}
+              onAddRow={addRow}
+              onOpen={() => setOpen(index)}
+            />
+          ))}
+        </Reorder.Group>
+      </MotionConfig>
 
       <Button
         variant="secondary"

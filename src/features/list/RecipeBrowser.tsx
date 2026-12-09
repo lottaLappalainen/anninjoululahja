@@ -1,8 +1,15 @@
 "use client";
 
+import dynamic from "next/dynamic";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { useEffect, useMemo, useRef, useState } from "react";
+import {
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+  type CSSProperties,
+} from "react";
 import {
   Button,
   Chip,
@@ -23,9 +30,18 @@ import {
   type FilterState,
   type SortKey,
 } from "@/lib/filters";
+import { resultLabel } from "@/lib/labels";
 import type { RecipeListItem } from "@/lib/listItem";
-import { FilterSheet, resultLabel } from "./FilterSheet";
 import { RecipeCard } from "./RecipeCard";
+
+// The filter sheet (and the sheet library) loads on first use, not with the list.
+const loadFilterSheet = () => import("./FilterSheet");
+const FilterSheet = dynamic(
+  () => loadFilterSheet().then((m) => m.FilterSheet),
+  {
+    ssr: false,
+  },
+);
 
 type RecipeBrowserProps = {
   items: RecipeListItem[];
@@ -42,6 +58,8 @@ export function RecipeBrowser({
 }: RecipeBrowserProps) {
   const [filters, setFilters] = useState(initialFilters);
   const [sheetOpen, setSheetOpen] = useState(false);
+  // Mounted from the first open on, so it can animate closed and open quickly again.
+  const [sheetUsed, setSheetUsed] = useState(false);
   const [showFab, setShowFab] = useState(false);
   const addButtonRef = useRef<HTMLAnchorElement>(null);
 
@@ -163,7 +181,12 @@ export function RecipeBrowser({
       <div className="flex items-center gap-2 pt-3">
         <button
           type="button"
-          onClick={() => setSheetOpen(true)}
+          // Start loading on touch, so the sheet is usually ready by the time of the click.
+          onPointerDown={() => void loadFilterSheet()}
+          onClick={() => {
+            setSheetUsed(true);
+            setSheetOpen(true);
+          }}
           className={cn(
             "inline-flex min-h-11 flex-none items-center gap-1.5 rounded-full px-3.5 text-sm font-bold",
             activeCount ? "bg-main text-on-main" : "text-ink frosted",
@@ -236,7 +259,12 @@ export function RecipeBrowser({
       ) : (
         <ul className="flex flex-col gap-3">
           {results.map((item, index) => (
-            <li key={item.id}>
+            <li
+              key={item.id}
+              className="card-enter"
+              // Only the first screenful is staggered; the rest rise in together.
+              style={{ "--i": Math.min(index, 7) } as CSSProperties}
+            >
               <RecipeCard item={item} eager={index < 4} />
             </li>
           ))}
@@ -258,14 +286,16 @@ export function RecipeBrowser({
         <Icon name="plus" size={26} />
       </Link>
 
-      <FilterSheet
-        open={sheetOpen}
-        onOpenChange={setSheetOpen}
-        state={filters}
-        onChange={setFilters}
-        onClear={() => setFilters(clearFilters)}
-        resultCount={results.length}
-      />
+      {sheetUsed && (
+        <FilterSheet
+          open={sheetOpen}
+          onOpenChange={setSheetOpen}
+          state={filters}
+          onChange={setFilters}
+          onClear={() => setFilters(clearFilters)}
+          resultCount={results.length}
+        />
+      )}
     </main>
   );
 }

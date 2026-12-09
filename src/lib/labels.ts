@@ -8,3 +8,7 @@ export const MEAL_LABELS: Record<MealType, string> = {
   iltapala: "Iltsukkapaltsukka",
   jalkiruoka: "Jälkiruoka",
 };
+
+/** "1 resepti", "5 reseptiä". */
+export const resultLabel = (n: number) =>
+  `${n} ${n === 1 ? "resepti" : "reseptiä"}`;

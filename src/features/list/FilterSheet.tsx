@@ -9,7 +9,7 @@ import {
   countActiveFilters,
   type FilterState,
 } from "@/lib/filters";
-import { MEAL_LABELS } from "@/lib/labels";
+import { MEAL_LABELS, resultLabel } from "@/lib/labels";
 import { MEAL_TYPES } from "@/lib/schema";
 
 type FilterSheetProps = {
@@ -35,9 +35,6 @@ function Group({ title, children }: { title: string; children: ReactNode }) {
 /** Choosing the same option again clears a single-choice filter. */
 const toggleValue = <T,>(current: T | null, value: T): T | null =>
   current === value ? null : value;
-
-export const resultLabel = (n: number) =>
-  `${n} ${n === 1 ? "resepti" : "reseptiä"}`;
 
 /** All filters in one bottom sheet. Changes apply at once; the button just closes it. */
 export function FilterSheet({

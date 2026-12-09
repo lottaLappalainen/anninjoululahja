@@ -6,14 +6,14 @@ import "./globals.css";
 
 const fredoka = Fredoka({
   variable: "--font-fredoka",
-  subsets: ["latin", "latin-ext"],
+  subsets: ["latin"],
   weight: ["500", "600"],
   display: "swap",
 });
 
 const nunito = Nunito({
   variable: "--font-nunito",
-  subsets: ["latin", "latin-ext"],
+  subsets: ["latin"],
   weight: ["400", "500", "600", "700", "800"],
   display: "swap",
 });
