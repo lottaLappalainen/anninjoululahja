@@ -1,0 +1,67 @@
+{
+  "id": "parsakaali-juustomunamuffinit-5xal",
+  "url": "https://www.skinnytaste.com/broccoli-and-cheese-mini-egg-omelets-2/",
+  "research": {
+    "fi": "Parsakaali-juustomunamuffinit",
+    "title": "Broccoli and Cheese Egg Muffins",
+    "source": "Skinnytaste",
+    "url": "https://www.skinnytaste.com/broccoli-and-cheese-mini-egg-omelets-2/",
+    "lang": "en",
+    "diet": "kasvis",
+    "meals": [
+      "aamiainen",
+      "välipala"
+    ],
+    "ingredientCat": "Aamiainen",
+    "proteinG": 18,
+    "carbsG": 5,
+    "kcal": 167,
+    "nutritionBasis": "source",
+    "serving": "2 muffins",
+    "highCarb": false,
+    "popularity": "4.8 ★ (70)",
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:37.543Z",
+  "format": "structured",
+  "name": "Broccoli and Cheese Egg Muffins",
+  "yield": [
+    "4",
+    "4 servings"
+  ],
+  "totalTime": "PT35M",
+  "prepTime": "PT5M",
+  "cookTime": "PT30M",
+  "ingredients": [
+    "4 cups broccoli florets",
+    "4 whole large eggs",
+    "1 cup egg whites",
+    "1/4 cup reduced fat shredded cheddar (Sargento)",
+    "1/4 cup Pecorino romano (grated, or Parmesan cheese)",
+    "1 tsp olive oil",
+    "salt and fresh pepper",
+    "olive oil spray"
+  ],
+  "instructions": [
+    "Preheat oven to 350F.",
+    "Steam the broccoli with a little water for about 3 to 5 minutes.",
+    "When broccoli is cooked, crumble into smaller pieces and add olive oil, salt and pepper. Mix well.",
+    "Spray a standard size non-stick muffin tin generously with oil and spoon broccoli mixture evenly into 9 tins.",
+    "In a medium bowl, beat egg whites, eggs, grated cheese, salt and pepper.",
+    "Pour into the greased tins over broccoli until a little more than 3/4 full.",
+    "Top with grated cheddar and bake in the oven until cooked, about 20 minutes. Serve immediately.",
+    "Wrap any leftovers in plastic wrap and store in the refrigerator to enjoy during the week."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "2 egg muffins",
+    "calories": "167 kcal",
+    "carbohydrateContent": "5 g",
+    "proteinContent": "18 g",
+    "fatContent": "8.5 g",
+    "cholesterolContent": "170 mg",
+    "sodiumContent": "317 mg",
+    "fiberContent": "2.5 g"
+  }
+}

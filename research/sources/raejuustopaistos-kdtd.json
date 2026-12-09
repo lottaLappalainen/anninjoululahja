@@ -1,0 +1,54 @@
+{
+  "id": "raejuustopaistos-kdtd",
+  "url": "https://yhteishyva.fi/reseptit/raejuustopaistos/recipe-1468",
+  "research": {
+    "fi": "Raejuustopaistos",
+    "title": "Raejuustopaistos",
+    "source": "Yhteishyvä",
+    "url": "https://yhteishyva.fi/reseptit/raejuustopaistos/recipe-1468",
+    "lang": "fi",
+    "diet": "kasvis",
+    "meals": [
+      "päivällinen",
+      "lounas"
+    ],
+    "ingredientCat": "Muna, raejuusto ja juusto",
+    "proteinG": 19.2,
+    "carbsG": 10.3,
+    "kcal": 268,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": false,
+    "popularity": "3.6 ★ (20)",
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:38.934Z",
+  "format": "structured",
+  "name": "Raejuustopaistos",
+  "yield": "6 portion",
+  "totalTime": "PT1H",
+  "prepTime": "PT55M",
+  "cookTime": "PT5M",
+  "ingredients": [
+    "200 g (1 prk) Raejuustoa",
+    "100 g Maitorahkaa",
+    "0,5 dl (½ pussia) Mantelirouhetta",
+    "2 dl (1 prk) ruokakermaa",
+    "0,5 dl Sokeria",
+    "1 tl Vaniljasokeria",
+    "3 kpl Kananmunaa",
+    "marjoja tai hilloa"
+  ],
+  "instructions": [
+    "Kuumenna uuni 200 asteeseen. Sekoita kaikki ainekset keskenään ja kaada seos voideltuun uunivuokaan.",
+    "Kypsennä paistosta uunin keskitasolla noin 40 minuuttia. Anna jäähtyä 15 minuuttia. Tarjoa marjojen kanssa."
+  ],
+  "nutrition": {
+    "calories": "268 kcal",
+    "carbohydrateContent": 62,
+    "fatContent": 96,
+    "fiberContent": 4,
+    "proteinContent": 115
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "proteiinipannarit-cmnr",
+  "url": "https://www.valio.fi/reseptit/proteiinipannarit/",
+  "research": {
+    "fi": "Proteiinipannarit",
+    "title": "Proteiinipannarit",
+    "source": "Valio",
+    "url": "https://www.valio.fi/reseptit/proteiinipannarit/",
+    "lang": "fi",
+    "diet": "kasvis",
+    "meals": [
+      "aamiainen",
+      "välipala"
+    ],
+    "ingredientCat": "Aamiainen",
+    "proteinG": 10.1,
+    "carbsG": 19.7,
+    "kcal": 145,
+    "nutritionBasis": "estimate",
+    "serving": null,
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:34.195Z",
+  "format": "structured",
+  "name": "Proteiinipannarit",
+  "yield": "4, 4 kappaletta",
+  "totalTime": "PT15M",
+  "prepTime": "PT15M",
+  "cookTime": null,
+  "ingredients": [
+    "1 prk (2,5 dl) Valio PROfeel® proteiinipirtelöä vaniljafudge",
+    "1 kananmuna",
+    "1½ dl vehnäjauhoja",
+    "½ tl leivinjauhetta",
+    "0 kg Valio Oivariini® juoksevaa"
+  ],
+  "instructions": [
+    "Sekoita kaikki ainekset kulhossa tasaiseksi taikinaksi.",
+    "Kuumenna rasva pannussa. Annostele noin 1 dl taikinaa 15 cm:n halkaisijan pannulle. Paista pannukakkuja keskilämmöllä noin 2 minuuttia kummaltakin puolelta. Pannukakku on valmis käännettäväksi, kun pannukakku alkaa hieman kuplimaan pinnalta.",
+    "Tarjoa pannukakut voinokareen kanssa."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "150 kcal"
+  }
+}

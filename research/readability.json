@@ -1,0 +1,5573 @@
+[
+ {
+  "url": "https://rainbowplantlife.com/eggy-tofu-scramble/",
+  "fi": "Munamainen tofukokkeli",
+  "source": "Rainbow Plant Life",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/tofukokkeli",
+  "fi": "Tofukokkeli",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://itdoesnttastelikechicken.com/vegan-breakfast-burritos/",
+  "fi": "Vegaaniset aamiaisburritot",
+  "source": "It Doesn't Taste Like Chicken",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://itdoesnttastelikechicken.com/tempeh-bacon/",
+  "fi": "Rapea tempeh-\"pekoni\"",
+  "source": "It Doesn't Taste Like Chicken",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.noracooks.com/vegan-protein-pancakes/",
+  "fi": "Proteiinipannukakut (vegaani)",
+  "source": "Nora Cooks",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.noracooks.com/chickpea-omelette/",
+  "fi": "Kikhernejauhomunakas",
+  "source": "Nora Cooks",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.pickuplimes.com/recipe/high-protein-vegan-pancakes-714",
+  "fi": "Proteiinipitoiset vegaaniset pannukakut",
+  "source": "Pick Up Limes",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "10.582 oz silken tofu",
+   "1&#189; cup unsweetened pea milk",
+   "2 Tbsp maple syrup",
+   "2 tsp pure vanilla extract",
+   "2 tsp fresh lemon juice",
+   "3&#189; cup spelt flour",
+   "2 tsp baking powder",
+   "1 tsp baking soda",
+   "1 tsp ground cinnamon",
+   "&#188; tsp salt",
+   "1 Tbsp vegetable oil",
+   "1 cup unsweetened soy Greek-style yogurt",
+   "1 cup fresh mixed berries",
+   "&#8531; cup mixed unsalted roasted nuts",
+   "2 Tbsp roasted pumpkin seeds"
+  ],
+  "yield": "4 servings",
+  "nutrition": {
+   "kcal": "625 calories",
+   "protein": "28.9 g",
+   "carbs": "88.7 g",
+   "serving": null
+  }
+ },
+ {
+  "url": "https://bosh.tv/recipes/protein-pancakes",
+  "fi": "Kaura-banaani-proteiinipannukakut",
+  "source": "BOSH!",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 tsp baking powder",
+   "120g oats",
+   "30g plant-based vanilla protein powder",
+   "½ banana",
+   "240ml almond milk",
+   "peanut butter",
+   "1 banana",
+   "plant-based custard",
+   "maple syrup",
+   "blueberries",
+   "chia seeds",
+   "chestnutella - our own recipe",
+   "strawberries",
+   "coconut yoghurt",
+   "hazelnuts",
+   "raspberries",
+   "pistachios"
+  ],
+  "yield": "2 servings",
+  "nutrition": {
+   "kcal": "480 calories",
+   "protein": "20g",
+   "carbs": "62g",
+   "serving": null
+  }
+ },
+ {
+  "url": "https://bosh.tv/recipes/protein-packed-tofu-hash-browns",
+  "fi": "Tofu-rösti (hash browns)",
+  "source": "BOSH!",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "50g plant-based butter",
+   "280g firm tofu, drained and well pressed",
+   "700g Maris Piper potatoes",
+   "1 tbsp flour",
+   "vegetable oil",
+   "Salt and pepper",
+   "1 red onion",
+   "100g cherry tomatoes",
+   "3 very ripe avocados",
+   "10g fresh coriander",
+   "2 limes",
+   "10g fresh coriander",
+   "50g coconut yoghurt",
+   "1 red chilli",
+   "pepper"
+  ],
+  "yield": "4 servings",
+  "nutrition": {
+   "kcal": "520 calories",
+   "protein": "16g",
+   "carbs": null,
+   "serving": null
+  }
+ },
+ {
+  "url": "https://bosh.tv/recipes/cottage-cheese-style-protein-toast-smashed-berries",
+  "fi": "Proteiinipaahtoleipä \"tofu-raejuustolla\" ja marjoilla",
+  "source": "BOSH!",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "280g firm tofu",
+   "200g silken tofu, drained",
+   "2 tbsp soya yoghurt (unsweetened)",
+   "1 tbsp lemon juice",
+   "Pinch of salt",
+   "1 /2 tbsp maple syrup",
+   "150g mixed fresh berries (raspberries, blueberries, strawberries)",
+   "1 tbsp maple syrup, plus extra to drizzle",
+   "1/2 tsp vanilla extract",
+   "4 thick slices sourdough or seeded bread",
+   "2 tbsp pumpkin seeds",
+   "Lemon zest, to finish",
+   "Fresh mint leaves (optional)"
+  ],
+  "yield": "2 servings",
+  "nutrition": {
+   "kcal": "410 calories",
+   "protein": "40g",
+   "carbs": "48g",
+   "serving": null
+  }
+ },
+ {
+  "url": "https://www.loveandlemons.com/shakshuka-recipe/",
+  "fi": "Shakshuka",
+  "source": "Love and Lemons",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "2 tablespoons extra-virgin olive oil",
+   "1 small white onion (diced)",
+   "1 red bell pepper (stemmed, seeded, and diced)",
+   "3 garlic cloves (minced)",
+   "1 teaspoon ground cumin",
+   "½ teaspoon paprika",
+   "Pinch cayenne pepper (optional)",
+   "1 (28-ounce) can fire-roasted crushed tomatoes",
+   "½ teaspoon sea salt (plus more to taste)",
+   "Freshly ground black pepper",
+   "6 large eggs",
+   "¼ cup fresh parsley or cilantro leaves",
+   "¼ cup crumbled feta cheese",
+   "Pita (for serving)"
+  ],
+  "yield": [
+   "4"
+  ],
+  "nutrition": {
+   "kcal": "207 kcal",
+   "protein": "11 g",
+   "carbs": "7 g",
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://cookieandkate.com/foolproof-shakshuka-recipe/",
+  "fi": "Varma shakshuka",
+  "source": "Cookie and Kate",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://cookieandkate.com/crustless-quiche/",
+  "fi": "Pohjaton piirakka raejuustolla (crustless quiche)",
+  "source": "Cookie and Kate",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.themediterraneandish.com/cilbir-turkish-poached-eggs/",
+  "fi": "Turkkilaiset munat (çılbır)",
+  "source": "The Mediterranean Dish",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.liveeatlearn.com/high-protein-overnight-oats/",
+  "fi": "Proteiinipitoinen yön yli -kaurapuuro",
+  "source": "Live Eat Learn",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "½ cup rolled oats (40 g)",
+   "½ cup milk (120 mL)",
+   "¼ cup vanilla protein powder",
+   "1 Tbsp chia seeds (7 g)",
+   "¼ tsp vanilla extract",
+   "Pinch salt"
+  ],
+  "yield": [
+   "1",
+   "1 serving"
+  ],
+  "nutrition": {
+   "kcal": "328 kcal",
+   "protein": "28.9 g",
+   "carbs": "36.8 g",
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://jessicainthekitchen.com/high-protein-overnight-oats/",
+  "fi": "Vegaaninen proteiinituorepuuro",
+  "source": "Jessica in the Kitchen",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.eatingbirdfood.com/protein-chia-pudding/",
+  "fi": "Proteiinichiavanukas",
+  "source": "Eating Bird Food",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://thebigmansworld.com/protein-granola-recipe/",
+  "fi": "Proteiinigranola",
+  "source": "The Big Man's World",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/proteiiniletut",
+  "fi": "Proteiiniletut",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.valio.fi/reseptit/proteiinipannarit/",
+  "fi": "Proteiinipannarit",
+  "source": "Valio",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 prk (2,5 dl) Valio PROfeel® proteiinipirtelöä vaniljafudge",
+   "1 kananmuna",
+   "1½ dl vehnäjauhoja",
+   "½ tl leivinjauhetta",
+   "0 kg Valio Oivariini® juoksevaa"
+  ],
+  "yield": "4, 4 kappaletta",
+  "nutrition": {
+   "kcal": "150 kcal",
+   "protein": null,
+   "carbs": null,
+   "serving": null
+  }
+ },
+ {
+  "url": "https://www.valio.fi/reseptit/omenaiset-proteiinipannarit-pannulla/",
+  "fi": "Omenaiset proteiinipannarit pannulla",
+  "source": "Valio",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "2-3 (300 g) hapahkoa omenaa",
+   "250 g Valio maitorahkaa",
+   "½ prk (à 200 g) Valio rasvatonta raejuustoa",
+   "2 kananmunaa",
+   "1 dl Valio maitoa",
+   "½ rkl siirappia",
+   "1½ dl kaurahiutaleita",
+   "1 dl vehnäjauhoja",
+   "1 tl leivinjauhetta",
+   "½ tl suolaa",
+   "¼ tl jauhettua kanelia",
+   "1½ rkl Valio Oivariini® juoksevaa"
+  ],
+  "yield": "14, 14 pikkupannaria",
+  "nutrition": {
+   "kcal": "118 kcal",
+   "protein": null,
+   "carbs": null,
+   "serving": null
+  }
+ },
+ {
+  "url": "https://www.valio.fi/reseptit/rahkapannari/",
+  "fi": "Rahkapannari",
+  "source": "Valio",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 rasia (500 g) Valio maitorahkaa",
+   "3 kananmunaa",
+   "3 dl Valio rasvatonta maitoa",
+   "2 rkl sokeria",
+   "½ tl suolaa",
+   "2 dl vehnäjauhoja",
+   "200 g (4 dl) marjoja tai marjasurvosta",
+   "0 kg hunajaa"
+  ],
+  "yield": "6, 6 palaa",
+  "nutrition": {
+   "kcal": "97 kcal",
+   "protein": null,
+   "carbs": null,
+   "serving": null
+  }
+ },
+ {
+  "url": "https://www.valio.fi/reseptit/iltapalaproteiinivohvelit/",
+  "fi": "Iltapalaproteiinivohvelit",
+  "source": "Valio",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 prk (250 g) Valio pehmeä maitorahkaa",
+   "6 dl Valio Plus™ kevytmaitoa",
+   "3 kananmunaa",
+   "3 dl vehnäjauhoja",
+   "1½ dl grahamjauhoja",
+   "1 tl leivinjauhetta",
+   "½ tl suolaa",
+   "1 pussi (150 g) Valio Juustomestarin cheddar raastetta",
+   "1-2 rkl Valio Oivariini® juoksevaa",
+   "0 kg Valio Oivariini® juoksevaa",
+   "0 kg kylmäsavulohiviipaleita",
+   "0 kg Valio raejuustoa",
+   "0 kg kasviksia"
+  ],
+  "yield": "14, 14 vohvelia",
+  "nutrition": {
+   "kcal": "161 kcal",
+   "protein": null,
+   "carbs": null,
+   "serving": null
+  }
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/kasvismunakas-uunissa",
+  "fi": "Kasvismunakas uunissa",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://itdoesnttastelikechicken.com/classic-vegan-protein-smoothie/",
+  "fi": "Vegaaninen proteiinismoothie",
+  "source": "It Doesn't Taste Like Chicken",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.noracooks.com/vegan-protein-shake/",
+  "fi": "Maapähkinävoi-banaaniproteiinipirtelö",
+  "source": "Nora Cooks",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://rainbowplantlife.com/vegan-curry-with-tofu/",
+  "fi": "Tofucurry kookosmaidolla",
+  "source": "Rainbow Plant Life",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://rainbowplantlife.com/vegan-pumpkin-curry-with-tofu/",
+  "fi": "Kurpitsa-tofucurry",
+  "source": "Rainbow Plant Life",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://rainbowplantlife.com/fried-tofu/",
+  "fi": "Rapea paistettu tofu",
+  "source": "Rainbow Plant Life",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://rainbowplantlife.com/banh-mi/",
+  "fi": "Tofu-bánh mì",
+  "source": "Rainbow Plant Life",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://minimalistbaker.com/tandoori-tofu-sheet-pan-dinner/",
+  "fi": "Tandoori-tofu uunipellillä",
+  "source": "Minimalist Baker",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "7 ounces extra-firm tofu, drained and pressed",
+   "2 small (~1/2 lb each) sweet potatoes, cut into 1-inch wedges",
+   "2 cups small cauliflower florets",
+   "1/2 medium red onion, halved and thinly sliced ((1 medium onion yields ~100 g or 1 cup sliced))",
+   "2 Tbsp olive or avocado oil",
+   "2 Tbsp Tandoori Spice Mix ((or store-bought))",
+   "1/2 tsp sea salt",
+   "Easy Green Chutney"
+  ],
+  "yield": [
+   "2"
+  ],
+  "nutrition": {
+   "kcal": "493 kcal",
+   "protein": "19.7 g",
+   "carbs": "62 g",
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://minimalistbaker.com/italian-tofu-veggie-sheet-pan-meal/",
+  "fi": "Italialainen yrtti-tofupelti",
+  "source": "Minimalist Baker",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "6 cups butternut squash, peeled and sliced into 1-inch cubes",
+   "3 cups red cabbage, cut into 1/2-inch strips ((1/2 cabbage yields ~3 cups or 290g))",
+   "1 large red onion, peeled and sliced into 8-10 wedges through the root end ((1 onion yields ~2 cups or 240g sliced))",
+   "2 Tbsp olive oil",
+   "2 tsp tamari ((or soy sauce // ensure gluten-free as needed))",
+   "1 (14-oz.) package extra-firm tofu",
+   "3 Tbsp balsamic vinegar ((NOT glaze))",
+   "1 ½ Tbsp tamari ((or soy sauce // ensure gluten-free as needed))",
+   "1 ½ Tbsp olive oil",
+   "1 ½ Tbsp tomato paste",
+   "1 Tbsp Italian herb seasoning ((basil + oregano + thyme))",
+   "4-5 small cloves garlic, crushed or minced ((4-5 cloves yield ~2 tsp crushed))",
+   "Garlicky Hummus Sauce",
+   "Chopped parsley"
+  ],
+  "yield": [
+   "4",
+   "4 (servings)"
+  ],
+  "nutrition": {
+   "kcal": "342 kcal",
+   "protein": "17.7 g",
+   "carbs": "31.9 g",
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://minimalistbaker.com/general-tsos-tofu/",
+  "fi": "General Tso's -tofuwokki",
+  "source": "Minimalist Baker",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "4 cups cooked white or brown rice",
+   "Steamed broccoli",
+   "2 tsp sesame oil",
+   "2 tsp cornstarch",
+   "2 large cloves garlic, minced ((2 cloves yield ~1 heaping Tbsp))",
+   "1 Tbsp ginger, minced",
+   "1 Tbsp rice vinegar ((or sub white vinegar))",
+   "1/4 cup maple syrup",
+   "3 Tbsp tamari or soy sauce ((or coconut aminos))",
+   "1 Tbsp water",
+   "12 ounces extra-firm tofu",
+   "3 Tbsp tamari or soy sauce ((tamari for gluten-free eaters))",
+   "1 tsp chili garlic sauce",
+   "1 tsp toasted sesame oil",
+   "1 Tbsp maple syrup",
+   "4-5 Tbsp cornstarch",
+   "2 Tbsp neutral oil ((such as grape seed or avocado))",
+   "1 Tbsp sesame oil",
+   "1 bundle green onions ((bulbs removed, roughly chopped))",
+   "4-7 dried Thai red chilies ((omit for less heat // or sub 1 Tbsp chili garlic sauce // more or less to taste))",
+   "Sesame seeds, for garnish ((optional))"
+  ],
+  "yield": [
+   "2",
+   "2 (Servings)"
+  ],
+  "nutrition": {
+   "kcal": "632 kcal",
+   "protein": "29.4 g",
+   "carbs": "46.9 g",
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://sarahsvegankitchen.com/recipes/gochujang-tofu",
+  "fi": "Rapea gochujang-tofu",
+  "source": "Sarah's Vegan Kitchen",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://itdoesnttastelikechicken.com/marry-me-tofu/",
+  "fi": "\"Marry me\" -tofu (aurinkokuivattu tomaatti -kermakastike)",
+  "source": "It Doesn't Taste Like Chicken",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://itdoesnttastelikechicken.com/vegan-bbq-sheet-pan-dinner/",
+  "fi": "BBQ-tofupelti",
+  "source": "It Doesn't Taste Like Chicken",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://itdoesnttastelikechicken.com/vegan-egg-roll-in-a-bowl/",
+  "fi": "Kevätkääryle kulhossa (tofu)",
+  "source": "It Doesn't Taste Like Chicken",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.pickuplimes.com/recipe/sticky-orange-glazed-tofu-320",
+  "fi": "Tulinen appelsiinitofu",
+  "source": "Pick Up Limes",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "11.464 oz firm tofu",
+   "1 Tbsp olive oil",
+   "1 Tbsp cornstarch",
+   "&#189; tsp salt",
+   "&#8532; cup medium-grain white rice",
+   "7.055 oz broccolini",
+   "1 red bell pepper",
+   "&#190; cup orange juice",
+   "2 garlic clove",
+   "2 tsp sriracha",
+   "2 Tbsp reduced-sodium soy sauce",
+   "&#189; Tbsp grated fresh ginger",
+   "&#189; Tbsp rice vinegar",
+   "1 Tbsp cornstarch",
+   "&#189; Tbsp agave syrup"
+  ],
+  "yield": "2 servings",
+  "nutrition": {
+   "kcal": "576 calories",
+   "protein": "24.6 g",
+   "carbs": "90.2 g",
+   "serving": null
+  }
+ },
+ {
+  "url": "https://www.pickuplimes.com/recipe/vegan-butter-chicken-with-baked-tofu-61",
+  "fi": "Vegaaninen \"butter chicken\" uunitofulla",
+  "source": "Pick Up Limes",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "15.873 oz firm tofu",
+   "&#189; cup unsweetened soy yogurt",
+   "2 tsp garam masala",
+   "1 tsp ground cumin",
+   "1 tsp ground coriander",
+   "&#189; tsp ground turmeric",
+   "1 pinch salt",
+   "&#188; cup raw cashews",
+   "1 Tbsp vegetable oil",
+   "1 large onion",
+   "5 garlic clove",
+   "1 jalapeño",
+   "2 tsp grated fresh ginger",
+   "1&#189; Tbsp garam masala",
+   "1&#189; Tbsp ground coriander",
+   "1&#189; Tbsp ground cumin",
+   "1 tsp salt",
+   "&#188; tsp cayenne pepper",
+   "1&#8532; cup canned diced tomatoes",
+   "1&#8532; cup canned full-fat coconut milk",
+   "&#188; cup tomato paste",
+   "&#189; Tbsp agave syrup",
+   "2 vegan naan"
+  ],
+  "yield": "4 servings",
+  "nutrition": {
+   "kcal": "570 calories",
+   "protein": "22.0 g",
+   "carbs": "49.0 g",
+   "serving": null
+  }
+ },
+ {
+  "url": "https://www.pickuplimes.com/recipe/shredded-bbq-tofu-wrap-1852",
+  "fi": "Revitty BBQ-tofu wrap",
+  "source": "Pick Up Limes",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "&#8531; cup long-grain white rice",
+   "15.873 oz firm tofu",
+   "1 Tbsp vegetable oil",
+   "4 garlic clove",
+   "&#189; tsp smoked paprika powder",
+   "&#8531; cup barbecue sauce",
+   "4 large soft flour tortilla",
+   "1&#189; cup spinach",
+   "1&#189; cup shredded red cabbage",
+   "&#189; cup canned corn",
+   "1 stalk green onion",
+   "&#8531; cup vegan mayonnaise",
+   "1 Tbsp chipotle adobo sauce"
+  ],
+  "yield": "4 servings",
+  "nutrition": {
+   "kcal": "507 calories",
+   "protein": "18.7 g",
+   "carbs": "72.1 g",
+   "serving": null
+  }
+ },
+ {
+  "url": "https://www.pickuplimes.com/recipe/high-protein-lettuce-wraps-with-creamy-peanut-sauce-73",
+  "fi": "Proteiinipitoiset salaattikääreet maapähkinäkastikkeella",
+  "source": "Pick Up Limes",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 Tbsp vegetable oil",
+   "2 stalk green onion",
+   "2 garlic clove",
+   "11.464 oz firm tofu",
+   "1&#189; cup cooked chickpeas",
+   "1 red bell pepper",
+   "2 medium carrot",
+   "3 Tbsp black bean garlic sauce",
+   "3.527 oz brown rice vermicelli noodles",
+   "1 head butter lettuce",
+   "&#189; cup natural peanut butter",
+   "&#188; cup water",
+   "2 Tbsp toasted sesame oil",
+   "2 Tbsp rice vinegar",
+   "1 Tbsp sambal oelek",
+   "2 tsp agave syrup",
+   "2 tsp grated fresh ginger",
+   "1 garlic clove"
+  ],
+  "yield": "4 servings",
+  "nutrition": {
+   "kcal": "605 calories",
+   "protein": "24.6 g",
+   "carbs": "59.4 g",
+   "serving": null
+  }
+ },
+ {
+  "url": "https://www.connoisseurusveg.com/kung-pao-tofu/",
+  "fi": "Kung pao -tofu",
+  "source": "Connoisseurus Veg",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.connoisseurusveg.com/swimming-rama-tofu/",
+  "fi": "Swimming Rama -tofu (maapähkinäkastike)",
+  "source": "Connoisseurus Veg",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.skinnytaste.com/pan-seared-tofu-bowls/",
+  "fi": "Pannulla paistetut tofukulhot",
+  "source": "Skinnytaste",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "8 ounces extra-firm tofu (sliced into 4 slices)",
+   "2 tablespoons reduced sodium soy sauce ( or gluten-free tamari)",
+   "1 tablespoon unseasoned rice vinegar",
+   "1 teaspoon sesame oil",
+   "avocado oil spray",
+   "1 cup cooked brown rice (or frozen)",
+   "2 cups broccoli florets",
+   "½ cup shelled edamame (if frozen thawed)",
+   "2 teaspoons S&B Chili Oil with Crunchy Garlic (or chili crunch of your choice*)",
+   "1 chopped scallion (for garnish)"
+  ],
+  "yield": [
+   "2",
+   "2 servings"
+  ],
+  "nutrition": {
+   "kcal": "340 kcal",
+   "protein": "21.5 g",
+   "carbs": "34.5 g",
+   "serving": "1 bowl"
+  }
+ },
+ {
+  "url": "https://www.veganricha.com/chipotle-whipped-tofu-crispy-lentils/",
+  "fi": "Chipotle-vatkattu tofu, rapeat linssit ja kesäkurpitsa",
+  "source": "Vegan Richa",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "2 medium zucchinis (thinly sliced, about 2 cups)",
+   "3 teaspoons olive oil (divided)",
+   "¼ teaspoon salt",
+   "¼ teaspoon black pepper",
+   "1 whole bulb garlic",
+   "15 ounce can lentils (drained, or 1½ cups cooked lentils, drained)",
+   "3 teaspoons oil (divided)",
+   "¼ teaspoon salt",
+   "¼ teaspoon garlic powder",
+   "1 teaspoon chili powder blend",
+   "lime juice (as needed)",
+   "15 ounces silken tofu (or firm tofu, see note for Soyfree option )",
+   "½ teaspoon salt",
+   "1 teaspoon lime zest (or lemon zest)",
+   "1 to 2 teaspoons miso",
+   "1 to 2 chipotle peppers in adobo sauce",
+   "roasted garlic (from above)",
+   "chopped onion",
+   "chopped tomato",
+   "cilantro",
+   "lime juice",
+   "hemp seeds"
+  ],
+  "yield": [
+   "3"
+  ],
+  "nutrition": {
+   "kcal": "358 kcal",
+   "protein": "22 g",
+   "carbs": "41 g",
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/butter-tofu",
+  "fi": "Butter tofu",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/hoisintofu",
+  "fi": "Hoisintofu",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/tofuwokki",
+  "fi": "Tofuwokki",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/vihrea-pinaatti-tofukastike",
+  "fi": "Vihreä pinaatti-tofukastike",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/tofunugetit",
+  "fi": "Tofunugetit",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://yhteishyva.fi/reseptit/sticky-tofu/4uhNiNt2URvhY0rM9pdVlI",
+  "fi": "Sticky tofu",
+  "source": "Yhteishyvä",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "200 g kiinteää tofua (luomu)",
+   "3 rkl maissitärkkelystä",
+   "2 rkl rypsiöljyä",
+   "2 tl soijakastiketta (gluteeniton)",
+   "1 kpl appelsiini",
+   "2 kpl valkosipulinkynttä",
+   "1 rkl raastettua inkivääriä (noin 2 cm:n pala)",
+   "2 rkl maissitärkkelystä",
+   "2 rkl tomaattipyreetä",
+   "2 rkl seesamiöljyä",
+   "2 rkl ruokosokeria",
+   "2 rkl soijakastiketta (gluteeniton)",
+   "1 rkl omenaviinietikkaa",
+   "keitettyä jasmiiniriisiä",
+   "limelohkoja",
+   "(kevätsipulia hienonnettuna)",
+   "(punaista chiliä viipaloituna)",
+   "(seesaminsiemeniä)"
+  ],
+  "yield": "2 portion",
+  "nutrition": {
+   "kcal": "369 kcal",
+   "protein": 21,
+   "carbs": 77,
+   "serving": null
+  }
+ },
+ {
+  "url": "https://yhteishyva.fi/reseptit/kasviswokki/recipe-2138",
+  "fi": "Kasviswokki rapealla tofulla",
+  "source": "Yhteishyvä",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "270 g (1 pkt) maustamatonta tofua",
+   "1 kpl valkosipulinkynsi",
+   "2 kpl Sipulia",
+   "200 g (2 kpl) porkkanoita",
+   "200 g parsakaalia",
+   "200 g keräkaalia",
+   "1 kpl lime",
+   "2 rkl soijakastiketta",
+   "2 rkl makeaa chilikastiketta",
+   "1 tl sokeria",
+   "4 rkl rypsiöljyä",
+   "1 kpl (ruukku) korianteria",
+   "100 - 200 g nuudeleita"
+  ],
+  "yield": "4 portion",
+  "nutrition": {
+   "kcal": "442 kcal",
+   "protein": 60,
+   "carbs": 191,
+   "serving": null
+  }
+ },
+ {
+  "url": "https://yhteishyva.fi/reseptit/tofu-kasviscurry/recipe-28",
+  "fi": "Tofu-kasviscurry (tofu + kikherneet)",
+  "source": "Yhteishyvä",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "250 g maustamatonta tofua",
+   "1 kpl Sipuli",
+   "3 kpl Porkkanaa",
+   "2 rkl Öljyä",
+   "1 tl Currya",
+   "1 tl Kuminansiemeniä",
+   "1 tl Garam masala -maustesekoitusta",
+   "1 tl Suolaa",
+   "500 g tomaattimurskaa",
+   "230 g (1 prk, á 230/380 g) säilöttyjä kikherneitä",
+   "400 ml (1 tlk) kookosmaitoa",
+   "200 g pakasteherneitä"
+  ],
+  "yield": "4 portion",
+  "nutrition": {
+   "kcal": "438 kcal",
+   "protein": 51,
+   "carbs": 79,
+   "serving": null
+  }
+ },
+ {
+  "url": "https://www.kotikokki.net/reseptit/nayta/872039/Helppo%20tofukiusaus/",
+  "fi": "Helppo tofukiusaus",
+  "source": "Kotikokki",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "180g Thai marinoituja tofupaloja",
+   "500g perunasipulisekoitus",
+   "suolaa",
+   "2dl pippuri kaurakermaa",
+   "Valkosipulia jauheena tai rouheena"
+  ],
+  "yield": null,
+  "nutrition": null
+ },
+ {
+  "url": "https://www.pickuplimes.com/recipe/tempeh-tacos-with-cashew-lime-cream-174",
+  "fi": "Tempeh-tacot ja cashew-limekerma",
+  "source": "Pick Up Limes",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "2 tsp vegetable oil",
+   "2 medium shallot",
+   "3 garlic clove",
+   "10.582 oz tempeh",
+   "2 tsp onion powder",
+   "1 tsp sweet paprika powder",
+   "1 tsp ground cumin",
+   "&#189; tsp dried oregano",
+   "&#189; tsp chili powder",
+   "&#8539; tsp ground black pepper",
+   "1&#8532; cup canned diced tomatoes",
+   "2 Tbsp reduced-sodium soy sauce",
+   "9 small soft flour tortilla",
+   "1 cup cherry tomatoes",
+   "1 avocado",
+   "&#188; small red onion",
+   "&#189; cup raw cashews",
+   "&#8531; cup boiling water",
+   "1 lime"
+  ],
+  "yield": "3 servings",
+  "nutrition": {
+   "kcal": "770 calories",
+   "protein": "34.8 g",
+   "carbs": "78.0 g",
+   "serving": null
+  }
+ },
+ {
+  "url": "https://www.pickuplimes.com/recipe/btlt-bbq-tempeh-lettuce-tomato-sandwich-172",
+  "fi": "BTLT: BBQ-tempeh-salaatti-tomaattileipä",
+  "source": "Pick Up Limes",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "8.818 oz tempeh",
+   "&#189; cup barbecue sauce",
+   "2 tsp vegetable oil",
+   "6 slice whole wheat bread",
+   "2 Tbsp vegan mayonnaise",
+   "3 romaine lettuce leaf",
+   "1 jarred roasted red pepper",
+   "1 medium tomato",
+   "1 avocado"
+  ],
+  "yield": "3 servings",
+  "nutrition": {
+   "kcal": "566 calories",
+   "protein": "28.0 g",
+   "carbs": "66.2 g",
+   "serving": null
+  }
+ },
+ {
+  "url": "https://www.pickuplimes.com/recipe/soba-noodle-bowl-with-bbq-tempeh-210",
+  "fi": "Soba-nuudelikulho BBQ-tempehillä",
+  "source": "Pick Up Limes",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "8.818 oz tempeh",
+   "1 cup barbecue sauce",
+   "3 Tbsp reduced-sodium soy sauce",
+   "2 Tbsp tahini",
+   "1 garlic clove",
+   "&#189; lime",
+   "1 Tbsp rice vinegar",
+   "1 Tbsp agave syrup",
+   "1 tsp grated fresh ginger",
+   "1 tsp sambal oelek",
+   "1 tsp toasted sesame oil",
+   "6.349 oz soba noodles",
+   "1 cup frozen shelled edamame",
+   "1 Tbsp vegetable oil",
+   "2 garlic clove",
+   "1 medium carrot",
+   "3.527 oz shiitake mushrooms",
+   "1 large broccoli"
+  ],
+  "yield": "4 servings",
+  "nutrition": {
+   "kcal": "587 calories",
+   "protein": "28.6 g",
+   "carbs": "85.6 g",
+   "serving": null
+  }
+ },
+ {
+  "url": "https://thebigmansworld.com/air-fryer-tempeh/",
+  "fi": "Airfryer-tempeh",
+  "source": "The Big Man's World",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.connoisseurusveg.com/vegan-club-sandwiches/",
+  "fi": "Vegaaninen club sandwich (tofu + tempeh)",
+  "source": "Connoisseurus Veg",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://pickuplimes.com/recipe/homemade-seitan-mock-meat-1850",
+  "fi": "Kotitekoinen seitan-\"liha\"",
+  "source": "Pick Up Limes",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 cup hot water",
+   "1 vegetable bouillon cube",
+   "&#189; Tbsp vegetable oil",
+   "2 tsp reduced-sodium soy sauce",
+   "1 tsp liquid smoke",
+   "1&#189; cup vital wheat gluten",
+   "&#188; cup chickpea flour",
+   "2 tsp onion powder",
+   "2 tsp garlic powder",
+   "2 tsp chicken spice mix",
+   "1 tsp sweet paprika powder"
+  ],
+  "yield": "4 servings",
+  "nutrition": {
+   "kcal": "259 calories",
+   "protein": "41.1 g",
+   "carbs": "15.3 g",
+   "serving": null
+  }
+ },
+ {
+  "url": "https://sweetsimplevegan.com/homemade-vegan-deli-meat/",
+  "fi": "Vegaaninen leikkele (seitan)",
+  "source": "Sweet Simple Vegan",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/itse-tehty-seitan",
+  "fi": "Itse tehty seitan",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://rainbowplantlife.com/vegan-red-lentil-curry/",
+  "fi": "Punainen linssicurry",
+  "source": "Rainbow Plant Life",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://rainbowplantlife.com/10-ingredient-vegan-red-lentil-bolognese/",
+  "fi": "Punainen linssibolognese (10 ainesta)",
+  "source": "Rainbow Plant Life",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://rainbowplantlife.com/healthy-vegan-lentil-shepherds-pie/",
+  "fi": "Linssi-paimenpiirakka (shepherd's pie)",
+  "source": "Rainbow Plant Life",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://rainbowplantlife.com/20-minute-high-protein-vegan-meals/",
+  "fi": "Edamame-paahtoleipä",
+  "source": "Rainbow Plant Life",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://rainbowplantlife.com/20-minute-high-protein-vegan-meals/",
+  "fi": "Tofu-nuudelikulho mantelivoikastikkeella",
+  "source": "Rainbow Plant Life",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://rainbowplantlife.com/20-minute-high-protein-vegan-meals/",
+  "fi": "Valkosipulinen kvinoa ja linssit tofu-ricottalla",
+  "source": "Rainbow Plant Life",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.pickuplimes.com/recipe/lentil-harvest-bowl-1552",
+  "fi": "Linssikulho (Lentil Harvest Bowl)",
+  "source": "Pick Up Limes",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 tsp vegetable oil",
+   "1 small onion",
+   "&#189; tsp grated fresh ginger",
+   "&#8531; cup dry red lentils",
+   "1 medium tomato",
+   "&#8531; cup water",
+   "&#189; vegetable bouillon cube",
+   "5.82 oz firm tofu",
+   "1 Tbsp cornstarch",
+   "1 pinch salt",
+   "&#189; Tbsp vegetable oil",
+   "&#190; cup couscous",
+   "&#190; cup boiling water",
+   "&#189; vegetable bouillon cube",
+   "&#189; Tbsp vegetable oil",
+   "1 medium zucchini",
+   "1 tsp curry powder",
+   "&#188; tsp salt",
+   "1 medium carrot",
+   "1 jarred roasted red pepper",
+   "&#189; cup hummus",
+   "1&#189; Tbsp reduced-sodium soy sauce",
+   "1 Tbsp white vinegar",
+   "1 pinch ground black pepper"
+  ],
+  "yield": "2 servings",
+  "nutrition": {
+   "kcal": "739 calories",
+   "protein": "31.0 g",
+   "carbs": "108.7 g",
+   "serving": null
+  }
+ },
+ {
+  "url": "https://www.noracooks.com/red-lentil-dahl/",
+  "fi": "Nopea punainen linssidaal",
+  "source": "Nora Cooks",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.ambitiouskitchen.com/dal-recipe/",
+  "fi": "\"Paras daal ikinä\"",
+  "source": "Ambitious Kitchen",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.veganricha.com/chickpea-lentil-quinoa-spinach-stew/",
+  "fi": "Kikherne-linssi-kvinoa-pinaattipata",
+  "source": "Vegan Richa",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1/4 cup red lentils (masoor dal)",
+   "1/4 cup quinoa",
+   "15 ounce can chickpeas (or 1.5 cups cooked chickpeas, safed chana)",
+   "1 teaspoon oil (or sauté in broth for oil-free)",
+   "1/2 cup red onion (finely chopped or thinly sliced)",
+   "1 mild green chili (finely chopped, optional )",
+   "1 teaspoon garam masala (or more )",
+   "1/4 teaspoon cinnamon powder",
+   "1/4 teaspoon cardamom powder",
+   "1/2 teaspoon cumin powder",
+   "2 large tomatoes",
+   "2 cups packed spinach (add more for greener soup, use about 3 oz frozen )",
+   "3 cloves of garlic",
+   "1&quot; ginger",
+   "1/4 teaspoon black peppercorns (or add black pepper later)",
+   "2 cups water (or veggie stock , divided)",
+   "3/4 teaspoon salt or to taste",
+   "1/2 teaspoon raw sugar or other sweetener",
+   "2 tablespoons chopped cashews ( (omit for nut-free))",
+   "non-dairy yogurt or non-dairy cream, crushed pepper flakes, and more cashews or hemp seeds (for garnish)"
+  ],
+  "yield": [
+   "3"
+  ],
+  "nutrition": {
+   "kcal": "435 kcal",
+   "protein": "22 g",
+   "carbs": "69 g",
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://www.tastingtable.com/1321185/lentil-walnut-vegan-tacos-recipe/",
+  "fi": "Linssi-saksanpähkinä-tacot",
+  "source": "Tasting Table",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 cup walnuts",
+   "4 cloves garlic",
+   "2 chipotle peppers (from a can)",
+   "1 tablespoon avocado oil",
+   "3 cups cooked lentils",
+   "1 can (14-ounce) fire roasted tomatoes",
+   "1 teaspoon cumin",
+   "1 teaspoon oregano",
+   "1 teaspoon salt",
+   "1 tomato",
+   "1 avocado",
+   "5 romaine lettuce leaves",
+   "¼ of a red onion",
+   "12 soft or hard taco shells"
+  ],
+  "yield": [
+   4,
+   "4 Servings"
+  ],
+  "nutrition": {
+   "kcal": "702 calories",
+   "protein": "23 g protein",
+   "carbs": "71 g carbohydrates",
+   "serving": "457 g"
+  }
+ },
+ {
+  "url": "https://www.budgetbytes.com/vegan-winter-lentil-stew/",
+  "fi": "Vegaaninen linssipata",
+  "source": "Budget Bytes",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/linssibolognese",
+  "fi": "Linssibolognese",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/linssicurry",
+  "fi": "Linssicurry",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://vegaanihaaste.fi/reseptit/linssicurry/",
+  "fi": "Linssicurry kaurakermalla ja pinaatilla",
+  "source": "Vegaanihaaste",
+  "status": 200,
+  "result": "no recipe found"
+ },
+ {
+  "url": "https://yhteishyva.fi/reseptit/linssi-papukastike/recipe-21666",
+  "fi": "Linssi-papukastike",
+  "source": "Yhteishyvä",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 kpl Sipuli",
+   "1 kpl Porkkana",
+   "1 rkl Rypsiöljyä",
+   "2 dl Punaisia linssejä",
+   "1 kpl (400/240 g) esikeitettyjä kidneypapuja",
+   "1 kpl (400 g) tomaattimurskaa",
+   "3 dl Vettä",
+   "1 kpl Kasvisliemikuutio",
+   "2 kpl Valkosipulinkynttä",
+   "1 rkl Fariinisokeria",
+   "1 tl Savustettua paprikajauhetta",
+   "1 tl Juustokuminaa",
+   "0,25 tl Cayennenpippuria",
+   "0,5 tl Suolaa",
+   "Rouhittua mustapippuria"
+  ],
+  "yield": "4 portion",
+  "nutrition": {
+   "kcal": "214 kcal",
+   "protein": 49,
+   "carbs": 106,
+   "serving": null
+  }
+ },
+ {
+  "url": "https://yhteishyva.fi/reseptit/terveellinen-lehtikaali-linssipata/685vtxY38ihSPshk5V0qsg",
+  "fi": "Lehtikaali-linssipata",
+  "source": "Yhteishyvä",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "100 g (1 ps) lehtikaalia",
+   "1 kpl keltainen paprika",
+   "1 kpl iso sipuli",
+   "3 kpl valkosipulinkynttä",
+   "30 g tuoretta kurkumaa",
+   "1 rkl rypsiöljyä",
+   "500 g (1 prk) paseerattua tomaattia",
+   "2 dl vettä",
+   "1 kpl kasvisliemikuutio (gluteeniton)",
+   "1 tl cayennepippuria",
+   "1 tl korianteria",
+   "2 tl juustokuminaa",
+   "760 g (2 pkt) punaisia linssejä (säilyke)",
+   "2 dl paksua jogurttia"
+  ],
+  "yield": "4 portion",
+  "nutrition": {
+   "kcal": "400 kcal",
+   "protein": 97,
+   "carbs": 187,
+   "serving": null
+  }
+ },
+ {
+  "url": "https://www.liveeatlearn.com/marry-me-chickpeas/",
+  "fi": "\"Marry me\" -kikherneet",
+  "source": "Live Eat Learn",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "2 Tbsp unsalted butter (28 g)",
+   "4 cloves garlic (minced)",
+   "½ tsp each salt, oregano, crushed red pepper flakes",
+   "¼ tsp ground black pepper",
+   "½ cup sun-dried tomatoes (roughly chopped)",
+   "1 cup vegetable broth (236 mL)",
+   "2 15-oz cans chickpeas (drained, 425 g cans)",
+   "1 cup heavy cream (can sub half-and-half)",
+   "½ cup grated parmesan",
+   "2 Tbsp chopped fresh basil"
+  ],
+  "yield": [
+   "4",
+   "4 servings"
+  ],
+  "nutrition": {
+   "kcal": "432 kcal",
+   "protein": "15.7 g",
+   "carbs": "44.2 g",
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://www.liveeatlearn.com/pesto-chickpeas/",
+  "fi": "Kermaiset pestokikherneet (raejuustokastike)",
+  "source": "Live Eat Learn",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 24-oz tub low-fat cottage cheese",
+   "1 6.5-oz jar pesto",
+   "2 to 3 handfuls fresh spinach",
+   "2 15-oz cans chickpeas (drained)",
+   "To serve: freshly grated parmesan"
+  ],
+  "yield": [
+   "4",
+   "4 servings"
+  ],
+  "nutrition": {
+   "kcal": "567 kcal",
+   "protein": "34 g",
+   "carbs": "45 g",
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://www.liveeatlearn.com/lemon-pepper-butter-beans/",
+  "fi": "Sitruunapippuri-voipavut pannulla",
+  "source": "Live Eat Learn",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "2 Tbsp unsalted butter (28 g)",
+   "2 cloves garlic (minced)",
+   "2 tsp lemon pepper seasoning",
+   "½ tsp each salt and mustard powder",
+   "2 Tbsp all-purpose flour",
+   "1 cup vegetable broth (236 mL)",
+   "2 15-oz cans butter beans (drained, 425 g cans )",
+   "1 cup heavy cream (236 mL)",
+   "½ cup freshly grated Parmesan",
+   "¼ cup chopped Italian parsley",
+   "To serve: lemon slices, coarsely ground black pepper"
+  ],
+  "yield": [
+   "4",
+   "4 servings"
+  ],
+  "nutrition": {
+   "kcal": "473 kcal",
+   "protein": "16 g",
+   "carbs": "33 g",
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://www.liveeatlearn.com/fennel-braised-butter-beans/",
+  "fi": "Fenkolissa haudutetut voipavut",
+  "source": "Live Eat Learn",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "2 Tbsp olive oil (30 mL)",
+   "1 small bulb fennel (cored and sliced)",
+   "1 medium yellow onion (diced)",
+   "4 cloves garlic (minced)",
+   "½ cup sun-dried tomatoes (packed in oil, roughly chopped)",
+   "¼ tsp each salt, pepper, crushed red pepper flakes",
+   "2 15-oz cans butter beans (drained)",
+   "2 cups vegetable broth (473 mL)",
+   "¼ cup apple cider vinegar (60 mL)",
+   "½ cup cream cheese (115 g)",
+   "½ cup grated parmesan (60 g)"
+  ],
+  "yield": [
+   "4",
+   "4 servings"
+  ],
+  "nutrition": {
+   "kcal": "406 kcal",
+   "protein": "18 g",
+   "carbs": "33 g",
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://www.budgetbytes.com/marry-me-white-bean-skillet/",
+  "fi": "\"Marry me\" -valkopapupannu",
+  "source": "Budget Bytes",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.loveandlemons.com/chana-masala/",
+  "fi": "Chana masala",
+  "source": "Love and Lemons",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "2 tablespoons extra-virgin olive oil",
+   "1 medium yellow onion (chopped)",
+   "1 teaspoon cumin seeds",
+   "1 teaspoon garam masala",
+   "½ teaspoon ground coriander",
+   "½ teaspoon ground turmeric",
+   "¼ teaspoon ground cardamom",
+   "Pinch of cayenne pepper",
+   "2 garlic cloves (grated)",
+   "½ teaspoon grated fresh ginger",
+   "Heaping 1 teaspoon sea salt",
+   "½ cup water",
+   "1 (28-ounce) can whole peeled tomatoes",
+   "3 cups cooked chickpeas (drained and rinsed)",
+   "½ cup chopped fresh cilantro (plus more for serving)",
+   "1 teaspoon fresh lemon juice (plus more for serving)",
+   "Cooked brown rice or white rice",
+   "Whole milk Greek yogurt (for serving)"
+  ],
+  "yield": [
+   "4"
+  ],
+  "nutrition": null
+ },
+ {
+  "url": "https://cookieandkate.com/quick-vegan-chana-masala/",
+  "fi": "Nopea vegaaninen chana masala",
+  "source": "Cookie and Kate",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.veganricha.com/butter-chickpeas-1-pan-30-min/",
+  "fi": "Butter chickpeas (yhden pannun)",
+  "source": "Vegan Richa",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "8 oz canned tomato puree or passata, (Or unseasoned tomato sauce (do not use thick tomato paste) )",
+   "14 oz full-fat coconut milk (or use 1.5 cups cashew milk(1/3 cup cashews blended with 1.25 cups water) )",
+   "15 oz chickpeas (can drained or 1.5 cups cooked chickpeas)",
+   "2 teaspoons garam masala",
+   "1/2 teaspoon paprika (or cayenne or Indian red chili powder or add both )",
+   "1/2 teaspoon salt",
+   "1/2 teaspoon sugar",
+   "3/4 teaspoon garlic powder ( or 2 teaspoons minced ginger and garlic or ginger-garlic paste)",
+   "2 bay leaves, optional",
+   "1 teaspoon dried fenugreek leaves, (Kasoori Methi)",
+   "2 tablespoons non dairy cream, cashew cream or non dairy yogurt",
+   "cilantro, sliced green chilies and lime for garnish"
+  ],
+  "yield": [
+   "4"
+  ],
+  "nutrition": {
+   "kcal": "424 kcal",
+   "protein": "13 g",
+   "carbs": "42 g",
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://www.ambitiouskitchen.com/mamas-chickpeas-in-sofrito-with-arroz-con-gandules/",
+  "fi": "Äidin kikherneet sofritossa",
+  "source": "Ambitious Kitchen",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.themediterraneandish.com/gigantes-plaki-greek-giant-beans/",
+  "fi": "Kreikkalaiset uunipavut (gigantes plaki)",
+  "source": "The Mediterranean Dish",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://cookieandkate.com/stuffed-poblano-peppers/",
+  "fi": "Täytetyt poblano-paprikat",
+  "source": "Cookie and Kate",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.veganricha.com/lentil-trail-mix/",
+  "fi": "Linssi-\"polkupyöräsekoitus\" (trail mix)",
+  "source": "Vegan Richa",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 1/2 cups dry split red lentils (masoor dal)",
+   "5 cups water",
+   "1/2 teaspoon salt",
+   "10 curry leaves (chopped)",
+   "1 hot green chili (such as Serrano or Indian chili, finely chopped)",
+   "1 tablespoon oil",
+   "1/4 teaspoon turmeric",
+   "1/2 teaspoon chaat masala blend (or dry mango powder (amchur))",
+   "1/4 cup chopped cashews (raw or roasted, or peanuts)",
+   "2 tablespoons large flake dry coconut",
+   "2 tablespoons raisins (or use chopped dates )",
+   "1 to 2 teaspoons sugar",
+   "1/4 to 1/2 teaspoon salt",
+   "pepper flakes or cayenne (for heat, optional)",
+   "1 tablespoon gochujang",
+   "1 tablespoon maple syrup",
+   "2 teaspoons oil",
+   "1/2 teaspoon garlic powder",
+   "1/4 cup roasted unsalted peanuts (chopped, optional)",
+   "1/2 teaspoon lemon zest",
+   "1 tablespoon chopped candied ginger (or dates)",
+   "1/2 teaspoon salt",
+   "1 teaspoon garlic powder",
+   "1 teaspoon onion powder",
+   "2 teaspoons paprika",
+   "1/2 teaspoon cayenne (or more, to taste)",
+   "1 tablespoon nutritional yeast (or more, to taste)",
+   "1/4 teaspoon kala namak (or 1/2 teaspoon Tajin)",
+   "3 teaspoons oil (divided)"
+  ],
+  "yield": [
+   "6"
+  ],
+  "nutrition": {
+   "kcal": "339 kcal",
+   "protein": "16 g",
+   "carbs": "42 g",
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/kikhernepihvit",
+  "fi": "Kikhernepihvit",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/kikherne-fetajuustopasta",
+  "fi": "Kikherne-fetajuustopasta",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/falafelpyorykat-ja-minttukastike",
+  "fi": "Falafelpyörykät ja minttukastike",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/hernefalafelit",
+  "fi": "Hernefalafelit",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://yhteishyva.fi/reseptit/paahdettu-kikhernepasta/3OS5ciQxwvO4VYy4hfLVPX",
+  "fi": "Paahdettu kikhernepasta",
+  "source": "Yhteishyvä",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "230 g (1 prk, á 380/230 g) kikherneitä",
+   "500 g (2 rs) kirsikkatomaatteja",
+   "1 kpl sipuli",
+   "2 kpl valkosipulinkynttä",
+   "2 rkl oliiviöljyä",
+   "0,75 tl suolaa",
+   "0,5 tl savupaprikajauhetta",
+   "0,5 tl sokeria",
+   "0,25 tl mustapippuria rouhittuna",
+   "0,25 tl chilihiutaleita",
+   "300 g pastaa (esim. gnocchi)",
+   "(½ dl pastan keitinvettä)",
+   "50 g fetajuustoa",
+   "0,5 kpl ruukkua lehtipersiljaa"
+  ],
+  "yield": "4 portion",
+  "nutrition": {
+   "kcal": "466 kcal",
+   "protein": 68,
+   "carbs": 262,
+   "serving": null
+  }
+ },
+ {
+  "url": "https://vegaanihaaste.fi/reseptit/yhden-pellin-ruoka/",
+  "fi": "Yhden pellin ruoka",
+  "source": "Vegaanihaaste",
+  "status": 200,
+  "result": "no structured data"
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/harkis-pastakastike",
+  "fi": "Härkis-pastakastike",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/harkis-tacot",
+  "fi": "Härkis-tacot",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/tex-mex--bataattivuoka",
+  "fi": "Tex mex -bataattivuoka (härkis)",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/harkislasagne",
+  "fi": "Härkislasagne",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/kasvis-makaronilaatikko-vegaani",
+  "fi": "Vegaaninen kasvis-makaronilaatikko (härkis)",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/soijamakaronilaatikko",
+  "fi": "Soijamakaronilaatikko",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/soijarouhekastike",
+  "fi": "Soijarouhekastike",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/porkkana-soijarouhepihvit",
+  "fi": "Porkkana-soijarouhepihvit",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://yhteishyva.fi/reseptit/tacomaustettu-harkisrisotto-uunissa/recipe-23100",
+  "fi": "Tacomaustettu härkisrisotto uunissa",
+  "source": "Yhteishyvä",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "250 g härkistä",
+   "2 kpl Porkkanaa",
+   "0,5 kpl Punaista paprikaa",
+   "1 kpl Sipuli",
+   "2 kpl Valkosipulinkynttä",
+   "1 rkl Öljyä",
+   "2 tl Tacomausteseosta",
+   "1 rkl Soijakastiketta",
+   "2 tl Siirappia",
+   "0,5 tl Suolaa",
+   "1 l Vettä",
+   "2 kpl Kasvisliemikuutiota (gluteenitonta)",
+   "3 dl Risottoriisiä",
+   "2 rkl Basilikaa"
+  ],
+  "yield": "4 portion",
+  "nutrition": {
+   "kcal": "426 kcal",
+   "protein": 63,
+   "carbs": 252,
+   "serving": null
+  }
+ },
+ {
+  "url": "https://yhteishyva.fi/reseptit/gratinoitu-harkisvuoka/fmh-recipe-1835",
+  "fi": "Gratinoitu härkisvuoka",
+  "source": "Yhteishyvä",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "350 kpl g pennepastaa",
+   "1 kpl pkt Verso Härkis -härkäpapuvalmistetta",
+   "1 kpl rasia kirsikkatomaatteja",
+   "1 kpl prk tomaattimurskaa",
+   "2 kpl pkt mozzarella",
+   "1 sipuli",
+   "1 laakerinlehti",
+   "1 valkosipulinkynsi",
+   "1 punainen chili",
+   "1 suolaa, pippuria"
+  ],
+  "yield": "4 portion",
+  "nutrition": {
+   "kcal": "7 kcal",
+   "protein": 0,
+   "carbs": 4,
+   "serving": null
+  }
+ },
+ {
+  "url": "https://yhteishyva.fi/reseptit/yhden-kattilan-soijarouhepasta/7h5TGnUaB3HfEqKl2IBqmf",
+  "fi": "Yhden kattilan soijarouhepasta",
+  "source": "Yhteishyvä",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 kpl sipuli",
+   "2 - 3 kpl valkosipulinkynttä",
+   "200 g (1 rs) herkkusieniä",
+   "1 kpl (ruukku) basilikaa",
+   "2 rkl rypsiöljyä",
+   "3 dl tummaa soijarouhetta",
+   "70 g (1 tlk ) tomaattipyreetä",
+   "2 tl sokeria",
+   "2 tl paprikajauhetta",
+   "1 tl suolaa",
+   "0,5 tl mustapippuria rouhittuna",
+   "800 g (2 tlk) tomaattimurskaa",
+   "6 dl vettä",
+   "1 kpl kasvisannosfondi",
+   "300 g täysjyväspagettia",
+   "1 dl vegaanista juustoraastetta (Nurishh Gran Vegiano)"
+  ],
+  "yield": "6 portion",
+  "nutrition": {
+   "kcal": "359 kcal",
+   "protein": 112,
+   "carbs": 238,
+   "serving": null
+  }
+ },
+ {
+  "url": "https://yhteishyva.fi/reseptit/maukkaat-soijarouhepyorykat/koqdzomxcs7WpomDxardO",
+  "fi": "Soijarouhepyörykät",
+  "source": "Yhteishyvä",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 kpl sipuli",
+   "2,5 dl tummaa soijarouhetta",
+   "1 dl maustekorppujauhoa (Kotimaista)",
+   "2,5 dl kiehuvaa vettä",
+   "1 rkl rypsiöljyä",
+   "1 tl timjamia",
+   "1 rkl rypsiöljyä",
+   "780 g (2 tlk, à 390 g) pastakastiketta"
+  ],
+  "yield": "20 unit",
+  "nutrition": {
+   "kcal": "27 kcal",
+   "protein": 43,
+   "carbs": 19,
+   "serving": null
+  }
+ },
+ {
+  "url": "https://vegaanihaaste.fi/reseptit/soijabolognese/",
+  "fi": "Soijabolognese",
+  "source": "Vegaanihaaste",
+  "status": 200,
+  "result": "no recipe found"
+ },
+ {
+  "url": "https://yhteishyva.fi/reseptit/kasvisvoimailijan-nyhtokaura-sienipasta/recipe-23067",
+  "fi": "Kasvisvoimailijan nyhtökaura-sienipasta",
+  "source": "Yhteishyvä",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "400 g (simpukka)pastaa",
+   "150 g Pakastepinaattia",
+   "2 kpl Sipulia",
+   "2 kpl Valkosipulinkynttä",
+   "200 g Tuoreita herkkusieniä",
+   "4 rkl Oliiviöljyä",
+   "1 kpl (240 g) nyhtökauraa",
+   "1 tl Suolaa",
+   "0,75 tl (¾ tl) kuivattua timjamia",
+   "0,75 tl (¾ tl) mustapippuria rouhittuna"
+  ],
+  "yield": "4 portion",
+  "nutrition": {
+   "kcal": "514 kcal",
+   "protein": 79,
+   "carbs": 283,
+   "serving": null
+  }
+ },
+ {
+  "url": "https://yhteishyva.fi/reseptit/nyhtokaura-wraps/fmh-recipe-3030",
+  "fi": "Nyhtökaura-wrapit",
+  "source": "Yhteishyvä",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 kpl pkt nyhtökauraa",
+   "1 kpl prk tomaattimurskaa",
+   "0,25 tl chilimurskaa",
+   "2 kpl avokadoa",
+   "4 kpl tomaattia",
+   "1 kpl pss jääsalaattia",
+   "1 kpl punasipuli",
+   "1 kpl prk jalopenoja",
+   "1 kpl ruukku korianteria",
+   "1 kpl lime lohkoina",
+   "8 kpl fajitas tortillaa",
+   "1 kpl prk oatley imat fraiche",
+   "öljyä, suolaa, pippuria"
+  ],
+  "yield": "4 portion",
+  "nutrition": {
+   "kcal": "157 kcal",
+   "protein": 27,
+   "carbs": 21,
+   "serving": null
+  }
+ },
+ {
+  "url": "https://www.valio.fi/reseptit/nyhtokaura-karistys/",
+  "fi": "Nyhtökaurakäristys",
+  "source": "Valio",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 sipuli",
+   "2 rkl öljyä",
+   "½ tl kuivattua rosmariinia",
+   "1 pkt (240 g) Valio Gold&Green® Nyhtökaura® Maustamatonta",
+   "2 dl tummaa olutta",
+   "1 dl vettä",
+   "½ kasvisliemikuutio",
+   "½ tl suolaa",
+   "0 kg mustapippuria myllystä",
+   "sokeria"
+  ],
+  "yield": "4, 4 annosta",
+  "nutrition": {
+   "kcal": "136 kcal",
+   "protein": null,
+   "carbs": null,
+   "serving": null
+  }
+ },
+ {
+  "url": "https://www.valio.fi/reseptit/nyhtokaura-bolognese/",
+  "fi": "Nyhtökaurabolognese",
+  "source": "Valio",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "4 rkl oliiviöljyä",
+   "1 sipuli",
+   "2 valkosipulinkynttä",
+   "1 rkl hienonnettua timjamia",
+   "1 pkt (240 g) Valio Gold&Green® Nyhtökaura® Maustamatonta",
+   "1 pkt (500 g) paseerattua tomaattia",
+   "1 rkl balsamiviinietikkaa",
+   "1 kasvisliemikuutio",
+   "ripaus suolaa",
+   "0 kg mustapippuria myllystä",
+   "400 g pastaa",
+   "100 g parmesaania",
+   "1 ruukku tuoretta lehtipersiljaa"
+  ],
+  "yield": "4, 4 annosta",
+  "nutrition": {
+   "kcal": "227 kcal",
+   "protein": null,
+   "carbs": null,
+   "serving": null
+  }
+ },
+ {
+  "url": "https://www.noracooks.com/lemon-pasta/",
+  "fi": "Proteiinipitoinen sitruunapasta (silkkitofukastike)",
+  "source": "Nora Cooks",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.noracooks.com/white-mac-and-cheese-with-broccoli/",
+  "fi": "Valkoinen \"mac and cheese\" parsakaalilla",
+  "source": "Nora Cooks",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.pickuplimes.com/recipe/creamy-alfredo-style-high-protein-pasta-2417",
+  "fi": "Proteiinipitoinen alfredo-pasta",
+  "source": "Pick Up Limes",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "8.818 oz firm tofu",
+   "&#189; cup raw cashews",
+   "3 cup unsweetened soy milk",
+   "&#8531; cup nutritional yeast flakes",
+   "2 vegetable bouillon cube",
+   "&#189; Tbsp cornstarch",
+   "&#189; Tbsp dried oregano",
+   "11.287 oz fettuccine noodles",
+   "&#189; Tbsp vegetable oil",
+   "1 large shallot",
+   "4 garlic clove",
+   "2 cup cooked butter beans",
+   "&#188; cup seasoned toasted bread crumbs",
+   "&#188; cup fresh basil leaves",
+   "2 Tbsp vegan parmesan"
+  ],
+  "yield": "4 servings",
+  "nutrition": {
+   "kcal": "725 calories",
+   "protein": "35.3 g",
+   "carbs": "103.8 g",
+   "serving": null
+  }
+ },
+ {
+  "url": "https://itdoesnttastelikechicken.com/the-best-vegan-hamburger-helper/",
+  "fi": "Vegaaninen \"hamburger helper\" (tofu-juustopasta)",
+  "source": "It Doesn't Taste Like Chicken",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://rainbowplantlife.com/peanut-noodles/",
+  "fi": "Valkosipuliset maapähkinänuudelit",
+  "source": "Rainbow Plant Life",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://cookingforpeanuts.com/peanut-soba-noodles-with-tofu/",
+  "fi": "Maapähkinä-sobanuudelit tofulla",
+  "source": "Cooking For Peanuts",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "16 ounces super firm (or extra firm tofu)",
+   "2 tablespoons tamari (or soy sauce (preferably low sodium))",
+   "1 to 2 teaspoon dark soy sauce (optional)",
+   "1 1/2 tablespoons sriracha",
+   "2 teaspoons ground cumin",
+   "1 tablespoon curry powder",
+   "2 teaspoons garlic powder",
+   "2 teaspoons rice vinegar (or white vinegar)",
+   "2 teaspoons white pepper (or black pepper)",
+   "2 teaspoons gochugaru (or crushed red pepper)",
+   "1/3 cup unsweetened creamy peanut butter (or nut or seed nutter or tahini)",
+   "1 tablespoon maple syrup (or date syrup)",
+   "2 teaspoons rice vinegar (or lime juice)",
+   "2 teaspoons tamari (or soy sauce (preferably low sodium))",
+   "1/4 cup warm water (or noodle water, plus more as needed)",
+   "1 teaspoon gochugaru (or crushed red pepper)",
+   "8 ounces noodles (soba, ramen, or vermicelli noodles)",
+   "3 cups chopped bok choy (or 2 to 3 small heads)"
+  ],
+  "yield": [
+   "3",
+   "3 servings"
+  ],
+  "nutrition": {
+   "kcal": "455 kcal",
+   "protein": "34 g",
+   "carbs": "23 g",
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://cadryskitchen.com/peanut-butter-noodles",
+  "fi": "Maapähkinävoinuudelit ja hoisin-tofu",
+  "source": "Cadry's Kitchen",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "½ cup hoisin sauce",
+   "4 tablespoons soy sauce (divided)",
+   "8 ounces extra-firm tofu (drained, pressed, and cubed*)",
+   "¼ cup cornstarch (or potato starch + more if necessary)",
+   "2 tablespoons coconut oil",
+   "7 ounces packaged organic udon noodles**",
+   "½ cup + 2 tablespoons vegetable broth",
+   "¼ cup peanut butter",
+   "5 ounces baby spinach"
+  ],
+  "yield": [
+   "2",
+   "2 people"
+  ],
+  "nutrition": {
+   "kcal": "876 kcal",
+   "protein": "39 g",
+   "carbs": "95 g",
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://www.ambitiouskitchen.com/vegan-stir-fry-sesame-noodles/",
+  "fi": "Seesami-wokkinuudelit",
+  "source": "Ambitious Kitchen",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://bosh.tv/recipes/ready-steady-ramen",
+  "fi": "Nopea misoramen tofulla",
+  "source": "BOSH!",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 tbsp toasted sesame oil",
+   "1 tbsp miso paste",
+   "½ white onion",
+   "3 garlic cloves - minced",
+   "½ tsp ginger - grated",
+   "1 litre vegetable stock",
+   "60ml soy sauce",
+   "1 sheet(s) of nori",
+   "1 tbsp toasted sesame oil",
+   "300g Shiitake mushrooms - sliced",
+   "1 block of firm tofu",
+   "2 head(s) of pak choi",
+   "240g soba noodles",
+   "1 tbsp sesame seeds",
+   "4 spring onions - sliced",
+   "crunchy peanuts",
+   "chillies"
+  ],
+  "yield": "4 servings",
+  "nutrition": {
+   "kcal": "420 calories",
+   "protein": "24g",
+   "carbs": "52g",
+   "serving": null
+  }
+ },
+ {
+  "url": "https://www.budgetbytes.com/tuscan-white-bean-pasta/",
+  "fi": "Toscanalainen valkopapupasta",
+  "source": "Budget Bytes",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://cookieandkate.com/baked-ziti-recipe-with-roasted-vegetables/",
+  "fi": "Uunipasta kasviksilla (baked ziti)",
+  "source": "Cookie and Kate",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://feelgoodfoodie.net/recipe/tomato-cottage-cheese-pasta/",
+  "fi": "Raejuusto-tomaattipasta",
+  "source": "Feel Good Foodie",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.skinnytaste.com/stuffed-shells/",
+  "fi": "Raejuustolla täytetyt pastakuoret",
+  "source": "Skinnytaste",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "20 jumbo pasta shells",
+   "4 ounces fresh baby spinach (2 packed cups chopped)",
+   "16 ounces 2% cottage cheese (I like Good Culture, drained 2 cups*)",
+   "½ cup grated Parmesan cheese",
+   "2 tablespoons pesto (prepared or homemade)",
+   "1 large egg",
+   "½ teaspoon kosher salt (plus more for the pasta water)",
+   "2 ¼ cups marinara sauce (homemade or jarred, plus more for serving)",
+   "1 cup part-skim mozzarella cheese (shredded )",
+   "Chopped fresh basil or parsley (for serving)"
+  ],
+  "yield": [
+   "5",
+   "5 servings"
+  ],
+  "nutrition": {
+   "kcal": "400 kcal",
+   "protein": "28 g",
+   "carbs": "43.5 g",
+   "serving": "4 shells"
+  }
+ },
+ {
+  "url": "https://www.liveeatlearn.com/alfredo-casserole/",
+  "fi": "Alfredo-pastavuoka raejuustolla",
+  "source": "Live Eat Learn",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 ½ cups cottage cheese",
+   "1 cup milk",
+   "½ cup heavy cream",
+   "½ cup grated parmesan",
+   "1 Tbsp cornstarch",
+   "½ tsp each salt, pepper, garlic powder, onion powder",
+   "16 oz penne pasta (can use high protein pasta)",
+   "4 cups broccoli florets",
+   "2 15-oz cans cannellini beans",
+   "2 cups shredded mozzarella (divided)"
+  ],
+  "yield": [
+   "6",
+   "6 servings"
+  ],
+  "nutrition": {
+   "kcal": "543 kcal",
+   "protein": "39 g",
+   "carbs": "53 g",
+   "serving": "1 serving (using high protein pasta)"
+  }
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/raejuustopasta",
+  "fi": "Raejuustopasta (raejuustopesto)",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/halloumipasta",
+  "fi": "Halloumipasta",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://yhteishyva.fi/reseptit/tomaattinen-cashew-tofupasta/45sT20drFtS4Wv1ANrAjOP",
+  "fi": "Tomaattinen cashew-tofupasta",
+  "source": "Yhteishyvä",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 dl cashewpähkinöitä + 3 dl vettä liotukseen",
+   "1 kpl sipuli",
+   "3 kpl valkosipulinkynttä",
+   "400 g (2 rs, à 200 g) kirsikkaterttutomaatteja",
+   "1 kpl punainen paprika",
+   "1 rkl rypsiöljyä",
+   "70 g (1 tlk) tomaattipyreetä",
+   "1 rkl punaviinietikkaa",
+   "2 tl agavesiirappia",
+   "0,75 tl suolaa",
+   "0,25 tl mustapippuria rouhittuna",
+   "0,5 ruukkua basilikaa",
+   "200 g (1 pkt) tofua",
+   "300 g pastaa (esim. Lumache rigate )",
+   "0,5 ruukkua basilikaa",
+   "(chilihiutaleita)"
+  ],
+  "yield": "4 portion",
+  "nutrition": {
+   "kcal": "468 kcal",
+   "protein": 74,
+   "carbs": 251,
+   "serving": null
+  }
+ },
+ {
+  "url": "https://www.indianhealthyrecipes.com/paneer-tikka-masala/",
+  "fi": "Paneer tikka masala",
+  "source": "Swasthi's (Indian Healthy Recipes)",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "250 grams paneer ((cubed to 1 by 1 inch pieces))",
+   "½ cup Hung curd ((or Greek Yogurt, Refer notes))",
+   "1 teaspoon ginger garlic paste (or crushed ginger garlic)",
+   "¼ to ½ teaspoon Kashmiri red chili powder (or smoked paprika (less spicy kind))",
+   "½ teaspoon garam masala (or tandoori masala)",
+   "¼ teaspoon Kasuri Methi ((dried fenugreek leaves))",
+   "⅛ teaspoon turmeric ((optional))",
+   "¼ teaspoon salt ((adjust to taste))",
+   "1 teaspoon lemon juice ((skip if your yogurt is sour))",
+   "1 teaspoon oil",
+   "½ small bell pepper ((diced capsicum, optional))",
+   "½ small onion ((diced & layers separated, optional))",
+   "2 tablespoons oil ((divided 1 tbsp. + 1 tbsp.))",
+   "2 green cardamoms ( +1 inch cinnamon piece + 2 cloves + 1 bay leaf (all optional))",
+   "1 cup onions (cubed (2 medium))",
+   "1½ cup tomatoes (ripe chopped (3 large))",
+   "1½ teaspoon ginger garlic paste (or crushed ginger garlic)",
+   "14 cashew nuts (or almonds (For a nut-free option refer notes))",
+   "¾ to 1 teaspoon red chili powder ((or paprika) less spicy kind)",
+   "¾ to 1 teaspoon garam masala ((adjust to taste))",
+   "¼ teaspoon salt ((adjust to taste))",
+   "1 teaspoon sugar ((optional))",
+   "¾ + ¾ cup water ((to blend + cook the sauce))",
+   "1 teaspoon kasuri methi ((optional) (dried fenugreek leaves))",
+   "3 tablespoons Heavy cream ((Whipping cream or cooking cream))",
+   "2 tablespoons coriander leaves ((cilantro chopped finely))"
+  ],
+  "yield": [
+   "4"
+  ],
+  "nutrition": {
+   "kcal": "371 kcal",
+   "protein": "13 g",
+   "carbs": "10 g",
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://thedoctorskitchen.com/recipes/palak-matar-paneer",
+  "fi": "Palak matar paneer (pinaatti-herne-paneer)",
+  "source": "The Doctor's Kitchen",
+  "status": 200,
+  "result": "no structured data"
+ },
+ {
+  "url": "https://www.mashed.com/454473/easy-palak-paneer-recipe",
+  "fi": "Helppo palak paneer",
+  "source": "Mashed",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "14 ounces paneer",
+   "2 tablespoons oil, divided",
+   "16 ounces fresh spinach",
+   "1 onion, diced",
+   "4 cloves garlic, minced",
+   "1 tablespoon ginger, minced",
+   "1 serrano pepper, seeded and diced",
+   "1 teaspoon cumin seeds",
+   "2 teaspoons garam masala",
+   "½ teaspoon turmeric",
+   "¼ teaspoon cayenne pepper",
+   "½ cup heavy cream",
+   "1 teaspoon salt"
+  ],
+  "yield": [
+   4,
+   "4 servings"
+  ],
+  "nutrition": {
+   "kcal": "312 calories",
+   "protein": "16 g protein",
+   "carbs": "14 g carbohydrates",
+   "serving": "289 g"
+  }
+ },
+ {
+  "url": "https://bosh.tv/recipes/total-chilli",
+  "fi": "Totaalinen chili (tofu + pavut)",
+  "source": "BOSH!",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "2 ½ tbsp olive oil",
+   "1 ½ red onions - finely chopped",
+   "3 garlic cloves - crushed",
+   "2 tbsp coriander stalks - finely chopped",
+   "1 red chilli - finely chopped",
+   "1 red bell pepper - finely chopped",
+   "2 celery stick - finely chopped",
+   "210g kale - shredded",
+   "500g firm tofu - well pressed",
+   "Salt & pepper - to taste",
+   "2 tsp paprika",
+   "2 tsp chilli powder",
+   "1 ½ tsp cinnamon",
+   "1 ½ tsp cumin",
+   "1 x 240g can of black beans",
+   "250g kidney beans",
+   "2 squares plant-based dark chocolate",
+   "900g tomato passata",
+   "brown rice",
+   "coriander leaves to serve",
+   "mixed seeds to serve",
+   "lime wedges to serve"
+  ],
+  "yield": "4 servings",
+  "nutrition": {
+   "kcal": "520 calories",
+   "protein": "30g",
+   "carbs": "58g",
+   "serving": null
+  }
+ },
+ {
+  "url": "https://www.noracooks.com/ultimate-vegan-chili/",
+  "fi": "Paras vegaaninen chili",
+  "source": "Nora Cooks",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.loveandlemons.com/vegetarian-chili-recipe/",
+  "fi": "Kasvischili",
+  "source": "Love and Lemons",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "2 tablespoons extra-virgin olive oil",
+   "1 small yellow onion (chopped)",
+   "1 red bell pepper (stemmed, seeded, and diced)",
+   "2 garlic cloves (minced)",
+   "1 teaspoon chili powder (optional)",
+   "1 teaspoon ground cumin (optional)",
+   "1 (14-ounce) can diced fire-roasted tomatoes",
+   "1 (14-ounce) can kidney beans (drained and rinsed)",
+   "1 (14-ounce) can pinto beans (drained and rinsed)",
+   "1 cup water or vegetable broth",
+   "3 chipotle peppers from a can of chipotles in adobo (diced*)",
+   "3 tablespoons adobo sauce",
+   "1 cup corn kernels (fresh or frozen)",
+   "½ teaspoon sea salt (plus more to taste)",
+   "Freshly ground black pepper",
+   "1 tablespoon fresh lime juice (plus wedges for serving)",
+   "Avocado (diced or sliced)",
+   "Greek yogurt or sour cream",
+   "Jalapeño or serrano peppers (diced or sliced)",
+   "Fresh cilantro",
+   "Pickled Onions"
+  ],
+  "yield": [
+   "4",
+   "4 to 6"
+  ],
+  "nutrition": null
+ },
+ {
+  "url": "https://www.skinnytaste.com/black-bean-vegetarian-chili/",
+  "fi": "Mustapapuchili ja maustettu jogurtti",
+  "source": "Skinnytaste",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 1/4 tablespoon cumin",
+   "1 1/4 tablespoon chili powder",
+   "1/4 teaspoon garlic powder",
+   "1/4 teaspoon onion powder",
+   "1/2 teaspoon smoked paprika",
+   "1 teaspoon kosher salt",
+   "3/4 cup Stonyfield Organic whole milk plain yogurt",
+   "2 15 oz cans black beans",
+   "1 tablespoon olive oil",
+   "1 medium onion (chopped)",
+   "1 red bell pepper (chopped)",
+   "1 diced jalapeno (plus more for garnish)",
+   "10 oz can rotel tomatoes with green chilies",
+   "8 ounces frozen corn",
+   "8 ounce can tomato sauce",
+   "3/4 cup less-sodium vegetable broth",
+   "Optional Toppings: shredded cheddar (diced red onions, cilantro, diced avocado)"
+  ],
+  "yield": [
+   "6",
+   "6 servings"
+  ],
+  "nutrition": {
+   "kcal": "264 kcal",
+   "protein": "14.5 g",
+   "carbs": "44.5 g",
+   "serving": "1 generous cup"
+  }
+ },
+ {
+  "url": "https://www.connoisseurusveg.com/vegetable-vindaloo/",
+  "fi": "Kasvisvindaloo",
+  "source": "Connoisseurus Veg",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://rainbowplantlife.com/creamy-white-bean-soup-with-kale-and-gremolata/",
+  "fi": "Kermainen valkopapukeitto ja lehtikaali",
+  "source": "Rainbow Plant Life",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://cookingforpeanuts.com/high-protein-vegan-soup/",
+  "fi": "Proteiinikeitto (pavut + silkkitofu)",
+  "source": "Cooking For Peanuts",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 medium yellow onion (peeled)",
+   "2 large red bell peppers (stem and core removed)",
+   "6 small plum tomatoes (or Roma, or vine )",
+   "6 large garlic cloves",
+   "3 cups low-sodium vegetable broth (plus more as needed)",
+   "2 tablespoons tomato paste",
+   "1 1/2 teaspoon smoked paprika",
+   "1 teaspoon cumin",
+   "1 teaspoon dried thyme (or Italian seasoning)",
+   "1 large bay leaf",
+   "4 1/2 cups cooked beans ((or 3 cans, rinsed and drained) cannellini, navy, pinto, or chickpeas)",
+   "Salt and freshly ground black pepper (to taste)",
+   "14 ounces silken tofu (or 1 1/2 cups cooked chickpeas (see note))",
+   "3 tablespoons nutritional yeast",
+   "3 tablespoons lemon juice (plus more to taste)",
+   "1 tablespoon mellow miso (or 2 teaspoons Dijon)"
+  ],
+  "yield": [
+   "4",
+   "4 to 6 servings"
+  ],
+  "nutrition": {
+   "kcal": "445 kcal",
+   "protein": "28 g",
+   "carbs": "77 g",
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://thebigmansworld.com/high-protein-soup/",
+  "fi": "Linssi-ohrakeitto",
+  "source": "The Big Man's World",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/linssikeitto",
+  "fi": "Linssikeitto",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/kikhernekeitto",
+  "fi": "Kikhernekeitto",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://yhteishyva.fi/reseptit/punainen-linssikeitto/recipe-2109",
+  "fi": "Punainen linssikeitto",
+  "source": "Yhteishyvä",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "2 kpl valkosipulinkynttä",
+   "2 kpl Porkkanaa",
+   "1 kpl Sipuli",
+   "1 kpl Paprika",
+   "2 rkl rypsiöljyä",
+   "50 g (2 rkl) tomaattipyreetä",
+   "2 tl Paprikajauhetta",
+   "1,2 l Vettä",
+   "1 kpl kasvisliemikuutio (gluteeniton)",
+   "2 dl punaisia linssejä",
+   "1 kpl ruukku persiljaa",
+   "0,5 tl Suolaa",
+   "0,25 tl valkopippuria"
+  ],
+  "yield": "4 portion",
+  "nutrition": {
+   "kcal": "221 kcal",
+   "protein": 45,
+   "carbs": 93,
+   "serving": null
+  }
+ },
+ {
+  "url": "https://vegaanihaaste.fi/reseptit/lammittava-tomaatti-soijarouhekeitto/",
+  "fi": "Lämmittävä tomaatti-soijarouhekeitto",
+  "source": "Vegaanihaaste",
+  "status": 200,
+  "result": "no recipe found"
+ },
+ {
+  "url": "https://www.veganricha.com/dense-bean-salad/",
+  "fi": "Tiivis papusalaatti sitruunajogurttikastikkeella",
+  "source": "Vegan Richa",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "15 ounce can black beans (rinsed and drained, or 1 1/2 cups cooked black beans)",
+   "15 ounce can brown lentils or green lentils (rinsed and drained, or 1 1/2 cups cooked brown lentils)",
+   "1/2 cup chopped red bell pepper (chopped small, or more, to taste)",
+   "1/2 cup chopped green bell pepper (chopped small, or more, to taste)",
+   "1/2 cup chopped onion (chopped small)",
+   "3 to 4 tablespoons chopped pickled jalapeños",
+   "1/2 cup chopped tomatoes (or more, to taste)",
+   "2 cups loosely packed chopped kale",
+   "1/2 cup chopped cilantro",
+   "2 tablespoons hemp seeds",
+   "2 tablespoons chopped pumpkin seeds",
+   "1/2 cup non-dairy yogurt (, see notes for sub )",
+   "1 tablespoon vegan Worcestershire sauce (use gluten-free if needed)",
+   "1 teaspoon Dijon mustard",
+   "1/2 teaspoon salt",
+   "1/2 teaspoon garlic powder",
+   "1/2 teaspoon onion powder",
+   "1/2 teaspoon ground cumin (optional)",
+   "1 teaspoon pepper flakes (or a mix of pepper flakes and black pepper)",
+   "1 teaspoon lemon zest",
+   "2 tablespoons lemon juice",
+   "2 tablespoons chopped scallions (cilantro, or other fresh herbs of choice)",
+   "1 tablespoon hot sauce or chili oil"
+  ],
+  "yield": [
+   "4"
+  ],
+  "nutrition": {
+   "kcal": "274 kcal",
+   "protein": "17 g",
+   "carbs": "38 g",
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://www.noracooks.com/edamame-salad/",
+  "fi": "Edamamesalaatti maapähkinäkastikkeella",
+  "source": "Nora Cooks",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.ambitiouskitchen.com/asian-edamame-salad-with-cilantro-and-toasted-almonds/",
+  "fi": "Sateenkaari-edamamesalaatti",
+  "source": "Ambitious Kitchen",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://bosh.tv/recipes/high-protein-chickpea-salad",
+  "fi": "Proteiinipitoinen kikhernesalaatti tahinikastikkeella",
+  "source": "BOSH!",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "2 x 400g tins chickpeas, drained and rinsed",
+   "200g cherry tomatoes, halved",
+   "1 large cucumber, diced",
+   "150g red pepper, finely diced",
+   "100g red onion, finely diced",
+   "1 tbsp lemon juice",
+   "80g fresh parsley, roughly chopped",
+   "60g pitted Kalamata olives, halved",
+   "2 tbsp toasted pumpkin seeds",
+   "4 tbsp tahini",
+   "Juice of 1/2 lemon",
+   "2 tbsp extra virgin olive oil",
+   "1 tsp maple syrup",
+   "2 garlic cloves, minced",
+   "1 tsp ground cumin",
+   "1/2 tsp smoked paprika",
+   "Salt and black pepper to taste",
+   "3-4 tbsp warm water"
+  ],
+  "yield": "4 servings",
+  "nutrition": {
+   "kcal": "520 calories",
+   "protein": "15g",
+   "carbs": "45g",
+   "serving": null
+  }
+ },
+ {
+  "url": "https://bosh.tv/recipes/punchy-protein-couscous",
+  "fi": "Proteiinikuskus (tofu + kikherneet)",
+  "source": "BOSH!",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "2 tbsp olive oil",
+   "2 tbsp cumin",
+   "1 tsp garlic powder",
+   "½ tsp chilli powder",
+   "2 x 280g block of firm tofu",
+   "Salt & pepper to taste",
+   "1 x 400g can of chickpeas - drained and rinsed",
+   "1 tbsp Urfa paste - Turkish chilli paste",
+   "120g couscous",
+   "8 cherry tomatoes",
+   "1 Juice of 1 lemon",
+   "1 red bell pepper",
+   "4 tbsp hummus",
+   "2 tsp Urfa paste - Turkish chilli paste",
+   "2 tbsp mixed seeds",
+   "Handful of baby spinach"
+  ],
+  "yield": "2 servings",
+  "nutrition": {
+   "kcal": "820 calories",
+   "protein": "64g",
+   "carbs": "68g",
+   "serving": null
+  }
+ },
+ {
+  "url": "https://thebigmansworld.com/mediterranean-bowl-recipe/",
+  "fi": "Välimeren kulho",
+  "source": "The Big Man's World",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.skinnytaste.com/vegan-quinoa-bowl/",
+  "fi": "Vegaaninen kvinoakulho ja uunikasvikset",
+  "source": "Skinnytaste",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 tablespoon nutritional yeast",
+   "½ teaspoon garlic powder",
+   "1 teaspoon onion powder",
+   "½ teaspoon smoked paprika",
+   "1 ½ teaspoons kosher salt (divided)",
+   "1 cup cherry tomatoes",
+   "1 cup shiitake mushroom caps (4 oz package, halved if large)",
+   "2 cups sweet potatoes (chopped ¼ inch thick)",
+   "2 cups broccoli florets (cut small)",
+   "2 small shallots (1 ½ sliced, ½ finely chopped)",
+   "1 ¼ cups cooked quinoa",
+   "2 lemons (1 zested and both juice, divided)",
+   "3 teaspoons red wine vinegar",
+   "¾ cup shelled edamame",
+   "1 tablespoon extra virgin olive oil",
+   "2 cups baby arugula"
+  ],
+  "yield": [
+   "2",
+   "2 servings"
+  ],
+  "nutrition": {
+   "kcal": "552 kcal",
+   "protein": "25 g",
+   "carbs": "87.5 g",
+   "serving": "1 cup quinoa, 1 cup arugula and about 2 ½ cups veggies + 2 TB vinaigrette"
+  }
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/halloumi-bowl",
+  "fi": "Halloumi-bowl",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://yhteishyva.fi/reseptit/varikas-edamamesalaatti/OAAvn47NxxmyC39zo7Fuv",
+  "fi": "Värikäs edamamesalaatti",
+  "source": "Yhteishyvä",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "300 g (1 ps) edamamepapuja (pakaste)",
+   "300 g (1 pkt) marinoitua tofua",
+   "1 dl kvinoaa",
+   "200 g punakaalia",
+   "1 kpl paprika",
+   "1 kpl porkkana",
+   "1 kpl pieni punasipuli",
+   "1 kpl ruukku korianteria",
+   "1 dl suolapähkinöitä",
+   "1 kpl valkosipulinkynsi",
+   "1 - 2 kpl limeä",
+   "1 dl maapähkinävoita",
+   "1 dl kiehuvaa vettä",
+   "2 rkl soijakastiketta (gluteeniton)",
+   "2 tl vaahterasiirappia",
+   "0,5 tl chilihiutaleita",
+   "1 tl rypsiöljyä"
+  ],
+  "yield": "6 portion",
+  "nutrition": {
+   "kcal": "300 kcal",
+   "protein": 94,
+   "carbs": 136,
+   "serving": null
+  }
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/falafelburgeri",
+  "fi": "Falafelburgeri",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://yhteishyva.fi/reseptit/tofu-kasvisburgeri/recipe-4154",
+  "fi": "Tofu-kasvisburgeri",
+  "source": "Yhteishyvä",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "4 kpl Sämpylää",
+   "1 kpl Maustamatonta tofua",
+   "1 kpl Limetin mehu",
+   "2 rkl Rypsiöljyä",
+   "2 rkl Soijakastiketta",
+   "1 kpl Munakoiso",
+   "1 kpl Suippopaprika",
+   "2 - 3 rkl Rypsiöljyä paistamiseen",
+   "Jääsalaattia",
+   "2 dl Turkkilaista jogurttia",
+   "0,5 dl Silputtuja tuoreyrttejä (basilikaa, persiljaa, tilliä)",
+   "Rouhittua mustapippuria",
+   "Sokeria",
+   "Suolaa"
+  ],
+  "yield": "4 portion",
+  "nutrition": {
+   "kcal": "353 kcal",
+   "protein": 42,
+   "carbs": 71,
+   "serving": null
+  }
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/halloumifajitat",
+  "fi": "Halloumifajitat",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/kesakurpitsa-halloumipihvit",
+  "fi": "Kesäkurpitsa-halloumipihvit",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://feelgoodfoodie.net/recipe/cottage-cheese-flatbread/",
+  "fi": "Raejuusto-flatbread (viraali)",
+  "source": "Feel Good Foodie",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.skinnytaste.com/ratatouille-lasagna/",
+  "fi": "Ratatouille-lasagne ilman pastalevyjä",
+  "source": "Skinnytaste",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "14 ounces part skim cottage cheese",
+   "2 cups shredded part-skim mozzarella cheese ((7 ½ ounces) )",
+   "⅓ cup grated Parmesan cheese ((1 ½ oz) )",
+   "1 large egg",
+   "½ teaspoon kosher salt",
+   "¼ teaspoon black pepper",
+   "½ tablespoon extra virgin olive oil",
+   "½ small onion (diced)",
+   "3 garlic cloves (minced)",
+   "1 teaspoon kosher salt",
+   "⅛ teaspoon fresh black pepper",
+   "28 ounce can crushed tomatoes (I love Tuttorosso)",
+   "⅛ teaspoon crushed red pepper flakes",
+   "1 bay leaf",
+   "1 teaspoon fresh thyme leaves",
+   "½ cup chopped fresh basil leaves (divided)",
+   "1 small red bell pepper (diced)",
+   "1 small yellow bell pepper (diced)",
+   "1 small zucchini (about 7 ounces, sliced ⅛th inch thick lengthwise)",
+   "1 small yellow squash (about 7 ounces, sliced ⅛th inch thick lengthwise)",
+   "1 medium eggplant (sliced ¼ inch thick lengthwise, 9 ounces total)"
+  ],
+  "yield": [
+   "4",
+   "4 servings"
+  ],
+  "nutrition": {
+   "kcal": "415 kcal",
+   "protein": "39 g",
+   "carbs": "37 g",
+   "serving": "1 /4th"
+  }
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/halloumipelti",
+  "fi": "Halloumipelti",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/sieni-kasvisrulla",
+  "fi": "Sieni-kasvisrulla (raejuusto)",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://thebigmansworld.com/dairy-free-cottage-cheese/",
+  "fi": "Vegaaninen \"raejuusto\" (tofusta)",
+  "source": "The Big Man's World",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.wellplated.com/cottage-cheese-bagels/",
+  "fi": "Raejuustobagelit (viraali)",
+  "source": "Well Plated",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 cup full-fat cottage cheese (low-fat can work but will be less plush; do not use fat free)",
+   "½ cup all purpose flour",
+   "½ cup whole wheat flour (or additional all purpose flour)",
+   "1 teaspoon baking powder",
+   "¼ teaspoon kosher salt",
+   "1 egg beaten with 1 tablespoon water to create an egg wash",
+   "Everything bagel seasoning",
+   "Shredded sharp cheddar and thinly sliced jalapeno",
+   "Finely chopped rosemary and sea salt",
+   "Grated Parmesan"
+  ],
+  "yield": [
+   "4",
+   "4 bagels"
+  ],
+  "nutrition": {
+   "kcal": "176 kcal",
+   "protein": "11 g",
+   "carbs": "25 g",
+   "serving": "1 (of 4)"
+  }
+ },
+ {
+  "url": "https://alldayidreamaboutfood.com/protein-bagels/",
+  "fi": "Proteiinibagelit",
+  "source": "All Day I Dream About Food",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.valio.fi/reseptit/nopeat-proteiini-porkkanasampylat/",
+  "fi": "Nopeat proteiini-porkkanasämpylät",
+  "source": "Valio",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "250 g Valio maitorahkaa",
+   "1 kananmuna",
+   "1 dl (100 g) porkkanaraastetta",
+   "1 dl täysjyvävehnäjauhoja",
+   "1 dl kauraleseitä",
+   "1 dl vehnänalkioita",
+   "1 rkl hunajaa",
+   "1 tl leivinjauhetta",
+   "½ tl suolaa",
+   "2 rkl auringonkukansiemeniä"
+  ],
+  "yield": "6, 6 sämpylää",
+  "nutrition": {
+   "kcal": "175 kcal",
+   "protein": null,
+   "carbs": null,
+   "serving": null
+  }
+ },
+ {
+  "url": "https://thebigmansworld.com/5-ingredient-chocolate-chip-protein-muffins-low-carb-vegan-paleo/",
+  "fi": "5 aineksen proteiinimuffinit",
+  "source": "The Big Man's World",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.veganricha.com/methi-thepla-high-protein-savory-herbed-flatbread/",
+  "fi": "Methi thepla (proteiinipitoinen yrttirieska)",
+  "source": "Vegan Richa",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 cup whole wheat flour (use Indian wheat flour (atta) for best results )",
+   "1 cup chickpea flour (or besan)",
+   "1/4 cup quinoa flour (or sorghum or millet or a mix of either of quinoa, oat, sorghum, wheat , chickpea flour)",
+   "2 tbsp flax seeds (or flax seed meal or chia seeds or hemp seeds, optional )",
+   "1/4 cup sesame seeds (or a mix of sesame and hemp seeds )",
+   "1/8 teaspoon baking soda",
+   "1/8 teaspoon asafetida (hing, optional)",
+   "3/4 teaspoon salt (or to taste)",
+   "1/2 teaspoon turmeric",
+   "1/2 teaspoon cumin",
+   "1 teaspoon coriander powder",
+   "1/2 teaspoon onion powder",
+   "1/2 teaspoon red chili flakes (or to taste)",
+   "3 to 4 tablespoon dried fenugreek leaves",
+   "1/4 cup packed finely chopped cilantro (optional)",
+   "2 tablespoons oil (plus more for cooking )",
+   "1 teaspoon lemon juice",
+   "1/3 cup non dairy yogurt",
+   "1/4 cup water (or more as needed )",
+   "1 inch ginger (grated)",
+   "1 hot green chili (grated)"
+  ],
+  "yield": [
+   "10"
+  ],
+  "nutrition": {
+   "kcal": "165 kcal",
+   "protein": "6 g",
+   "carbs": "20 g",
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://www.eatingbirdfood.com/cottage-cheese-ice-cream/",
+  "fi": "Raejuustojäätelö",
+  "source": "Eating Bird Food",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/raejuustojaatelo",
+  "fi": "Raejuustojäätelö (K-Ruoka)",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.wellplated.com/protein-ice-cream/",
+  "fi": "Proteiinijäätelö",
+  "source": "Well Plated",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "2 large frozen bananas (cut into chunks and frozen)",
+   "½ cup low-fat cottage cheese (do not use fat free)",
+   "1 scoop vanilla or chocolate protein powder",
+   "1 ½ tablespoons unsweetened cocoa powder (for chocolate flavor only)",
+   "2 teaspoons pure maple syrup (for chocolate flavor only)",
+   "1 teaspoon pure vanilla extract (increase to 2 teaspoons for vanilla flavor)",
+   "¼ teaspoon ground cinnamon",
+   "1 to 2 tablespoons peanut butter or peanut butter powder",
+   "½ teaspoon instant espresso powder",
+   "1 tablespoon chocolate chips or cacoa nibs"
+  ],
+  "yield": [
+   "2",
+   "2 servings"
+  ],
+  "nutrition": {
+   "kcal": "209 kcal",
+   "protein": "18 g",
+   "carbs": "32 g",
+   "serving": "1 (of 2)"
+  }
+ },
+ {
+  "url": "https://thebigmansworld.com/healthy-no-churn-workout-protein-ice-cream-paleo-vegan-gluten-free/",
+  "fi": "Vegaaninen proteiinijäätelö (3 ainesta)",
+  "source": "The Big Man's World",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://thebigmansworld.com/cottage-cheese-pudding/",
+  "fi": "Raejuustovanukas",
+  "source": "The Big Man's World",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://thebigmansworld.com/4-ingredient-no-bake-protein-fudge-bars-vegan-gluten-free-sugar-free/",
+  "fi": "Proteiinifudge",
+  "source": "The Big Man's World",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://holycowvegan.net/vegan-protein-energy-balls/",
+  "fi": "Vegaaniset proteiinipallerot",
+  "source": "Holy Cow Vegan",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/raejuusto-rahkavalipala",
+  "fi": "Raejuusto-rahkavälipala",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/pinkki-marjarahka",
+  "fi": "Pinkki marjarahka",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.valio.fi/reseptit/kaurainen-raejuustoherkku/",
+  "fi": "Kaurainen raejuustoherkku",
+  "source": "Valio",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "2 dl Valio Gefilus® mustikka-vadelmakeittoa",
+   "1 prk (200 g) Valio Eila® raejuustoa",
+   "2-3 rkl kaurakeksimuruja"
+  ],
+  "yield": "2, 2 annosta",
+  "nutrition": {
+   "kcal": "77 kcal",
+   "protein": null,
+   "carbs": null,
+   "serving": null
+  }
+ },
+ {
+  "url": "https://www.valio.fi/reseptit/marjaraejuusto/",
+  "fi": "Marjaraejuusto",
+  "source": "Valio",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "2 dl marjoja, esim. vadelmia, herukoita",
+   "0 kg sokeria",
+   "1 prk (200 g) Valio raejuustoa",
+   "½ dl mysliä"
+  ],
+  "yield": "2, 2 annosta",
+  "nutrition": {
+   "kcal": "81 kcal",
+   "protein": null,
+   "carbs": null,
+   "serving": null
+  }
+ },
+ {
+  "url": "https://www.kotikokki.net/reseptit/nayta/59540/Proteiinipatukat/",
+  "fi": "Proteiinipatukat",
+  "source": "Kotikokki",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1dl sokeroimatonta maapähkinävoita (saa esim. Lidlistä)",
+   "1dl heraproteiinijauhetta (esim. Fast Hera 80)",
+   "1-2tl hermesetas-jauhetta",
+   "2rkl kaakaojauhetta",
+   "½dl kaurahiutaleita (voit halutessasi vaihtaa kookoshiutaleihin tms.)",
+   "1-2rkl vettä"
+  ],
+  "yield": "4 annosta",
+  "nutrition": null
+ },
+ {
+  "url": "https://www.kotikokki.net/reseptit/nayta/513420/Proteiini%20rahka/",
+  "fi": "Proteiinirahka",
+  "source": "Kotikokki",
+  "status": 200,
+  "result": "no structured data"
+ },
+ {
+  "url": "https://www.eatingbirdfood.com/biscoff-overnight-oats/",
+  "fi": "Biscoff-tuorepuuro",
+  "source": "Eating Bird Food",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.eatingbirdfood.com/protein-pancake-bowl/",
+  "fi": "3 aineksen proteiinipannukakkukulho",
+  "source": "Eating Bird Food",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.eatingbirdfood.com/scrambled-egg-whites/",
+  "fi": "Valkuaiskokkeli kasviksilla",
+  "source": "Eating Bird Food",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.eatingbirdfood.com/protein-overnight-oats/",
+  "fi": "Proteiinituorepuuro (20 g)",
+  "source": "Eating Bird Food",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.eatingbirdfood.com/blueberry-cottage-cheese-breakfast-bake/",
+  "fi": "Mustikka-raejuustouunipuuro (\"juustokakku\")",
+  "source": "Eating Bird Food",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.eatingbirdfood.com/strawberry-cottage-cheese-bowl/",
+  "fi": "Mansikka-raejuustokulho",
+  "source": "Eating Bird Food",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.eatingbirdfood.com/protein-baked-oatmeal/",
+  "fi": "Proteiini-uunipuuro",
+  "source": "Eating Bird Food",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.eatingbirdfood.com/cottage-cheese-overnight-oats/",
+  "fi": "Raejuustotuorepuuro",
+  "source": "Eating Bird Food",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.eatingbirdfood.com/cottage-cheese-smoothie/",
+  "fi": "Raejuustosmoothie",
+  "source": "Eating Bird Food",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://fitfoodiefinds.com/meal-prep-vegetarian-black-bean-breakfast-burritos/",
+  "fi": "Mustapapu-aamiaisburritot (pakastettavat)",
+  "source": "Fit Foodie Finds",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.skinnytaste.com/high-protein-whipped-cottage-cheese-bowls/",
+  "fi": "Vatkattu raejuustokulho hedelmillä",
+  "source": "Skinnytaste",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 16-ounce container low-fat cottage cheese (I love Good Culture)",
+   "½ teaspoon vanilla bean paste ( or vanilla extract)",
+   "3 tablespoons monk fruit sweetener ( such as Lakanto, or sugar, honey or maple syrup)",
+   "1 cup strawberries (sliced and divided)",
+   "1 cup blueberries (or raspberries, blackberries (or a mix of each))",
+   "3 tablespoons slivered almonds (for topping)"
+  ],
+  "yield": [
+   "2",
+   "2 servings"
+  ],
+  "nutrition": {
+   "kcal": "328 kcal",
+   "protein": "32.5 g",
+   "carbs": "45.5 g",
+   "serving": "1 bowl"
+  }
+ },
+ {
+  "url": "https://www.skinnytaste.com/savory-cottage-cheese-bowl/",
+  "fi": "Suolainen raejuustokulho",
+  "source": "Skinnytaste",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "¾ cup low fat cottage cheese (I like Good Culture)",
+   "2 tablespoons minced chives or finely minced scallion greens (divided)",
+   "Freshly ground black pepper",
+   "½ cup sliced Persian cucumbers",
+   "½ medium bell pepper (seeded and chopped)",
+   "10 halved grape tomatoes",
+   "1 tablespoon chopped (roasted shelled pistachios)",
+   "Kosher salt"
+  ],
+  "yield": [
+   "1",
+   "1 serving"
+  ],
+  "nutrition": {
+   "kcal": "221 kcal",
+   "protein": "25 g",
+   "carbs": "19 g",
+   "serving": "1 bowl"
+  }
+ },
+ {
+  "url": "https://www.skinnytaste.com/blintz/",
+  "fi": "Raejuustoblinit (blintzes)",
+  "source": "Skinnytaste",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 ¼ cups Fairlife fat-free milk",
+   "1 cup all-purpose flour",
+   "2 to 3 tablespoons cold water",
+   "3 large eggs",
+   "1 teaspoon vegetable oil",
+   "2 teaspoons monk fruit sweetener (or sugar of your choice)",
+   "¼ teaspoon kosher salt",
+   "½ teaspoon vanilla extract",
+   "cooking spray",
+   "1 ½ cups part-skim cottage cheese (I like Good Culture, strained well)",
+   "½ cup whipped cream cheese (at room temperature)",
+   "1 large egg",
+   "3 tablespoons monk fruit sweetener (or sugar of your choice)",
+   "1 medium lemon (zested)",
+   "1 pinch salt",
+   "1 tablespoon powdered sugar (for topping)",
+   "berry sauce (for serving, optional (see notes below))"
+  ],
+  "yield": [
+   "5",
+   "5 servings"
+  ],
+  "nutrition": {
+   "kcal": "257 kcal",
+   "protein": "18 g",
+   "carbs": "33 g",
+   "serving": "2 blintzes"
+  }
+ },
+ {
+  "url": "https://www.skinnytaste.com/broccoli-and-cheese-mini-egg-omelets-2/",
+  "fi": "Parsakaali-juustomunamuffinit",
+  "source": "Skinnytaste",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "4 cups broccoli florets",
+   "4 whole large eggs",
+   "1 cup egg whites",
+   "1/4 cup reduced fat shredded cheddar (Sargento)",
+   "1/4 cup Pecorino romano (grated, or Parmesan cheese)",
+   "1 tsp olive oil",
+   "salt and fresh pepper",
+   "olive oil spray"
+  ],
+  "yield": [
+   "4",
+   "4 servings"
+  ],
+  "nutrition": {
+   "kcal": "167 kcal",
+   "protein": "18 g",
+   "carbs": "5 g",
+   "serving": "2 egg muffins"
+  }
+ },
+ {
+  "url": "https://www.wellplated.com/healthy-breakfast-egg-muffins/",
+  "fi": "Kasvismunamuffinit",
+  "source": "Well Plated",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 cup lightly packed baby spinach (chopped)",
+   "3/4 cup finely diced red bell pepper (about 1 small pepper)",
+   "3/4 cup finely diced green bell pepper (about 1 small pepper)",
+   "3/4 cup quartered cherry tomatoes ( or grape tomatoes, about 1 cup whole tomatoes)",
+   "6 large eggs",
+   "4 large egg whites",
+   "1/4 teaspoon kosher salt",
+   "1/4 teaspoon dried basil",
+   "1/4 teaspoon dried oregano",
+   "Pinch ground black pepper (or cayenne pepper if you like a little kick!)",
+   "1/4 cup crumbled feta cheese (plus additional to sprinkle on top)",
+   "Optional toppings: avocado (salsa, hot sauce, freshly chopped parsley)"
+  ],
+  "yield": [
+   "12",
+   "12 muffins"
+  ],
+  "nutrition": {
+   "kcal": "70 kcal",
+   "protein": "8 g",
+   "carbs": "3 g",
+   "serving": "1 muffin"
+  }
+ },
+ {
+  "url": "https://www.loveandlemons.com/veggie-frittata-muffins/",
+  "fi": "Mini-frittatamuffinit",
+  "source": "Love and Lemons",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "Cooking spray or olive oil (for the pan)",
+   "8 large eggs",
+   "⅓ cup unsweetened almond milk",
+   "1 garlic clove (minced)",
+   "¼ teaspoon Dijon mustard (I like Sir Kensington's)",
+   "2 to 4 tablespoons chopped fresh dill",
+   "½ teaspoon sea salt",
+   "Freshly ground black pepper",
+   "2 small kale leaves (finely shredded)",
+   "1 cup halved cherry tomatoes",
+   "¼ cup chopped scallions",
+   "⅓ cup crumbled feta cheese"
+  ],
+  "yield": [
+   "12",
+   "12 muffins"
+  ],
+  "nutrition": null
+ },
+ {
+  "url": "https://www.loveandlemons.com/egg-bites-recipe/",
+  "fi": "Munapalat (Starbucks-tyyliin)",
+  "source": "Love and Lemons",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "Extra-virgin olive oil (for the pan)",
+   "6 large eggs",
+   "¾ cup whole milk cottage cheese",
+   "¼ teaspoon sea salt",
+   "Freshly ground black pepper",
+   "3 cups fresh spinach (3 ounces)",
+   "½ cup diced roasted red bell pepper (about 1 pepper)",
+   "½ cup chopped green onion (about 2 green onions)"
+  ],
+  "yield": [
+   "12",
+   "12 bites"
+  ],
+  "nutrition": {
+   "kcal": "48 kcal",
+   "protein": "5 g",
+   "carbs": "1 g",
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://choosingchia.com/chickpea-omelette/",
+  "fi": "Kikhernejauhomunakas (Choosing Chia)",
+  "source": "Choosing Chia",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://choosingchia.com/protein-overnight-oats/",
+  "fi": "Vegaaninen proteiinituorepuuro (Choosing Chia)",
+  "source": "Choosing Chia",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://therealfooddietitians.com/protein-overnight-oats/",
+  "fi": "Proteiinituorepuuro (Real Food Dietitians)",
+  "source": "The Real Food Dietitians",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://plantyou.com/pink-smoothie-vegan-and-protein-packed/",
+  "fi": "Pinkki proteiinismoothie",
+  "source": "PlantYou",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 1/2 cups frozen strawberries",
+   "1/2 cup frozen mango (or frozen banana)",
+   "1 tsp hemp hearts",
+   "1 tsp flax seeds",
+   "1 tsp chia seeds",
+   "3/4 cup vegan yogurt",
+   "3/4 cup non dairy milk"
+  ],
+  "yield": [
+   "1"
+  ],
+  "nutrition": {
+   "kcal": "375.1 kcal",
+   "protein": "14.9 g",
+   "carbs": "54.5 g",
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://www.valio.fi/reseptit/raejuustopannari/",
+  "fi": "Raejuustopannari",
+  "source": "Valio",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "3 dl Valio maitoa",
+   "2 kananmunaa",
+   "1 prk (200 g) Valio raejuustoa",
+   "¼ tl suolaa",
+   "1 rkl sokeria",
+   "1 tl vaniljasokeria",
+   "1½ dl vehnäjauhoja",
+   "0 kg Valio Vanilla™ vaniljakastiketta",
+   "0 kg hilloa"
+  ],
+  "yield": "4, 4 annosta",
+  "nutrition": {
+   "kcal": "96 kcal",
+   "protein": null,
+   "carbs": null,
+   "serving": null
+  }
+ },
+ {
+  "url": "https://www.valio.fi/reseptit/helppo-raejuustomunakas/",
+  "fi": "Helppo raejuustomunakas",
+  "source": "Valio",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "3 kananmunaa",
+   "½ dl Valio Keittiön kevytkermaa",
+   "1 rkl Valio Oivariini® rasvaa",
+   "ripaus suolaa",
+   "½ prk (à 200 g) Valio raejuustoa",
+   "1 tomaatti",
+   "50 g salaattia",
+   "25 g punasipulia"
+  ],
+  "yield": "1, 1 annosta",
+  "nutrition": {
+   "kcal": "87 kcal",
+   "protein": null,
+   "carbs": null,
+   "serving": null
+  }
+ },
+ {
+  "url": "https://yhteishyva.fi/reseptit/raejuusto-banaaniletut/1y1NvYda7Rrqx8mMZqcPSE",
+  "fi": "Raejuusto-banaaniletut",
+  "source": "Yhteishyvä",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "2 kpl banaania",
+   "2 kpl kananmunaa",
+   "200 g (1 prk) raejuustoa",
+   "1 dl kaurahiutaleita (gluteenittomia)",
+   "1 rkl rypsiöljyä",
+   "öljyä tai margariinia",
+   "pensasmustikoita"
+  ],
+  "yield": "4 portion",
+  "nutrition": {
+   "kcal": "261 kcal",
+   "protein": 79,
+   "carbs": 64,
+   "serving": null
+  }
+ },
+ {
+  "url": "https://www.valio.fi/reseptit/raejuustobagelit/",
+  "fi": "Raejuustobagelit",
+  "source": "Valio",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "n. 2 dl vehnäjauhoja",
+   "1 tl leivinjauhetta",
+   "½ tl suolaa",
+   "200 g Valio Hyvä suomalainen Arki® pehmeää raejuustoa",
+   "1 kananmuna",
+   "0 kg seesaminsiemeniä",
+   "0 kg Valio Viola® maustamatonta tuorejuustoa"
+  ],
+  "yield": "4, 4 annosta",
+  "nutrition": {
+   "kcal": "92 kcal",
+   "protein": null,
+   "carbs": null,
+   "serving": null
+  }
+ },
+ {
+  "url": "https://www.valio.fi/reseptit/proteiinismoothie/",
+  "fi": "Proteiinismoothie (proteiinirahka)",
+  "source": "Valio",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 prk (175 g) Valio PROfeel® proteiinirahkaa mansikka",
+   "1 pieni banaani",
+   "100 g pakastemansikoita",
+   "½ dl vettä"
+  ],
+  "yield": "1, 1 annos",
+  "nutrition": {
+   "kcal": "58 kcal",
+   "protein": null,
+   "carbs": null,
+   "serving": null
+  }
+ },
+ {
+  "url": "https://www.valio.fi/reseptit/mustaherukka-proteiinismoothie/",
+  "fi": "Mustaherukka-proteiinismoothie",
+  "source": "Valio",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 prk Valio pehmeä maitorahkaa",
+   "3 dl Valio sokeroimatonta mustaherukkakeittoa"
+  ],
+  "yield": "2, 2 annosta",
+  "nutrition": {
+   "kcal": "32 kcal",
+   "protein": null,
+   "carbs": null,
+   "serving": null
+  }
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/rahkasmoothie",
+  "fi": "Rahkasmoothie",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.valio.fi/reseptit/pina-colada-proteiinismoothie/",
+  "fi": "Piña colada -proteiinismoothie",
+  "source": "Valio",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 tlk (140/227 g) ananasta",
+   "½ banaani",
+   "1 prk (175 g) Valio PROfeel® proteiinirahkaa vanilja",
+   "1 dl kookosmaitoa",
+   "1 tl kurkumaa",
+   "1 pala (1 cm) inkivääriä",
+   "0 kg jääpaloja"
+  ],
+  "yield": "2, 2 annosta",
+  "nutrition": {
+   "kcal": "95 kcal",
+   "protein": null,
+   "carbs": null,
+   "serving": null
+  }
+ },
+ {
+  "url": "https://www.noracooks.com/chickpea-salad-sandwich/",
+  "fi": "Kikhernesalaattivoileipä",
+  "source": "Nora Cooks",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://rainbowplantlife.com/vegan-egg-salad/",
+  "fi": "Vegaaninen \"munasalaatti\" tofusta",
+  "source": "Rainbow Plant Life",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.loveandlemons.com/chickpea-salad-sandwich/",
+  "fi": "Kikhernesalaattivoileipä (Love and Lemons)",
+  "source": "Love and Lemons",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1½ cups cooked chickpeas (drained and rinsed)",
+   "2 tablespoons tahini",
+   "1 teaspoon Dijon mustard",
+   "½ garlic clove",
+   "1 teaspoon capers",
+   "1 green onion (chopped)",
+   "2 tablespoons chopped cilantro",
+   "2 tablespoons fresh lemon juice",
+   "sea salt and freshly ground black pepper",
+   "handful of thin green beans (trimmed)",
+   "1 soft baguette (sliced in half)",
+   "8 to 10 Kalamata olives (pitted and sliced in half)",
+   "thinly sliced red onion (rinsed and dried)",
+   "vegan mayo (or regular mayo, for spreading)",
+   "¼ English cucumber (thinly sliced)",
+   "1 radish (thinly sliced)",
+   "6 to 8 fresh basil leaves",
+   "sea salt and freshly ground black pepper"
+  ],
+  "yield": [
+   "3",
+   "3 -4"
+  ],
+  "nutrition": null
+ },
+ {
+  "url": "https://minimalistbaker.com/chickpea-sunflower-sandwich/",
+  "fi": "Kikherne-auringonkukansiemenleipä",
+  "source": "Minimalist Baker",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 (15-oz.) can chickpeas ((rinsed and drained))",
+   "1/4 cup roasted unsalted sunflower seeds ((if salted, scale back on added salt))",
+   "3 Tbsp vegan mayo ((sub tahini for a more earthy, nutty flavor))",
+   "1/2 tsp dijon or spicy mustard ((if using tahini instead of mayo, use half as much mustard))",
+   "1 Tbsp maple syrup ((or sub agave or honey if not vegan))",
+   "1/4 cup chopped red onion",
+   "2 Tbsp fresh dill* ((finely chopped))",
+   "1 healthy pinch each salt and pepper ((to taste))",
+   "4 pieces rustic bread",
+   "Sliced avocado, onion, tomato, and or lettuce ((optional // for serving))",
+   "1/4 cup hummus",
+   "1/2 medium lemon, juiced ((1/2 lemon yields ~ 1 Tbsp or 15 ml))",
+   "3/4 - 1 tsp dried dill*",
+   "2 cloves garlic ((minced))",
+   "Water or unsweetened almond milk ((to thin))",
+   "Sea salt to taste ((optional // I didn’t need any))"
+  ],
+  "yield": [
+   "2",
+   "2 (sandwiches)"
+  ],
+  "nutrition": {
+   "kcal": "566 kcal",
+   "protein": "18.6 g",
+   "carbs": "61.8 g",
+   "serving": "1 sandwich without bread"
+  }
+ },
+ {
+  "url": "https://minimalistbaker.com/chickpea-shawarma-sandwich/",
+  "fi": "Kikherne-shawarmapita",
+  "source": "Minimalist Baker",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 15-ounce can chickpeas ((rinsed, drained and patted dry))",
+   "1 Tbsp grape seed or avocado oil",
+   "1 tsp each cumin and garlic powder",
+   "1/2 tsp each sea salt + black pepper",
+   "1/2 tsp smoked (or regular) paprika",
+   "1/4 tsp each ground coriander + cinnamon",
+   "1/4 cup hummus ((or tahini*))",
+   "~1 Tbsp lemon juice ((juice of 1/2 lemon as original recipe is written))",
+   "3/4 - 1 tsp dried dill*",
+   "3 cloves garlic ((minced))",
+   "2-3 Tbsp water or unsweetened almond milk ((to thin))",
+   "Sea salt to taste ((optional // I didn’t need any))",
+   "Vegan pita or flatbread ((ensure gluten-free for GF eaters))",
+   "Sliced tomato ((optional))",
+   "Sliced red onion ((optional))",
+   "Romaine lettuce or fresh parsley, chopped ((optional))",
+   "Chili garlic sauce"
+  ],
+  "yield": [
+   "4",
+   "4 (sandwiches)"
+  ],
+  "nutrition": {
+   "kcal": "373 kcal",
+   "protein": "12.6 g",
+   "carbs": "64.4 g",
+   "serving": "1 sandwiches"
+  }
+ },
+ {
+  "url": "https://minimalistbaker.com/chickpea-shawarma-salad/",
+  "fi": "Kikherne-shawarmasalaatti",
+  "source": "Minimalist Baker",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 15-ounce can chickpeas ((rinsed, drained and dried in a clean towel))",
+   "1 Tbsp olive oil",
+   "1 heaping tsp cumin",
+   "1/2 heaping tsp smoked paprika",
+   "1/2 heaping tsp turmeric",
+   "1/2 scant tsp sea salt",
+   "1/2 tsp ground cinnamon",
+   "1/4 tsp ground ginger",
+   "1 pinch each black pepper, ground coriander + cardamom",
+   "5 ounces spring mix lettuce ((organic when possible))",
+   "10 cherry tomatoes ((chopped // organic when possible))",
+   "1/4 cup red onion ((thinly sliced))",
+   "3/4 cup fresh parsley",
+   "20 pita chips ((slightly crushed // store-bought or homemade* // gluten-free if GF, or sub gluten-free crackers or cooked quinoa))",
+   "1/2 cup hummus (DIY or store-bought)",
+   "3 cloves garlic ((3 cloves yield ~ 1 1/2 Tbsp // finely minced or grated))",
+   "1 tsp dried dill ((or sub 2 tsp fresh dill per 1 tsp dried))",
+   "1 medium lemon, juiced ((1 lemon yields ~2 Tbsp or 30 ml))",
+   "Water ((to thin))"
+  ],
+  "yield": [
+   "2"
+  ],
+  "nutrition": {
+   "kcal": "435 kcal",
+   "protein": "19.3 g",
+   "carbs": "53.3 g",
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://minimalistbaker.com/30-minute-smashed-chickpea-taco-bowls/",
+  "fi": "Murskattu kikherne -tacokulho",
+  "source": "Minimalist Baker",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "2 (15-oz.) cans chickpeas, drained, rinsed and well dried",
+   "2 Tbsp olive oil",
+   "1 Tbsp lime juice",
+   "1 Tbsp aji amarillo paste ((or sriracha))",
+   "1 tsp ground cumin",
+   "1 tsp garlic powder",
+   "1/2 tsp smoked paprika",
+   "1/2 tsp dried oregano",
+   "1/2-3/4 tsp sea salt",
+   "2 medium bell peppers, seeds and stems removed, sliced lengthwise ((we used green and red))",
+   "1 large onion (red or yellow), peeled and sliced lengthwise",
+   "1 ½ Tbsp olive oil",
+   "1/2 tsp sea salt",
+   "1/4 tsp garlic powder",
+   "1 cup dry quinoa",
+   "Aji Verde Sauce",
+   "Fresh cilantro ((optional))"
+  ],
+  "yield": [
+   "4",
+   "4 (Servings)"
+  ],
+  "nutrition": {
+   "kcal": "436 kcal",
+   "protein": "13.1 g",
+   "carbs": "53.9 g",
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://minimalistbaker.com/roasted-chickpea-veggie-bowls-with-green-tahini-sauce/",
+  "fi": "Kikhernekulho ja vihreä tahinikastike",
+  "source": "Minimalist Baker",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "4-5 cups eggplant and/or zucchini, eggplant cut into 1-inch cubes and zucchini thinly sliced",
+   "1/2 small red bell pepper, cut into bite-size pieces",
+   "1/2 small red onion, cut into bite-size pieces",
+   "1/3 cup kalamata olives, pitted and halved ((optional))",
+   "2 Tbsp olive oil",
+   "1/4 - 1/2 tsp sea salt",
+   "1 (15.5 oz.) can chickpeas, drained and rinsed",
+   "1 Tbsp olive oil",
+   "1/4 tsp sea salt",
+   "1/2 tsp ground cumin",
+   "1/2 tsp ground cinnamon",
+   "1/8-1/4 tsp cayenne",
+   "Herby Green Tahini Sauce",
+   "Quinoa"
+  ],
+  "yield": [
+   "2",
+   "2 (Bowls)"
+  ],
+  "nutrition": {
+   "kcal": "502 kcal",
+   "protein": "12.8 g",
+   "carbs": "44.9 g",
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://minimalistbaker.com/the-ultimate-mediterranean-bowl/",
+  "fi": "Välimeren kulho (falafel + hummus)",
+  "source": "Minimalist Baker",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 batch 30-Minute Kale Falafel or Classic Vegan Falafel",
+   "2 cups fresh chopped parsley",
+   "1/2 cup diced tomato",
+   "1/4 cup diced red onion",
+   "2 Tbsp lemon juice",
+   "1 pinch sea salt",
+   "1 Tbsp extra virgin (or regular) olive oil ((optional))",
+   "Tahini Sauce",
+   "Chili Garlic Sauce",
+   "Garlic Dill Sauce",
+   "Hummus (or store-bought)",
+   "Kalamata or green olives, pitted",
+   "Pita / Pita chips / Flatbread"
+  ],
+  "yield": [
+   "2",
+   "2 (bowls)"
+  ],
+  "nutrition": {
+   "kcal": "561 kcal",
+   "protein": "18.5 g",
+   "carbs": "60.1 g",
+   "serving": "1 bowl"
+  }
+ },
+ {
+  "url": "https://minimalistbaker.com/chickpea-shawarma-dip/",
+  "fi": "Kikherne-shawarmadippi",
+  "source": "Minimalist Baker",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 (15-oz.) can chickpeas ((well drained))",
+   "1 Tbsp olive or avocado oil",
+   "1 tsp coconut sugar",
+   "1/2 tsp smoked paprika",
+   "1/2 tsp ground cumin",
+   "1/2 tsp ground turmeric",
+   "1/2 tsp dried oregano",
+   "1/2 tsp sea salt",
+   "1/4 tsp black pepper",
+   "1/4 cup hummus ((store-bought or DIY))",
+   "1 Tbsp lemon juice",
+   "3/4 - 1 tsp dried dill ((or sub 2-3 tsp fresh per 3/4-1 tsp dried))",
+   "3 cloves garlic, minced ((3 cloves yield ~1 ½ Tbsp))",
+   "Water or unsweetened almond milk ((to thin))",
+   "1 cup packed finely chopped parsley",
+   "1/2 cup diced cherry or roma tomatoes",
+   "1/4 cup diced red onion",
+   "1 Tbsp lemon juice",
+   "1 Tbsp olive oil",
+   "1 pinch each sea salt and black pepper",
+   "16 ounces hummus (store-bought or DIY)",
+   "Pita chips or fresh pita",
+   "Naan ((or gluten-free naan))",
+   "Vegetables ((cucumber, red pepper, etc.))",
+   "Chili garlic sauce (I love Huy Fong Foods brand)"
+  ],
+  "yield": [
+   "6",
+   "6 (~1/3-cup servings)"
+  ],
+  "nutrition": {
+   "kcal": "238 kcal",
+   "protein": "9.6 g",
+   "carbs": "22.6 g",
+   "serving": "1 (one-third-cup) serving"
+  }
+ },
+ {
+  "url": "https://fitfoodiefinds.com/homemade-egg-salad-sandwich/",
+  "fi": "Munasalaattivoileipä kreikkalaisella jogurtilla",
+  "source": "Fit Foodie Finds",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.acouplecooks.com/lentil-salad-with-feta/",
+  "fi": "Linssisalaatti fetalla",
+  "source": "A Couple Cooks",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://cookieandkate.com/lentil-salad/",
+  "fi": "Linssisalaatti (vegaani)",
+  "source": "Cookie and Kate",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.loveandlemons.com/sesame-soba-noodles/",
+  "fi": "Seesami-sobanuudelit edamamella",
+  "source": "Love and Lemons",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "¼ cup rice vinegar",
+   "2 tablespoons tamari or soy sauce (plus more for serving)",
+   "½ teaspoon toasted sesame oil (plus more for serving)",
+   "1 teaspoon grated fresh ginger",
+   "1 garlic clove (grated)",
+   "½ teaspoon maple syrup or honey",
+   "6 ounces soba noodles",
+   "Lemon wedge (for squeezing)",
+   "2 avocados (sliced)",
+   "2 cups blanched snap peas",
+   "¼ cup edamame",
+   "1 watermelon radish (or 2 red radishes, very thinly sliced)",
+   "¼ cup fresh mint leaves",
+   "Sesame seeds"
+  ],
+  "yield": [
+   "2",
+   "2 to 4"
+  ],
+  "nutrition": {
+   "kcal": "361 kcal",
+   "protein": "12 g",
+   "carbs": "49 g",
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://rainbowplantlife.com/vegan-sesame-cashew-soba-noodle-salad/",
+  "fi": "Seesami-cashew-sobanuudelisalaatti",
+  "source": "Rainbow Plant Life",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.loveandlemons.com/pasta-salad/",
+  "fi": "Pastasalaatti kikherneillä ja fetalla",
+  "source": "Love and Lemons",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "3 cups uncooked fusilli pasta",
+   "2 heaping cups halved cherry tomatoes",
+   "1½ cups cooked chickpeas (drained and rinsed)",
+   "2 cups arugula",
+   "1 cup Persian cucumbers (sliced into thin half moons)",
+   "1 cup crumbled feta cheese",
+   "1 cup fresh basil leaves (torn)",
+   "½ cup minced fresh parsley",
+   "½ cup chopped fresh mint leaves",
+   "¼ cup toasted pine nuts",
+   "¼ cup extra-virgin olive oil (plus more for drizzling)",
+   "3 tablespoons fresh lemon juice",
+   "1 teaspoon Dijon mustard",
+   "3 garlic cloves (minced)",
+   "1 teaspoon herbes de Provence or dried Italian seasoning",
+   "¼ teaspoon red pepper flakes",
+   "¾ teaspoon sea salt"
+  ],
+  "yield": [
+   "6"
+  ],
+  "nutrition": null
+ },
+ {
+  "url": "https://www.acouplecooks.com/veggie-wrap/",
+  "fi": "Kasviswrap kikhernetäytteellä",
+  "source": "A Couple Cooks",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.noracooks.com/vegan-banh-mi/",
+  "fi": "Vegaaninen bánh mì (sriracha-tofu)",
+  "source": "Nora Cooks",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.pickuplimes.com/recipe/golden-tempeh-nourish-bowl-54",
+  "fi": "Kultainen tempeh-kulho",
+  "source": "Pick Up Limes",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1&#189; cup orange juice",
+   "&#188; cup tahini",
+   "4 garlic clove",
+   "1 Tbsp white miso paste",
+   "1 Tbsp sambal oelek",
+   "2 tsp grated fresh ginger",
+   "2 tsp ground turmeric",
+   "8.818 oz tempeh",
+   "2 Tbsp cornstarch",
+   "1 Tbsp vegetable oil",
+   "1&#189; cup red rice",
+   "1&#189; cup vegetable broth",
+   "2 tsp toasted sesame oil",
+   "2 portobello mushroom",
+   "2 medium carrot",
+   "4 cup kale",
+   "&#188; tsp salt",
+   "&#8539; tsp ground black pepper"
+  ],
+  "yield": "4 servings",
+  "nutrition": {
+   "kcal": "616 calories",
+   "protein": "23.5 g",
+   "carbs": "82.0 g",
+   "serving": null
+  }
+ },
+ {
+  "url": "https://www.kotikokki.net/reseptit/nayta/459144/Peruna-kikherne-tofusalaatti/",
+  "fi": "Peruna-kikherne-tofusalaatti",
+  "source": "Kotikokki",
+  "status": 200,
+  "result": "no structured data"
+ },
+ {
+  "url": "https://plantyou.com/high-protein-flatbread/",
+  "fi": "Proteiinirieska tofusta (\"naan\")",
+  "source": "PlantYou",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1½ cups extra firm tofu",
+   "½ cup plant-based milk",
+   "2 cups all-purpose flour",
+   "2 tbsp olive oil",
+   "vegan butter (melted)",
+   "fresh cilantro (chopped)",
+   "garlic (minced)"
+  ],
+  "yield": [
+   "4"
+  ],
+  "nutrition": {
+   "kcal": "353.8 kcal",
+   "protein": "14.2 g",
+   "carbs": "50.6 g",
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://cookieandkate.com/best-lentil-soup-recipe/",
+  "fi": "Paras linssikeitto",
+  "source": "Cookie and Kate",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.loveandlemons.com/lentil-soup/",
+  "fi": "Linssikeitto (Love and Lemons)",
+  "source": "Love and Lemons",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "2 tablespoons extra-virgin olive oil",
+   "1 medium yellow onion (chopped)",
+   "4 medium carrots (chopped (2 cups))",
+   "2 celery stalks (chopped)",
+   "6 small or 3 large kale leaves (stems finely diced, leaves chopped (8 cups))",
+   "Heaping ½ teaspoon ground cumin",
+   "1½ teaspoons sea salt",
+   "Freshly ground black pepper",
+   "4 garlic cloves (grated)",
+   "1 (14-ounce) can fire-roasted diced tomatoes",
+   "¾ cup dry green lentils (rinsed)",
+   "2 tablespoons white wine vinegar",
+   "12 fresh thyme sprigs (bundled)",
+   "6 cups vegetable broth",
+   "½ cup chopped fresh parsley (for garnish)",
+   "Red pepper flakes",
+   "Grated Parmesan cheese (for serving, optional)"
+  ],
+  "yield": [
+   "4",
+   "4 to 6"
+  ],
+  "nutrition": {
+   "kcal": "264 kcal",
+   "protein": "12 g",
+   "carbs": "38 g",
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://www.loveandlemons.com/falafel/",
+  "fi": "Falafelit",
+  "source": "Love and Lemons",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 cup uncooked chickpeas (soaked 24 hours, drained, rinsed, and patted dry* (see note))",
+   "½ cup chopped shallot or yellow onion",
+   "3 garlic cloves",
+   "1 teaspoon lemon zest",
+   "1 teaspoon ground cumin",
+   "1 teaspoon ground coriander",
+   "¾ teaspoon sea salt",
+   "¼ teaspoon cayenne pepper",
+   "¼ teaspoon baking powder",
+   "1 cup chopped fresh cilantro leaves and stems (patted dry)",
+   "1 cup chopped fresh parsley leaves and stems (patted dry)",
+   "1 tablespoon extra-virgin olive oil (plus more for drizzling)",
+   "Pita bread (use gluten-free pita if needed)",
+   "Hummus",
+   "Diced veggies (tomato, cucumber)",
+   "Fresh herbs (chopped parsley, fresh mint)",
+   "Pickled Red Onions",
+   "Tahini Sauce"
+  ],
+  "yield": [
+   "4"
+  ],
+  "nutrition": {
+   "kcal": "248 kcal",
+   "protein": "11 g",
+   "carbs": "38 g",
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://rainbowplantlife.com/tofu-tikka-masala/",
+  "fi": "Tofu tikka masala",
+  "source": "Rainbow Plant Life",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.noracooks.com/vegan-tikka-masala/",
+  "fi": "Vegaaninen tikka masala",
+  "source": "Nora Cooks",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.lazycatkitchen.com/tofu-katsu-with-chilli-sauce/",
+  "fi": "Tofukatsu ja chilikastike",
+  "source": "Lazy Cat Kitchen",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "200 g firm tofu",
+   "soy sauce",
+   "2 tbsp plain flour",
+   "½ cup aquafaba / chickpea brine (from one tin of chickpeas)",
+   "½-1 cup breadcrumbs",
+   "sunflower or canola oil, for frying",
+   "sweet chilli sauce, to serve"
+  ],
+  "yield": "makes 24 pieces",
+  "nutrition": {
+   "kcal": "19.63 calories",
+   "protein": "1.37 grams",
+   "carbs": "2.29 grams",
+   "serving": null
+  }
+ },
+ {
+  "url": "https://itdoesnttastelikechicken.com/chili-crisp-silken-tofu/",
+  "fi": "Silkkitofu chiliöljyllä",
+  "source": "It Doesn't Taste Like Chicken",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://itdoesnttastelikechicken.com/the-best-vegan-chili-ever/",
+  "fi": "Paras vegaaninen chili (ITDLC)",
+  "source": "It Doesn't Taste Like Chicken",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://hot-thai-kitchen.com/tofu-bites/",
+  "fi": "Chili-valkosipulitofupalat",
+  "source": "Hot Thai Kitchen",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.noracooks.com/gochujang-tofu/",
+  "fi": "Gochujang-tofu (Nora Cooks)",
+  "source": "Nora Cooks",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.noracooks.com/black-pepper-tofu/",
+  "fi": "Mustapippuritofu",
+  "source": "Nora Cooks",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://minimalistbaker.com/vegan-sloppy-joes/",
+  "fi": "Linssi-sloppy joes",
+  "source": "Minimalist Baker",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "2 cups water",
+   "1 cup green or red lentils, well rinsed ((red lentils for quicker/more tender result or green lentils for more bite/texture))",
+   "2 Tbsp olive, grape seed, or avocado oil",
+   "1/2 medium white or yellow onion, minced ((plus more for serving))",
+   "2 cloves garlic, minced ((2 cloves yield ~1 Tbsp))",
+   "1/2 medium red or green bell pepper, diced",
+   "Sea salt and black pepper ((to taste))",
+   "1 (15-ounce) can tomato sauce*",
+   "1-2 Tbsp coconut sugar ((plus more to taste // or sub brown sugar))",
+   "1-2 Tbsp vegan-friendly Worcestershire sauce*",
+   "1-2 tsp chili powder ((plus more to taste))",
+   "1 tsp ground cumin ((plus more to taste))",
+   "1 pinch smoked or regular paprika ((optional))",
+   "Gluten-free or whole-wheat hamburger buns*"
+  ],
+  "yield": [
+   "4"
+  ],
+  "nutrition": {
+   "kcal": "298 kcal",
+   "protein": "14.4 g",
+   "carbs": "44.6 g",
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://www.noracooks.com/vegan-sloppy-joes/",
+  "fi": "Vegaaniset sloppy joes (Nora Cooks)",
+  "source": "Nora Cooks",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.budgetbytes.com/vegan-meatballs/",
+  "fi": "Vegaaniset linssi-sienilihapullat",
+  "source": "Budget Bytes",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://cookieandkate.com/lentil-and-mushroom-meatballs/",
+  "fi": "Linssi-sienipyörykät",
+  "source": "Cookie and Kate",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://minimalistbaker.com/the-best-vegan-meatballs/",
+  "fi": "Parhaat vegaaniset lihapullat",
+  "source": "Minimalist Baker",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 cup cooked and cooled quinoa* ((ensure it's cooked + completely cooled before using))",
+   "1 15-ounce can black beans* ((rinsed, drained, dried))",
+   "2 Tbsp water ((or sub olive or avocado oil))",
+   "3 cloves garlic ((minced))",
+   "1/2 cup diced shallot",
+   "1/4 tsp sea salt ((plus more to taste))",
+   "2 1/2 tsp fresh oregano ((or sub half the amount in dried))",
+   "1/2 tsp red pepper flake ((reduce for less heat))",
+   "1/2 tsp fennel seeds ((optional))",
+   "1/2 cup vegan parmesan cheese ((plus more for serving))",
+   "2 Tbsp tomato paste",
+   "3 Tbsp chopped fresh basil or parsley ((we mixed both // plus more for serving))",
+   "1-2 Tbsp vegan worcestershire sauce ((optional // adds depth of flavor // ensure gluten-free for GF eaters))",
+   "Marinara sauce"
+  ],
+  "yield": [
+   "12",
+   "12 (meatballs)"
+  ],
+  "nutrition": {
+   "kcal": "67.4 kcal",
+   "protein": "3.3 g",
+   "carbs": "10 g",
+   "serving": "1 Meatballs"
+  }
+ },
+ {
+  "url": "https://www.noracooks.com/the-best-vegan-enchiladas/",
+  "fi": "Parhaat vegaaniset enchiladat",
+  "source": "Nora Cooks",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.loveandlemons.com/vegan-enchiladas/",
+  "fi": "Vegaaniset enchiladat (mustapapu-sieni)",
+  "source": "Love and Lemons",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 recipe Vegan Cheese (prepared with 1 tablespoon pickled jalapeños)",
+   "1 tablespoon extra-virgin olive oil (plus more for the baking dish)",
+   "½ medium white onion (thinly sliced)",
+   "1 poblano pepper (stemmed, seeded, and chopped)",
+   "8 ounces cremini mushrooms (stemmed and sliced)",
+   "1 teaspoon chili powder",
+   "½ teaspoon ground cumin",
+   "½ teaspoon sea salt",
+   "3 garlic cloves (chopped)",
+   "1 cup cooked black beans (drained and rinsed)",
+   "1½ cups store-bought or homemade enchilada sauce",
+   "8 corn tortillas (warmed* (we like a corn/flour mix for easy assembly))",
+   "Lime wedges (for serving)",
+   "Diced or sliced avocado",
+   "Sliced jalapeño or serrano peppers",
+   "Thinly sliced radishes",
+   "Diced red onion",
+   "Chopped fresh cilantro"
+  ],
+  "yield": [
+   "4"
+  ],
+  "nutrition": null
+ },
+ {
+  "url": "https://www.loveandlemons.com/vegan-black-bean-meatball-sub/",
+  "fi": "Mustapapulihapullasub",
+  "source": "Love and Lemons",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "½ teaspoon extra-virgin olive oil (more for drizzling)",
+   "½ yellow onion (about 1 cup chopped)",
+   "8 ounces mushrooms (de-stemmed, chopped)",
+   "1 cup cooked black beans (drained and rinsed)",
+   "2 large garlic cloves (chopped)",
+   "1 tablespoon balsamic vinegar",
+   "1 tablespoon tamari",
+   "½ cup walnuts",
+   "1 1/2 cups cooked brown rice",
+   "½ teaspoon chili powder",
+   "½ teaspoon onion powder",
+   "½ teaspoon sea salt",
+   "½ teaspoon freshly ground black pepper",
+   "1 cup panko bread crumbs",
+   "6 soft sub buns or sliced soft baguette",
+   "2 cups jarred or homemade marinara sauce",
+   "½ cup chopped fresh basil",
+   "Several handfuls of arugula (optional)",
+   "Parmesan (skip if vegan or vegan parmesan cheese, optional)"
+  ],
+  "yield": [
+   "6"
+  ],
+  "nutrition": null
+ },
+ {
+  "url": "https://www.budgetbytes.com/black-bean-avocado-enchiladas/",
+  "fi": "Mustapapu-avokadoenchiladat",
+  "source": "Budget Bytes",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://itdoesnttastelikechicken.com/easy-tvp-tacos/",
+  "fi": "Helpot soijarouhetacot (TVP)",
+  "source": "It Doesn't Taste Like Chicken",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://itdoesnttastelikechicken.com/easy-vegan-tacos-shredded-tofu-taco-meat/",
+  "fi": "Revitty tofu-tacotäyte",
+  "source": "It Doesn't Taste Like Chicken",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.loveandlemons.com/lentil-pasta/",
+  "fi": "Linssipasta",
+  "source": "Love and Lemons",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "10 ounces pappardelle pasta",
+   "2 tablespoons extra-virgin olive oil (plus more for drizzling)",
+   "½ medium yellow onion (diced)",
+   "1 medium carrot (finely chopped)",
+   "8 ounces cremini mushrooms (stemmed and finely chopped)",
+   "3 garlic cloves (chopped)",
+   "½ teaspoon sea salt",
+   "Freshly ground black pepper",
+   "1 teaspoon balsamic vinegar",
+   "1 teaspoon tamari",
+   "1½ cups cooked green or French green lentils (from ½ cup dry)",
+   "24 ounces marinara sauce",
+   "½ cup Parmesan cheese or vegan Parmesan (for serving)",
+   "Fresh parsley (for garnish)"
+  ],
+  "yield": [
+   "4"
+  ],
+  "nutrition": {
+   "kcal": "560 kcal",
+   "protein": "26 g",
+   "carbs": "85 g",
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/chili-sin-carne",
+  "fi": "Chili sin carne (soijarouhe)",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/chili-sin-carne-harkiksesta",
+  "fi": "Chili sin carne Härkiksestä",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/helppo-papupata",
+  "fi": "Helppo papupata",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/tofukeitto",
+  "fi": "Tofukeitto",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.kotikokki.net/reseptit/nayta/886179/Tofu-kikhernekiusaus/",
+  "fi": "Tofu-kikhernekiusaus",
+  "source": "Kotikokki",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1pss peruna-sipulisekoitusta",
+   "1ptk SoFine Luomu Tofu à la minute Thai -tofukuutioita",
+   "1prk Pirkka kikherneitä",
+   "1prk paksua kaurakermaa (esim. Pirkka)",
+   "2tl Santa Maria broilerimaustetta"
+  ],
+  "yield": "4 annosta",
+  "nutrition": null
+ },
+ {
+  "url": "https://www.kotikokki.net/reseptit/nayta/545455/Linssi-Kikherne%20py%C3%B6ryk%C3%A4t/",
+  "fi": "Linssi-kikhernepyörykät",
+  "source": "Kotikokki",
+  "status": 200,
+  "result": "no structured data"
+ },
+ {
+  "url": "https://yhteishyva.fi/reseptit/raejuustopaistos/recipe-1468",
+  "fi": "Raejuustopaistos",
+  "source": "Yhteishyvä",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "200 g (1 prk) Raejuustoa",
+   "100 g Maitorahkaa",
+   "0,5 dl (½ pussia) Mantelirouhetta",
+   "2 dl (1 prk) ruokakermaa",
+   "0,5 dl Sokeria",
+   "1 tl Vaniljasokeria",
+   "3 kpl Kananmunaa",
+   "marjoja tai hilloa"
+  ],
+  "yield": "6 portion",
+  "nutrition": {
+   "kcal": "268 kcal",
+   "protein": 115,
+   "carbs": 62,
+   "serving": null
+  }
+ },
+ {
+  "url": "https://www.valio.fi/reseptit/nyhtokaurakastike/",
+  "fi": "Nyhtökaurakastike",
+  "source": "Valio",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "2 rkl rypsiöljyä",
+   "1 pkt (240 g) Valio Gold&Green® Nyhtökaura® Maustamatonta",
+   "1 sipuli",
+   "1 rkl soijakastiketta",
+   "1 rkl tomaattipyreetä",
+   "½ rkl sinappia",
+   "1 prk (3 dl) Valio kermaista ruskeaa kastiketta",
+   "1 dl vettä",
+   "0 kg perunasosetta",
+   "0 kg suolakurkkua"
+  ],
+  "yield": "4, 4 annosta",
+  "nutrition": {
+   "kcal": "164 kcal",
+   "protein": null,
+   "carbs": null,
+   "serving": null
+  }
+ },
+ {
+  "url": "https://www.eatingbirdfood.com/vegan-protein-balls/",
+  "fi": "Vegaaniset proteiinipallerot (EBF)",
+  "source": "Eating Bird Food",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.eatingbirdfood.com/chocolate-chip-peanut-butter-cookie-dough-protein-balls/",
+  "fi": "Cookie dough -proteiinipallerot",
+  "source": "Eating Bird Food",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://thebigmansworld.com/protein-energy-balls/",
+  "fi": "4 aineksen proteiinipallerot",
+  "source": "The Big Man's World",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://fitfoodiefinds.com/monster-cookie-protein-balls/",
+  "fi": "Monster cookie -proteiinipallerot",
+  "source": "Fit Foodie Finds",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://chocolatecoveredkatie.com/frozen-yogurt-bark-recipe/",
+  "fi": "Pakastettu jogurttilevy (frozen yogurt bark)",
+  "source": "Chocolate Covered Katie",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "2 cups Greek yogurt (or coconut yogurt)",
+   "2 tbsp sweetener (of choice)",
+   "1 tsp pure vanilla extract ((optional))",
+   "strawberries, blueberries, chocolate chips, or toppings of choice"
+  ],
+  "yield": [
+   "24",
+   "24 pieces"
+  ],
+  "nutrition": {
+   "kcal": "14 kcal",
+   "protein": "2.5 g",
+   "carbs": "0.7 g",
+   "serving": "1 piece"
+  }
+ },
+ {
+  "url": "https://ohsnapmacros.com/protein-frozen-yogurt-bark/",
+  "fi": "Proteiini-jogurttilevy",
+  "source": "Oh Snap Macros",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.eatingbirdfood.com/cottage-cheese-brownies/",
+  "fi": "Raejuustobrowniet",
+  "source": "Eating Bird Food",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.eatingbirdfood.com/cottage-cheese-strawberry-mousse/",
+  "fi": "Mansikka-raejuustomousse",
+  "source": "Eating Bird Food",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.eatingbirdfood.com/protein-banana-pudding/",
+  "fi": "Proteiini-banaanivanukas",
+  "source": "Eating Bird Food",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://thebigmansworld.com/healthy-birthday-cake-protein-cookies/",
+  "fi": "4 aineksen proteiinikeksit",
+  "source": "The Big Man's World",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://chocolatecoveredkatie.com/tofu-cheesecake-recipe/",
+  "fi": "Tofujuustokakku",
+  "source": "Chocolate Covered Katie",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "32 oz soft tofu ((2 lb))",
+   "2/3 cup unsalted cashew butter (or almond butter or coconut butter (160g))",
+   "1/3 cup sugar (or granulated sugar free sweetener (60g))",
+   "1 tsp pure vanilla extract ((5g))",
+   "3/4 tsp salt",
+   "1 tbsp lemon juice ((optional) (15g))",
+   "1 9 inch pie crust (of choice (see options above))"
+  ],
+  "yield": [
+   "10",
+   "10 slices"
+  ],
+  "nutrition": {
+   "kcal": "120 kcal",
+   "protein": "10.8 g",
+   "carbs": "4 g",
+   "serving": "1 slice"
+  }
+ },
+ {
+  "url": "https://chocolatecoveredkatie.com/protein-cheesecake-recipe/",
+  "fi": "Proteiinijuustokakku",
+  "source": "Chocolate Covered Katie",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "24 oz cream cheese (or vegan cream cheese)",
+   "2 cups Greek yogurt (or dairy free alternative)",
+   "1/2 cup protein powder",
+   "2/3 cup sweetener (of choice)",
+   "2 1/2 tsp pure vanilla extract",
+   "crust ideas are listed above"
+  ],
+  "yield": [
+   "8",
+   "8 - 12 slices"
+  ],
+  "nutrition": {
+   "kcal": "230 kcal",
+   "protein": "16.7 g",
+   "carbs": "3.4 g",
+   "serving": "1 slice"
+  }
+ },
+ {
+  "url": "https://chocolatecoveredkatie.com/protein-pudding-recipe/",
+  "fi": "Proteiinivanukas",
+  "source": "Chocolate Covered Katie",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "12 oz soft tofu",
+   "1 tbsp cocoa powder or chocolate protein powder",
+   "4 - 6 oz chocolate chips or broken up chocolate",
+   "1/8 tsp salt",
+   "2 - 3 tbsp sweetener of choice",
+   "optional 1/2 cup peanut butter",
+   "optional 1/4 tsp instant coffee"
+  ],
+  "yield": [
+   "3",
+   "3 - 4 servings"
+  ],
+  "nutrition": {
+   "kcal": "150 kcal",
+   "protein": null,
+   "carbs": null,
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://nutriciously.com/tofu-chocolate-mousse/",
+  "fi": "Silkkitofu-suklaamousse",
+  "source": "Nutriciously",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 cup dates (pitted and soaked (150 g))",
+   "1 cup silken tofu (250 g)",
+   "1 cup dark chocolate (melted (140 g))",
+   "½ cup aquafaba/chickpea liquid (120 ml)",
+   "½ tsp cream of tartar (optional)",
+   "Shredded coconut",
+   "Dark chocolate shavings",
+   "Raspberries",
+   "Coconut whipped cream"
+  ],
+  "yield": [
+   "4"
+  ],
+  "nutrition": {
+   "kcal": "129 kcal",
+   "protein": "6 g",
+   "carbs": "17 g",
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://nutriciously.com/vegan-chocolate-mousse-cake/",
+  "fi": "Vegaaninen suklaamoussekakku",
+  "source": "Nutriciously",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "6 dates (pitted (60 g))",
+   "4 tbsp almond butter",
+   "1 tsp vanilla extract",
+   "1 15- oz can chickpeas (drained (240 g))",
+   "½ cup almond flour (56 g)",
+   "2 tbsp oat flour (16 g)",
+   "1 tsp baking powder",
+   "Pinch of salt (optional)",
+   "⅓ cup chopped dark chocolate (60 g)",
+   "1 cup dates (pitted and soaked (150 g))",
+   "1 cup silken tofu (250 g)",
+   "1 cup dark chocolate (melted (140 g))",
+   "½ cup aquafaba/chickpea liquid (120 ml)",
+   "½ tsp cream of tartar",
+   "Blackberries",
+   "Shaved chocolate",
+   "Crushed pistachios",
+   "Coarse salt"
+  ],
+  "yield": [
+   "12",
+   "12 slices"
+  ],
+  "nutrition": {
+   "kcal": "285 kcal",
+   "protein": "7 g",
+   "carbs": "38 g",
+   "serving": "1 slice"
+  }
+ },
+ {
+  "url": "https://plantyou.com/tofu-chocolate-mousse-vegan-high-protein/",
+  "fi": "Tofu-suklaamousse (proteiinijauhe)",
+  "source": "PlantYou",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 340g block extra firm tofu",
+   "3 tbsp maple syrup",
+   "1 tsp vanilla extract",
+   "2 tbsp cocoa powder",
+   "3 scoops vegan chocolate protein powder",
+   "1/3 cup coconut milk",
+   "Pinch salt"
+  ],
+  "yield": [
+   "2"
+  ],
+  "nutrition": {
+   "kcal": "324.7 kcal",
+   "protein": "38.1 g",
+   "carbs": "27.7 g",
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://plantyou.com/vegan-blondies/",
+  "fi": "Vegaaniset proteiiniblondiet",
+  "source": "PlantYou",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 1/2 cups chickpeas (drained & rinsed)",
+   "1/2 cup peanut butter",
+   "1/4 cup maple syrup",
+   "1/4 cup rolled oats",
+   "1 tbsp water",
+   "3 medjool dates",
+   "1/2 tsp baking powder",
+   "1 tsp vanilla",
+   "1/2 cup dark chocolate chips",
+   "1/2 cup fresh raspberies"
+  ],
+  "yield": [
+   "8"
+  ],
+  "nutrition": {
+   "kcal": "270.7 kcal",
+   "protein": "7.8 g",
+   "carbs": "33.7 g",
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://plantyou.com/vegan-cookie-dough/",
+  "fi": "Kikherne-\"cookie dough\"",
+  "source": "PlantYou",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1½ cups Canned Chickpeas (Drained & Rinsed)",
+   "½ cup All Natural Peanut Butter",
+   "¼ cup Maple Syrup",
+   "1 tsp Vanilla Extract",
+   "½ cup Organic Dark Chocolate Chips",
+   "1 tbsp Oats"
+  ],
+  "yield": [
+   "6"
+  ],
+  "nutrition": {
+   "kcal": "311 kcal",
+   "protein": "10.2 g",
+   "carbs": "34.3 g",
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://choosingchia.com/vegan-double-chocolate-chia-mousse/",
+  "fi": "Suklaa-chiamousse",
+  "source": "Choosing Chia",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.valio.fi/reseptit/rahkapiirakka/",
+  "fi": "Rahkapiirakka",
+  "source": "Valio",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "3 dl Valio Eila® maitojuomaa 3%",
+   "½ palaa (25 g) hiivaa",
+   "1¼ dl sokeria",
+   "½ tl suolaa",
+   "2 tl kardemummaa",
+   "1 kananmuna",
+   "8 dl vehnäjauhoja",
+   "¾ dl Valio Oivariini® juoksevaa",
+   "2 kananmunaa",
+   "1 rasia (500 g) Valio maitorahkaa",
+   "2 dl Valio Keittiön vispikermaa",
+   "1¼ dl sokeria",
+   "2 tl vaniljasokeria",
+   "½ dl sitruunamehua"
+  ],
+  "yield": "1, 1 uunipellillinen",
+  "nutrition": {
+   "kcal": "208 kcal",
+   "protein": null,
+   "carbs": null,
+   "serving": null
+  }
+ },
+ {
+  "url": "https://yhteishyva.fi/reseptit/raejuustovanukas-ja-hedelmasalaatti/4OmQ5YUWTTOcaxgZIjFmb7",
+  "fi": "Raejuustovanukas ja hedelmäsalaatti",
+  "source": "Yhteishyvä",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "400 g (1 prk) raejuustoa 2 %",
+   "4 dl kevytmaitoa",
+   "2 rkl maissitärkkelystä",
+   "1 kpl kananmuna",
+   "1 rkl sokeria",
+   "2 tl vaniljasokeria",
+   "2 kpl appelsiinia",
+   "1 kpl greippi",
+   "1 kpl lime",
+   "1 rkl juoksevaa hunajaa"
+  ],
+  "yield": "6 portion",
+  "nutrition": {
+   "kcal": "172 kcal",
+   "protein": 85,
+   "carbs": 118,
+   "serving": null
+  }
+ },
+ {
+  "url": "https://thebigmansworld.com/protein-cheesecake/",
+  "fi": "Proteiinijuustokakku (30 g proteiinia)",
+  "source": "The Big Man's World",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://thebigmansworld.com/healthy-3-ingredient-protein-cookie-dough-one/",
+  "fi": "Proteiini-cookie dough (3 ainesta)",
+  "source": "The Big Man's World",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://thebigmansworld.com/the-ultimate-1-minute-protein-brownie/",
+  "fi": "Proteiinimukikakku",
+  "source": "The Big Man's World",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://thebigmansworld.com/healthy-brownie-batter-chia-pudding/",
+  "fi": "Brownie-proteiinichiavanukas",
+  "source": "The Big Man's World",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.ambitiouskitchen.com/peanut-butter-cup-cheesecake-jars/",
+  "fi": "Maapähkinävoi-juustokakkupurkit",
+  "source": "Ambitious Kitchen",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.ambitiouskitchen.com/pumpkin-cheesecake-jars/",
+  "fi": "Kurpitsa-juustokakkupurkit",
+  "source": "Ambitious Kitchen",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://www.sweetashoney.co/cottage-cheese-mousse/",
+  "fi": "Raejuusto-suklaamousse (3 ainesta)",
+  "source": "Sweet As Honey",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 cup Cottage Cheese ((note 1))",
+   "2 1/2 tablespoons Unsweetened Cocoa Powder ((note 2))",
+   "2-3 tablespoons Maple Syrup ((note 3))"
+  ],
+  "yield": [
+   "1",
+   "1 serving"
+  ],
+  "nutrition": {
+   "kcal": "244.3 kcal",
+   "protein": "25.8 g",
+   "carbs": "18.3 g",
+   "serving": "1 serving (using sugar-free maple syrup)"
+  }
+ },
+ {
+  "url": "https://www.sweetashoney.co/chocolate-yogurt/",
+  "fi": "Suklaajogurtti proteiinijauheella",
+  "source": "Sweet As Honey",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 cup Plain Greek Yogurt ((Note 1))",
+   "2 tablespoons Unsweetened Cocoa Powder",
+   "1-2 tablespoons Sweetener of Choice ((Note 2))",
+   "1 scoop Chocolate Protein Powder",
+   "1/2 teaspoon Vanilla Extract",
+   "1-2 drops Stevia Extract"
+  ],
+  "yield": [
+   "2",
+   "2 servings (1/2 cup)"
+  ],
+  "nutrition": {
+   "kcal": "157.8 kcal",
+   "protein": "28 g",
+   "carbs": "8.3 g",
+   "serving": "1 serve (with stevia)"
+  }
+ },
+ {
+  "url": "https://www.sweetashoney.co/single-serve-protein-brownie/",
+  "fi": "Yhden annoksen proteiinibrownie",
+  "source": "Sweet As Honey",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1/3 cup Greek Yogurt ((note 1))",
+   "1 large Egg ((note 2))",
+   "3 tablespoons Unsweetened Cocoa Powder ((note 3))",
+   "1 tablespoon Peanut Butter ((note 4))",
+   "1-2 tablespoons Granulated Sweetener ((note 5))"
+  ],
+  "yield": [
+   "1",
+   "1 brownie"
+  ],
+  "nutrition": {
+   "kcal": "241.9 kcal",
+   "protein": "19.7 g",
+   "carbs": "15.1 g",
+   "serving": "1 brownie"
+  }
+ },
+ {
+  "url": "https://www.sweetashoney.co/protein-brownies/",
+  "fi": "Proteiinibrowniet (kreikkalainen jogurtti)",
+  "source": "Sweet As Honey",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 cup Peanut Butter ((note 1))",
+   "2 large Eggs",
+   "1/4 cup Greek Yogurt ((note 2))",
+   "1/2 cup Maple Syrup ((note 3))",
+   "1/2 cup Chocolate Protein Powder ((note 4))",
+   "1/4 cup Unsweetened Cocoa Powder",
+   "1 teaspoon Baking Powder",
+   "1/3 cup Chocolate Chips (optional)",
+   "1 teaspoon Vanilla Extract"
+  ],
+  "yield": [
+   "9",
+   "9 slices"
+  ],
+  "nutrition": {
+   "kcal": "276.6 kcal",
+   "protein": "14 g",
+   "carbs": "27.5 g",
+   "serving": "1 slice"
+  }
+ },
+ {
+  "url": "https://www.sweetashoney.co/cottage-cheese-cookie-dough/",
+  "fi": "Raejuusto-cookie dough",
+  "source": "Sweet As Honey",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "3/4 cup Cottage Cheese ((note 1))",
+   "1/4 scoop Vanilla Protein Powder ((note 2))",
+   "2 tablespoons PB2 Powdered Peanut Butter ((note 3))",
+   "3/4 cup Almond Flour ((note 4))",
+   "2 tablespoons Sugar-Free Maple Syrup ((note 5))",
+   "1-2 tablespoons Unsweetened Almond Milk",
+   "1/3 cup Sugar-Free Chocolate Chips ((note 6))"
+  ],
+  "yield": [
+   "4",
+   "4 servings (1/3 cup)"
+  ],
+  "nutrition": {
+   "kcal": "240.7 kcal",
+   "protein": "12.2 g",
+   "carbs": "10.3 g",
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://www.sweetashoney.co/healthy-cheesecake/",
+  "fi": "Kevyt juustokakku (12 g proteiinia)",
+  "source": "Sweet As Honey",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "2 cups Almond Flour",
+   "1/4 cup Granulated Sweetener (like coconut sugar, erythritol, allulose, or classic sugar.)",
+   "1/3 cup Unsalted Butter (melted, or melted coconut oil)",
+   "1 teaspoon Vanilla Extract",
+   "1/4 teaspoon Salt",
+   "1 teaspoon Cinnamon",
+   "16 ounces Low Fat Cream Cheese (equivalent to 2 block, at room temperature)",
+   "3 large Eggs",
+   "2 teaspoons Lemon Juice",
+   "1/2 cup Granulated Sweetener",
+   "1 teaspoon Vanilla Extract",
+   "1 1/2 cup Greek Yogurt (plain, low-fat if you like)",
+   "2 tablespoons Cornstarch (or 1/2 teaspoon of xanthan gum)"
+  ],
+  "yield": [
+   "16",
+   "16 slices"
+  ],
+  "nutrition": {
+   "kcal": "293.2 kcal",
+   "protein": "11.8 g",
+   "carbs": "10.6 g",
+   "serving": "1 slice"
+  }
+ },
+ {
+  "url": "https://www.sweetashoney.co/cottage-cheese-cake/",
+  "fi": "Raejuustokakku",
+  "source": "Sweet As Honey",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "3 1/2 cups Cottage Cheese (full-fat cottage cheese)",
+   "4 large Eggs",
+   "2/3 cup Granulated Sweetener (erythritol or sugar or 1 teaspoon stevia glycerite)",
+   "1/2 teaspoon Almond Extract",
+   "2 teaspoons Vanilla Extract",
+   "1 tablespoon Cornstarch",
+   "1 tablespoon Lemon Juice",
+   "1/4 teaspoon Salt",
+   "1/3 cup Berry Coulis"
+  ],
+  "yield": [
+   "10",
+   "10 slices"
+  ],
+  "nutrition": {
+   "kcal": "106.9 kcal",
+   "protein": "10.7 g",
+   "carbs": "3.6 g",
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://chocolatecoveredkatie.com/protein-brownies/",
+  "fi": "Proteiinibrowniet (Chocolate Covered Katie)",
+  "source": "Chocolate Covered Katie",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 cup almond flour",
+   "2/3 cup sugar (or granulated erythritol (135g))",
+   "1/3 cup protein powder ((30g))",
+   "2 tbsp cocoa powder ((10g) (For the best flavor, use Dutch process cocoa powder))",
+   "1 tsp baking powder ((4g))",
+   "1/2 tsp salt",
+   "2 medium eggs (or 2 flax eggs)",
+   "1/3 cup coconut oil (or butter, melted (65g))",
+   "1 tsp pure vanilla extract ((5g))",
+   "1/2 cup mini chocolate chips ((optional))"
+  ],
+  "yield": [
+   "9",
+   "9 protein brownies"
+  ],
+  "nutrition": {
+   "kcal": "154 kcal",
+   "protein": "12.6 g",
+   "carbs": "4 g",
+   "serving": "1 brownie"
+  }
+ },
+ {
+  "url": "https://joytothefood.com/protein-tiramisu-recipe/",
+  "fi": "Raejuustotiramisu",
+  "source": "Joy to the Food",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "2 1/4 cups heavy whipping cream",
+   "1/4 cup powdered sugar (can omit for less sweetness)",
+   "2 tsp ground coffee",
+   "1/4 cup collagen peptides (unflavored, optional for more protein)",
+   "5 egg yolks",
+   "½ cup sugar",
+   "16 oz cottage cheese",
+   "⅛ tsp almond extract",
+   "1 tsp vanilla extract",
+   "¼ tsp salt",
+   "2 packs Lady fingers (depending on pan size it will take 1-2 packs)",
+   "1.5 cups coffee (strongly brewed)",
+   "2 tbsp cocoa powder (extra dark if possible)",
+   "3 tbsp coffee liquor (like Kaluha, optional)"
+  ],
+  "yield": [
+   "9"
+  ],
+  "nutrition": {
+   "kcal": "332 kcal",
+   "protein": "10 g",
+   "carbs": "21 g",
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://www.wellplated.com/chocolate-mug-cake/",
+  "fi": "Suklaamukikakku kreikkalaisella jogurtilla",
+  "source": "Well Plated",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "2 tablespoons white whole wheat flour",
+   "2 tablespoons unsweetened cocoa powder",
+   "1/4 teaspoon baking powder",
+   "1/8 teaspoon kosher salt (a good pinch)",
+   "3 tablespoons milk (any kind you like (I used unsweetened almond milk))",
+   "2 tablespoons nonfat plain Greek yogurt",
+   "1 1/2 tablespoons pure maple syrup",
+   "1 tablespoon peanut butter (almond butter, or other nut butter of choice)",
+   "2 tablespoons dark or semisweet chocolate chips (for an extra fudgy cake, add 1 additional tablespoon)",
+   "Optional toppings for serving: vanilla frozen yogurt"
+  ],
+  "yield": [
+   "1",
+   "1 extra-large serving"
+  ],
+  "nutrition": {
+   "kcal": "409 kcal",
+   "protein": "11 g",
+   "carbs": "59 g",
+   "serving": "1 extra-large mug cake"
+  }
+ },
+ {
+  "url": "https://www.wellplated.com/greek-yogurt-cheesecake/",
+  "fi": "Kreikkalaisen jogurtin juustokakku",
+  "source": "Well Plated",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "6 tablespoons unsalted butter",
+   "1 1/2 cups graham cracker crumbs (from about 10 full cracker sheets—be sure to measure!)",
+   "2 tablespoons granulated sugar",
+   "1/8 teaspoon kosher salt",
+   "2 cups nonfat plain Greek yogurt (at room temperature)",
+   "16 ounces reduced-fat cream cheese (Neufchatel; do not use fat free, at room temperature)",
+   "3/4 cup granulated sugar",
+   "3 large eggs (at room temperature)",
+   "1/4 cup all-purpose flour",
+   "2 teaspoons pure vanilla extract",
+   "2 teaspoons freshly grated lemon zest (from about 1 large lemon)",
+   "1 1/2 tablespoons cornstarch",
+   "1 pound fresh strawberries (hulled and sliced)",
+   "3 tablespoons granulated sugar",
+   "Juice of 1/2 lemon"
+  ],
+  "yield": [
+   "1",
+   "1 (9-inch) cheesecake"
+  ],
+  "nutrition": {
+   "kcal": "243 kcal",
+   "protein": "9 g",
+   "carbs": "17 g",
+   "serving": "1 (of 12), without topping"
+  }
+ },
+ {
+  "url": "https://www.skinnytaste.com/apple-chia-pudding/",
+  "fi": "Omena-chiavanukas maapähkinävoilla",
+  "source": "Skinnytaste",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "¼ cup chia seeds",
+   "1 cup fat free milk (almond milk, or milk of choice)",
+   "½ teaspoon vanilla extract",
+   "1 cup nonfat plain Greek yogurt",
+   "1 tablespoon maple syrup (I used sugar free, or sweetener of your choice)",
+   "½ teaspoon ground cinnamon (plus more (optional) for topping)",
+   "2 tablespoons natural unsweetened creamy peanut butter (melted in the microwave 30 seconds)",
+   "1 large apple (cored and diced)"
+  ],
+  "yield": [
+   "2",
+   "2 servings"
+  ],
+  "nutrition": {
+   "kcal": "373 kcal",
+   "protein": "24.5 g",
+   "carbs": "46 g",
+   "serving": "1 jar"
+  }
+ },
+ {
+  "url": "https://minimalistbaker.com/vegan-chocolate-protein-pudding-two-ways/",
+  "fi": "Vegaaninen suklaa-proteiinivanukas",
+  "source": "Minimalist Baker",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 scant cup raw cashews OR use 1 cup (185 g) cooked unsalted black beans* in place of 1 scant cup cashews",
+   "3-4 Tbsp unsweetened almond milk or light coconut milk*",
+   "1/4 cup unsweetened cocoa powder or cacao powder",
+   "1-2 Tbsp maple syrup ((or sub more dates))",
+   "2 pitted Medjool dates ((or sub more maple syrup))",
+   "1 pinch sea salt",
+   "1 tsp pure vanilla extract ((optional))",
+   "1 Tbsp melted coconut oil ((for healthy fat, creaminess + firmness // optional))",
+   "Coconut whipped cream",
+   "Strawberries",
+   "Banana",
+   "Peanut butter"
+  ],
+  "yield": [
+   "2",
+   "2 (Servings)"
+  ],
+  "nutrition": {
+   "kcal": "459 kcal",
+   "protein": "13.8 g",
+   "carbs": "49.4 g",
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://runningonrealfood.com/chocolate-chia-protein-pudding/",
+  "fi": "Suklaa-chia-proteiinivanukas",
+  "source": "Running on Real Food",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "3/4 cup unsweetened almond milk (or other milk of choice)",
+   "2 tbsp chia seeds (24 g)",
+   "1 scoop chocolate vegan protein powder (30-40g)",
+   "2 tbsp cocoa powder (14 g)",
+   "2 packets stevia or liquid stevia drops to taste (or 1 tbsp maple syrup)"
+  ],
+  "yield": [
+   "1"
+  ],
+  "nutrition": {
+   "kcal": "279 kcal",
+   "protein": "28 g",
+   "carbs": "23 g",
+   "serving": "1 batch"
+  }
+ },
+ {
+  "url": "https://plantyou.com/protein-cookies/",
+  "fi": "Vegaaniset proteiinikeksit",
+  "source": "PlantYou",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "2 brown bananas (mashed)",
+   "1 cup peanut butter (drippy)",
+   "3/4 cup almond flour",
+   "1/2 cup peanut butter powder (sub for more almond flour if not available)",
+   "1 handful chocolate chips (measure with your heart)"
+  ],
+  "yield": [
+   "8"
+  ],
+  "nutrition": {
+   "kcal": "301.3 kcal",
+   "protein": "12.3 g",
+   "carbs": "18.7 g",
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://www.veganricha.com/magic-bars/",
+  "fi": "Vegaaniset \"magic bars\" (tofu-taatelimaito)",
+  "source": "Vegan Richa",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 cup almond flour",
+   "2 tablespoons tapioca starch",
+   "2 tablespoons hemp seeds (or more, to taste)",
+   "1/4 teaspoon salt",
+   "1/2 teaspoon vanilla extract (or vanilla powder)",
+   "2 tablespoons coconut oil",
+   "3 tablespoons maple syrup",
+   "3 ounces silken or firm tofu (use 2 ounces if you want the condensed milk layer to be more sticky-sweet)",
+   "5 dates (pitted)",
+   "2 tablespoons almond butter",
+   "3 tablespoons sugar (or use 4 tablespoons for sweeter)",
+   "1 teaspoon vanilla extract (or vanilla powder)",
+   "2 teaspoons cornstarch",
+   "2 to 4 tablespoons water",
+   "1 cup Pecans",
+   "1 cup Coconut",
+   "1/2 cup Chocolate chips"
+  ],
+  "yield": [
+   "9"
+  ],
+  "nutrition": {
+   "kcal": "388 kcal",
+   "protein": "8 g",
+   "carbs": "28 g",
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://yhteishyva.fi/reseptit/sitrus-raejuustoherkku/recipe-1528",
+  "fi": "Sitrus-raejuustoherkku",
+  "source": "Yhteishyvä",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 kpl Appelsiini",
+   "200 g Maitorahkaa",
+   "0,5 dl Sokeria",
+   "1 tl Vanilliinisokeria",
+   "200 g Raejuustoa",
+   "0,5 kpl Sitruunaa",
+   "1 dl Kevytvispikermaa"
+  ],
+  "yield": "4 portion",
+  "nutrition": {
+   "kcal": "143 kcal",
+   "protein": 53,
+   "carbs": 72,
+   "serving": null
+  }
+ },
+ {
+  "url": "https://www.arla.fi/reseptit/raejuustojalkiruoka/",
+  "fi": "Raejuustojälkiruoka mantelilla",
+  "source": "Arla",
+  "status": 200,
+  "result": "no structured data"
+ },
+ {
+  "url": "https://www.kotikokki.net/reseptit/nayta/154750/Marjainen%20raejuustorahka/",
+  "fi": "Marjainen raejuustorahka",
+  "source": "Kotikokki",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "200g rasvatonta raejuustoa",
+   "250g MAITORAHKAA",
+   "200g marjoja (pakaste)",
+   "½dl sokeria"
+  ],
+  "yield": "5 annosta",
+  "nutrition": null
+ },
+ {
+  "url": "https://www.myprotein.fi/blog/ruokaohjeet/3-aineksen-brownie",
+  "fi": "Proteiinibrownie (3 ainesta)",
+  "source": "Myprotein",
+  "status": 200,
+  "result": "no structured data"
+ },
+ {
+  "url": "https://yhteishyva.fi/reseptit/mansikkarahka/1m1vLnCSpEhn7sdvvN168r",
+  "fi": "Mansikkarahka",
+  "source": "Yhteishyvä",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "250 g (1 rs/ps) mansikoita (tuoreita tai pakastettuja)",
+   "2 dl vispikermaa",
+   "2 rkl sokeria",
+   "1 tl vaniljasokeria",
+   "250 g (1 prk) maitorahkaa"
+  ],
+  "yield": "4 portion",
+  "nutrition": {
+   "kcal": "275 kcal",
+   "protein": 30,
+   "carbs": 60,
+   "serving": null
+  }
+ },
+ {
+  "url": "https://www.k-ruoka.fi/reseptit/marjarahka",
+  "fi": "Marjarahka",
+  "source": "K-Ruoka",
+  "status": 403,
+  "result": "blocked (bot check)"
+ },
+ {
+  "url": "https://chocolatecoveredkatie.com/no-flour-black-bean-brownies/",
+  "fi": "Mustapapubrowniet ilman jauhoja",
+  "source": "Chocolate Covered Katie",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 1/2 cups black beans ((1 15-oz can, drained and rinsed very well) (250g after draining))",
+   "2 tbsp cocoa powder ((10g))",
+   "1/2 cup quick oats ((40g) (See nutrition link below for substitutions))",
+   "1/4 tsp salt",
+   "1/3 cup pure maple syrup, (honey, or agave (75g))",
+   "pinch uncut stevia OR 2 tbsp sugar ((or omit and increase maple syrup to 1/2 cup))",
+   "1/4 cup coconut or vegetable oil ((40g) (See nutrition link for substitution notes))",
+   "2 tsp pure vanilla extract",
+   "1/2 tsp baking powder",
+   "1/2 cup to 2/3 cup chocolate chips ((Not optional. Omit at your own risk))",
+   "optional: more chips, (for presentation)"
+  ],
+  "yield": [
+   "9",
+   "9 - 12 brownies"
+  ],
+  "nutrition": {
+   "kcal": "115 kcal",
+   "protein": null,
+   "carbs": null,
+   "serving": "1 serving"
+  }
+ },
+ {
+  "url": "https://elavegan.com/vegan-black-bean-brownies/",
+  "fi": "Vegaaniset mustapapubrowniet",
+  "source": "Elavegan",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 (15 oz/400 g) can black beans (drained and rinsed)",
+   "2 Tbsp ground chia seeds",
+   "1/3 cup water",
+   "1/4 cup peanut butter (or nut/seed butter of choice)",
+   "1/2 cup cocoa powder",
+   "2 tsp vanilla extract",
+   "1/2 cup ground oats (gluten-free if needed (see notes))",
+   "1/3 cup maple syrup ((see notes))",
+   "1 tsp baking powder",
+   "1/4 tsp sea salt",
+   "1/4 tsp espresso powder ((optional))",
+   "2-3 oz dairy-free chocolate (chopped (or chocolate chips) )"
+  ],
+  "yield": [
+   "8"
+  ],
+  "nutrition": {
+   "kcal": "200 kcal",
+   "protein": "6.8 g",
+   "carbs": "23.5 g",
+   "serving": "1 brownie"
+  }
+ },
+ {
+  "url": "https://minimalistbaker.com/one-bowl-vegan-chocolate-cake/",
+  "fi": "Yhden kulhon vegaaninen suklaakakku",
+  "source": "Minimalist Baker",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "1 ½ cups original unsweetened Almond Breeze Almond Milk",
+   "2 tsp white or apple cider vinegar",
+   "2/3 cup coconut oil, melted ((or sub avocado oil))",
+   "1/2 cup strong brewed coffee ((or sub more almond milk))",
+   "2 tsp pure vanilla extract",
+   "1 ¼ cups unsweetened applesauce*",
+   "2 heaping cups whole-wheat pastry flour or unbleached all-purpose flour ((heaping implies 1 cup + roughly 2 Tbsp))",
+   "1 ⅓ cups organic cane sugar ((or sub granulated sugar))",
+   "1 cup unsweetened cocoa powder",
+   "2 tsp baking soda",
+   "1 tsp baking powder",
+   "1/4 tsp salt",
+   "1 cup vegan butter ((softened))",
+   "2 ½ - 3 cups powdered sugar",
+   "2/3 cup unsweetened cocoa powder",
+   "1/4 cup dairy-free semisweet chocolate ((melted and slightly cooled))",
+   "2 tsp pure vanilla extract",
+   "~1/4 cup unsweetened original Almond Breeze Almond Milk"
+  ],
+  "yield": [
+   "10",
+   "10 (slices)"
+  ],
+  "nutrition": {
+   "kcal": "524 kcal",
+   "protein": "4.8 g",
+   "carbs": "74 g",
+   "serving": "1 slices"
+  }
+ },
+ {
+  "url": "https://lovingitvegan.com/vegan-carrot-cake-lemon-buttercream-frosting/",
+  "fi": "Vegaaninen porkkanakakku",
+  "source": "Loving It Vegan",
+  "status": 200,
+  "result": "readable",
+  "ingredients": [
+   "2 cups All Purpose Flour ((250g) )",
+   "1 tsp Baking Powder",
+   "1 tsp Baking Soda",
+   "1/2 tsp Salt",
+   "2 tsp Cinnamon",
+   "1 tsp Nutmeg",
+   "1 1/2 cups Light Brown Sugar ((300g) )",
+   "2 1/3 cups Grated Carrot ((255g) )",
+   "2 Flax Eggs ((2 Tbsp Ground Flaxseed Meal with 6 Tbsp Water))",
+   "1/2 cup Canola Oil ((120ml) or Vegetable Oil)",
+   "1 tsp Vanilla Extract",
+   "1 Tbsp Apple Cider Vinegar",
+   "1 cup Walnuts ((100g) Chopped, Optional)",
+   "4 cups Powdered Sugar ((480g))",
+   "1/2 cup Vegan Butter ((112g))",
+   "1 tsp Vanilla Extract",
+   "1 tsp Apple Cider Vinegar",
+   "2-3 Tbsp Fresh Lemon Juice",
+   "Walnuts (Chopped)"
+  ],
+  "yield": [
+   "10"
+  ],
+  "nutrition": {
+   "kcal": "673 kcal",
+   "protein": "5 g",
+   "carbs": "105 g",
+   "serving": "1 Slice"
+  }
+ }
+]

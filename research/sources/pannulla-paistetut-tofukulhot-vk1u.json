@@ -1,0 +1,67 @@
+{
+  "id": "pannulla-paistetut-tofukulhot-vk1u",
+  "url": "https://www.skinnytaste.com/pan-seared-tofu-bowls/",
+  "research": {
+    "fi": "Pannulla paistetut tofukulhot",
+    "title": "Pan Seared Tofu Bowls",
+    "source": "Skinnytaste",
+    "url": "https://www.skinnytaste.com/pan-seared-tofu-bowls/",
+    "lang": "en",
+    "diet": "kasvis",
+    "meals": [
+      "päivällinen",
+      "lounas"
+    ],
+    "ingredientCat": "Tofu",
+    "proteinG": 21.5,
+    "carbsG": 34.5,
+    "kcal": 340,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:34.463Z",
+  "format": "structured",
+  "name": "Pan Seared Tofu Bowls",
+  "yield": [
+    "2",
+    "2 servings"
+  ],
+  "totalTime": "PT25M",
+  "prepTime": "PT5M",
+  "cookTime": "PT10M",
+  "ingredients": [
+    "8 ounces extra-firm tofu (sliced into 4 slices)",
+    "2 tablespoons reduced sodium soy sauce ( or gluten-free tamari)",
+    "1 tablespoon unseasoned rice vinegar",
+    "1 teaspoon sesame oil",
+    "avocado oil spray",
+    "1 cup cooked brown rice (or frozen)",
+    "2 cups broccoli florets",
+    "½ cup shelled edamame (if frozen thawed)",
+    "2 teaspoons S&B Chili Oil with Crunchy Garlic (or chili crunch of your choice*)",
+    "1 chopped scallion (for garnish)"
+  ],
+  "instructions": [
+    "Drain tofu then lay the slices on a tea towel or paper towels. Place another towel on top and lightly press to remove most of the water from the tofu. Transfer to a shallow bowl or container big enough to allow tofu lay in 1 even layer.",
+    "In a small bowl, combine the soy sauce, vinegar and sesame oil. Whisk to combine and pour the marinade over the tofu, gently flipping to coat the other side. Marinate at least 10 minutes, or up to overnight. Remove the tofu but save the marinade.",
+    "Heat a large skillet over medium high heat, when hot spray with oil. Brown the tofu about 2 minutes on each side.",
+    "Meanwhile warm the rice and toss the broccoli with whatever marinade is left. Microwave 1 minute until steamed.",
+    "Make the bowls by adding 1/2 cup rice to each bowl or meal prep container. Divide the rice and top with the edamame, add steamed broccoli and 2 pieces tofu. Top the tofu with chili oil and garnish the dish with scallions."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 bowl",
+    "calories": "340 kcal",
+    "carbohydrateContent": "34.5 g",
+    "proteinContent": "21.5 g",
+    "fatContent": "13.5 g",
+    "saturatedFatContent": "2 g",
+    "sodiumContent": "801 mg",
+    "fiberContent": "7 g",
+    "sugarContent": "3 g"
+  }
+}

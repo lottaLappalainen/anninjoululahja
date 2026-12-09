@@ -1,0 +1,76 @@
+{
+  "id": "yhden-kulhon-vegaaninen-suklaakakku-55we",
+  "url": "https://minimalistbaker.com/one-bowl-vegan-chocolate-cake/",
+  "research": {
+    "fi": "Yhden kulhon vegaaninen suklaakakku",
+    "title": "1-Bowl Vegan Chocolate Cake",
+    "source": "Minimalist Baker",
+    "url": "https://minimalistbaker.com/one-bowl-vegan-chocolate-cake/",
+    "lang": "en",
+    "diet": "vegaani",
+    "meals": [
+      "jälkiruoka"
+    ],
+    "ingredientCat": "Välipalat ja jälkiruoat",
+    "proteinG": 4.8,
+    "carbsG": 74,
+    "kcal": 524,
+    "nutritionBasis": "source",
+    "serving": "1 slice",
+    "highCarb": true,
+    "popularity": "4.75 ★ (610); popular vegan dessert, little protein",
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:39.015Z",
+  "format": "structured",
+  "name": "1-Bowl Vegan Chocolate Cake",
+  "yield": [
+    "10",
+    "10 (slices)"
+  ],
+  "totalTime": "PT45M",
+  "prepTime": "PT15M",
+  "cookTime": "PT30M",
+  "ingredients": [
+    "1 ½ cups original unsweetened Almond Breeze Almond Milk",
+    "2 tsp white or apple cider vinegar",
+    "2/3 cup coconut oil, melted ((or sub avocado oil))",
+    "1/2 cup strong brewed coffee ((or sub more almond milk))",
+    "2 tsp pure vanilla extract",
+    "1 ¼ cups unsweetened applesauce*",
+    "2 heaping cups whole-wheat pastry flour or unbleached all-purpose flour ((heaping implies 1 cup + roughly 2 Tbsp))",
+    "1 ⅓ cups organic cane sugar ((or sub granulated sugar))",
+    "1 cup unsweetened cocoa powder",
+    "2 tsp baking soda",
+    "1 tsp baking powder",
+    "1/4 tsp salt",
+    "1 cup vegan butter ((softened))",
+    "2 ½ - 3 cups powdered sugar",
+    "2/3 cup unsweetened cocoa powder",
+    "1/4 cup dairy-free semisweet chocolate ((melted and slightly cooled))",
+    "2 tsp pure vanilla extract",
+    "~1/4 cup unsweetened original Almond Breeze Almond Milk"
+  ],
+  "instructions": [
+    "Preheat oven to 350 degrees F (176 C) and lightly spray 2 8-inch round cake pans or 1 large rectangular pan with nonstick spray (see notes for cooking times for different size pans // adjust number or size of pans if altering batch size). Dust with cocoa powder, shake out the excess and set aside.",
+    "Mix the almond milk and vinegar in a large mixing bowl, and let set for a few minutes to activate. Add the oil, coffee, vanilla extract, and applesauce and beat until foamy. If coconut oil hardens, microwave the mixture in 10-15 second increments until melted.",
+    "Add the flour, sugar, cocoa powder, baking soda, baking powder, and salt to a sifter and slowly sift over the wet ingredients while mixing with a hand-held or standing mixer. If you don’t have a sifter, simply mix dry ingredients in another bowl and add to the wet mixture while beating. Beat until no large lumps remain. It should be creamy and pourable. Taste and adjust sweetness as needed, adding more sugar if desired (I found it plenty sweet).",
+    "Divide batter evenly between your cake pans or rectangular pan.",
+    "Bake 25-40 minutes, or until a toothpick inserted into the center comes out clean. Let cool completely before frosting.",
+    "While cooling, prepare frosting by beating together all ingredients until light and fluffy, adding the powdered sugar in small amounts until you reach your desired consistency and sweetness. If it becomes too thick, add more almond milk. If it's too thin, add more cocoa powder or powdered sugar.",
+    "Once the cake is cooled, frost generously with buttercream frosting, adding a thick layer between the top and bottom layers (if doing a 2-layer cake). Alternatively, omit the frosting and dust with cocoa powder.",
+    "Serve with a scoop of dairy-free ice cream, a drizzle of chocolate, or caramel sauce, coconut whipped cream or a glass of almond milk!"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 slices",
+    "calories": "524 kcal",
+    "carbohydrateContent": "74 g",
+    "proteinContent": "4.8 g",
+    "fatContent": "26 g",
+    "saturatedFatContent": "15 g",
+    "fiberContent": "5.1 g",
+    "sugarContent": "51 g"
+  }
+}

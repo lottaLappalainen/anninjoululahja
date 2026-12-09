@@ -1,0 +1,76 @@
+{
+  "id": "italialainen-yrtti-tofupelti-vsog",
+  "url": "https://minimalistbaker.com/italian-tofu-veggie-sheet-pan-meal/",
+  "research": {
+    "fi": "Italialainen yrtti-tofupelti",
+    "title": "Italian Herb Tofu & Vegetable Sheet Pan Meal",
+    "source": "Minimalist Baker",
+    "url": "https://minimalistbaker.com/italian-tofu-veggie-sheet-pan-meal/",
+    "lang": "en",
+    "diet": "vegaani",
+    "meals": [
+      "päivällinen",
+      "lounas"
+    ],
+    "ingredientCat": "Tofu",
+    "proteinG": 17.7,
+    "carbsG": 31.9,
+    "kcal": 342,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:34.352Z",
+  "format": "structured",
+  "name": "Italian Herb Tofu & Winter Vegetable Sheet Pan Meal",
+  "yield": [
+    "4",
+    "4 (servings)"
+  ],
+  "totalTime": "PT60M",
+  "prepTime": "PT15M",
+  "cookTime": "PT45M",
+  "ingredients": [
+    "6 cups butternut squash, peeled and sliced into 1-inch cubes",
+    "3 cups red cabbage, cut into 1/2-inch strips ((1/2 cabbage yields ~3 cups or 290g))",
+    "1 large red onion, peeled and sliced into 8-10 wedges through the root end ((1 onion yields ~2 cups or 240g sliced))",
+    "2 Tbsp olive oil",
+    "2 tsp tamari ((or soy sauce // ensure gluten-free as needed))",
+    "1 (14-oz.) package extra-firm tofu",
+    "3 Tbsp balsamic vinegar ((NOT glaze))",
+    "1 ½ Tbsp tamari ((or soy sauce // ensure gluten-free as needed))",
+    "1 ½ Tbsp olive oil",
+    "1 ½ Tbsp tomato paste",
+    "1 Tbsp Italian herb seasoning ((basil + oregano + thyme))",
+    "4-5 small cloves garlic, crushed or minced ((4-5 cloves yield ~2 tsp crushed))",
+    "Garlicky Hummus Sauce",
+    "Chopped parsley"
+  ],
+  "instructions": [
+    "Preheat your oven to 425 F (218 C) and set out a large baking sheet.",
+    "VEGGIES: To a large mixing bowl add cubed squash, cabbage, red onion, olive oil, and tamari. Toss well to coat.",
+    "Spread the vegetables out onto the baking sheet (and set the bowl aside — you can use it for the tofu). Roast for 15-20 minutes, until the vegetables begin to soften.",
+    "TOFU: Meanwhile, prepare the tofu. Wrap your extra-firm tofu in an absorbent towel. Set something heavy on top — like a cast iron skillet — to press out extra moisture for 15 minutes. Alternatively, use a tofu press.",
+    "To the now empty mixing bowl, add the balsamic vinegar, tamari, olive oil, tomato paste, Italian herb seasoning, and minced garlic. Whisk well to combine.",
+    "Next, crumble the tofu into pieces less than 1/2 inch in size and add them to the sauce, stirring well to coat.",
+    "Once the vegetables are soft, stir them and top with the prepared tofu. Roast for 25-30 minutes more, stirring occasionally, until the tofu is crispy and the vegetables are tender and caramelizing at the edges.",
+    "Serve with Garlicky Hummus Sauce or 3-Ingredient Tahini Sauce and freshly chopped parsley (optional).",
+    "Store leftovers in an airtight container in the refrigerator for up to 3 days."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 serving",
+    "calories": "342 kcal",
+    "carbohydrateContent": "31.9 g",
+    "proteinContent": "17.7 g",
+    "fatContent": "19.1 g",
+    "saturatedFatContent": "2.9 g",
+    "sodiumContent": "535 mg",
+    "fiberContent": "7.8 g",
+    "sugarContent": "11.8 g",
+    "unsaturatedFatContent": "15.3 g"
+  }
+}

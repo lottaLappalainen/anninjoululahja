@@ -1,0 +1,49 @@
+{
+  "id": "proteiinipatukat-cqto",
+  "url": "https://www.kotikokki.net/reseptit/nayta/59540/Proteiinipatukat/",
+  "research": {
+    "fi": "Proteiinipatukat",
+    "title": "Proteiinipatukat",
+    "source": "Kotikokki",
+    "url": "https://www.kotikokki.net/reseptit/nayta/59540/Proteiinipatukat/",
+    "lang": "fi",
+    "diet": "kasvis",
+    "meals": [
+      "välipala"
+    ],
+    "ingredientCat": "Välipalat ja jälkiruoat",
+    "proteinG": 12.8,
+    "carbsG": 7.5,
+    "kcal": 220,
+    "nutritionBasis": "source",
+    "serving": "1 bar",
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:37.431Z",
+  "format": "structured",
+  "name": "Proteiinipatukat",
+  "yield": "4 annosta",
+  "totalTime": null,
+  "prepTime": "",
+  "cookTime": "",
+  "ingredients": [
+    "1dl sokeroimatonta maapähkinävoita (saa esim. Lidlistä)",
+    "1dl heraproteiinijauhetta (esim. Fast Hera 80)",
+    "1-2tl hermesetas-jauhetta",
+    "2rkl kaakaojauhetta",
+    "½dl kaurahiutaleita (voit halutessasi vaihtaa kookoshiutaleihin tms.)",
+    "1-2rkl vettä"
+  ],
+  "instructions": [
+    "Lämmitä maapähkinävoita hetki mikrossa siten että siitä tulee juoksevaa. Sekoita kuiva-aineet keskenään ja sitten maapähkinävoin joukkoon. Lisää vettä vain senverran että massa pysyy kasassa. Muotoile massasta tiiviitä patukoita. Säilytä jääkaapissa ilmatiiviissä astiassa.",
+    "Lisäsin pinnalle kaurahiutaleita koska näyttivät epämääräisemmiltä kuin mämmi ;)",
+    "Voit lisätä halutessasi patukoihin 1 rkl pehmeätä voita jos haluat siitä aromia - lisää siinä tapauksessa hiukan enemmän proteiinijauhetta että massa pysyy tiiviinä.",
+    "Olivat tosi pähkinäisen makuisia - kuten arvata saattaa, eli voit kokeilla lisätä hiukan enemmän myös makeutusainetta. (Tosin nämä ovat parempia seuraavana päivänä jääkaapista kuin heti huoneenlämpiminä - ja makeuskin minuun makuuni paremmin seuraavana päivänä riittävä)",
+    "Energiasisältö per patukka (ilman voita, mutta 2 tl makeutusainetta):220,25 kcal, proteiini 12,83g, hiilihydr. 7,51g, rasva 15,93g/ josta tyydyttyneet 3,495g, kuitua noin 1,125g",
+    ""
+  ],
+  "nutrition": null
+}

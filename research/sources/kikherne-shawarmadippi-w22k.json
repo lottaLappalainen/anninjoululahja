@@ -1,0 +1,82 @@
+{
+  "id": "kikherne-shawarmadippi-w22k",
+  "url": "https://minimalistbaker.com/chickpea-shawarma-dip/",
+  "research": {
+    "fi": "Kikherne-shawarmadippi",
+    "title": "Chickpea Shawarma Dip",
+    "source": "Minimalist Baker",
+    "url": "https://minimalistbaker.com/chickpea-shawarma-dip/",
+    "lang": "en",
+    "diet": "vegaani",
+    "meals": [
+      "välipala"
+    ],
+    "ingredientCat": "Välipalat ja jälkiruoat",
+    "proteinG": 9.6,
+    "carbsG": 22.6,
+    "kcal": 238,
+    "nutritionBasis": "source",
+    "serving": "1/3 cup",
+    "highCarb": false,
+    "popularity": "4.99 ★ (107)",
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:38.177Z",
+  "format": "structured",
+  "name": "Chickpea Shawarma Dip",
+  "yield": [
+    "6",
+    "6 (~1/3-cup servings)"
+  ],
+  "totalTime": "PT30M",
+  "prepTime": "PT10M",
+  "cookTime": "PT20M",
+  "ingredients": [
+    "1 (15-oz.) can chickpeas ((well drained))",
+    "1 Tbsp olive or avocado oil",
+    "1 tsp coconut sugar",
+    "1/2 tsp smoked paprika",
+    "1/2 tsp ground cumin",
+    "1/2 tsp ground turmeric",
+    "1/2 tsp dried oregano",
+    "1/2 tsp sea salt",
+    "1/4 tsp black pepper",
+    "1/4 cup hummus ((store-bought or DIY))",
+    "1 Tbsp lemon juice",
+    "3/4 - 1 tsp dried dill ((or sub 2-3 tsp fresh per 3/4-1 tsp dried))",
+    "3 cloves garlic, minced ((3 cloves yield ~1 ½ Tbsp))",
+    "Water or unsweetened almond milk ((to thin))",
+    "1 cup packed finely chopped parsley",
+    "1/2 cup diced cherry or roma tomatoes",
+    "1/4 cup diced red onion",
+    "1 Tbsp lemon juice",
+    "1 Tbsp olive oil",
+    "1 pinch each sea salt and black pepper",
+    "16 ounces hummus (store-bought or DIY)",
+    "Pita chips or fresh pita",
+    "Naan ((or gluten-free naan))",
+    "Vegetables ((cucumber, red pepper, etc.))",
+    "Chili garlic sauce (I love Huy Fong Foods brand)"
+  ],
+  "instructions": [
+    "Preheat oven to 375 degrees F (190 C) and add well-drained chickpeas to a mixing bowl.",
+    "Top with oil, sugar, and spices* and toss to combine. Then spread on a bare or parchment-lined baking sheet. Bake for 20-22 minutes or until deep golden brown and fragrant. Set aside.",
+    "In the meantime, prepare your sauce by adding all ingredients to a mixing bowl and whisking to combine, only adding enough water or almond milk to thin so it’s pourable. Taste and adjust seasonings as needed. Add more garlic for more zing, salt for savoriness, lemon juice for freshness, and dill for a more intense herb flavor. I found mine didn’t need anything else.",
+    "Lastly, prepare parsley-tomato salad by adding parsley, tomato, and onion to a small mixing bowl and dressing with lemon juice, olive oil, salt, and pepper. Toss and set aside.",
+    "To serve, spread hummus on a serving platter and top with roasted chickpeas, parsley salad, and garlic dill sauce. I also love garnishing mine with chili garlic sauce for extra heat! Perfect with pita, naan, pita chips, or veggies of choice.",
+    "Best when fresh, though leftovers keep in the refrigerator up to 3 days (store hummus, salad, chickpeas, and sauce separately for best results)."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 (one-third-cup) serving",
+    "calories": "238 kcal",
+    "carbohydrateContent": "22.6 g",
+    "proteinContent": "9.6 g",
+    "fatContent": "13.7 g",
+    "saturatedFatContent": "2 g",
+    "sodiumContent": "490 mg",
+    "fiberContent": "8 g",
+    "sugarContent": "2.6 g"
+  }
+}

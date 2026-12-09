@@ -1,0 +1,71 @@
+{
+  "id": "raejuustokakku-nssr",
+  "url": "https://www.sweetashoney.co/cottage-cheese-cake/",
+  "research": {
+    "fi": "Raejuustokakku",
+    "title": "Cottage Cheese Cake",
+    "source": "Sweet As Honey",
+    "url": "https://www.sweetashoney.co/cottage-cheese-cake/",
+    "lang": "en",
+    "diet": "kasvis",
+    "meals": [
+      "jälkiruoka"
+    ],
+    "ingredientCat": "Välipalat ja jälkiruoat",
+    "proteinG": 10.7,
+    "carbsG": 6,
+    "kcal": 107,
+    "nutritionBasis": "estimate",
+    "serving": "1 slice",
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:38.656Z",
+  "format": "structured",
+  "name": "Cottage Cheese Cake",
+  "yield": [
+    "10",
+    "10 slices"
+  ],
+  "totalTime": "PT355M",
+  "prepTime": "PT10M",
+  "cookTime": "PT45M",
+  "ingredients": [
+    "3 1/2 cups Cottage Cheese (full-fat cottage cheese)",
+    "4 large Eggs",
+    "2/3 cup Granulated Sweetener (erythritol or sugar or 1 teaspoon stevia glycerite)",
+    "1/2 teaspoon Almond Extract",
+    "2 teaspoons Vanilla Extract",
+    "1 tablespoon Cornstarch",
+    "1 tablespoon Lemon Juice",
+    "1/4 teaspoon Salt",
+    "1/3 cup Berry Coulis"
+  ],
+  "instructions": [
+    "Preheat the oven to 350°F (180°C). Grease a 9-inch pie plate with butter or coconut oil. Set aside.",
+    "In a blender or food processor, add the cottage cheese, vanilla extract, lemon juice, salt, almond extract, cornstarch, and sweetener of choice.",
+    "Blend on medium-high speed using the tamper attachment of your blender to push the cottage cheese next to the blend and blend until smooth. It takes about 30-45 seconds. You can also use a food processor if your blender doesn't have a tamper tool.",
+    "Transfer the blended cottage cheese into a mixing bowl, and using a hand whisk, whisk in the eggs, one at a time on low-medium speed, until just combined. Don't overdo it. You can also add the whipped cottage cheese to the bowl of a stand mixer with the whisk attachment.",
+    "Pour the mixture onto the pie plate, and bake on the center rack for 45 minutes or until a toothpick inserted on the edge (2 cm from the edges) comes out clean. The top of the cake should be brown, the sides should be puffed up, but the center be jiggly.",
+    "Cool for 1 hour at room temperature in the pie plate (you won't unmold this cake), then film the dish with plastic wrap to prevent the top from drying and store overnight in the fridge or for at least 3 hours.",
+    "The next day, slice and serve with berry coulis and extra berries.",
+    "Store leftovers for up to 3-4 days. If it release the liquid at the bottom of the pan, store the leftover on absorbent paper."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 serving",
+    "calories": "106.9 kcal",
+    "carbohydrateContent": "3.6 g",
+    "fiberContent": "0.01 g",
+    "proteinContent": "10.7 g",
+    "fatContent": "5.1 g",
+    "saturatedFatContent": "1.9 g",
+    "transFatContent": "0.01 g",
+    "cholesterolContent": "86.9 mg",
+    "sodiumContent": "318.2 mg",
+    "sugarContent": "2.2 g",
+    "unsaturatedFatContent": "1.8 g"
+  }
+}

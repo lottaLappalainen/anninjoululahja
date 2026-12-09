@@ -1,0 +1,59 @@
+{
+  "id": "rahkapiirakka-hkua",
+  "url": "https://www.valio.fi/reseptit/rahkapiirakka/",
+  "research": {
+    "fi": "Rahkapiirakka",
+    "title": "Rahkapiirakka",
+    "source": "Valio",
+    "url": "https://www.valio.fi/reseptit/rahkapiirakka/",
+    "lang": "fi",
+    "diet": "kasvis",
+    "meals": [
+      "jälkiruoka"
+    ],
+    "ingredientCat": "Välipalat ja jälkiruoat",
+    "proteinG": 7.4,
+    "carbsG": 25.8,
+    "kcal": 208,
+    "nutritionBasis": "source",
+    "serving": "100 g piece",
+    "highCarb": false,
+    "popularity": "A Finnish classic",
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:38.432Z",
+  "format": "structured",
+  "name": "Rahkapiirakka",
+  "yield": "1, 1 uunipellillinen",
+  "totalTime": "PT1H30M",
+  "prepTime": "PT1H10M",
+  "cookTime": "PT20M",
+  "ingredients": [
+    "3 dl Valio Eila® maitojuomaa 3%",
+    "½ palaa (25 g) hiivaa",
+    "1¼ dl sokeria",
+    "½ tl suolaa",
+    "2 tl kardemummaa",
+    "1 kananmuna",
+    "8 dl vehnäjauhoja",
+    "¾ dl Valio Oivariini® juoksevaa",
+    "2 kananmunaa",
+    "1 rasia (500 g) Valio maitorahkaa",
+    "2 dl Valio Keittiön vispikermaa",
+    "1¼ dl sokeria",
+    "2 tl vaniljasokeria",
+    "½ dl sitruunamehua"
+  ],
+  "instructions": [
+    "Aloita rahkapiirakan valmistaminen liuottamalla hiiva kädenlämpöiseen maitoon. Lisää sokeri, suola, kardemumma ja muna. Vatkaa sekaan puolet vehnäjauhoista. Lisää Oivariini ja loput jauhot.",
+    "Taputtele jauhotetulla kädellä tai kauli taikina uunipannulle leivinpaperille. Nosta taikinaa myös reunoille. Kohota liinan alla vedottomassa paikassa 30 - 45 min.",
+    "Valmista rahkapiirakan täyte: Riko munat kulhoon. Vatkaa rakenne rikki ja erota voiteluun n. 1 rkl. Sekoita rahka munien joukkoon. Lisää kerma, sokerit ja sitruunamehu. Sekoita tasaiseksi.",
+    "Painele kohonneen taikinan reunoja ylöspäin sormella. Voitele reuna munalla. Kaada rahkaseos taikinan päälle.",
+    "Paista rahkapiirakkaa uunin keskiosassa 200 asteessa n. 20 min tai kunnes se on kypsä."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "208 kcal"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "mini-frittatamuffinit-dbls",
+  "url": "https://www.loveandlemons.com/veggie-frittata-muffins/",
+  "research": {
+    "fi": "Mini-frittatamuffinit",
+    "title": "Mini Frittata Muffins",
+    "source": "Love and Lemons",
+    "url": "https://www.loveandlemons.com/veggie-frittata-muffins/",
+    "lang": "en",
+    "diet": "kasvis",
+    "meals": [
+      "aamiainen",
+      "välipala"
+    ],
+    "ingredientCat": "Aamiainen",
+    "proteinG": 16,
+    "carbsG": 4,
+    "kcal": 198,
+    "nutritionBasis": "estimate",
+    "serving": "3 muffins",
+    "highCarb": false,
+    "popularity": "4.92 ★ (24)",
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:37.583Z",
+  "format": "structured",
+  "name": "Veggie Frittata Muffins",
+  "yield": [
+    "12",
+    "12 muffins"
+  ],
+  "totalTime": "PT30M",
+  "prepTime": "PT10M",
+  "cookTime": "PT20M",
+  "ingredients": [
+    "Cooking spray or olive oil (for the pan)",
+    "8 large eggs",
+    "⅓ cup unsweetened almond milk",
+    "1 garlic clove (minced)",
+    "¼ teaspoon Dijon mustard (I like Sir Kensington's)",
+    "2 to 4 tablespoons chopped fresh dill",
+    "½ teaspoon sea salt",
+    "Freshly ground black pepper",
+    "2 small kale leaves (finely shredded)",
+    "1 cup halved cherry tomatoes",
+    "¼ cup chopped scallions",
+    "⅓ cup crumbled feta cheese"
+  ],
+  "instructions": [
+    "Preheat the oven to 350°F and brush a nonstick muffin pan with olive oil or nonstick cooking spray.",
+    "In a large bowl, whisk together the eggs, milk, garlic, mustard, most of the dill (reserve a little for garnish), salt, and several grinds of pepper. Pour just a bit of the egg mixture into the bottom of each muffin cup. Divide the kale, tomatoes, scallions, and feta into each cup then pour the remaining egg mixture on top.",
+    "Bake for 20 to 22 minutes, or until the eggs are set. Season with salt and pepper to taste and garnish with the remaining dill. Store any remaining frittatas in the fridge."
+  ],
+  "nutrition": null
+}

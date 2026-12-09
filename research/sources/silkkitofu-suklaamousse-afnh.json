@@ -1,0 +1,67 @@
+{
+  "id": "silkkitofu-suklaamousse-afnh",
+  "url": "https://nutriciously.com/tofu-chocolate-mousse/",
+  "research": {
+    "fi": "Silkkitofu-suklaamousse",
+    "title": "Silken Tofu Chocolate Mousse",
+    "source": "Nutriciously",
+    "url": "https://nutriciously.com/tofu-chocolate-mousse/",
+    "lang": "en",
+    "diet": "vegaani",
+    "meals": [
+      "jälkiruoka"
+    ],
+    "ingredientCat": "Välipalat ja jälkiruoat",
+    "proteinG": 6,
+    "carbsG": 17,
+    "kcal": 129,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": false,
+    "popularity": "4.69 ★ (38)",
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:38.460Z",
+  "format": "structured",
+  "name": "Best Silken Tofu Chocolate Mousse (Fluffy & Vegan)",
+  "yield": [
+    "4"
+  ],
+  "totalTime": "PT75M",
+  "prepTime": "PT15M",
+  "cookTime": null,
+  "ingredients": [
+    "1 cup dates (pitted and soaked (150 g))",
+    "1 cup silken tofu (250 g)",
+    "1 cup dark chocolate (melted (140 g))",
+    "½ cup aquafaba/chickpea liquid (120 ml)",
+    "½ tsp cream of tartar (optional)",
+    "Shredded coconut",
+    "Dark chocolate shavings",
+    "Raspberries",
+    "Coconut whipped cream"
+  ],
+  "instructions": [
+    "Drain your soaked and pitted dates well, then place them into a food processor and pulse to obtain a puree.",
+    "Add the silken tofu and melted dark chocolate, then process again until a creamy batter forms.",
+    "Pour the aquafaba and cream of tartar (if using) into a medium-sized bowl and whip with a hand mixer to obtain a frothy mixture. This may take a couple of minutes, so don’t worry!",
+    "Slowly add the chocolate mixture from the food processor into the fluffy aquafaba. Gently whisk with a spoon to incorporate until you have a creamy chocolate mousse.",
+    "Divide into glasses and refrigerate for at least an hour before serving.",
+    "Garnish with the recommended toppings or any toppings of choice."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "129 kcal",
+    "carbohydrateContent": "17 g",
+    "proteinContent": "6 g",
+    "fatContent": "4 g",
+    "saturatedFatContent": "2 g",
+    "cholesterolContent": "1 mg",
+    "sodiumContent": "7 mg",
+    "fiberContent": "4 g",
+    "sugarContent": "7 g",
+    "unsaturatedFatContent": "2 g",
+    "servingSize": "1 serving"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "tandoori-tofu-uunipellilla-bysn",
+  "url": "https://minimalistbaker.com/tandoori-tofu-sheet-pan-dinner/",
+  "research": {
+    "fi": "Tandoori-tofu uunipellillä",
+    "title": "Tandoori Tofu Sheet Pan Dinner",
+    "source": "Minimalist Baker",
+    "url": "https://minimalistbaker.com/tandoori-tofu-sheet-pan-dinner/",
+    "lang": "en",
+    "diet": "vegaani",
+    "meals": [
+      "päivällinen",
+      "lounas"
+    ],
+    "ingredientCat": "Tofu",
+    "proteinG": 19.7,
+    "carbsG": 62,
+    "kcal": 493,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": true,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:34.361Z",
+  "format": "structured",
+  "name": "Tandoori Tofu Sheet Pan Dinner",
+  "yield": [
+    "2"
+  ],
+  "totalTime": "PT50M",
+  "prepTime": "PT20M",
+  "cookTime": "PT30M",
+  "ingredients": [
+    "7 ounces extra-firm tofu, drained and pressed",
+    "2 small (~1/2 lb each) sweet potatoes, cut into 1-inch wedges",
+    "2 cups small cauliflower florets",
+    "1/2 medium red onion, halved and thinly sliced ((1 medium onion yields ~100 g or 1 cup sliced))",
+    "2 Tbsp olive or avocado oil",
+    "2 Tbsp Tandoori Spice Mix ((or store-bought))",
+    "1/2 tsp sea salt",
+    "Easy Green Chutney"
+  ],
+  "instructions": [
+    "Preheat oven to 425 F (218 C) and line a large baking sheet with parchment paper (if making a larger batch, use multiple baking sheets to avoid overcrowding the pan).",
+    "Wrap your extra firm tofu in an absorbent towel. Set something heavy on top — like a cast iron skillet — to press out extra moisture for 15 minutes. Alternatively, use a tofu press.",
+    "Meanwhile, prepare the vegetables. Cut the sweet potatoes into 1-inch wedges, the cauliflower into small florets, and thinly slice the red onion. Place the veggies on the parchment-lined baking sheet in two sections: 1) sweet potatoes and 2) red onion and cauliflower. Crumble the tofu into pieces less than 1/2-inch in size and arrange the tofu crumbles next to the veggies.",
+    "Drizzle the veggies and tofu with olive (or avocado) oil and sprinkle evenly with tandoori spice mix and salt. Use your hands to toss each section (veggies, sweet potatoes, and tofu separately), to fully coat with oil and seasonings. Add more of either as needed.",
+    "Bake for 20 minutes, toss, and bake an additional 10-15 minutes or until the sweet potatoes and cauliflower are golden brown and tender and the tofu is slightly crispy.",
+    "If serving with chutney, prepare it while the veggies and tofu are cooking.",
+    "Serve warm garnished with chutney of choice (optional).",
+    "Leftovers will keep stored in a sealed container in the refrigerator (chutney stored separately) for 2-3 days. Reheat in a skillet until warm. Not freezer friendly."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 serving",
+    "calories": "493 kcal",
+    "carbohydrateContent": "62 g",
+    "proteinContent": "19.7 g",
+    "fatContent": "20.9 g",
+    "saturatedFatContent": "3.3 g",
+    "sodiumContent": "762 mg",
+    "fiberContent": "11.1 g",
+    "sugarContent": "15.6 g",
+    "unsaturatedFatContent": "16.6 g"
+  }
+}

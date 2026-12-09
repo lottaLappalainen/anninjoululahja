@@ -1,0 +1,60 @@
+{
+  "id": "kikherne-cookie-dough-h6fg",
+  "url": "https://plantyou.com/vegan-cookie-dough/",
+  "research": {
+    "fi": "Kikherne-\"cookie dough\"",
+    "title": "Vegan Cookie Dough",
+    "source": "PlantYou",
+    "url": "https://plantyou.com/vegan-cookie-dough/",
+    "lang": "en",
+    "diet": "vegaani",
+    "meals": [
+      "jälkiruoka",
+      "välipala"
+    ],
+    "ingredientCat": "Välipalat ja jälkiruoat",
+    "proteinG": 10.2,
+    "carbsG": 34.3,
+    "kcal": 311,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": false,
+    "popularity": "4.93 ★ (13)",
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:38.436Z",
+  "format": "structured",
+  "name": "Vegan Cookie Dough",
+  "yield": [
+    "6"
+  ],
+  "totalTime": "PT15M",
+  "prepTime": "PT5M",
+  "cookTime": null,
+  "ingredients": [
+    "1½ cups Canned Chickpeas (Drained & Rinsed)",
+    "½ cup All Natural Peanut Butter",
+    "¼ cup Maple Syrup",
+    "1 tsp Vanilla Extract",
+    "½ cup Organic Dark Chocolate Chips",
+    "1 tbsp Oats"
+  ],
+  "instructions": [
+    "Drain and rinse your chickpeas.",
+    "Place chickpeas, peanut butter, maple syrup, and vanilla extract and oats in a food processor. Process until smooth.",
+    "Transfer cookie dough to a bowl and stir in chocolate chips. Divide into bowls, or roll into balls. Enjoy!"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "311 kcal",
+    "carbohydrateContent": "34.3 g",
+    "proteinContent": "10.2 g",
+    "fatContent": "17 g",
+    "saturatedFatContent": "5.4 g",
+    "sodiumContent": "102.9 mg",
+    "fiberContent": "5.5 g",
+    "sugarContent": "19.1 g",
+    "servingSize": "1 serving"
+  }
+}

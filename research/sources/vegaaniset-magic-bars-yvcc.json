@@ -1,0 +1,79 @@
+{
+  "id": "vegaaniset-magic-bars-yvcc",
+  "url": "https://www.veganricha.com/magic-bars/",
+  "research": {
+    "fi": "Vegaaniset \"magic bars\" (tofu-taatelimaito)",
+    "title": "Vegan Magic Bars",
+    "source": "Vegan Richa",
+    "url": "https://www.veganricha.com/magic-bars/",
+    "lang": "en",
+    "diet": "vegaani",
+    "meals": [
+      "jälkiruoka",
+      "välipala"
+    ],
+    "ingredientCat": "Välipalat ja jälkiruoat",
+    "proteinG": 8,
+    "carbsG": 28,
+    "kcal": 388,
+    "nutritionBasis": "source",
+    "serving": "1 bar",
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:38.759Z",
+  "format": "structured",
+  "name": "Vegan Magic Bars",
+  "yield": [
+    "9"
+  ],
+  "totalTime": "PT86M",
+  "prepTime": "PT20M",
+  "cookTime": "PT36M",
+  "ingredients": [
+    "1 cup almond flour",
+    "2 tablespoons tapioca starch",
+    "2 tablespoons hemp seeds (or more, to taste)",
+    "1/4 teaspoon salt",
+    "1/2 teaspoon vanilla extract (or vanilla powder)",
+    "2 tablespoons coconut oil",
+    "3 tablespoons maple syrup",
+    "3 ounces silken or firm tofu (use 2 ounces if you want the condensed milk layer to be more sticky-sweet)",
+    "5 dates (pitted)",
+    "2 tablespoons almond butter",
+    "3 tablespoons sugar (or use 4 tablespoons for sweeter)",
+    "1 teaspoon vanilla extract (or vanilla powder)",
+    "2 teaspoons cornstarch",
+    "2 to 4 tablespoons water",
+    "1 cup Pecans",
+    "1 cup Coconut",
+    "1/2 cup Chocolate chips"
+  ],
+  "instructions": [
+    "## Make the crust.",
+    "Preheat the oven to 345°F (174° C). Line an 8 x 8”, 9 x 9”, or 9 x 6” baking pan or baking dish with parchment.",
+    "Add the almond flour, tapioca starch, hemp seeds, salt, and vanilla powder, if you're using dry vanilla, into a bowl. Press and mix so that you break down all the almond flour lumps. Then add in the coconut oil and maple syrup, along with the vanilla extract, if you were using extract. Mix that in until you get a dough. Initially, the dough will be pretty sticky, but as it sits for a few minutes, it'll become less sticky. You can also stick it in the freezer for 5 to 10 minutes, so that it's a bit less sticky.",
+    "Press the dough into the parchment-lined baking dish. Press it with your hands or a spatula and press it all around. It will take a minute or so for the dough to easily spread out. Then even it out with your hands or a spatula. Take a fork and poke some holes in it, then bake for 11 to 13 minutes, or until golden on top.",
+    "## Meanwhile, make the condensed milk mixture.",
+    "If you're toasting the coconut and pecans, do that over medium to medium-low heat. You want to toast them separately. Toast the coconut until it changes color to golden, and toast the pecans for 2 to 3 minutes, until they start to smell a little nutty. This is optional, but it does add a lot more flavor to the bars.",
+    "Add all of the condensed milk ingredients to a blender with 2 tablespoons of the water to start, and blend until smooth. Depending on the tofu that you're using and the almond butter, you might need to add more water. Add 1 tablespoon more water at a time, until the mixture starts to blend easily. You don't want to add too much water. You just want it to become a nice, thick cream. Once the mixture is blended evenly, set that aside.",
+    "## Assemble and bake the magic bars.",
+    "Take the crust out of the oven. Top it with the chopped pecans, chocolate chips, and coconut and spread them all over the crust. You can add more nuts and seeds, as well, to your magic bars. Then drizzle the condensed milk all over. Bake these bars for 25 to 35 minutes. Check in the middle. The condensed milk should not be liquid. It won't be solid, but it should not be in the same liquid state that you put it in. It should be somewhat set.",
+    "Take the magic bars out of the oven and let them cool for about 15 minutes. Then, remove them from the baking dish and let them cool for some more time. To speed up the cooling, you can put them in the fridge for 15 to 30 minutes. Then, slice the bars and serve them."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "388 kcal",
+    "carbohydrateContent": "28 g",
+    "proteinContent": "8 g",
+    "fatContent": "30 g",
+    "saturatedFatContent": "11 g",
+    "sodiumContent": "77 mg",
+    "fiberContent": "5 g",
+    "sugarContent": "19 g",
+    "unsaturatedFatContent": "10 g",
+    "servingSize": "1 serving"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "yhden-annoksen-proteiinibrownie-bjd2",
+  "url": "https://www.sweetashoney.co/single-serve-protein-brownie/",
+  "research": {
+    "fi": "Yhden annoksen proteiinibrownie",
+    "title": "Single-Serve Protein Brownie",
+    "source": "Sweet As Honey",
+    "url": "https://www.sweetashoney.co/single-serve-protein-brownie/",
+    "lang": "en",
+    "diet": "kasvis",
+    "meals": [
+      "jälkiruoka"
+    ],
+    "ingredientCat": "Välipalat ja jälkiruoat",
+    "proteinG": 19.7,
+    "carbsG": 20,
+    "kcal": 240,
+    "nutritionBasis": "estimate",
+    "serving": null,
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:38.571Z",
+  "format": "structured",
+  "name": "Single Serve Protein Brownie",
+  "yield": [
+    "1",
+    "1 brownie"
+  ],
+  "totalTime": "PT25M",
+  "prepTime": "PT10M",
+  "cookTime": "PT15M",
+  "ingredients": [
+    "1/3 cup Greek Yogurt ((note 1))",
+    "1 large Egg ((note 2))",
+    "3 tablespoons Unsweetened Cocoa Powder ((note 3))",
+    "1 tablespoon Peanut Butter ((note 4))",
+    "1-2 tablespoons Granulated Sweetener ((note 5))"
+  ],
+  "instructions": [
+    "Preheat the oven to 350 °F (180 °C) or skip if using the air fryer method. Line a small rectangle glass container, mine is 9-inch x 3.5-inch big, with lightly oiled parchment paper. Make sure it's oven or air fryer safe.",
+    "In a mixing bowl, whisk the Greek yogurt, egg, and peanut butter until smooth.",
+    "Whisk in the cocoa powder until the mixture is consistent with no lumps of cocoa showing.",
+    "Pour the batter into the prepared glass container and bake it at 350 °F (180 °C) for 15-18 minutes. You can also air fry it at the same temperature for 12-15 minutes until a pick inserted in the center comes out clean.",
+    "Let it cool down completely for 10 minutes in the pan, then for 1 hour on a rack for the best texture. For an even fudgier texture, pop it for 1 hour in the fridge."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 brownie",
+    "calories": "241.9 kcal",
+    "carbohydrateContent": "15.1 g",
+    "fiberContent": "6.3 g",
+    "proteinContent": "19.7 g",
+    "fatContent": "15.3 g",
+    "saturatedFatContent": "4.5 g",
+    "transFatContent": "0.02 g",
+    "cholesterolContent": "189.3 mg",
+    "sodiumContent": "166.8 mg",
+    "sugarContent": "4.3 g",
+    "unsaturatedFatContent": "9.6 g"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "kasviswokki-rapealla-tofulla-pizz",
+  "url": "https://yhteishyva.fi/reseptit/kasviswokki/recipe-2138",
+  "research": {
+    "fi": "Kasviswokki rapealla tofulla",
+    "title": "Kasviswokki",
+    "source": "Yhteishyvä",
+    "url": "https://yhteishyva.fi/reseptit/kasviswokki/recipe-2138",
+    "lang": "fi",
+    "diet": "vegaani",
+    "meals": [
+      "päivällinen",
+      "lounas"
+    ],
+    "ingredientCat": "Tofu",
+    "proteinG": 15,
+    "carbsG": 47.8,
+    "kcal": 442,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:35.094Z",
+  "format": "structured",
+  "name": "Kasviswokki",
+  "yield": "4 portion",
+  "totalTime": "PT30M",
+  "prepTime": null,
+  "cookTime": null,
+  "ingredients": [
+    "270 g (1 pkt) maustamatonta tofua",
+    "1 kpl valkosipulinkynsi",
+    "2 kpl Sipulia",
+    "200 g (2 kpl) porkkanoita",
+    "200 g parsakaalia",
+    "200 g keräkaalia",
+    "1 kpl lime",
+    "2 rkl soijakastiketta",
+    "2 rkl makeaa chilikastiketta",
+    "1 tl sokeria",
+    "4 rkl rypsiöljyä",
+    "1 kpl (ruukku) korianteria",
+    "100 - 200 g nuudeleita"
+  ],
+  "instructions": [
+    "Kuivaa tofua talouspaperin välissä, pienen painon alla 15 minuuttia. Kuutioi tofu.",
+    "Kuori ja hienonna valkosipuli ja sipuli. Huuhtele kasvikset. Kuori ja suikaloi sipuli ja porkkanat. Paloittele parsakaali ja suikaloi kaali.",
+    "Yhdistä kulhossa limen mehu, soija, chilikastike ja sokeri.",
+    "Kuumenna 2 rkl öljyä pannulla ja paista tofupalat rapeiksi. Siirrä tofu pois pannulta, lisää öljyä ja paista sipuleita ja porkkanoita hetki. Lisää kaalit. Paista käännellen, kunnes kasvikset ovat puolikypsiä.",
+    "Laita tofut kasvisten joukkoon ja lisää kastike. Paista vielä hetki niin, että kasvikset ja tofut maustuvat kauttaaltaan.",
+    "Mausta ruoka hienonnetulla korianterilla ja lisää pakkauksen ohjeen mukaan keitetyt nuudelit."
+  ],
+  "nutrition": {
+    "calories": "442 kcal",
+    "carbohydrateContent": 191,
+    "fatContent": 75,
+    "fiberContent": 30,
+    "proteinContent": 60
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "raejuusto-suklaamousse-rbgz",
+  "url": "https://www.sweetashoney.co/cottage-cheese-mousse/",
+  "research": {
+    "fi": "Raejuusto-suklaamousse (3 ainesta)",
+    "title": "Cottage Cheese Mousse",
+    "source": "Sweet As Honey",
+    "url": "https://www.sweetashoney.co/cottage-cheese-mousse/",
+    "lang": "en",
+    "diet": "kasvis",
+    "meals": [
+      "jälkiruoka",
+      "välipala"
+    ],
+    "ingredientCat": "Välipalat ja jälkiruoat",
+    "proteinG": 25.8,
+    "carbsG": 15,
+    "kcal": 250,
+    "nutritionBasis": "estimate",
+    "serving": null,
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:38.564Z",
+  "format": "structured",
+  "name": "Cottage Cheese Mousse",
+  "yield": [
+    "1",
+    "1 serving"
+  ],
+  "totalTime": "PT10M",
+  "prepTime": "PT10M",
+  "cookTime": null,
+  "ingredients": [
+    "1 cup Cottage Cheese ((note 1))",
+    "2 1/2 tablespoons Unsweetened Cocoa Powder ((note 2))",
+    "2-3 tablespoons Maple Syrup ((note 3))"
+  ],
+  "instructions": [
+    "In a food processor or high-speed blender, add the 3 ingredients and blend on high speed until smooth and no pieces of cottage cheese curd can be seen.",
+    "You will have to stop the blender/food processor a few times, scrape down the sides of the bowl with a silicone spatula, and repeat until the right texture is achieved. If too thick to your liking, you can blend in 1 tablespoon of almond milk.",
+    "Taste, adjust by adding more maple syrup if too bitter. To add flavors, add 1/2 teaspoon of vanilla extract or a pinch of salt, and blend again to incorporate.",
+    "Serve with whipped cream, strawberries, or yogurt."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 serving (using sugar-free maple syrup)",
+    "calories": "244.3 kcal",
+    "carbohydrateContent": "18.3 g",
+    "fiberContent": "4.6 g",
+    "proteinContent": "25.8 g",
+    "fatContent": "10.7 g",
+    "saturatedFatContent": "4.6 g",
+    "cholesterolContent": "35.7 mg",
+    "sodiumContent": "749.3 mg",
+    "sugarContent": "5.8 g",
+    "unsaturatedFatContent": "2.5 g"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "raejuustotiramisu-tkur",
+  "url": "https://joytothefood.com/protein-tiramisu-recipe/",
+  "research": {
+    "fi": "Raejuustotiramisu",
+    "title": "Cottage Cheese Tiramisu",
+    "source": "Joy to the Food",
+    "url": "https://joytothefood.com/protein-tiramisu-recipe/",
+    "lang": "en",
+    "diet": "kasvis",
+    "meals": [
+      "jälkiruoka"
+    ],
+    "ingredientCat": "Välipalat ja jälkiruoat",
+    "proteinG": 10,
+    "carbsG": 21,
+    "kcal": 332,
+    "nutritionBasis": "source",
+    "serving": "1 slice",
+    "highCarb": false,
+    "popularity": "5.0 ★ (2), trending",
+    "note": "Uses raw egg yolks.",
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:38.701Z",
+  "format": "structured",
+  "name": "Cottage Cheese Tiramisu (A High-Protein Dessert)",
+  "yield": [
+    "9"
+  ],
+  "totalTime": "PT380M",
+  "prepTime": "PT20M",
+  "cookTime": null,
+  "ingredients": [
+    "2 1/4 cups heavy whipping cream",
+    "1/4 cup powdered sugar (can omit for less sweetness)",
+    "2 tsp ground coffee",
+    "1/4 cup collagen peptides (unflavored, optional for more protein)",
+    "5 egg yolks",
+    "½ cup sugar",
+    "16 oz cottage cheese",
+    "⅛ tsp almond extract",
+    "1 tsp vanilla extract",
+    "¼ tsp salt",
+    "2 packs Lady fingers (depending on pan size it will take 1-2 packs)",
+    "1.5 cups coffee (strongly brewed)",
+    "2 tbsp cocoa powder (extra dark if possible)",
+    "3 tbsp coffee liquor (like Kaluha, optional)"
+  ],
+  "instructions": [
+    "Brew a strong 1.5 cups coffee. When the coffee is done, pour into a wide bowl and mix with the 3 tbsp coffee liquor.While it's brewing, begin whipping the 2 1/4 cups heavy whipping cream. Once stiff peaks form, add the 1/4 cup powdered sugar and 2 tsp ground coffee. Store in the fridge until ready to use.",
+    "In a blender, combine 5 egg yolks, ½ cup sugar, 16 oz cottage cheese, ⅛ tsp almond extract, 1 tsp vanilla extract, and ¼ tsp salt until smooth to make the protein cream.",
+    "Remove 1/4th of the whipped cream and keep it in the fridge for now. Add the protein cream to the other 3/4ths of the whipped cream. Gently fold it in with a spatula, being careful to not deflate it too much. It doesn't need to be fully incorporated, just mostly.",
+    "Grab your pan and set up a layering station with the 2 packs Lady fingers, then the bowl of coffee, then the pan, and the protein whipped cream on the other side.",
+    "Now, dip each side of the lady finger into the coffee mixture for 2 seconds, or just until they feel slightly heavy. Then transfer to the bottom of the 9x13 dish. Repeat until you have a single layer of lady fingers on the entire bottom of the pan. There is an art to this because if dipped too long, they will fall apart.",
+    "Top the cookies with half of the protein whipped cream, spreading evenly to get it into all the nooks and crannies. Repeat the lady finger process, placing another even layer of the soaked cookies on top of the cream. Spread out the remaining protein whipped cream on top.Finally, grab your remaining whipped cream from the fridge and spread or pipe it evenly over the top.",
+    "Let this chill, covered, in the fridge for at least 6 hours, but preferably overnight. Dust with the 2 tbsp cocoa powder just before serving."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "332 kcal",
+    "carbohydrateContent": "21 g",
+    "proteinContent": "10 g",
+    "fatContent": "24 g",
+    "saturatedFatContent": "15 g",
+    "cholesterolContent": "179 mg",
+    "sodiumContent": "275 mg",
+    "fiberContent": "0.4 g",
+    "sugarContent": "17 g",
+    "unsaturatedFatContent": "8 g",
+    "servingSize": "1 serving"
+  }
+}

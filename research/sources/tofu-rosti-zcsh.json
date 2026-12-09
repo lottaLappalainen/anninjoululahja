@@ -1,0 +1,64 @@
+{
+  "id": "tofu-rosti-zcsh",
+  "url": "https://bosh.tv/recipes/protein-packed-tofu-hash-browns",
+  "research": {
+    "fi": "Tofu-rösti (hash browns)",
+    "title": "Protein Packed Tofu Hash Browns",
+    "source": "BOSH!",
+    "url": "https://bosh.tv/recipes/protein-packed-tofu-hash-browns",
+    "lang": "en",
+    "diet": "vegaani",
+    "meals": [
+      "aamiainen",
+      "lounas"
+    ],
+    "ingredientCat": "Aamiainen",
+    "proteinG": 15,
+    "carbsG": 25,
+    "kcal": 280,
+    "nutritionBasis": "estimate",
+    "serving": null,
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:34.283Z",
+  "format": "structured",
+  "name": "Protein Packed Tofu Hash Browns",
+  "yield": "4 servings",
+  "totalTime": "PT40M",
+  "prepTime": null,
+  "cookTime": "PT40M",
+  "ingredients": [
+    "50g plant-based butter",
+    "280g firm tofu, drained and well pressed",
+    "700g Maris Piper potatoes",
+    "1 tbsp flour",
+    "vegetable oil",
+    "Salt and pepper",
+    "1 red onion",
+    "100g cherry tomatoes",
+    "3 very ripe avocados",
+    "10g fresh coriander",
+    "2 limes",
+    "10g fresh coriander",
+    "50g coconut yoghurt",
+    "1 red chilli",
+    "pepper"
+  ],
+  "instructions": [
+    "Make the hash browns Melt the plant-based butter in a small pan. Peel and grate the potatoes and tofu into a large bowl, squeeze out as much liquid as you can by wringing the mix through a clean tea towel or with your hands, and then place them into a clean, dry bowl and season with salt and pepper. Pour the melted butter and flour over the mixture and stir until combined.",
+    "Make the avocado smash Finely dice the red onion, tomatoes and coriander. Peel the avocados and place into a large bowl, smash with a fork until soft and creamy (saving a few chunky bits). Once soft, squeeze in the juice of a lime and add a good pinch of salt, mix well before mixing through the diced red onion, cherry tomatoes and coriander. Taste and season with more salt and lime juice if needed. Place to one side until needed.",
+    "Shape the hash browns Get a heaped tablespoon of the grated mixture and compact it down very firmly with your hands to squeeze out any remaining liquid and form a tight patty - no larger than 10cm wide. Lay the patties down on a baking tray and chill down in a freezer for 15 minutes.",
+    "Cook the hash browns Place a frying pan over a medium heat and add enough vegetable oil to cover the bottom of the pan. To test the oil is hot enough for frying, stick the handle of a wooden spoon into the oil until you see rapid bubbles forming at the bottom. Add the fritters to the hot oil, being careful not to overcrowd the pan. Cook on one side until golden brown, this should take about 3-4 minutes. Once brown carefully flip the fritters over and repeat the process until all of the mixture is used. Remove excess oil by resting the cooked fritters briefly on kitchen paper.",
+    "To serve Roughly chop the coriander and slice the chilli. Scatter the hash browns around the edge of a plate and spoon over the avocado smash. Top with small dollops of yoghurt, some coriander, sliced red chilli and a pinch of pepper before serving."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "520 calories",
+    "proteinContent": "16g",
+    "fatContent": "34g",
+    "fiberContent": "12g"
+  }
+}

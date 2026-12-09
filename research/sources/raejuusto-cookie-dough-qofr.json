@@ -1,0 +1,66 @@
+{
+  "id": "raejuusto-cookie-dough-qofr",
+  "url": "https://www.sweetashoney.co/cottage-cheese-cookie-dough/",
+  "research": {
+    "fi": "Raejuusto-cookie dough",
+    "title": "Cottage Cheese Cookie Dough",
+    "source": "Sweet As Honey",
+    "url": "https://www.sweetashoney.co/cottage-cheese-cookie-dough/",
+    "lang": "en",
+    "diet": "kasvis",
+    "meals": [
+      "jälkiruoka",
+      "välipala"
+    ],
+    "ingredientCat": "Välipalat ja jälkiruoat",
+    "proteinG": 12.2,
+    "carbsG": 12,
+    "kcal": 200,
+    "nutritionBasis": "estimate",
+    "serving": null,
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:38.612Z",
+  "format": "structured",
+  "name": "Cottage Cheese Cookie Dough",
+  "yield": [
+    "4",
+    "4 servings (1/3 cup)"
+  ],
+  "totalTime": "PT5M",
+  "prepTime": "PT5M",
+  "cookTime": null,
+  "ingredients": [
+    "3/4 cup Cottage Cheese ((note 1))",
+    "1/4 scoop Vanilla Protein Powder ((note 2))",
+    "2 tablespoons PB2 Powdered Peanut Butter ((note 3))",
+    "3/4 cup Almond Flour ((note 4))",
+    "2 tablespoons Sugar-Free Maple Syrup ((note 5))",
+    "1-2 tablespoons Unsweetened Almond Milk",
+    "1/3 cup Sugar-Free Chocolate Chips ((note 6))"
+  ],
+  "instructions": [
+    "In a food processor, add all the ingredients except the chocolate chips.",
+    "Blend until the mixture is thick and smooth. If too thick, blend in 1-2 tablespoons of unsweetened almond milk to thin out.",
+    "Fold in chocolate chips and pulse in to incorporate evenly.",
+    "Transfer the cottage cheese mixture to a bowl.",
+    "Serve plain, or dip in strawberries, apple slices, or biscuits."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 serving",
+    "calories": "240.7 kcal",
+    "carbohydrateContent": "10.3 g",
+    "fiberContent": "4.5 g",
+    "proteinContent": "12.2 g",
+    "fatContent": "15.9 g",
+    "saturatedFatContent": "4.1 g",
+    "cholesterolContent": "5.5 mg",
+    "sodiumContent": "226.5 mg",
+    "sugarContent": "2.2 g",
+    "unsaturatedFatContent": "0.14 g"
+  }
+}

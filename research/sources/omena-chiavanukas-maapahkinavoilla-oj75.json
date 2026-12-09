@@ -1,0 +1,66 @@
+{
+  "id": "omena-chiavanukas-maapahkinavoilla-oj75",
+  "url": "https://www.skinnytaste.com/apple-chia-pudding/",
+  "research": {
+    "fi": "Omena-chiavanukas maapähkinävoilla",
+    "title": "Apple Chia Pudding with Peanut Butter",
+    "source": "Skinnytaste",
+    "url": "https://www.skinnytaste.com/apple-chia-pudding/",
+    "lang": "en",
+    "diet": "kasvis",
+    "meals": [
+      "jälkiruoka",
+      "aamiainen",
+      "välipala"
+    ],
+    "ingredientCat": "Välipalat ja jälkiruoat",
+    "proteinG": 24.5,
+    "carbsG": 46,
+    "kcal": 373,
+    "nutritionBasis": "source",
+    "serving": "1 jar",
+    "highCarb": false,
+    "popularity": "5.0 ★ (8)",
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:38.707Z",
+  "format": "structured",
+  "name": "Apple Chia Pudding with Peanut Butter",
+  "yield": [
+    "2",
+    "2 servings"
+  ],
+  "totalTime": "PT130M",
+  "prepTime": "PT10M",
+  "cookTime": null,
+  "ingredients": [
+    "¼ cup chia seeds",
+    "1 cup fat free milk (almond milk, or milk of choice)",
+    "½ teaspoon vanilla extract",
+    "1 cup nonfat plain Greek yogurt",
+    "1 tablespoon maple syrup (I used sugar free, or sweetener of your choice)",
+    "½ teaspoon ground cinnamon (plus more (optional) for topping)",
+    "2 tablespoons natural unsweetened creamy peanut butter (melted in the microwave 30 seconds)",
+    "1 large apple (cored and diced)"
+  ],
+  "instructions": [
+    "Pour 2 tablespoons chia seeds each into 2 (16-ounce) mason jars or containers with lids.",
+    "Add ½ cup milk and ¼ teaspoon vanilla to each jar then mix with a fork until chia seeds are evenly distributed. Add ½ cup yogurt, ½ tablespoon syrup and ¼ teaspoon cinnamon to each jar and mix again, scraping the bottom and sides of the jar as you mix so the chia seeds don’t clump.",
+    "Seal and refrigerate for at least 2 hours. When ready to eat, add ½ the diced apple to each jar. Top with a dash of cinnamon and drizzle with melted peanut butter.",
+    "To serve, mix in the jar and enjoy."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 jar",
+    "calories": "373 kcal",
+    "carbohydrateContent": "46 g",
+    "proteinContent": "24.5 g",
+    "fatContent": "15 g",
+    "saturatedFatContent": "2 g",
+    "cholesterolContent": "9 mg",
+    "sodiumContent": "133 mg",
+    "fiberContent": "13 g",
+    "sugarContent": "22 g"
+  }
+}

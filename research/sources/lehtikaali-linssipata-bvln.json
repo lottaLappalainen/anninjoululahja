@@ -1,0 +1,62 @@
+{
+  "id": "lehtikaali-linssipata-bvln",
+  "url": "https://yhteishyva.fi/reseptit/terveellinen-lehtikaali-linssipata/685vtxY38ihSPshk5V0qsg",
+  "research": {
+    "fi": "Lehtikaali-linssipata",
+    "title": "Terveellinen lehtikaali-linssipata",
+    "source": "Yhteishyvä",
+    "url": "https://yhteishyva.fi/reseptit/terveellinen-lehtikaali-linssipata/685vtxY38ihSPshk5V0qsg",
+    "lang": "fi",
+    "diet": "kasvis",
+    "meals": [
+      "päivällinen",
+      "lounas"
+    ],
+    "ingredientCat": "Linssit",
+    "proteinG": 24.3,
+    "carbsG": 46.8,
+    "kcal": 400,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:35.503Z",
+  "format": "structured",
+  "name": "Terveellinen lehtikaali-linssipata",
+  "yield": "4 portion",
+  "totalTime": "PT45M",
+  "prepTime": "PT30M",
+  "cookTime": "PT15M",
+  "ingredients": [
+    "100 g (1 ps) lehtikaalia",
+    "1 kpl keltainen paprika",
+    "1 kpl iso sipuli",
+    "3 kpl valkosipulinkynttä",
+    "30 g tuoretta kurkumaa",
+    "1 rkl rypsiöljyä",
+    "500 g (1 prk) paseerattua tomaattia",
+    "2 dl vettä",
+    "1 kpl kasvisliemikuutio (gluteeniton)",
+    "1 tl cayennepippuria",
+    "1 tl korianteria",
+    "2 tl juustokuminaa",
+    "760 g (2 pkt) punaisia linssejä (säilyke)",
+    "2 dl paksua jogurttia"
+  ],
+  "instructions": [
+    "Huuhtele lehtikaali, poista lehtiruoti ja revi lehdet suupaloiksi. Huuhtele ja suikaloi paprika. Kuori ja hienonna sipuli sekä valkosipulinkynnet. Kuori kurkuma lusikankärjellä ja raasta (n. 2 rkl raastetta) raastimen pienimmällä terällä.",
+    "Kuullota paprikaa, sipuleita ja kurkumaa muutama minuutti öljyssä kattilassa tai kasarissa.",
+    "Lisää paseerattu tomaatti ja vesi, murenna joukkoon kasvisliemikuutio. Mausta cayennepippurilla, korianterilla ja juustokuminalla. Kypsennä keskilämmöllä kannen alla noin 20 minuuttia välillä sekoittaen.",
+    "Valuta linssit. Sekoita pataan linssit ja lehtikaali. Jatka kypsentämistä noin 10 minuuttia, kunnes lehtikaali pehmenee. Tarjoa paksun jogurtin kanssa."
+  ],
+  "nutrition": {
+    "calories": "400 kcal",
+    "carbohydrateContent": 187,
+    "fatContent": 43,
+    "fiberContent": 31,
+    "proteinContent": 97
+  }
+}

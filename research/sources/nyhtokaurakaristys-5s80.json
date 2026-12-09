@@ -1,0 +1,56 @@
+{
+  "id": "nyhtokaurakaristys-5s80",
+  "url": "https://www.valio.fi/reseptit/nyhtokaura-karistys/",
+  "research": {
+    "fi": "Nyhtökaurakäristys",
+    "title": "Nyhtökaura käristys",
+    "source": "Valio",
+    "url": "https://www.valio.fi/reseptit/nyhtokaura-karistys/",
+    "lang": "fi",
+    "diet": "vegaani",
+    "meals": [
+      "päivällinen",
+      "lounas"
+    ],
+    "ingredientCat": "Härkis, soijarouhe ja nyhtökaura",
+    "proteinG": 25,
+    "carbsG": 14,
+    "kcal": 350,
+    "nutritionBasis": "estimate",
+    "serving": "~250 g, without mash",
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:36.084Z",
+  "format": "structured",
+  "name": "Nyhtökaura käristys",
+  "yield": "4, 4 annosta",
+  "totalTime": "PT20M",
+  "prepTime": "PT20M",
+  "cookTime": null,
+  "ingredients": [
+    "1 sipuli",
+    "2 rkl öljyä",
+    "½ tl kuivattua rosmariinia",
+    "1 pkt (240 g) Valio Gold&Green® Nyhtökaura® Maustamatonta",
+    "2 dl tummaa olutta",
+    "1 dl vettä",
+    "½ kasvisliemikuutio",
+    "½ tl suolaa",
+    "0 kg mustapippuria myllystä",
+    "sokeria"
+  ],
+  "instructions": [
+    "Kuori ja hienonna sipuli. Kuumenna rasva pannulla. Lisää sipuli ja rosmariini. Kuullota hetki.",
+    "Lisää Nyhtökaura ja anna paistua pannulla hetki käännellen.",
+    "Lisää pannulle olut, vesi ja puolikas liemikuutio. Anna kiehahtaa.",
+    "Mausta suolalla, mustapippurilla ja ripauksella sokeria.",
+    "Tarjoile muusin ja puolukoiden kanssa."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "136 kcal"
+  }
+}

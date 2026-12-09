@@ -1,0 +1,67 @@
+{
+  "id": "maapahkinavoinuudelit-ja-hoisin-tofu-sbee",
+  "url": "https://cadryskitchen.com/peanut-butter-noodles",
+  "research": {
+    "fi": "Maapähkinävoinuudelit ja hoisin-tofu",
+    "title": "Peanut Butter Noodles",
+    "source": "Cadry's Kitchen",
+    "url": "https://cadryskitchen.com/peanut-butter-noodles",
+    "lang": "en",
+    "diet": "vegaani",
+    "meals": [
+      "päivällinen",
+      "lounas"
+    ],
+    "ingredientCat": "Pasta ja nuudelit",
+    "proteinG": 39,
+    "carbsG": 95,
+    "kcal": 876,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": true,
+    "popularity": "4.43 ★ (7)",
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:37.042Z",
+  "format": "structured",
+  "name": "Peanut butter noodles with fried hoisin tofu",
+  "yield": [
+    "2",
+    "2 people"
+  ],
+  "totalTime": "PT65M",
+  "prepTime": "PT20M",
+  "cookTime": "PT15M",
+  "ingredients": [
+    "½ cup hoisin sauce",
+    "4 tablespoons soy sauce (divided)",
+    "8 ounces extra-firm tofu (drained, pressed, and cubed*)",
+    "¼ cup cornstarch (or potato starch + more if necessary)",
+    "2 tablespoons coconut oil",
+    "7 ounces packaged organic udon noodles**",
+    "½ cup + 2 tablespoons vegetable broth",
+    "¼ cup peanut butter",
+    "5 ounces baby spinach"
+  ],
+  "instructions": [
+    "Mix the hoisin and 2 tablespoons soy sauce in a small bowl. Add the cubed tofu, toss, and let marinate for 30 minutes.",
+    "Place the cornstarch on a large plate. Remove the tofu from marinade and lay out on cornstarch, tossing to coat all sides. (Add more cornstarch/potato starch, if necessary.)",
+    "Heat the oil over medium-high heat in a large skillet. Add the tofu to the hot oil and fry on all sides. Set aside.",
+    "Fill a large saucepan with water and cover. Bring to a boil and add the udon. Cook for 5 minutes and drain. Set aside.",
+    "Add the broth, peanut butter, and remaining 2 Tablespoons of soy sauce to the same saucepan and bring to a boil. Turn down the heat and cook for 2 minutes, then add the udon back into the pan. Coat the udon with the sauce. Add the spinach to the pot and stir into the sauce and noodles. Continue cooking, on low, for about 3 minutes until the spinach wilts.",
+    "Remove from the heat and divide between two bowls. Place half of the tofu on top of each bowl of udon. Drizzle the remaining hoisin mixture over the top."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "876 kcal",
+    "carbohydrateContent": "95 g",
+    "proteinContent": "39 g",
+    "fatContent": "35 g",
+    "saturatedFatContent": "15 g",
+    "sodiumContent": "3713 mg",
+    "fiberContent": "9 g",
+    "sugarContent": "14 g",
+    "servingSize": "1 serving"
+  }
+}

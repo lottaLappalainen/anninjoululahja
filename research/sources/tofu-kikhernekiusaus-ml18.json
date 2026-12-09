@@ -1,0 +1,49 @@
+{
+  "id": "tofu-kikhernekiusaus-ml18",
+  "url": "https://www.kotikokki.net/reseptit/nayta/886179/Tofu-kikhernekiusaus/",
+  "research": {
+    "fi": "Tofu-kikhernekiusaus",
+    "title": "Tofu-kikhernekiusaus",
+    "source": "Kotikokki",
+    "url": "https://www.kotikokki.net/reseptit/nayta/886179/Tofu-kikhernekiusaus/",
+    "lang": "fi",
+    "diet": "vegaani",
+    "meals": [
+      "päivällinen",
+      "lounas"
+    ],
+    "ingredientCat": "Tofu",
+    "proteinG": 14,
+    "carbsG": 43,
+    "kcal": 307,
+    "nutritionBasis": "estimate",
+    "serving": null,
+    "highCarb": true,
+    "popularity": null,
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:38.253Z",
+  "format": "structured",
+  "name": "Tofu-kikhernekiusaus",
+  "yield": "4 annosta",
+  "totalTime": null,
+  "prepTime": "PT15M",
+  "cookTime": "PT1H30M",
+  "ingredients": [
+    "1pss peruna-sipulisekoitusta",
+    "1ptk SoFine Luomu Tofu à la minute Thai -tofukuutioita",
+    "1prk Pirkka kikherneitä",
+    "1prk paksua kaurakermaa (esim. Pirkka)",
+    "2tl Santa Maria broilerimaustetta"
+  ],
+  "instructions": [
+    "Kaada vuokaan perunasipulisekoitus.",
+    "Lisää vuokaan tofukuutiot.",
+    "Kaada kikherneet siivilään, huuhtele ja valuta. Lisää vuokaan.",
+    "Lisää vuokaan broilerimauste. Sekoita kaikki ainekset keskenään. HUOM. jos käytät suolatonta broilerimaustetta, niin lisää myös maun mukaan suolaa.",
+    "Kaada päälle kaurakerma.",
+    "Paista 200 asteisessa uunissa noin tunti. Jos pinta uhkaa tummua liikaa paiston aikana, laita päälle kansi tai folio."
+  ],
+  "nutrition": null
+}

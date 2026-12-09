@@ -1,0 +1,61 @@
+{
+  "id": "gratinoitu-harkisvuoka-odsb",
+  "url": "https://yhteishyva.fi/reseptit/gratinoitu-harkisvuoka/fmh-recipe-1835",
+  "research": {
+    "fi": "Gratinoitu härkisvuoka",
+    "title": "Gratinoitu härkisvuoka",
+    "source": "Yhteishyvä",
+    "url": "https://yhteishyva.fi/reseptit/gratinoitu-harkisvuoka/fmh-recipe-1835",
+    "lang": "fi",
+    "diet": "kasvis",
+    "meals": [
+      "päivällinen",
+      "lounas"
+    ],
+    "ingredientCat": "Härkis, soijarouhe ja nyhtökaura",
+    "proteinG": 35.5,
+    "carbsG": 76.5,
+    "kcal": 628,
+    "nutritionBasis": "estimate",
+    "serving": null,
+    "highCarb": true,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:36.059Z",
+  "format": "structured",
+  "name": "Gratinoitu härkisvuoka",
+  "yield": "4 portion",
+  "totalTime": null,
+  "prepTime": null,
+  "cookTime": null,
+  "ingredients": [
+    "350 kpl g pennepastaa",
+    "1 kpl pkt Verso Härkis -härkäpapuvalmistetta",
+    "1 kpl rasia kirsikkatomaatteja",
+    "1 kpl prk tomaattimurskaa",
+    "2 kpl pkt mozzarella",
+    "1 sipuli",
+    "1 laakerinlehti",
+    "1 valkosipulinkynsi",
+    "1 punainen chili",
+    "1 suolaa, pippuria"
+  ],
+  "instructions": [
+    "Kuori ja hienonna valkosipuli ja sipuli. Kuullota öljyssä.",
+    "Halkaise chili, poista siemenet, suikaloi ja lisää pannuun.",
+    "Lisää Härkis ja paista hetken.",
+    "Lisää joukkoon laakerinlehti, halkaistut kirsikkatomaatit ja tomaattimurska. Mausta suolalla ja pippurilla.",
+    "Keitä pasta suolatussa vedessä. Valuta kypsä pasta ja sekoita kastikkeeseen. Kaada pasta voideltuun uunivuokaan.",
+    "Viipaloi mozzarella ja lisää pastan päälle.",
+    "Gratinoi 200 asteisessa uunissa kunnes mozzarella on sulanut."
+  ],
+  "nutrition": {
+    "calories": "7 kcal",
+    "carbohydrateContent": 4,
+    "fatContent": 0,
+    "fiberContent": 2,
+    "proteinContent": 0
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "soijarouhepyorykat-eual",
+  "url": "https://yhteishyva.fi/reseptit/maukkaat-soijarouhepyorykat/koqdzomxcs7WpomDxardO",
+  "research": {
+    "fi": "Soijarouhepyörykät",
+    "title": "Maukkaat soijarouhepyörykät",
+    "source": "Yhteishyvä",
+    "url": "https://yhteishyva.fi/reseptit/maukkaat-soijarouhepyorykat/koqdzomxcs7WpomDxardO",
+    "lang": "fi",
+    "diet": "vegaani",
+    "meals": [
+      "päivällinen",
+      "lounas"
+    ],
+    "ingredientCat": "Härkis, soijarouhe ja nyhtökaura",
+    "proteinG": 12,
+    "carbsG": 15,
+    "kcal": 200,
+    "nutritionBasis": "estimate",
+    "serving": "5 balls",
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:36.189Z",
+  "format": "structured",
+  "name": "Maukkaat soijarouhepyörykät",
+  "yield": "20 unit",
+  "totalTime": "PT30M",
+  "prepTime": "PT",
+  "cookTime": "PT30M",
+  "ingredients": [
+    "1 kpl sipuli",
+    "2,5 dl tummaa soijarouhetta",
+    "1 dl maustekorppujauhoa (Kotimaista)",
+    "2,5 dl kiehuvaa vettä",
+    "1 rkl rypsiöljyä",
+    "1 tl timjamia",
+    "1 rkl rypsiöljyä",
+    "780 g (2 tlk, à 390 g) pastakastiketta"
+  ],
+  "instructions": [
+    "Hienonna sipuli. Sekoita sipuli ja loput ainekset kulhossa. Anna turvota noin 15 minuuttia.",
+    "Muotoile massasta pyöryköitä. Paista öljyssä pannulla noin 5 minuuttia välillä käännellen.",
+    "Kuumenna pastakastike kattilassa tai paistinpannulla. Tarjoa pyöryköiden kanssa."
+  ],
+  "nutrition": {
+    "calories": "27 kcal",
+    "carbohydrateContent": 19,
+    "fatContent": 30,
+    "fiberContent": 14,
+    "proteinContent": 43
+  }
+}

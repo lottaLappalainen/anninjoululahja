@@ -1,0 +1,57 @@
+{
+  "id": "tofu-kasviscurry-wjhf",
+  "url": "https://yhteishyva.fi/reseptit/tofu-kasviscurry/recipe-28",
+  "research": {
+    "fi": "Tofu-kasviscurry (tofu + kikherneet)",
+    "title": "Tofu-kasviscurry",
+    "source": "Yhteishyvä",
+    "url": "https://yhteishyva.fi/reseptit/tofu-kasviscurry/recipe-28",
+    "lang": "fi",
+    "diet": "vegaani",
+    "meals": [
+      "päivällinen",
+      "lounas"
+    ],
+    "ingredientCat": "Tofu",
+    "proteinG": 12.8,
+    "carbsG": 19.8,
+    "kcal": 438,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:35.060Z",
+  "format": "structured",
+  "name": "Tofu-kasviscurry",
+  "yield": "4 portion",
+  "totalTime": null,
+  "prepTime": null,
+  "cookTime": null,
+  "ingredients": [
+    "250 g maustamatonta tofua",
+    "1 kpl Sipuli",
+    "3 kpl Porkkanaa",
+    "2 rkl Öljyä",
+    "1 tl Currya",
+    "1 tl Kuminansiemeniä",
+    "1 tl Garam masala -maustesekoitusta",
+    "1 tl Suolaa",
+    "500 g tomaattimurskaa",
+    "230 g (1 prk, á 230/380 g) säilöttyjä kikherneitä",
+    "400 ml (1 tlk) kookosmaitoa",
+    "200 g pakasteherneitä"
+  ],
+  "instructions": [
+    "Kuutioi tofu. Kuori ja silppua sipuli ja porkkanat. Kuumenna öljy pannussa. Kuullota siinä hetki mausteita, mutta varo polttamasta niitä. Lisää tofu ja kasvikset ja kuullota hetki, kunnes kasvikset hieman pehmenevät. Lisää tomaattimurska sekä valutetut ja huuhdellut kikherneet. Keitä noin 15 minuuttia. Lisää kookosmaito ja herneet. Kuumenna muutama minuutti ja tarkista maku. Tarjoa keitetyn riisin kanssa."
+  ],
+  "nutrition": {
+    "calories": "438 kcal",
+    "carbohydrateContent": 79,
+    "fatContent": 131,
+    "fiberContent": 29,
+    "proteinContent": 51
+  }
+}

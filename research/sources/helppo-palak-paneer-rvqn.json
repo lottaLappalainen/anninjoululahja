@@ -1,0 +1,77 @@
+{
+  "id": "helppo-palak-paneer-rvqn",
+  "url": "https://www.mashed.com/454473/easy-palak-paneer-recipe",
+  "research": {
+    "fi": "Helppo palak paneer",
+    "title": "Easy Palak Paneer",
+    "source": "Mashed",
+    "url": "https://www.mashed.com/454473/easy-palak-paneer-recipe",
+    "lang": "en",
+    "diet": "kasvis",
+    "meals": [
+      "päivällinen",
+      "lounas"
+    ],
+    "ingredientCat": "Curryt ja padat",
+    "proteinG": 15.7,
+    "carbsG": 13.8,
+    "kcal": 312,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": false,
+    "popularity": "5.0 ★ (32)",
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:36.524Z",
+  "format": "structured",
+  "name": "Easy Palak Paneer Recipe",
+  "yield": [
+    4,
+    "4 servings"
+  ],
+  "totalTime": "PT28M",
+  "prepTime": "PT10M",
+  "cookTime": "PT18M",
+  "ingredients": [
+    "14 ounces paneer",
+    "2 tablespoons oil, divided",
+    "16 ounces fresh spinach",
+    "1 onion, diced",
+    "4 cloves garlic, minced",
+    "1 tablespoon ginger, minced",
+    "1 serrano pepper, seeded and diced",
+    "1 teaspoon cumin seeds",
+    "2 teaspoons garam masala",
+    "½ teaspoon turmeric",
+    "¼ teaspoon cayenne pepper",
+    "½ cup heavy cream",
+    "1 teaspoon salt"
+  ],
+  "instructions": [
+    "Cut the paneer into ½-inch cubes.",
+    "Heat 1 tablespoon of oil in a frying pan and add the cubed paneer. Allow the cubes to sit for 4 minutes at medium heat before stirring. Let it sit for another 3 to 4 minutes.",
+    "Cook the paneer for another 5 minutes, stirring frequently. When it is golden brown on all sides, remove it from the heat.",
+    "While the paneer is cooking, fill a large pot with water and bring it to a boil. Add the fresh spinach and cook it for a minute until it is just wilted.",
+    "Drain the water and add the spinach to a food processor. Blend it until smooth.",
+    "Heat up the remaining oil in a frying pan and add the onion, garlic, ginger, serrano pepper, and cumin seeds.",
+    "Cook the mixture for about 5 minutes, then add the garam masala, turmeric, cayenne, and stir.",
+    "Next, stir in the blended spinach, cream, and salt.",
+    "Finally, mix in the cooked paneer.",
+    "Serve the dish alone or with rice."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "312 calories",
+    "carbohydrateContent": "14 g carbohydrates",
+    "cholesterolContent": "58 mg cholesterol",
+    "fatContent": "23 g fat",
+    "fiberContent": "4 g fiber",
+    "proteinContent": "16 g protein",
+    "saturatedFatContent": "9 g saturated fat",
+    "servingSize": "289 g",
+    "sodiumContent": "671 mg ",
+    "sugarContent": "5 g ",
+    "transFatContent": "0 g "
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "proteiinipitoiset-vegaaniset-pannukakut-trrx",
+  "url": "https://www.pickuplimes.com/recipe/high-protein-vegan-pancakes-714",
+  "research": {
+    "fi": "Proteiinipitoiset vegaaniset pannukakut",
+    "title": "High Protein Vegan Pancakes",
+    "source": "Pick Up Limes",
+    "url": "https://www.pickuplimes.com/recipe/high-protein-vegan-pancakes-714",
+    "lang": "en",
+    "diet": "vegaani",
+    "meals": [
+      "aamiainen",
+      "välipala"
+    ],
+    "ingredientCat": "Aamiainen",
+    "proteinG": 28.9,
+    "carbsG": 88.7,
+    "kcal": 625,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": true,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:34.154Z",
+  "format": "structured",
+  "name": "High Protein Vegan Pancakes",
+  "yield": "4 servings",
+  "totalTime": "PT30M",
+  "prepTime": "PT10M",
+  "cookTime": "PT20M",
+  "ingredients": [
+    "10.582 oz silken tofu",
+    "1&#189; cup unsweetened pea milk",
+    "2 Tbsp maple syrup",
+    "2 tsp pure vanilla extract",
+    "2 tsp fresh lemon juice",
+    "3&#189; cup spelt flour",
+    "2 tsp baking powder",
+    "1 tsp baking soda",
+    "1 tsp ground cinnamon",
+    "&#188; tsp salt",
+    "1 Tbsp vegetable oil",
+    "1 cup unsweetened soy Greek-style yogurt",
+    "1 cup fresh mixed berries",
+    "&#8531; cup mixed unsalted roasted nuts",
+    "2 Tbsp roasted pumpkin seeds"
+  ],
+  "instructions": [
+    "To a blender, add the tofu, pea milk, maple syrup, vanilla, and lemon juice. Blend until smooth.",
+    "In a large bowl, combine the spelt flour, baking powder, baking soda, cinnamon, and salt. Mix well. Then add the wet ingredients from the blender. Mix until just combined, but be careful not to over-mix. If the mixture is too thick, add a splash of plant milk to thin it out a touch.",
+    "Heat a non-stick crêpe pan over medium-high heat and use a bit of oil to lightly grease the pan. Use a ¼ measuring cup to pour the batter onto the pan. Cook for 2 minutes on each side, or until golden. Continue with the leftover batter.",
+    "Top with yogurt, nuts, berries, and maple syrup if desired, and enjoy."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "625 calories",
+    "fatContent": "21.7 g",
+    "saturatedFatContent": "3.1 g",
+    "transFatContent": "0.0 g",
+    "cholesterolContent": "0.0 mg",
+    "carbohydrateContent": "88.7 g",
+    "fiberContent": "12.3 g",
+    "sugarContent": "17.6 g",
+    "proteinContent": "28.9 g",
+    "calciumContent": "496.4 mg",
+    "ironContent": "7.35 mg",
+    "zincContent": "5.39 mg",
+    "omega3Content": "0.5 g"
+  }
+}

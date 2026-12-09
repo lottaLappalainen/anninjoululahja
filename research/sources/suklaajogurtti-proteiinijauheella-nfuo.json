@@ -1,0 +1,66 @@
+{
+  "id": "suklaajogurtti-proteiinijauheella-nfuo",
+  "url": "https://www.sweetashoney.co/chocolate-yogurt/",
+  "research": {
+    "fi": "Suklaajogurtti proteiinijauheella",
+    "title": "Chocolate Yogurt",
+    "source": "Sweet As Honey",
+    "url": "https://www.sweetashoney.co/chocolate-yogurt/",
+    "lang": "en",
+    "diet": "kasvis",
+    "meals": [
+      "jälkiruoka",
+      "välipala"
+    ],
+    "ingredientCat": "Välipalat ja jälkiruoat",
+    "proteinG": 28,
+    "carbsG": 15,
+    "kcal": 250,
+    "nutritionBasis": "estimate",
+    "serving": null,
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:38.567Z",
+  "format": "structured",
+  "name": "Chocolate Yogurt",
+  "yield": [
+    "2",
+    "2 servings (1/2 cup)"
+  ],
+  "totalTime": "PT5M",
+  "prepTime": "PT5M",
+  "cookTime": null,
+  "ingredients": [
+    "1 cup Plain Greek Yogurt ((Note 1))",
+    "2 tablespoons Unsweetened Cocoa Powder",
+    "1-2 tablespoons Sweetener of Choice ((Note 2))",
+    "1 scoop Chocolate Protein Powder",
+    "1/2 teaspoon Vanilla Extract",
+    "1-2 drops Stevia Extract"
+  ],
+  "instructions": [
+    "Blend all ingredients until smooth and creamy.",
+    "Taste and adjust sweetness or flavor by adding optional ingredients.",
+    "Serve immediately with a dollop of plain Greek yogurt and grated dark chocolate.",
+    "## Storage",
+    "Store in the fridge for up to the expiration date of your yogurt packaging in a sealed container."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 serve (with stevia)",
+    "calories": "157.8 kcal",
+    "carbohydrateContent": "8.3 g",
+    "fiberContent": "1.9 g",
+    "proteinContent": "28 g",
+    "fatContent": "2.4 g",
+    "saturatedFatContent": "0.6 g",
+    "transFatContent": "0.01 g",
+    "cholesterolContent": "16.7 mg",
+    "sodiumContent": "197.6 mg",
+    "sugarContent": "3.9 g",
+    "unsaturatedFatContent": "0.33 g"
+  }
+}

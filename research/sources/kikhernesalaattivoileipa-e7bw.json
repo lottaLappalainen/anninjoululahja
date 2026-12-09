@@ -1,0 +1,62 @@
+{
+  "id": "kikhernesalaattivoileipa-e7bw",
+  "url": "https://www.loveandlemons.com/chickpea-salad-sandwich/",
+  "research": {
+    "fi": "Kikhernesalaattivoileipä (Love and Lemons)",
+    "title": "Chickpea Salad Sandwich",
+    "source": "Love and Lemons",
+    "url": "https://www.loveandlemons.com/chickpea-salad-sandwich/",
+    "lang": "en",
+    "diet": "vegaani",
+    "meals": [
+      "lounas",
+      "välipala"
+    ],
+    "ingredientCat": "Leivät ja voileivät",
+    "proteinG": 13,
+    "carbsG": 56.8,
+    "kcal": 360,
+    "nutritionBasis": "estimate",
+    "serving": null,
+    "highCarb": true,
+    "popularity": "4.94 ★ (63)",
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:37.762Z",
+  "format": "structured",
+  "name": "Chickpea Salad Sandwich",
+  "yield": [
+    "3",
+    "3 -4"
+  ],
+  "totalTime": "PT25M",
+  "prepTime": "PT20M",
+  "cookTime": "PT5M",
+  "ingredients": [
+    "1½ cups cooked chickpeas (drained and rinsed)",
+    "2 tablespoons tahini",
+    "1 teaspoon Dijon mustard",
+    "½ garlic clove",
+    "1 teaspoon capers",
+    "1 green onion (chopped)",
+    "2 tablespoons chopped cilantro",
+    "2 tablespoons fresh lemon juice",
+    "sea salt and freshly ground black pepper",
+    "handful of thin green beans (trimmed)",
+    "1 soft baguette (sliced in half)",
+    "8 to 10 Kalamata olives (pitted and sliced in half)",
+    "thinly sliced red onion (rinsed and dried)",
+    "vegan mayo (or regular mayo, for spreading)",
+    "¼ English cucumber (thinly sliced)",
+    "1 radish (thinly sliced)",
+    "6 to 8 fresh basil leaves",
+    "sea salt and freshly ground black pepper"
+  ],
+  "instructions": [
+    "Make the chickpea salad: In a food processor, combine the chickpeas, tahini, Dijon mustard, garlic, capers, green onions, cilantro, lemon juice, and pinches of salt and pepper. Pulse until combined, but do not puree. Season to taste.",
+    "Blanch the green beans. Bring a small pot of salted water to a boil and place a bowl of ice water nearby. Drop the green beans into the boiling water for 1½ minutes, then scoop into the ice water to stop the cooking process. Once cool, drain, pat dry, and chop into 1-inch pieces.",
+    "Assemble the sandwiches: Spread the chickpea salad on one side of the baguette. Press the chopped green beans into the chickpea salad and top with the olives and red onion slices. Spread of layer of mayo on the other half of the baguette and top with the sliced cucumbers, radishes, and basil. Season with salt and pepper, to taste. Press together, slice, and enjoy!"
+  ],
+  "nutrition": null
+}

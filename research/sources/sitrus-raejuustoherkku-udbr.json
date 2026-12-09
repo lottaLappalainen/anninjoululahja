@@ -1,0 +1,51 @@
+{
+  "id": "sitrus-raejuustoherkku-udbr",
+  "url": "https://yhteishyva.fi/reseptit/sitrus-raejuustoherkku/recipe-1528",
+  "research": {
+    "fi": "Sitrus-raejuustoherkku",
+    "title": "Sitrus-raejuustoherkku",
+    "source": "Yhteishyvä",
+    "url": "https://yhteishyva.fi/reseptit/sitrus-raejuustoherkku/recipe-1528",
+    "lang": "fi",
+    "diet": "kasvis",
+    "meals": [
+      "jälkiruoka"
+    ],
+    "ingredientCat": "Välipalat ja jälkiruoat",
+    "proteinG": 13.3,
+    "carbsG": 18,
+    "kcal": 143,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:39.428Z",
+  "format": "structured",
+  "name": "Sitrus-raejuustoherkku",
+  "yield": "4 portion",
+  "totalTime": "PT15M",
+  "prepTime": null,
+  "cookTime": null,
+  "ingredients": [
+    "1 kpl Appelsiini",
+    "200 g Maitorahkaa",
+    "0,5 dl Sokeria",
+    "1 tl Vanilliinisokeria",
+    "200 g Raejuustoa",
+    "0,5 kpl Sitruunaa",
+    "1 dl Kevytvispikermaa"
+  ],
+  "instructions": [
+    "Kuori ja lohko appelsiini. Sekoita rahka, sokerit ja raejuusto keskenään. Pese sitruunanpuolikas ja raasta sen kuori ja purista mehu rahka-juustoseoksen joukkoon. Vatkaa kerma vaahdoksi ja kääntele joukkoon. Aseta appelsiinilohkoja jälkiruokakulhon pohjalle ja lusikoi rahka-raejuustovaahtoa päälle."
+  ],
+  "nutrition": {
+    "calories": "143 kcal",
+    "carbohydrateContent": 72,
+    "fatContent": 5,
+    "fiberContent": 4,
+    "proteinContent": 53
+  }
+}

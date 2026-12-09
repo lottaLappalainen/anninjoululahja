@@ -1,0 +1,60 @@
+{
+  "id": "iltapalaproteiinivohvelit-x6he",
+  "url": "https://www.valio.fi/reseptit/iltapalaproteiinivohvelit/",
+  "research": {
+    "fi": "Iltapalaproteiinivohvelit",
+    "title": "Iltapalaproteiinivohvelit",
+    "source": "Valio",
+    "url": "https://www.valio.fi/reseptit/iltapalaproteiinivohvelit/",
+    "lang": "fi",
+    "diet": "kasvis",
+    "meals": [
+      "aamiainen",
+      "välipala"
+    ],
+    "ingredientCat": "Aamiainen",
+    "proteinG": 21,
+    "carbsG": 34,
+    "kcal": 330,
+    "nutritionBasis": "estimate",
+    "serving": "2 waffles",
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:34.230Z",
+  "format": "structured",
+  "name": "Iltapalaproteiinivohvelit",
+  "yield": "14, 14 vohvelia",
+  "totalTime": "PT1H5M",
+  "prepTime": "PT45M",
+  "cookTime": "PT20M",
+  "ingredients": [
+    "1 prk (250 g) Valio pehmeä maitorahkaa",
+    "6 dl Valio Plus™ kevytmaitoa",
+    "3 kananmunaa",
+    "3 dl vehnäjauhoja",
+    "1½ dl grahamjauhoja",
+    "1 tl leivinjauhetta",
+    "½ tl suolaa",
+    "1 pussi (150 g) Valio Juustomestarin cheddar raastetta",
+    "1-2 rkl Valio Oivariini® juoksevaa",
+    "0 kg Valio Oivariini® juoksevaa",
+    "0 kg kylmäsavulohiviipaleita",
+    "0 kg Valio raejuustoa",
+    "0 kg kasviksia"
+  ],
+  "instructions": [
+    "Sekoita rahka, maito, munat ja Oivariini kulhossa. Lisää jauhot, leivinjauhe niihin sekoitettuna. Sekoita. Lisää lopuksi juustoraaste.",
+    "Anna taikinan tekeytyä 20 - 30 min tai yön yli jääkaapissa. Taikinasta voi paistaa vohveleita usemampana päivänä, kun taikinan pitää jääkaapissa ja sekoittaa sitä ennen paistamista.",
+    "Kuumenna vohvelirauta, voitele pinnat Oivariini rasvalla.",
+    "Paista taikinasta vohveleita.",
+    "Tarjoa juustoisten vohveleiden kanssa kala- tai lihaleikkeleitä, kasviksia ja/tai raejuustoa.",
+    "Yksi vohveli sisältää proteiinia reilu 10 g. Annoskohtainen proteiinin määrä riippuu pinnalle laitettavista raaka-aineista."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "161 kcal"
+  }
+}

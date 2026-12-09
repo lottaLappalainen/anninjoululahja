@@ -1,0 +1,47 @@
+{
+  "id": "helppo-tofukiusaus-xkmg",
+  "url": "https://www.kotikokki.net/reseptit/nayta/872039/Helppo%20tofukiusaus/",
+  "research": {
+    "fi": "Helppo tofukiusaus",
+    "title": "Helppo tofukiusaus",
+    "source": "Kotikokki",
+    "url": "https://www.kotikokki.net/reseptit/nayta/872039/Helppo%20tofukiusaus/",
+    "lang": "fi",
+    "diet": "vegaani",
+    "meals": [
+      "päivällinen",
+      "lounas"
+    ],
+    "ingredientCat": "Tofu",
+    "proteinG": 10,
+    "carbsG": 25,
+    "kcal": 213,
+    "nutritionBasis": "estimate",
+    "serving": null,
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:34.570Z",
+  "format": "structured",
+  "name": "Helppo tofukiusaus",
+  "yield": null,
+  "totalTime": null,
+  "prepTime": "",
+  "cookTime": "",
+  "ingredients": [
+    "180g Thai marinoituja tofupaloja",
+    "500g perunasipulisekoitus",
+    "suolaa",
+    "2dl pippuri kaurakermaa",
+    "Valkosipulia jauheena tai rouheena"
+  ],
+  "instructions": [
+    "Laita vuokaan puolet peruna-sipulisekoitus pussista",
+    "Lisää tofu. Tässä vaiheessa voit ripotella mieleisiäsi mausteita ja ripottele suolaa väliin",
+    "Laita loput peruna-sipulisekoituksesta päälle ja ripottele lisää mausteita ja suolaa.",
+    "Kaada pippurikaurakerma päälle ja paista uunin alatasolla 200°C n. 45 min."
+  ],
+  "nutrition": null
+}

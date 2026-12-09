@@ -1,0 +1,67 @@
+{
+  "id": "butter-chickpeas-pazr",
+  "url": "https://www.veganricha.com/butter-chickpeas-1-pan-30-min/",
+  "research": {
+    "fi": "Butter chickpeas (yhden pannun)",
+    "title": "Butter Chickpeas (1 Pan, 30 Min)",
+    "source": "Vegan Richa",
+    "url": "https://www.veganricha.com/butter-chickpeas-1-pan-30-min/",
+    "lang": "en",
+    "diet": "vegaani",
+    "meals": [
+      "päivällinen",
+      "lounas"
+    ],
+    "ingredientCat": "Kikherneet ja pavut",
+    "proteinG": 13,
+    "carbsG": 42,
+    "kcal": 424,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": false,
+    "popularity": "The most-reviewed butter chickpeas recipe",
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:35.282Z",
+  "format": "structured",
+  "name": "Indian Butter Chickpeas",
+  "yield": [
+    "4"
+  ],
+  "totalTime": "PT30M",
+  "prepTime": "PT5M",
+  "cookTime": "PT25M",
+  "ingredients": [
+    "8 oz canned tomato puree or passata, (Or unseasoned tomato sauce (do not use thick tomato paste) )",
+    "14 oz full-fat coconut milk (or use 1.5 cups cashew milk(1/3 cup cashews blended with 1.25 cups water) )",
+    "15 oz chickpeas (can drained or 1.5 cups cooked chickpeas)",
+    "2 teaspoons garam masala",
+    "1/2 teaspoon paprika (or cayenne or Indian red chili powder or add both )",
+    "1/2 teaspoon salt",
+    "1/2 teaspoon sugar",
+    "3/4 teaspoon garlic powder ( or 2 teaspoons minced ginger and garlic or ginger-garlic paste)",
+    "2 bay leaves, optional",
+    "1 teaspoon dried fenugreek leaves, (Kasoori Methi)",
+    "2 tablespoons non dairy cream, cashew cream or non dairy yogurt",
+    "cilantro, sliced green chilies and lime for garnish"
+  ],
+  "instructions": [
+    "In a large skillet over medium heat, add all the ingredients and mix really well. Bring to a boil. Taste and adjust salt and flavor. You can add more garam masala if you like or some ground cumin and ground coriander for additional flavor. (Old spices have much less flavor payoff so you might have to adjust as needed. I use fresh spices and spice blends and often use less than listed)",
+    "Continue to cook for another 5-8 minutes to thicken and switch off the heat.",
+    "If the sauce is not thickening enough you can add 2 teaspoons of flour mixed with 2 tablespoons of water or 1 teaspoon of cornstarch mixed with 1 tablespoon of water (for gluten-free) and mix it in while it’s still boiling. This will help the sauce thicken faster.",
+    "The sauce will thicken more as it cools so you don’t want it too thick while it’s hot.Serve the butter chickpeas garnished with cilantro, lemon juice, and sliced green chilies or with rice or quinoa or flatbread, or naan. You can also add a garnish of non dairy cream."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "424 kcal",
+    "carbohydrateContent": "42 g",
+    "proteinContent": "13 g",
+    "fatContent": "15 g",
+    "saturatedFatContent": "11 g",
+    "sodiumContent": "331 mg",
+    "fiberContent": "12 g",
+    "sugarContent": "12 g",
+    "servingSize": "1 serving"
+  }
+}

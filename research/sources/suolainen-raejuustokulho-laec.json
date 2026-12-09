@@ -1,0 +1,64 @@
+{
+  "id": "suolainen-raejuustokulho-laec",
+  "url": "https://www.skinnytaste.com/savory-cottage-cheese-bowl/",
+  "research": {
+    "fi": "Suolainen raejuustokulho",
+    "title": "Savory Cottage Cheese Bowl",
+    "source": "Skinnytaste",
+    "url": "https://www.skinnytaste.com/savory-cottage-cheese-bowl/",
+    "lang": "en",
+    "diet": "kasvis",
+    "meals": [
+      "aamiainen",
+      "lounas"
+    ],
+    "ingredientCat": "Aamiainen",
+    "proteinG": 25,
+    "carbsG": 19,
+    "kcal": 221,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": false,
+    "popularity": "4.98 ★ (95)",
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:37.515Z",
+  "format": "structured",
+  "name": "Savory Cottage Cheese Bowl",
+  "yield": [
+    "1",
+    "1 serving"
+  ],
+  "totalTime": "PT5M",
+  "prepTime": "PT5M",
+  "cookTime": null,
+  "ingredients": [
+    "¾ cup low fat cottage cheese (I like Good Culture)",
+    "2 tablespoons minced chives or finely minced scallion greens (divided)",
+    "Freshly ground black pepper",
+    "½ cup sliced Persian cucumbers",
+    "½ medium bell pepper (seeded and chopped)",
+    "10 halved grape tomatoes",
+    "1 tablespoon chopped (roasted shelled pistachios)",
+    "Kosher salt"
+  ],
+  "instructions": [
+    "In a small bowl, combine cottage cheese with 1 tablespoon chives and pepper, to taste.",
+    "Layer cucumbers, peppers and tomatoes on top then garnish with remaining 1 tablespoon chives and pistachios.",
+    "Sprinkle with a pinch of salt and pepper, to taste."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 bowl",
+    "calories": "221 kcal",
+    "carbohydrateContent": "19 g",
+    "proteinContent": "25 g",
+    "fatContent": "8 g",
+    "saturatedFatContent": "3 g",
+    "cholesterolContent": "23 mg",
+    "sodiumContent": "624 mg",
+    "fiberContent": "4.5 g",
+    "sugarContent": "13 g"
+  }
+}

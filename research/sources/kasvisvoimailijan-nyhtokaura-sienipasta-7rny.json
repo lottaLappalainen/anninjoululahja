@@ -1,0 +1,60 @@
+{
+  "id": "kasvisvoimailijan-nyhtokaura-sienipasta-7rny",
+  "url": "https://yhteishyva.fi/reseptit/kasvisvoimailijan-nyhtokaura-sienipasta/recipe-23067",
+  "research": {
+    "fi": "Kasvisvoimailijan nyhtökaura-sienipasta",
+    "title": "Kasvisvoimailijan nyhtökaura-sienipasta",
+    "source": "Yhteishyvä",
+    "url": "https://yhteishyva.fi/reseptit/kasvisvoimailijan-nyhtokaura-sienipasta/recipe-23067",
+    "lang": "fi",
+    "diet": "vegaani",
+    "meals": [
+      "päivällinen",
+      "lounas"
+    ],
+    "ingredientCat": "Härkis, soijarouhe ja nyhtökaura",
+    "proteinG": 19.8,
+    "carbsG": 70.8,
+    "kcal": 514,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": true,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:36.342Z",
+  "format": "structured",
+  "name": "Kasvisvoimailijan nyhtökaura-sienipasta",
+  "yield": "4 portion",
+  "totalTime": "PT30M",
+  "prepTime": null,
+  "cookTime": null,
+  "ingredients": [
+    "400 g (simpukka)pastaa",
+    "150 g Pakastepinaattia",
+    "2 kpl Sipulia",
+    "2 kpl Valkosipulinkynttä",
+    "200 g Tuoreita herkkusieniä",
+    "4 rkl Oliiviöljyä",
+    "1 kpl (240 g) nyhtökauraa",
+    "1 tl Suolaa",
+    "0,75 tl (¾ tl) kuivattua timjamia",
+    "0,75 tl (¾ tl) mustapippuria rouhittuna"
+  ],
+  "instructions": [
+    "Keitä pasta napakan kypsäksi. Valuta.",
+    "Valmista kasvisseos pastan kypsyessä. Sulata pinaatti. Kuori, halkaise ja viipaloi sipulit. Kuori ja hienonna valkosipulit. Puhdista ja viipaloi herkkusienet.",
+    "Kuumenna paistinpannu ja lisää puolet öljystä. Paista sienet kovalla lämmöllä tummanruskeiksi, noin 5 minuuttia. Siirrä pois pannulta.",
+    "Lisää loppu öljy ja sipulit. Paista kovalla lämmöllä 3–5 minuuttia, kunnes sipulit saavat väriä. Alenna lämpöä ja hauduta sipulit pehmeiksi, noin 5 minuuttia.",
+    "Nosta lämpöä. Lisää pannuun paistetut sienet, nyhtökaura, pinaatti, suola, timjami ja mustapippuri. Kuumenna ja paista 2–3 minuuttia.",
+    "Yhdistä kypsä, valutettu pasta ja kasvisseos."
+  ],
+  "nutrition": {
+    "calories": "514 kcal",
+    "carbohydrateContent": 283,
+    "fatContent": 61,
+    "fiberContent": 22,
+    "proteinContent": 79
+  }
+}

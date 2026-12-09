@@ -1,0 +1,73 @@
+{
+  "id": "vegaaninen-suklaa-proteiinivanukas-rvcu",
+  "url": "https://minimalistbaker.com/vegan-chocolate-protein-pudding-two-ways/",
+  "research": {
+    "fi": "Vegaaninen suklaa-proteiinivanukas",
+    "title": "Vegan Chocolate Protein Pudding (Two Ways!)",
+    "source": "Minimalist Baker",
+    "url": "https://minimalistbaker.com/vegan-chocolate-protein-pudding-two-ways/",
+    "lang": "en",
+    "diet": "vegaani",
+    "meals": [
+      "jälkiruoka",
+      "välipala"
+    ],
+    "ingredientCat": "Välipalat ja jälkiruoat",
+    "proteinG": 13.8,
+    "carbsG": 49.4,
+    "kcal": 459,
+    "nutritionBasis": "source",
+    "serving": "cashew version",
+    "highCarb": false,
+    "popularity": "4.85 ★ (38)",
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:38.719Z",
+  "format": "structured",
+  "name": "Vegan Chocolate Protein Pudding (Two Ways!)",
+  "yield": [
+    "2",
+    "2 (Servings)"
+  ],
+  "totalTime": "PT240M",
+  "prepTime": "PT240M",
+  "cookTime": null,
+  "ingredients": [
+    "1 scant cup raw cashews OR use 1 cup (185 g) cooked unsalted black beans* in place of 1 scant cup cashews",
+    "3-4 Tbsp unsweetened almond milk or light coconut milk*",
+    "1/4 cup unsweetened cocoa powder or cacao powder",
+    "1-2 Tbsp maple syrup ((or sub more dates))",
+    "2 pitted Medjool dates ((or sub more maple syrup))",
+    "1 pinch sea salt",
+    "1 tsp pure vanilla extract ((optional))",
+    "1 Tbsp melted coconut oil ((for healthy fat, creaminess + firmness // optional))",
+    "Coconut whipped cream",
+    "Strawberries",
+    "Banana",
+    "Peanut butter"
+  ],
+  "instructions": [
+    "## BLACK BEAN PUDDING",
+    "To prepare the black bean pudding, simply drain and rinse black beans and add to a blender with remaining ingredients. Blend until creamy and smooth, scraping down sides as needed. Taste and adjust sweetness as needed by adding more maple syrup or dates.",
+    "There will be little bits of beans in the pudding. To remove those, simply pass through a fine mesh strainer and you’re good to go!",
+    "## CASHEW PUDDING",
+    "To prepare the cashew pudding, add raw cashews to a mixing bowl and cover with boiling-hot water. Let soak for 1 hour, then rinse and drain thoroughly.",
+    "Add to blender along with remaining ingredients and blend until creamy and smooth, scraping down sides as needed. Add more almond or coconut milk if it has trouble blending, but add only as much as is necessary to help it blend. You want it pretty thick! Taste and adjust sweetness as needed by adding more maple syrup or dates.",
+    "## SERVING & STORAGE",
+    "Scoop pudding into serving containers and cover with plastic wrap. Chill in the refrigerator until cold and thickened — at least 2-3 hours. Serve as is or with coconut whipped cream and strawberries or bananas! A drizzle of peanut butter would be a delicious addition.",
+    "Both puddings will keep covered in the refrigerator up to 3-4 days. We haven't tried freezing these but would suspect they would freeze for up to 1 month."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 serving",
+    "calories": "459 kcal",
+    "carbohydrateContent": "49.4 g",
+    "proteinContent": "13.8 g",
+    "fatContent": "28.6 g",
+    "saturatedFatContent": "5.6 g",
+    "sodiumContent": "63 mg",
+    "fiberContent": "7.6 g",
+    "sugarContent": "25.7 g"
+  }
+}

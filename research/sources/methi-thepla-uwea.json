@@ -1,0 +1,79 @@
+{
+  "id": "methi-thepla-uwea",
+  "url": "https://www.veganricha.com/methi-thepla-high-protein-savory-herbed-flatbread/",
+  "research": {
+    "fi": "Methi thepla (proteiinipitoinen yrttirieska)",
+    "title": "Methi Thepla: High Protein Savory Herbed Flatbread",
+    "source": "Vegan Richa",
+    "url": "https://www.veganricha.com/methi-thepla-high-protein-savory-herbed-flatbread/",
+    "lang": "en",
+    "diet": "vegaani",
+    "meals": [
+      "lounas",
+      "päivällinen"
+    ],
+    "ingredientCat": "Leivät ja leivonnaiset",
+    "proteinG": 12,
+    "carbsG": 40,
+    "kcal": 330,
+    "nutritionBasis": "source",
+    "serving": "2 pieces",
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:37.358Z",
+  "format": "structured",
+  "name": "Methi Thepla",
+  "yield": [
+    "10"
+  ],
+  "totalTime": "PT75M",
+  "prepTime": "PT30M",
+  "cookTime": "PT45M",
+  "ingredients": [
+    "1 cup whole wheat flour (use Indian wheat flour (atta) for best results )",
+    "1 cup chickpea flour (or besan)",
+    "1/4 cup quinoa flour (or sorghum or millet or a mix of either of quinoa, oat, sorghum, wheat , chickpea flour)",
+    "2 tbsp flax seeds (or flax seed meal or chia seeds or hemp seeds, optional )",
+    "1/4 cup sesame seeds (or a mix of sesame and hemp seeds )",
+    "1/8 teaspoon baking soda",
+    "1/8 teaspoon asafetida (hing, optional)",
+    "3/4 teaspoon salt (or to taste)",
+    "1/2 teaspoon turmeric",
+    "1/2 teaspoon cumin",
+    "1 teaspoon coriander powder",
+    "1/2 teaspoon onion powder",
+    "1/2 teaspoon red chili flakes (or to taste)",
+    "3 to 4 tablespoon dried fenugreek leaves",
+    "1/4 cup packed finely chopped cilantro (optional)",
+    "2 tablespoons oil (plus more for cooking )",
+    "1 teaspoon lemon juice",
+    "1/3 cup non dairy yogurt",
+    "1/4 cup water (or more as needed )",
+    "1 inch ginger (grated)",
+    "1 hot green chili (grated)"
+  ],
+  "instructions": [
+    "Add all the dry ingredients to a large bowl and mix well.",
+    "In a blender, blend the yogurt, water, ginger and chili. Or grate ginger and chili and add to the dry bowl. Add the rest of the wet ingredients to the bowl and mix until a dough is formed. Add teaspoons of water at a time if too dry, or add a tablespoon more wheat flour, if it's too soft and sticky. Mix initially with a spoon, and as soon as the mix starts to stick together a bit with some dry flour patches, get in there with oiled hands and bring the dough together. This dough doesn’t need too much kneading. Just bring it together until somewhat smooth.",
+    "Brush a few drops oil onto the dough. Cover with a kitchen towel, and let it sit for 20 to 30 minutes.",
+    "Oil your hands and knead for a minute to smooth out the dough. Depending on your flours and water content, you might need to add a bit of flour if too sticky. Divide the dough into about 10 equal sized balls. Cover the bowl of balls with a towel while you roll. Take each ball, and using wheat flour or chickpea flour to flour your surface, roll it out into 7 inch rounds. Do not worry about the shape. Just roll the flatbread so it is generally even thickness. Roll out the rest, and keep covered with towel.",
+    "Preheat a skillet over medium high heat. Once hot, place the rolled out flatbread on the skillet. Cook for 30 seconds, or until small bubbles start to appear, then flip. Cook for 30 seconds. Brush or spread a little oil on the flatbread using a spoon and flip. Cook for another 15 seconds, brush oil on the current side, flip and cook again for a few seconds until golden brown spots start to form. Remove from the skillet and place on a kitchen towel. Repeat to cook all of the flatbreads."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "165 kcal",
+    "carbohydrateContent": "20 g",
+    "proteinContent": "6 g",
+    "fatContent": "7 g",
+    "sodiumContent": "216 mg",
+    "fiberContent": "4 g",
+    "sugarContent": "2 g",
+    "saturatedFatContent": "1 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "6 g",
+    "servingSize": "1 serving"
+  }
+}

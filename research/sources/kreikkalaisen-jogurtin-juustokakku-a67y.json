@@ -1,0 +1,73 @@
+{
+  "id": "kreikkalaisen-jogurtin-juustokakku-a67y",
+  "url": "https://www.wellplated.com/greek-yogurt-cheesecake/",
+  "research": {
+    "fi": "Kreikkalaisen jogurtin juustokakku",
+    "title": "Greek Yogurt Cheesecake",
+    "source": "Well Plated",
+    "url": "https://www.wellplated.com/greek-yogurt-cheesecake/",
+    "lang": "en",
+    "diet": "kasvis",
+    "meals": [
+      "jälkiruoka"
+    ],
+    "ingredientCat": "Välipalat ja jälkiruoat",
+    "proteinG": 9,
+    "carbsG": 17,
+    "kcal": 243,
+    "nutritionBasis": "source",
+    "serving": "1 slice, without topping",
+    "highCarb": false,
+    "popularity": "4.81 ★ (51)",
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:38.714Z",
+  "format": "structured",
+  "name": "Greek Yogurt Cheesecake",
+  "yield": [
+    "1",
+    "1 (9-inch) cheesecake"
+  ],
+  "totalTime": null,
+  "prepTime": "PT10M",
+  "cookTime": "PT75M",
+  "ingredients": [
+    "6 tablespoons unsalted butter",
+    "1 1/2 cups graham cracker crumbs (from about 10 full cracker sheets—be sure to measure!)",
+    "2 tablespoons granulated sugar",
+    "1/8 teaspoon kosher salt",
+    "2 cups nonfat plain Greek yogurt (at room temperature)",
+    "16 ounces reduced-fat cream cheese (Neufchatel; do not use fat free, at room temperature)",
+    "3/4 cup granulated sugar",
+    "3 large eggs (at room temperature)",
+    "1/4 cup all-purpose flour",
+    "2 teaspoons pure vanilla extract",
+    "2 teaspoons freshly grated lemon zest (from about 1 large lemon)",
+    "1 1/2 tablespoons cornstarch",
+    "1 pound fresh strawberries (hulled and sliced)",
+    "3 tablespoons granulated sugar",
+    "Juice of 1/2 lemon"
+  ],
+  "instructions": [
+    "Place a rack in the center of the oven and preheat to 350 degrees F. Melt the butter in a medium, microwave-safe bowl, or melt it on the stove and transfer it to a bowl. Place a 9-inch springform pan on a rimmed baking sheet. Brush a little of the melted butter on the insides of the pan, reserving the rest in the bowl.",
+    "Prepare the crust: Add the graham cracker crumbs, 2 tablespoons sugar, and salt to the bowl with the melted butter. Stir until evenly moistened, then pour into the prepared pan. With your fingers, press the crumbs into an even layer along the bottom and 1 inch up all sides. Bake for 8 minutes, until the crust is lightly golden and fragrant. Remove the pan from the oven, transfer the springform pan to a wire rack, and let the pan cool to room temperature. (Once the pan has cooled a bit, you can also place it in the refrigerator or freezer to speed along the cooling process). Reduce the oven temperature to 325 degrees F.",
+    "Prepare the cheesecake filling: In a food processor fitted with a steel blade, combine the Greek yogurt and cream cheese. Once they are partly combined, add the 3/4 cup sugar and blend until perfectly smooth and blended. Scrape down the bowl then add the eggs, one at a time, blending between each. Once the eggs are incorporated, scrape down the bowl again. Sprinkle in the flour, vanilla extract, and lemon zest. Process until very smooth, creamy, and completely blended, stopping to scrape down the bowl as needed. Pour the batter into the cooled crust and smooth the top. Place the springform pan back on the rimmed baking sheet. Bake at 325 degrees F in the in center of the oven for 45 to 55 minutes, until the cheesecake is set around the edges but 2 to 3 inches in the middle still wiggle a little bit when you move the pan. The center should jiggle like Jell-O but not be moving like a wave.",
+    "Remove the cheesecake pan from the baking sheet and place the pan on a wire rack. Let the cheesecake cool COMPLETELY at room temperature, at least 2 to 3 hours. Once it has reached room temperature, cover the top of the pan with plastic and place it in the refrigerator. Let cool an 8 additional hours or overnight.",
+    "Meanwhile, prepare the strawberry topping: Place the cornstarch and 1/4 cup water in a medium saucepan. Stir to completely dissolve. Add the strawberries, 3 tablespoons sugar, and lemon juice to the pan and turn the heat to medium. With a wooden spoon or rubber spatula, stir the mixture and continue to heat. Break up the some of the strawberries as you stir, leaving them a little chunky. Bring the mixture to a simmer and let simmer for 5 minutes, stirring constantly. Remove the pan from the heat and let cool. The mixture will continue to thicken.",
+    "When ready to serve, run a knife under hot water, wipe it dry, then run it around the outside edges of the cheesecake to loosen it from the pan. Carefully remove the outside of the pan. Slice and serve with the strawberry topping."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 (of 12), without topping",
+    "calories": "243 kcal",
+    "carbohydrateContent": "17 g",
+    "proteinContent": "9 g",
+    "fatContent": "15 g",
+    "saturatedFatContent": "9 g",
+    "cholesterolContent": "92 mg",
+    "sodiumContent": "268 mg",
+    "fiberContent": "1 g",
+    "sugarContent": "6 g"
+  }
+}

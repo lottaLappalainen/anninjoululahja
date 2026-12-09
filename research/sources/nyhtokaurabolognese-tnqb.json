@@ -1,0 +1,58 @@
+{
+  "id": "nyhtokaurabolognese-tnqb",
+  "url": "https://www.valio.fi/reseptit/nyhtokaura-bolognese/",
+  "research": {
+    "fi": "Nyhtökaurabolognese",
+    "title": "Nyhtökaura bolognese",
+    "source": "Valio",
+    "url": "https://www.valio.fi/reseptit/nyhtokaura-bolognese/",
+    "lang": "fi",
+    "diet": "kasvis",
+    "meals": [
+      "päivällinen",
+      "lounas"
+    ],
+    "ingredientCat": "Härkis, soijarouhe ja nyhtökaura",
+    "proteinG": 32,
+    "carbsG": 78,
+    "kcal": 680,
+    "nutritionBasis": "estimate",
+    "serving": "~300 g with pasta",
+    "highCarb": true,
+    "popularity": null,
+    "note": "Contains parmesan (rennet).",
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:36.099Z",
+  "format": "structured",
+  "name": "Nyhtökaura bolognese",
+  "yield": "4, 4 annosta",
+  "totalTime": "PT30M",
+  "prepTime": "PT30M",
+  "cookTime": null,
+  "ingredients": [
+    "4 rkl oliiviöljyä",
+    "1 sipuli",
+    "2 valkosipulinkynttä",
+    "1 rkl hienonnettua timjamia",
+    "1 pkt (240 g) Valio Gold&Green® Nyhtökaura® Maustamatonta",
+    "1 pkt (500 g) paseerattua tomaattia",
+    "1 rkl balsamiviinietikkaa",
+    "1 kasvisliemikuutio",
+    "ripaus suolaa",
+    "0 kg mustapippuria myllystä",
+    "400 g pastaa",
+    "100 g parmesaania",
+    "1 ruukku tuoretta lehtipersiljaa"
+  ],
+  "instructions": [
+    "Kuumenna öljy pannulla, lisää hienonnettu sipuli, valkosipuli ja timjami. Kuullota. Lisää Nyhtökaura ja paista vielä pari minuuttia.",
+    "Kaada joukkoon paseerattu tomaatti, balsamiviinietikka ja murennettu kasvisliemikuutio. Kuumenna. Vähennä lämpöä ja anna kastikkeen hautua muutama min. Mausta suolalla ja mustapippurilla.",
+    "Kypsennä pasta pakkauksen ohjeen mukaan.",
+    "Annostele valutettu pasta lautasille. Lisää päälle bolognese. Viimeistele annokset parmesaanilla ja lehtipersiljalla."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "227 kcal"
+  }
+}

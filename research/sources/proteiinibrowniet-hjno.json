@@ -1,0 +1,71 @@
+{
+  "id": "proteiinibrowniet-hjno",
+  "url": "https://chocolatecoveredkatie.com/protein-brownies/",
+  "research": {
+    "fi": "Proteiinibrowniet (Chocolate Covered Katie)",
+    "title": "Protein Brownies",
+    "source": "Chocolate Covered Katie",
+    "url": "https://chocolatecoveredkatie.com/protein-brownies/",
+    "lang": "en",
+    "diet": "kasvis",
+    "meals": [
+      "jälkiruoka",
+      "välipala"
+    ],
+    "ingredientCat": "Välipalat ja jälkiruoat",
+    "proteinG": 12.6,
+    "carbsG": 15,
+    "kcal": 150,
+    "nutritionBasis": "estimate",
+    "serving": "1 brownie, without frosting",
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:38.633Z",
+  "format": "structured",
+  "name": "Protein Brownies",
+  "yield": [
+    "9",
+    "9 protein brownies"
+  ],
+  "totalTime": "PT25M",
+  "prepTime": "PT5M",
+  "cookTime": "PT20M",
+  "ingredients": [
+    "1 cup almond flour",
+    "2/3 cup sugar (or granulated erythritol (135g))",
+    "1/3 cup protein powder ((30g))",
+    "2 tbsp cocoa powder ((10g) (For the best flavor, use Dutch process cocoa powder))",
+    "1 tsp baking powder ((4g))",
+    "1/2 tsp salt",
+    "2 medium eggs (or 2 flax eggs)",
+    "1/3 cup coconut oil (or butter, melted (65g))",
+    "1 tsp pure vanilla extract ((5g))",
+    "1/2 cup mini chocolate chips ((optional))"
+  ],
+  "instructions": [
+    "1. Preheat the oven to 350° Fahrenheit (176° Celsius). Grease an 8-inch square baking pan, or line the bottom with parchment paper. Set aside.",
+    "2. Stir almond flour, protein powder, sugar, cocoa powder, baking powder, salt, and optional chocolate chips well in a large bowl.",
+    "3. Whisk in eggs, oil or butter, and vanilla extract to form a thick brownie batter.",
+    "4. Smooth batter evenly into the prepared pan. Place on the center rack of the oven.",
+    "5. Bake the protein brownies for 20 minutes, then remove from the oven and let cool. They will continue to firm up as they cool.",
+    "6. Serve right away if you like gooey, hot-from-the-oven brownies. Or refrigerate, loosely covered, overnight if you want a firmer texture.",
+    "7. Store leftovers on the counter for one day or refrigerated in a covered container for up to a week. Or freeze for up to three months.",
+    "View Nutrition Facts"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "154 kcal",
+    "fatContent": "11 g",
+    "saturatedFatContent": "4 g",
+    "sodiumContent": "61 mg",
+    "sugarContent": "0.4 g",
+    "fiberContent": "2.7 g",
+    "carbohydrateContent": "4 g",
+    "proteinContent": "12.6 g",
+    "servingSize": "1 brownie",
+    "unsaturatedFatContent": "7 g"
+  }
+}

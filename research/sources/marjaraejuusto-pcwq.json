@@ -1,0 +1,46 @@
+{
+  "id": "marjaraejuusto-pcwq",
+  "url": "https://www.valio.fi/reseptit/marjaraejuusto/",
+  "research": {
+    "fi": "Marjaraejuusto",
+    "title": "Marjaraejuusto",
+    "source": "Valio",
+    "url": "https://www.valio.fi/reseptit/marjaraejuusto/",
+    "lang": "fi",
+    "diet": "kasvis",
+    "meals": [
+      "välipala"
+    ],
+    "ingredientCat": "Välipalat ja jälkiruoat",
+    "proteinG": 20,
+    "carbsG": 15,
+    "kcal": 160,
+    "nutritionBasis": "estimate",
+    "serving": "~200 g",
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:37.403Z",
+  "format": "structured",
+  "name": "Marjaraejuusto",
+  "yield": "2, 2 annosta",
+  "totalTime": "PT5M",
+  "prepTime": "PT5M",
+  "cookTime": null,
+  "ingredients": [
+    "2 dl marjoja, esim. vadelmia, herukoita",
+    "0 kg sokeria",
+    "1 prk (200 g) Valio raejuustoa",
+    "½ dl mysliä"
+  ],
+  "instructions": [
+    "Sokeroi marjat. Lusikoi maljoihin kerroksittain raejuustoa ja marjoja.",
+    "Ripota pinnalle mysliä."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "81 kcal"
+  }
+}

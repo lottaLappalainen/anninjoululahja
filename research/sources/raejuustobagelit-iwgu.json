@@ -1,0 +1,72 @@
+{
+  "id": "raejuustobagelit-iwgu",
+  "url": "https://www.wellplated.com/cottage-cheese-bagels/",
+  "research": {
+    "fi": "Raejuustobagelit (viraali)",
+    "title": "Cottage Cheese Bagels",
+    "source": "Well Plated",
+    "url": "https://www.wellplated.com/cottage-cheese-bagels/",
+    "lang": "en",
+    "diet": "kasvis",
+    "meals": [
+      "aamiainen",
+      "välipala"
+    ],
+    "ingredientCat": "Leivät ja leivonnaiset",
+    "proteinG": 11,
+    "carbsG": 25,
+    "kcal": 176,
+    "nutritionBasis": "source",
+    "serving": "1 bagel",
+    "highCarb": false,
+    "popularity": "Viral TikTok trend",
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:37.291Z",
+  "format": "structured",
+  "name": "Cottage Cheese Bagels",
+  "yield": [
+    "4",
+    "4 bagels"
+  ],
+  "totalTime": "PT25M",
+  "prepTime": "PT15M",
+  "cookTime": "PT8M",
+  "ingredients": [
+    "1 cup full-fat cottage cheese (low-fat can work but will be less plush; do not use fat free)",
+    "½ cup all purpose flour",
+    "½ cup whole wheat flour (or additional all purpose flour)",
+    "1 teaspoon baking powder",
+    "¼ teaspoon kosher salt",
+    "1 egg beaten with 1 tablespoon water to create an egg wash",
+    "Everything bagel seasoning",
+    "Shredded sharp cheddar and thinly sliced jalapeno",
+    "Finely chopped rosemary and sea salt",
+    "Grated Parmesan"
+  ],
+  "instructions": [
+    "In a small food processor or blender, blend the cottage cheese until smooth.",
+    "In a mixing bowl, whisk together the all-purpose flour, whole wheat flour, baking powder, and salt.",
+    "Make a hole in the center, then add the blended cottage cheese. With a spoon or small rubber spatula, stir until the mixture forms a shaggy mass.",
+    "Lightly flour a work surface, then turn the dough out onto it. Knead it for 1 to 2 minutes, until it forms a smooth dough. If the dough is too sticky to handle, lightly flour your hands and the counter as needed.",
+    "With a bench scraper or butter knife, divide the dough into quarters. Roll each quarter first into a ball, then out and into a rope that is 3/4 inches wide and about 8 to 9 inches long. Connect the ends of the rope to each other form a ring, pressing lightly to seal. Repeat with the remaining quarters.",
+    "Place the bagels on a parchment lined baking sheet, then brush the tops with the egg wash. Sprinkle with your desired toppings.",
+    "Arrange the bagels in a single layer in the air fryer basket, ensuring they do not touch (you may need to cook in batches)—for easy transfer, I remove my air fryer basket insert, place two bagels on top, then lower them in (note this only works with the first batch, as the insert will be super hot later on). Air fry at 350°F for 8 to 10 minutes, until the bagels are golden brown on top and at the sides.",
+    "Let the bagels cool slightly on a wire rack. Enjoy warm."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 (of 4)",
+    "calories": "176 kcal",
+    "carbohydrateContent": "25 g",
+    "proteinContent": "11 g",
+    "fatContent": "4 g",
+    "saturatedFatContent": "1 g",
+    "transFatContent": "0.01 g",
+    "cholesterolContent": "50 mg",
+    "fiberContent": "2 g",
+    "sugarContent": "2 g",
+    "unsaturatedFatContent": "2 g"
+  }
+}

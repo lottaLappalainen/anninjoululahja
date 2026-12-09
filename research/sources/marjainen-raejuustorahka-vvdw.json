@@ -1,0 +1,44 @@
+{
+  "id": "marjainen-raejuustorahka-vvdw",
+  "url": "https://www.kotikokki.net/reseptit/nayta/154750/Marjainen%20raejuustorahka/",
+  "research": {
+    "fi": "Marjainen raejuustorahka",
+    "title": "Marjainen raejuustorahka",
+    "source": "Kotikokki",
+    "url": "https://www.kotikokki.net/reseptit/nayta/154750/Marjainen%20raejuustorahka/",
+    "lang": "fi",
+    "diet": "kasvis",
+    "meals": [
+      "jälkiruoka",
+      "välipala"
+    ],
+    "ingredientCat": "Välipalat ja jälkiruoat",
+    "proteinG": 10.3,
+    "carbsG": 15,
+    "kcal": 110,
+    "nutritionBasis": "estimate",
+    "serving": null,
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:38.806Z",
+  "format": "structured",
+  "name": "Marjainen raejuustorahka",
+  "yield": "5 annosta",
+  "totalTime": null,
+  "prepTime": "",
+  "cookTime": "",
+  "ingredients": [
+    "200g rasvatonta raejuustoa",
+    "250g MAITORAHKAA",
+    "200g marjoja (pakaste)",
+    "½dl sokeria"
+  ],
+  "instructions": [
+    "Sulata marjat huoneenlämmössä.",
+    "Sekoita rahka, sokeri ja raejuusto keskenään. Lisää marjat ja sekoita tasaiseksi. Anna vetäytyä jääkaapissa muutama tunti ennen tarjoilua."
+  ],
+  "nutrition": null
+}

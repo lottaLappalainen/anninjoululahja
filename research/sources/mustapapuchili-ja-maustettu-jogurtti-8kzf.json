@@ -1,0 +1,76 @@
+{
+  "id": "mustapapuchili-ja-maustettu-jogurtti-8kzf",
+  "url": "https://www.skinnytaste.com/black-bean-vegetarian-chili/",
+  "research": {
+    "fi": "Mustapapuchili ja maustettu jogurtti",
+    "title": "Easy Black Bean Vegetarian Chili with Spiced Yogurt",
+    "source": "Skinnytaste",
+    "url": "https://www.skinnytaste.com/black-bean-vegetarian-chili/",
+    "lang": "en",
+    "diet": "kasvis",
+    "meals": [
+      "päivällinen",
+      "lounas"
+    ],
+    "ingredientCat": "Curryt ja padat",
+    "proteinG": 14.5,
+    "carbsG": 44.5,
+    "kcal": 264,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": true,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:36.683Z",
+  "format": "structured",
+  "name": "Easy Black Bean Vegetarian Chili with Spiced Yogurt",
+  "yield": [
+    "6",
+    "6 servings"
+  ],
+  "totalTime": "PT25M",
+  "prepTime": "PT10M",
+  "cookTime": "PT15M",
+  "ingredients": [
+    "1 1/4 tablespoon cumin",
+    "1 1/4 tablespoon chili powder",
+    "1/4 teaspoon garlic powder",
+    "1/4 teaspoon onion powder",
+    "1/2 teaspoon smoked paprika",
+    "1 teaspoon kosher salt",
+    "3/4 cup Stonyfield Organic whole milk plain yogurt",
+    "2 15 oz cans black beans",
+    "1 tablespoon olive oil",
+    "1 medium onion (chopped)",
+    "1 red bell pepper (chopped)",
+    "1 diced jalapeno (plus more for garnish)",
+    "10 oz can rotel tomatoes with green chilies",
+    "8 ounces frozen corn",
+    "8 ounce can tomato sauce",
+    "3/4 cup less-sodium vegetable broth",
+    "Optional Toppings: shredded cheddar (diced red onions, cilantro, diced avocado)"
+  ],
+  "instructions": [
+    "Mix the spices in a small bowl. Set aside 1 1/2 teaspoons and mix into the yogurt. Set aside.",
+    "Place 1 can of beans, not drained in the blender with 1/2 cup of water and puree. Drain the second can.",
+    "Add oil to a large pot over medium heat, add the onions, bell pepper and jalapeno and cook 3 to 4 minutes.",
+    "Add tomatoes, corn, beans, pureed beans, tomato sauce, vegetable broth and remaining spices.",
+    "Bring to a boil, cover and simmer about 15 minutes, stirring until thickened.",
+    "Serve topped with spiced yogurt plus your favorite optional toppings."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 generous cup",
+    "calories": "264 kcal",
+    "carbohydrateContent": "44.5 g",
+    "proteinContent": "14.5 g",
+    "fatContent": "4.5 g",
+    "saturatedFatContent": "1 g",
+    "cholesterolContent": "44.5 mg",
+    "sodiumContent": "889.5 mg",
+    "fiberContent": "14 g",
+    "sugarContent": "9 g"
+  }
+}

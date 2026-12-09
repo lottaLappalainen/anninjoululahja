@@ -1,0 +1,55 @@
+{
+  "id": "nyhtokaurakastike-8j0p",
+  "url": "https://www.valio.fi/reseptit/nyhtokaurakastike/",
+  "research": {
+    "fi": "Nyhtökaurakastike",
+    "title": "Nyhtökaurakastike",
+    "source": "Valio",
+    "url": "https://www.valio.fi/reseptit/nyhtokaurakastike/",
+    "lang": "fi",
+    "diet": "kasvis",
+    "meals": [
+      "päivällinen",
+      "lounas"
+    ],
+    "ingredientCat": "Härkis, soijarouhe ja nyhtökaura",
+    "proteinG": 20,
+    "carbsG": 14,
+    "kcal": 330,
+    "nutritionBasis": "estimate",
+    "serving": null,
+    "highCarb": false,
+    "popularity": "4.8 ★ (10)",
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:38.291Z",
+  "format": "structured",
+  "name": "Nyhtökaurakastike",
+  "yield": "4, 4 annosta",
+  "totalTime": "PT15M",
+  "prepTime": "PT10M",
+  "cookTime": "PT5M",
+  "ingredients": [
+    "2 rkl rypsiöljyä",
+    "1 pkt (240 g) Valio Gold&Green® Nyhtökaura® Maustamatonta",
+    "1 sipuli",
+    "1 rkl soijakastiketta",
+    "1 rkl tomaattipyreetä",
+    "½ rkl sinappia",
+    "1 prk (3 dl) Valio kermaista ruskeaa kastiketta",
+    "1 dl vettä",
+    "0 kg perunasosetta",
+    "0 kg suolakurkkua"
+  ],
+  "instructions": [
+    "Kuumenna öljy paistinpannulla. Lisää Nyhtökaura ja kuorittu sekä hienonnettu sipuli. Ruskista ja mausta soijalla.",
+    "Lisää tomaattipyree ja sinappi. Paista vielä hetki.",
+    "Lisää kastike, huuhtele tölkki vedellä ja kaada vesi pannulle. Hauduta hetki.",
+    "Tarjoa perunamuussin ja suolakurkkujen kanssa."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "164 kcal"
+  }
+}

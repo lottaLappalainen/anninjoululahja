@@ -1,0 +1,62 @@
+{
+  "id": "nyhtokaura-wrapit-vghc",
+  "url": "https://yhteishyva.fi/reseptit/nyhtokaura-wraps/fmh-recipe-3030",
+  "research": {
+    "fi": "Nyhtökaura-wrapit",
+    "title": "Nyhtökaura wraps",
+    "source": "Yhteishyvä",
+    "url": "https://yhteishyva.fi/reseptit/nyhtokaura-wraps/fmh-recipe-3030",
+    "lang": "fi",
+    "diet": "vegaani",
+    "meals": [
+      "päivällinen",
+      "lounas"
+    ],
+    "ingredientCat": "Härkis, soijarouhe ja nyhtökaura",
+    "proteinG": 12,
+    "carbsG": 35,
+    "kcal": 337,
+    "nutritionBasis": "estimate",
+    "serving": "with tortillas",
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:36.586Z",
+  "format": "structured",
+  "name": "Nyhtökaura wraps",
+  "yield": "4 portion",
+  "totalTime": null,
+  "prepTime": null,
+  "cookTime": null,
+  "ingredients": [
+    "1 kpl pkt nyhtökauraa",
+    "1 kpl prk tomaattimurskaa",
+    "0,25 tl chilimurskaa",
+    "2 kpl avokadoa",
+    "4 kpl tomaattia",
+    "1 kpl pss jääsalaattia",
+    "1 kpl punasipuli",
+    "1 kpl prk jalopenoja",
+    "1 kpl ruukku korianteria",
+    "1 kpl lime lohkoina",
+    "8 kpl fajitas tortillaa",
+    "1 kpl prk oatley imat fraiche",
+    "öljyä, suolaa, pippuria"
+  ],
+  "instructions": [
+    "Lämmitä öljyä pannussa. Lisää nyhtökaura ja paista hetken. Mausta suolalla ja pippurilla.",
+    "Lisää tomaattimurska ja chilihiutaleet. Anna hautua.",
+    "Kuutioi tomaatit ja avokadot. Suikaloi punasipuli. Valuta Jalopenot.",
+    "Lämmitä fajitastortilloja pakkauksen ohjeiden mukaisesti.",
+    "Kokoa fajitas ja tarjoile oatley imat fraischen, koriaterin ja limen kanssa."
+  ],
+  "nutrition": {
+    "calories": "157 kcal",
+    "carbohydrateContent": 21,
+    "fatContent": 43,
+    "fiberContent": 22,
+    "proteinContent": 27
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "tofukatsu-ja-chilikastike-vmtq",
+  "url": "https://www.lazycatkitchen.com/tofu-katsu-with-chilli-sauce/",
+  "research": {
+    "fi": "Tofukatsu ja chilikastike",
+    "title": "Tofu Katsu with Chilli Sauce",
+    "source": "Lazy Cat Kitchen",
+    "url": "https://www.lazycatkitchen.com/tofu-katsu-with-chilli-sauce/",
+    "lang": "en",
+    "diet": "vegaani",
+    "meals": [
+      "päivällinen",
+      "lounas"
+    ],
+    "ingredientCat": "Tofu",
+    "proteinG": 15,
+    "carbsG": 30,
+    "kcal": 350,
+    "nutritionBasis": "estimate",
+    "serving": null,
+    "highCarb": false,
+    "popularity": "5.0 ★ (3)",
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:38.597Z",
+  "format": "structured",
+  "name": "Tofu katsu with chilli sauce",
+  "yield": "makes 24 pieces",
+  "totalTime": null,
+  "prepTime": "PT20M",
+  "cookTime": "PT15M",
+  "ingredients": [
+    "200 g firm tofu",
+    "soy sauce",
+    "2 tbsp plain flour",
+    "½ cup aquafaba / chickpea brine (from one tin of chickpeas)",
+    "½-1 cup breadcrumbs",
+    "sunflower or canola oil, for frying",
+    "sweet chilli sauce, to serve"
+  ],
+  "instructions": [
+    "First, we need to 'press' the tofu in order to get rid of the excess moisture and make it absorb flavours better. Wrap your tofu in a piece of paper towel, place it on a plate and weigh it down with something heavy (like a can of coconut milk, for example). Once paper towel becomes wet, change it for a new one. Repeat a few times until paper towel stays almost dry.",
+    "Once tofu has been pressed, cut the block in half to end up with two 50% thinner blocks. Cut each block into 12 even pieces. Pour some soy sauce into a large, shallow bowl and tip all tofu cubes into it. Pour enough soy sauce to at least half-immerse the tofu. Leave it to marinate for 30 mins, then flip the tofu pieces over and keep in soy sauce for another 30 mins.",
+    "Prepare three large plates, one with plain flour, another with chickpea brine and the third one with breadcrumbs.",
+    "Coat each tofu square in flour, then in chickpea brine and finally in breadcrumbs. Make sure you press each side of the cube into the flour and breadcrumbs well to achieve an even coating on all sides.",
+    "Pour 1 cm of oil into a small frying pan and heat it up slowly (on low-medium heat). To test it, drop a few breadcrumbs in. If the oil sizzles when the breadcrumbs hit its surface it is ready for frying. Alternatively, you can measure the oil's temperature - it should reach about 175° C / 350° F. Pop a few tofu pieces into the oil but do not overcrowd the pan. Fry them on each side for about 2-3 minutes (until that side turns nicely golden) and then turn them over using BBQ tongs. Once the first batch is ready, spread the tofu on a piece of paper towel to blot excess fat and start frying another batch. Continue until you've fried all the tofu. Enjoy straight away with a side of sweet chilli sauce."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "19.63 calories",
+    "carbohydrateContent": "2.29 grams",
+    "cholesterolContent": 0,
+    "fatContent": "0.53 grams",
+    "fiberContent": "0.19 grams",
+    "proteinContent": "1.37 grams",
+    "saturatedFatContent": "0.09 grams",
+    "sodiumContent": "93.92 milligrams",
+    "sugarContent": "0.17 grams",
+    "transFatContent": 0,
+    "unsaturatedFatContent": "0.44 grams"
+  }
+}

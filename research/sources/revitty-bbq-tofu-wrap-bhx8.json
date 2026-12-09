@@ -1,0 +1,73 @@
+{
+  "id": "revitty-bbq-tofu-wrap-bhx8",
+  "url": "https://www.pickuplimes.com/recipe/shredded-bbq-tofu-wrap-1852",
+  "research": {
+    "fi": "Revitty BBQ-tofu wrap",
+    "title": "Shredded BBQ Tofu Wrap",
+    "source": "Pick Up Limes",
+    "url": "https://www.pickuplimes.com/recipe/shredded-bbq-tofu-wrap-1852",
+    "lang": "en",
+    "diet": "vegaani",
+    "meals": [
+      "päivällinen",
+      "lounas"
+    ],
+    "ingredientCat": "Tofu",
+    "proteinG": 18.7,
+    "carbsG": 72.1,
+    "kcal": 507,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": true,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:34.368Z",
+  "format": "structured",
+  "name": "Shredded BBQ Tofu Wrap",
+  "yield": "4 servings",
+  "totalTime": "PT35M",
+  "prepTime": "PT20M",
+  "cookTime": "PT15M",
+  "ingredients": [
+    "&#8531; cup long-grain white rice",
+    "15.873 oz firm tofu",
+    "1 Tbsp vegetable oil",
+    "4 garlic clove",
+    "&#189; tsp smoked paprika powder",
+    "&#8531; cup barbecue sauce",
+    "4 large soft flour tortilla",
+    "1&#189; cup spinach",
+    "1&#189; cup shredded red cabbage",
+    "&#189; cup canned corn",
+    "1 stalk green onion",
+    "&#8531; cup vegan mayonnaise",
+    "1 Tbsp chipotle adobo sauce"
+  ],
+  "instructions": [
+    "Cook the rice according to the package instructions. When done, fluff and set it aside.",
+    "Next, grate the tofu into large shreds.",
+    "Drizzle the oil in a sauté pan over medium-high heat. When hot, add the tofu, garlic, and smoked paprika. Cook for 4 to 5 minutes.",
+    "Then add the BBQ sauce. Cook for another 1 to 2 minutes and take it off the heat.",
+    "Assemble the wraps with cooked rice in the middle, then topping it with the tofu, spinach, cabbage, corn, and green onion.",
+    "Wrap it up and toast it in a grill pan if desired.",
+    "Mix the sauce in a small bowl and serve it along with the wraps. Enjoy!"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "507 calories",
+    "fatContent": "17.1 g",
+    "saturatedFatContent": "3.2 g",
+    "transFatContent": "0.0 g",
+    "cholesterolContent": "0.0 mg",
+    "carbohydrateContent": "72.1 g",
+    "fiberContent": "5.1 g",
+    "sugarContent": "14.4 g",
+    "proteinContent": "18.7 g",
+    "calciumContent": "302.8 mg",
+    "ironContent": "5.05 mg",
+    "zincContent": "1.91 mg",
+    "omega3Content": "0.8 g"
+  }
+}

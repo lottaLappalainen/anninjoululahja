@@ -1,0 +1,59 @@
+{
+  "id": "tofu-suklaamousse-prxq",
+  "url": "https://plantyou.com/tofu-chocolate-mousse-vegan-high-protein/",
+  "research": {
+    "fi": "Tofu-suklaamousse (proteiinijauhe)",
+    "title": "Tofu Chocolate Mousse",
+    "source": "PlantYou",
+    "url": "https://plantyou.com/tofu-chocolate-mousse-vegan-high-protein/",
+    "lang": "en",
+    "diet": "vegaani",
+    "meals": [
+      "jälkiruoka"
+    ],
+    "ingredientCat": "Välipalat ja jälkiruoat",
+    "proteinG": 38.1,
+    "carbsG": 27.7,
+    "kcal": 325,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": false,
+    "popularity": "5.0 ★ (28)",
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:38.392Z",
+  "format": "structured",
+  "name": "Tofu Chocolate Mousse",
+  "yield": [
+    "2"
+  ],
+  "totalTime": null,
+  "prepTime": "PT5M",
+  "cookTime": null,
+  "ingredients": [
+    "1 340g block extra firm tofu",
+    "3 tbsp maple syrup",
+    "1 tsp vanilla extract",
+    "2 tbsp cocoa powder",
+    "3 scoops vegan chocolate protein powder",
+    "1/3 cup coconut milk",
+    "Pinch salt"
+  ],
+  "instructions": [
+    "Combine all ingredients in a blender until smooth, adding more liquid as needed to thin. Store in a sealed container in the fridge for up to 4 days."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "324.7 kcal",
+    "carbohydrateContent": "27.7 g",
+    "proteinContent": "38.1 g",
+    "fatContent": "10.3 g",
+    "saturatedFatContent": "7.7 g",
+    "sodiumContent": "461.4 mg",
+    "fiberContent": "4.4 g",
+    "sugarContent": "18.3 g",
+    "unsaturatedFatContent": "1.8 g",
+    "servingSize": "1 serving"
+  }
+}

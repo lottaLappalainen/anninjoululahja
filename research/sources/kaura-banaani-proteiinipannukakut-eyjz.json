@@ -1,0 +1,65 @@
+{
+  "id": "kaura-banaani-proteiinipannukakut-eyjz",
+  "url": "https://bosh.tv/recipes/protein-pancakes",
+  "research": {
+    "fi": "Kaura-banaani-proteiinipannukakut",
+    "title": "Vegan Protein Pancakes",
+    "source": "BOSH!",
+    "url": "https://bosh.tv/recipes/protein-pancakes",
+    "lang": "en",
+    "diet": "vegaani",
+    "meals": [
+      "aamiainen",
+      "välipala"
+    ],
+    "ingredientCat": "Aamiainen",
+    "proteinG": 20,
+    "carbsG": 45,
+    "kcal": 400,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:34.267Z",
+  "format": "structured",
+  "name": "Protein Pancakes",
+  "yield": "2 servings",
+  "totalTime": "PT10M",
+  "prepTime": null,
+  "cookTime": "PT10M",
+  "ingredients": [
+    "1 tsp baking powder",
+    "120g oats",
+    "30g plant-based vanilla protein powder",
+    "½ banana",
+    "240ml almond milk",
+    "peanut butter",
+    "1 banana",
+    "plant-based custard",
+    "maple syrup",
+    "blueberries",
+    "chia seeds",
+    "chestnutella - our own recipe",
+    "strawberries",
+    "coconut yoghurt",
+    "hazelnuts",
+    "raspberries",
+    "pistachios"
+  ],
+  "instructions": [
+    "Make the batter Mix all the pancake ingredients in a blender until smooth",
+    "To cook Pour about 2 tbsp into a frying pan Cook for a minute or two, flip, cook for a further minute",
+    "To serve Serve with your choice of toppings, we have suggested a few!"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "480 calories",
+    "proteinContent": "20g",
+    "carbohydrateContent": "62g",
+    "fatContent": "14g",
+    "fiberContent": "9g"
+  }
+}

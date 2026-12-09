@@ -1,0 +1,61 @@
+{
+  "id": "linssi-papukastike-3dm0",
+  "url": "https://yhteishyva.fi/reseptit/linssi-papukastike/recipe-21666",
+  "research": {
+    "fi": "Linssi-papukastike",
+    "title": "Linssi-papukastike",
+    "source": "Yhteishyvä",
+    "url": "https://yhteishyva.fi/reseptit/linssi-papukastike/recipe-21666",
+    "lang": "fi",
+    "diet": "vegaani",
+    "meals": [
+      "päivällinen",
+      "lounas"
+    ],
+    "ingredientCat": "Linssit",
+    "proteinG": 12.3,
+    "carbsG": 26.5,
+    "kcal": 214,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:35.531Z",
+  "format": "structured",
+  "name": "Linssi-papukastike",
+  "yield": "4 portion",
+  "totalTime": "PT30M",
+  "prepTime": "PT15M",
+  "cookTime": "PT15M",
+  "ingredients": [
+    "1 kpl Sipuli",
+    "1 kpl Porkkana",
+    "1 rkl Rypsiöljyä",
+    "2 dl Punaisia linssejä",
+    "1 kpl (400/240 g) esikeitettyjä kidneypapuja",
+    "1 kpl (400 g) tomaattimurskaa",
+    "3 dl Vettä",
+    "1 kpl Kasvisliemikuutio",
+    "2 kpl Valkosipulinkynttä",
+    "1 rkl Fariinisokeria",
+    "1 tl Savustettua paprikajauhetta",
+    "1 tl Juustokuminaa",
+    "0,25 tl Cayennenpippuria",
+    "0,5 tl Suolaa",
+    "Rouhittua mustapippuria"
+  ],
+  "instructions": [
+    "Kuori sipuli ja porkkana, kuutioi pieniksi. Kuullota kasviksia pannulla öljyssä reilut 5 minuuttia.",
+    "Huuhtele ja valuta linssit ja pavut, lisää pannulle tomaattimurskan kanssa. Huuhtele tomaattimurskapurkki vedellä ja lisää vesi, liemikuutio, murskatut valkosipulinkynnet, sokeri ja mausteet pannulle. Keitä miedolla lämmöllä noin 15 minuuttia."
+  ],
+  "nutrition": {
+    "calories": "214 kcal",
+    "carbohydrateContent": 106,
+    "fatContent": 19,
+    "fiberContent": 25,
+    "proteinContent": 49
+  }
+}

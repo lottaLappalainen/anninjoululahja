@@ -1,0 +1,50 @@
+{
+  "id": "pina-colada-proteiinismoothie-hplt",
+  "url": "https://www.valio.fi/reseptit/pina-colada-proteiinismoothie/",
+  "research": {
+    "fi": "Piña colada -proteiinismoothie",
+    "title": "Piña colada -proteiinismoothie",
+    "source": "Valio",
+    "url": "https://www.valio.fi/reseptit/pina-colada-proteiinismoothie/",
+    "lang": "fi",
+    "diet": "kasvis",
+    "meals": [
+      "aamiainen",
+      "välipala"
+    ],
+    "ingredientCat": "Juomat",
+    "proteinG": 11,
+    "carbsG": 28,
+    "kcal": 285,
+    "nutritionBasis": "estimate",
+    "serving": "~300 g",
+    "highCarb": false,
+    "popularity": "4.1 ★ (10)",
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:37.751Z",
+  "format": "structured",
+  "name": "Piña colada -proteiinismoothie",
+  "yield": "2, 2 annosta",
+  "totalTime": "PT10M",
+  "prepTime": "PT10M",
+  "cookTime": null,
+  "ingredients": [
+    "1 tlk (140/227 g) ananasta",
+    "½ banaani",
+    "1 prk (175 g) Valio PROfeel® proteiinirahkaa vanilja",
+    "1 dl kookosmaitoa",
+    "1 tl kurkumaa",
+    "1 pala (1 cm) inkivääriä",
+    "0 kg jääpaloja"
+  ],
+  "instructions": [
+    "Mittaa ainekset blenderiin tai kannuun, ananas liemineen. (Voit käyttää myös vastaavan määrän tuoretta, kuorittua ananasta ja tilkan vettä notkistamaan smoothieta). Soseuta.",
+    "Nauti heti."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "95 kcal"
+  }
+}

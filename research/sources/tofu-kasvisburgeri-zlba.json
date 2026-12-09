@@ -1,0 +1,59 @@
+{
+  "id": "tofu-kasvisburgeri-zlba",
+  "url": "https://yhteishyva.fi/reseptit/tofu-kasvisburgeri/recipe-4154",
+  "research": {
+    "fi": "Tofu-kasvisburgeri",
+    "title": "Tofu-kasvisburgeri",
+    "source": "Yhteishyvä",
+    "url": "https://yhteishyva.fi/reseptit/tofu-kasvisburgeri/recipe-4154",
+    "lang": "fi",
+    "diet": "kasvis",
+    "meals": [
+      "päivällinen",
+      "lounas"
+    ],
+    "ingredientCat": "Burgerit, pihvit ja wrapit",
+    "proteinG": 10.5,
+    "carbsG": 17.8,
+    "kcal": 353,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:37.725Z",
+  "format": "structured",
+  "name": "Tofu-kasvisburgeri",
+  "yield": "4 portion",
+  "totalTime": null,
+  "prepTime": null,
+  "cookTime": null,
+  "ingredients": [
+    "4 kpl Sämpylää",
+    "1 kpl Maustamatonta tofua",
+    "1 kpl Limetin mehu",
+    "2 rkl Rypsiöljyä",
+    "2 rkl Soijakastiketta",
+    "1 kpl Munakoiso",
+    "1 kpl Suippopaprika",
+    "2 - 3 rkl Rypsiöljyä paistamiseen",
+    "Jääsalaattia",
+    "2 dl Turkkilaista jogurttia",
+    "0,5 dl Silputtuja tuoreyrttejä (basilikaa, persiljaa, tilliä)",
+    "Rouhittua mustapippuria",
+    "Sokeria",
+    "Suolaa"
+  ],
+  "instructions": [
+    "Sekoita marinadi. Viipaloi tofu ja marinoi sitä puolisen tuntia tai pari tuntia jääkaapissa. Huuhtele ja viipaloi munakoiso ja paprika. Paista tofu, munakoisoviipaleet ja paprikapalat öljyssä kauniin väriseksi parilapannussa tai grillissä. Mausta ripauksella suolaa, sokeria ja pippuria. Paahda pannussa halkaistut sämpylät. Kokoa burgeri salaatista, grillatuista kasviksista ja tofusta. Sekoita kastikeainekset ja lisää sitä burgerin väliin."
+  ],
+  "nutrition": {
+    "calories": "353 kcal",
+    "carbohydrateContent": 71,
+    "fatContent": 103,
+    "fiberContent": 12,
+    "proteinContent": 42
+  }
+}

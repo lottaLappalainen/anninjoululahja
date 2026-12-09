@@ -1,0 +1,51 @@
+{
+  "id": "mansikkarahka-qkoo",
+  "url": "https://yhteishyva.fi/reseptit/mansikkarahka/1m1vLnCSpEhn7sdvvN168r",
+  "research": {
+    "fi": "Mansikkarahka",
+    "title": "Mansikkarahka",
+    "source": "Yhteishyvä",
+    "url": "https://yhteishyva.fi/reseptit/mansikkarahka/1m1vLnCSpEhn7sdvvN168r",
+    "lang": "fi",
+    "diet": "kasvis",
+    "meals": [
+      "jälkiruoka"
+    ],
+    "ingredientCat": "Välipalat ja jälkiruoat",
+    "proteinG": 7.5,
+    "carbsG": 15,
+    "kcal": 275,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": false,
+    "popularity": "5.0 ★ (5)",
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:39.466Z",
+  "format": "structured",
+  "name": "Mansikkarahka",
+  "yield": "4 portion",
+  "totalTime": "PT15M",
+  "prepTime": null,
+  "cookTime": null,
+  "ingredients": [
+    "250 g (1 rs/ps) mansikoita (tuoreita tai pakastettuja)",
+    "2 dl vispikermaa",
+    "2 rkl sokeria",
+    "1 tl vaniljasokeria",
+    "250 g (1 prk) maitorahkaa"
+  ],
+  "instructions": [
+    "Perkaa ja paloittele tuoreet mansikat. Jos käytät pakastemansikoita, anna niiden sulaa hetki huoneenlämmössä ja paloittele mansikat kohmeisina.",
+    "Vatkaa kerma ja sokerit vaahdoksi.",
+    "Sekoita rahka ja paloitellut mansikat keskenään. Kääntele kermavaahto seokseen."
+  ],
+  "nutrition": {
+    "calories": "275 kcal",
+    "carbohydrateContent": 60,
+    "fatContent": 78,
+    "fiberContent": 5,
+    "proteinContent": 30
+  }
+}

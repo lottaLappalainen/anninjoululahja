@@ -1,0 +1,53 @@
+{
+  "id": "raejuustopannari-5cjy",
+  "url": "https://www.valio.fi/reseptit/raejuustopannari/",
+  "research": {
+    "fi": "Raejuustopannari",
+    "title": "Raejuustopannari",
+    "source": "Valio",
+    "url": "https://www.valio.fi/reseptit/raejuustopannari/",
+    "lang": "fi",
+    "diet": "kasvis",
+    "meals": [
+      "aamiainen",
+      "välipala"
+    ],
+    "ingredientCat": "Aamiainen",
+    "proteinG": 15,
+    "carbsG": 24,
+    "kcal": 192,
+    "nutritionBasis": "estimate",
+    "serving": "~200 g",
+    "highCarb": false,
+    "popularity": "3.74 ★ (57)",
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:38.205Z",
+  "format": "structured",
+  "name": "Raejuustopannari",
+  "yield": "4, 4 annosta",
+  "totalTime": "PT50M",
+  "prepTime": "PT10M",
+  "cookTime": "PT40M",
+  "ingredients": [
+    "3 dl Valio maitoa",
+    "2 kananmunaa",
+    "1 prk (200 g) Valio raejuustoa",
+    "¼ tl suolaa",
+    "1 rkl sokeria",
+    "1 tl vaniljasokeria",
+    "1½ dl vehnäjauhoja",
+    "0 kg Valio Vanilla™ vaniljakastiketta",
+    "0 kg hilloa"
+  ],
+  "instructions": [
+    "Sekoita kaikki pannarin ainekset kulhossa. Kaada seos voideltuun uuni- tai piirasvuokaan.",
+    "Paista 200 asteessa n. 40 min. tai kunnes paistos on hyytynyt ja pinnaltaan kauniisti ruskistunut.",
+    "Tarjoa lämpimänä vaniljakastikkeen ja hillon kanssa."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "96 kcal"
+  }
+}

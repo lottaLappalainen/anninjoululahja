@@ -1,0 +1,74 @@
+{
+  "id": "vegaaninen-kvinoakulho-ja-uunikasvikset-b3wh",
+  "url": "https://www.skinnytaste.com/vegan-quinoa-bowl/",
+  "research": {
+    "fi": "Vegaaninen kvinoakulho ja uunikasvikset",
+    "title": "Vegan Quinoa Bowl with Roasted Vegetables",
+    "source": "Skinnytaste",
+    "url": "https://www.skinnytaste.com/vegan-quinoa-bowl/",
+    "lang": "en",
+    "diet": "vegaani",
+    "meals": [
+      "lounas",
+      "päivällinen"
+    ],
+    "ingredientCat": "Salaatit ja kulhot",
+    "proteinG": 25,
+    "carbsG": 87.5,
+    "kcal": 552,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": true,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:37.119Z",
+  "format": "structured",
+  "name": "Vegan Quinoa Bowl with Roasted Vegetables",
+  "yield": [
+    "2",
+    "2 servings"
+  ],
+  "totalTime": "PT45M",
+  "prepTime": "PT20M",
+  "cookTime": "PT25M",
+  "ingredients": [
+    "1 tablespoon nutritional yeast",
+    "½ teaspoon garlic powder",
+    "1 teaspoon onion powder",
+    "½ teaspoon smoked paprika",
+    "1 ½ teaspoons kosher salt (divided)",
+    "1 cup cherry tomatoes",
+    "1 cup shiitake mushroom caps (4 oz package, halved if large)",
+    "2 cups sweet potatoes (chopped ¼ inch thick)",
+    "2 cups broccoli florets (cut small)",
+    "2 small shallots (1 ½ sliced, ½ finely chopped)",
+    "1 ¼ cups cooked quinoa",
+    "2 lemons (1 zested and both juice, divided)",
+    "3 teaspoons red wine vinegar",
+    "¾ cup shelled edamame",
+    "1 tablespoon extra virgin olive oil",
+    "2 cups baby arugula"
+  ],
+  "instructions": [
+    "Preheat oven to 400°F.",
+    "In a small bowl combine nutritional yeast, garlic powder, onion powder, smoked paprika and 1 ¼ teaspoons salt.",
+    "Place the veggies and sliced shallots, except for the chopped shallots and edamame, on a large sheet pan and spray generously with olive oil, add the spice mixture and toss well, spraying with more oil as needed. Roasting for 25 minutes, until the vegetables are tender and cooked through.",
+    "While the veggies roast, prepare the quinoa: In a large bowl combine quinoa, chopped shallots, with the juice of 2 lemons, zest from 1 lemon, red wine vinegar, edamame and ¼ teaspoon kosher salt and toss well.",
+    "Add 1 cup arugula to two large shallow bowls and separate the quinoa evenly over the top.",
+    "Separate the roasted veggies evenly over each bowl."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 cup quinoa, 1 cup arugula and about 2 ½ cups veggies + 2 TB vinaigrette",
+    "calories": "552 kcal",
+    "carbohydrateContent": "87.5 g",
+    "proteinContent": "25 g",
+    "fatContent": "14.5 g",
+    "saturatedFatContent": "2 g",
+    "sodiumContent": "1262.5 mg",
+    "fiberContent": "19.5 g",
+    "sugarContent": "17 g"
+  }
+}

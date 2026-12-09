@@ -1,0 +1,76 @@
+{
+  "id": "kikherne-linssi-kvinoa-pinaattipata-qi2g",
+  "url": "https://www.veganricha.com/chickpea-lentil-quinoa-spinach-stew/",
+  "research": {
+    "fi": "Kikherne-linssi-kvinoa-pinaattipata",
+    "title": "Chickpea Lentil Quinoa Spinach Stew",
+    "source": "Vegan Richa",
+    "url": "https://www.veganricha.com/chickpea-lentil-quinoa-spinach-stew/",
+    "lang": "en",
+    "diet": "vegaani",
+    "meals": [
+      "päivällinen",
+      "lounas"
+    ],
+    "ingredientCat": "Linssit",
+    "proteinG": 22,
+    "carbsG": 69,
+    "kcal": 435,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": true,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:34.678Z",
+  "format": "structured",
+  "name": "Chickpea Lentil Quinoa Spinach Stew",
+  "yield": [
+    "3"
+  ],
+  "totalTime": "PT45M",
+  "prepTime": "PT20M",
+  "cookTime": "PT25M",
+  "ingredients": [
+    "1/4 cup red lentils (masoor dal)",
+    "1/4 cup quinoa",
+    "15 ounce can chickpeas (or 1.5 cups cooked chickpeas, safed chana)",
+    "1 teaspoon oil (or sauté in broth for oil-free)",
+    "1/2 cup red onion (finely chopped or thinly sliced)",
+    "1 mild green chili (finely chopped, optional )",
+    "1 teaspoon garam masala (or more )",
+    "1/4 teaspoon cinnamon powder",
+    "1/4 teaspoon cardamom powder",
+    "1/2 teaspoon cumin powder",
+    "2 large tomatoes",
+    "2 cups packed spinach (add more for greener soup, use about 3 oz frozen )",
+    "3 cloves of garlic",
+    "1\" ginger",
+    "1/4 teaspoon black peppercorns (or add black pepper later)",
+    "2 cups water (or veggie stock , divided)",
+    "3/4 teaspoon salt or to taste",
+    "1/2 teaspoon raw sugar or other sweetener",
+    "2 tablespoons chopped cashews ( (omit for nut-free))",
+    "non-dairy yogurt or non-dairy cream, crushed pepper flakes, and more cashews or hemp seeds (for garnish)"
+  ],
+  "instructions": [
+    "Wash and drain the lentils and quinoa and keep ready. Drain the chickpeas and keep ready.",
+    "In a pan, add oil, onions, and green chili and cook on medium heat for 5 minutes. Add the spices and mix well and cook for a minute.",
+    "Meanwhile, blend the tomato, spinach, garlic, ginger, and peppercorns with 1/2 cup or more water into a smooth puree. Add to the pan and mix well. Add the lentils, quinoa, and chickpeas and mix. Add salt, sugar, and the remaining 1.5 cups water, mix and cover and cook for 20 minutes. Stir once in between. Add cashew pieces and mix in, taste and adjust salt and spice. Add water or non dairy milk if needed for soupier consistency and bring to a boil.",
+    "Serve hot topped with garnishes of choice such as hemp seeds, pepper flakes, non dairy yogurt, and bread, crackers, flatbread, or naan for dipping."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "435 kcal",
+    "carbohydrateContent": "69 g",
+    "proteinContent": "22 g",
+    "fatContent": "9 g",
+    "saturatedFatContent": "1 g",
+    "sodiumContent": "688 mg",
+    "fiberContent": "19 g",
+    "sugarContent": "12 g",
+    "unsaturatedFatContent": "7 g",
+    "servingSize": "1 serving"
+  }
+}

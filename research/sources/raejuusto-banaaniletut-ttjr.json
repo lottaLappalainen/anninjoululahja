@@ -1,0 +1,53 @@
+{
+  "id": "raejuusto-banaaniletut-ttjr",
+  "url": "https://yhteishyva.fi/reseptit/raejuusto-banaaniletut/1y1NvYda7Rrqx8mMZqcPSE",
+  "research": {
+    "fi": "Raejuusto-banaaniletut",
+    "title": "Raejuusto-banaaniletut",
+    "source": "Yhteishyvä",
+    "url": "https://yhteishyva.fi/reseptit/raejuusto-banaaniletut/1y1NvYda7Rrqx8mMZqcPSE",
+    "lang": "fi",
+    "diet": "kasvis",
+    "meals": [
+      "aamiainen",
+      "lounas"
+    ],
+    "ingredientCat": "Aamiainen",
+    "proteinG": 19.8,
+    "carbsG": 16,
+    "kcal": 261,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": false,
+    "popularity": "3.0 ★ (14)",
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:38.284Z",
+  "format": "structured",
+  "name": "Raejuusto-banaaniletut",
+  "yield": "4 portion",
+  "totalTime": "PT45M",
+  "prepTime": null,
+  "cookTime": null,
+  "ingredients": [
+    "2 kpl banaania",
+    "2 kpl kananmunaa",
+    "200 g (1 prk) raejuustoa",
+    "1 dl kaurahiutaleita (gluteenittomia)",
+    "1 rkl rypsiöljyä",
+    "öljyä tai margariinia",
+    "pensasmustikoita"
+  ],
+  "instructions": [
+    "Kuori banaanit. Mittaa kaikki lettujen ainekset kulhoon ja soseuta tasaiseksi sauvasekoittimella.",
+    "Laita lettupannun koloihin hiukan rasvaa. Kuumenna pannu, lisää koloihin ruokalusikallinen taikinaa ja laske lieden lämpö keskilämmölle. Paista noin 3 minuuttia. Kun pinta on hyytynyt, käännä letut ja paista vielä pari minuuttia. Paista loput letut samoin. Tarjoa pensasmustikoiden kanssa."
+  ],
+  "nutrition": {
+    "calories": "261 kcal",
+    "carbohydrateContent": 64,
+    "fatContent": 51,
+    "fiberContent": 7,
+    "proteinContent": 79
+  }
+}

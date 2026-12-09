@@ -1,0 +1,54 @@
+{
+  "id": "rahkapannari-9edv",
+  "url": "https://www.valio.fi/reseptit/rahkapannari/",
+  "research": {
+    "fi": "Rahkapannari",
+    "title": "Rahkapannari",
+    "source": "Valio",
+    "url": "https://www.valio.fi/reseptit/rahkapannari/",
+    "lang": "fi",
+    "diet": "kasvis",
+    "meals": [
+      "aamiainen",
+      "välipala"
+    ],
+    "ingredientCat": "Aamiainen",
+    "proteinG": 16.4,
+    "carbsG": 27,
+    "kcal": 209,
+    "nutritionBasis": "estimate",
+    "serving": null,
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:34.223Z",
+  "format": "structured",
+  "name": "Rahkapannari",
+  "yield": "6, 6 palaa",
+  "totalTime": "PT35M",
+  "prepTime": "PT10M",
+  "cookTime": "PT25M",
+  "ingredients": [
+    "1 rasia (500 g) Valio maitorahkaa",
+    "3 kananmunaa",
+    "3 dl Valio rasvatonta maitoa",
+    "2 rkl sokeria",
+    "½ tl suolaa",
+    "2 dl vehnäjauhoja",
+    "200 g (4 dl) marjoja tai marjasurvosta",
+    "0 kg hunajaa"
+  ],
+  "instructions": [
+    "Vatkaa rahka ja munat kulhossa. Sekoita joukkoon maito, sokeri ja suola.",
+    "Lisää lopuksi vehnäjauho. Sekoita - älä vaivaa.",
+    "Kaada pannukakkutaikina leivinpaperin päälle uunipellille.",
+    "Paista 225 asteessa uunin keskiosassa ensin 10 min. Alenna lämpö 200 asteeseen ja jatka kypsentämistä n. 15 min tai kunnes kypsä.",
+    "Tarjoa kevyesti sokeroidun marjasurvoksen tai tuoreiden marjojen ja hunajan kanssa."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "97 kcal"
+  }
+}

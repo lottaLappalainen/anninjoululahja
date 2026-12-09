@@ -1,0 +1,58 @@
+{
+  "id": "raejuustovanukas-ja-hedelmasalaatti-6f5s",
+  "url": "https://yhteishyva.fi/reseptit/raejuustovanukas-ja-hedelmasalaatti/4OmQ5YUWTTOcaxgZIjFmb7",
+  "research": {
+    "fi": "Raejuustovanukas ja hedelmäsalaatti",
+    "title": "Raejuustovanukas ja hedelmäsalaatti",
+    "source": "Yhteishyvä",
+    "url": "https://yhteishyva.fi/reseptit/raejuustovanukas-ja-hedelmasalaatti/4OmQ5YUWTTOcaxgZIjFmb7",
+    "lang": "fi",
+    "diet": "kasvis",
+    "meals": [
+      "jälkiruoka",
+      "välipala"
+    ],
+    "ingredientCat": "Välipalat ja jälkiruoat",
+    "proteinG": 14.2,
+    "carbsG": 19.7,
+    "kcal": 172,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:39.071Z",
+  "format": "structured",
+  "name": "Raejuustovanukas ja hedelmäsalaatti",
+  "yield": "6 portion",
+  "totalTime": "PT15M",
+  "prepTime": "PT",
+  "cookTime": "PT15M",
+  "ingredients": [
+    "400 g (1 prk) raejuustoa 2 %",
+    "4 dl kevytmaitoa",
+    "2 rkl maissitärkkelystä",
+    "1 kpl kananmuna",
+    "1 rkl sokeria",
+    "2 tl vaniljasokeria",
+    "2 kpl appelsiinia",
+    "1 kpl greippi",
+    "1 kpl lime",
+    "1 rkl juoksevaa hunajaa"
+  ],
+  "instructions": [
+    "Valuta raejuusto siivilässä. Mittaa maito pinnoitettuun kattilaan. Sekoita maissitärkkelys ja muna joukkoon kierrevatkaimella. Kuumenna koko ajan sekoittaen. Kun seos pulpahtaa, siirrä kattila pois levyltä. Lisää sokeri ja vaniljasokeri. Nosta kattila jäähtymään tiskialtaaseen kylmään veteen.",
+    "Sekoita raejuusto jäähtyneeseen vanukkaaseen.",
+    "Pese hedelmät. Leikkaa appelsiinit ja greippi terävällä veitsellä hedelmälihaa pitkin kalvottomiksi. Leikkaa lohkot irti kalvoja pitkin ja paloittele lohkot kulhoon. Raasta 2 tl limen kuorta ja purista mehu sitrusten joukkoon. Sekoita hunaja salaattiin.",
+    "Tarjoa raejuustovanukas sitrussalaatin kanssa."
+  ],
+  "nutrition": {
+    "calories": "172 kcal",
+    "carbohydrateContent": 118,
+    "fatContent": 20,
+    "fiberContent": 10,
+    "proteinContent": 85
+  }
+}

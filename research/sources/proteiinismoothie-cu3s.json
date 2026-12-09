@@ -1,0 +1,47 @@
+{
+  "id": "proteiinismoothie-cu3s",
+  "url": "https://www.valio.fi/reseptit/proteiinismoothie/",
+  "research": {
+    "fi": "Proteiinismoothie (proteiinirahka)",
+    "title": "Proteiinismoothie",
+    "source": "Valio",
+    "url": "https://www.valio.fi/reseptit/proteiinismoothie/",
+    "lang": "fi",
+    "diet": "kasvis",
+    "meals": [
+      "aamiainen",
+      "välipala"
+    ],
+    "ingredientCat": "Juomat",
+    "proteinG": 16,
+    "carbsG": 35,
+    "kcal": 230,
+    "nutritionBasis": "estimate",
+    "serving": "~400 g",
+    "highCarb": true,
+    "popularity": null,
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:37.729Z",
+  "format": "structured",
+  "name": "Proteiinismoothie",
+  "yield": "1, 1 annos",
+  "totalTime": "PT5M",
+  "prepTime": "PT5M",
+  "cookTime": null,
+  "ingredients": [
+    "1 prk (175 g) Valio PROfeel® proteiinirahkaa mansikka",
+    "1 pieni banaani",
+    "100 g pakastemansikoita",
+    "½ dl vettä"
+  ],
+  "instructions": [
+    "Mittaa kaikki ainekset tehosekoittimen kulhoon, mansikat jäisinä. Soseuta tasaiseksi.",
+    "Nauti heti aamu- tai välipalana."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "58 kcal"
+  }
+}

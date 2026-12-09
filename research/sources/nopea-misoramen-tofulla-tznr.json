@@ -1,0 +1,66 @@
+{
+  "id": "nopea-misoramen-tofulla-tznr",
+  "url": "https://bosh.tv/recipes/ready-steady-ramen",
+  "research": {
+    "fi": "Nopea misoramen tofulla",
+    "title": "Ready Steady Ramen",
+    "source": "BOSH!",
+    "url": "https://bosh.tv/recipes/ready-steady-ramen",
+    "lang": "en",
+    "diet": "vegaani",
+    "meals": [
+      "päivällinen",
+      "lounas"
+    ],
+    "ingredientCat": "Pasta ja nuudelit",
+    "proteinG": 24,
+    "carbsG": 55,
+    "kcal": 480,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:36.319Z",
+  "format": "structured",
+  "name": "Ready Steady Ramen",
+  "yield": "4 servings",
+  "totalTime": "PT25M",
+  "prepTime": null,
+  "cookTime": "PT25M",
+  "ingredients": [
+    "1 tbsp toasted sesame oil",
+    "1 tbsp miso paste",
+    "½ white onion",
+    "3 garlic cloves - minced",
+    "½ tsp ginger - grated",
+    "1 litre vegetable stock",
+    "60ml soy sauce",
+    "1 sheet(s) of nori",
+    "1 tbsp toasted sesame oil",
+    "300g Shiitake mushrooms - sliced",
+    "1 block of firm tofu",
+    "2 head(s) of pak choi",
+    "240g soba noodles",
+    "1 tbsp sesame seeds",
+    "4 spring onions - sliced",
+    "crunchy peanuts",
+    "chillies"
+  ],
+  "instructions": [
+    "Make the broth Heat sesame oil in a medium saucepan over medium high heat and cook the white onion for 6 minutes Add the garlic and ginger until fragrant Add broth, and bring to a boil; reduce heat and simmer for 15 minutes Add the soy sauce, miso paste and nori. Set aside",
+    "Frying the tofu Meanwhile, heat sesame oil in a large skillet over medium high heat &nbsp;Fry off the tofu until crispy Set to one side Add the sliced mushrooms and cook until they start to sweat down, after 3 minutes add the pak choi and fry until tender",
+    "For the noodles In a large pot of salted boiling water, cook soba noodles, stirring occasionally, until al dente Drain noodles and divide between 4 bowls",
+    "Finish and serve Meanwhile, simmer the reserved broth, divide greens between the bowls, divide the broth between the bowls and top with mushrooms, tofu, pak choi Garnish with spring onions, chillies, sprinkle with sesame seeds and crushed peanut"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "420 calories",
+    "proteinContent": "24g",
+    "carbohydrateContent": "52g",
+    "fatContent": "14g",
+    "fiberContent": "6g"
+  }
+}

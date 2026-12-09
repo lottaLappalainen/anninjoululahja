@@ -1,0 +1,51 @@
+{
+  "id": "raejuustobagelit-5vjq",
+  "url": "https://www.valio.fi/reseptit/raejuustobagelit/",
+  "research": {
+    "fi": "Raejuustobagelit",
+    "title": "Raejuustobagelit",
+    "source": "Valio",
+    "url": "https://www.valio.fi/reseptit/raejuustobagelit/",
+    "lang": "fi",
+    "diet": "kasvis",
+    "meals": [
+      "aamiainen",
+      "välipala"
+    ],
+    "ingredientCat": "Leivät ja leivonnaiset",
+    "proteinG": 10,
+    "carbsG": 4,
+    "kcal": 110,
+    "nutritionBasis": "estimate",
+    "serving": "1 bagel",
+    "highCarb": false,
+    "popularity": "Viral trend in Finnish",
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:37.706Z",
+  "format": "structured",
+  "name": "Raejuustobagelit",
+  "yield": "4, 4 annosta",
+  "totalTime": "PT30M",
+  "prepTime": "PT15M",
+  "cookTime": "PT15M",
+  "ingredients": [
+    "n. 2 dl vehnäjauhoja",
+    "1 tl leivinjauhetta",
+    "½ tl suolaa",
+    "200 g Valio Hyvä suomalainen Arki® pehmeää raejuustoa",
+    "1 kananmuna",
+    "0 kg seesaminsiemeniä",
+    "0 kg Valio Viola® maustamatonta tuorejuustoa"
+  ],
+  "instructions": [
+    "Yhdistä kulhossa vehnäjauhot, leivinjauhe ja suola. Lisää joukkoon raejuusto ja vaivaa taikina tasaiseksi. Voit lisätä hieman jauhoja, jos taikina tuntuu liian tahmealta.",
+    "Jaa taikina neljään osaan. Pyörittele taikinoista käsin noin 20 cm:n kokoisia pötköjä ja kiepauta yhtenäiseksi rinkeliksi. Nipistä liitoskohta huolellisesti kiinni.",
+    "Voitele bagelit kananmunalla ja ripottele päälle seesaminsiemeniä. Paista 200-asteisessa uunissa noin 15 minuuttia."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "92 kcal"
+  }
+}

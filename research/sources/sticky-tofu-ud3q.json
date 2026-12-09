@@ -1,0 +1,65 @@
+{
+  "id": "sticky-tofu-ud3q",
+  "url": "https://yhteishyva.fi/reseptit/sticky-tofu/4uhNiNt2URvhY0rM9pdVlI",
+  "research": {
+    "fi": "Sticky tofu",
+    "title": "Kiinalainen sticky tofu",
+    "source": "Yhteishyvä",
+    "url": "https://yhteishyva.fi/reseptit/sticky-tofu/4uhNiNt2URvhY0rM9pdVlI",
+    "lang": "fi",
+    "diet": "vegaani",
+    "meals": [
+      "päivällinen",
+      "lounas"
+    ],
+    "ingredientCat": "Tofu",
+    "proteinG": 10.5,
+    "carbsG": 38.5,
+    "kcal": 369,
+    "nutritionBasis": "source",
+    "serving": "without rice",
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:35.076Z",
+  "format": "structured",
+  "name": "Sticky tofu",
+  "yield": "2 portion",
+  "totalTime": "PT15M",
+  "prepTime": "PT",
+  "cookTime": "PT15M",
+  "ingredients": [
+    "200 g kiinteää tofua (luomu)",
+    "3 rkl maissitärkkelystä",
+    "2 rkl rypsiöljyä",
+    "2 tl soijakastiketta (gluteeniton)",
+    "1 kpl appelsiini",
+    "2 kpl valkosipulinkynttä",
+    "1 rkl raastettua inkivääriä (noin 2 cm:n pala)",
+    "2 rkl maissitärkkelystä",
+    "2 rkl tomaattipyreetä",
+    "2 rkl seesamiöljyä",
+    "2 rkl ruokosokeria",
+    "2 rkl soijakastiketta (gluteeniton)",
+    "1 rkl omenaviinietikkaa",
+    "keitettyä jasmiiniriisiä",
+    "limelohkoja",
+    "(kevätsipulia hienonnettuna)",
+    "(punaista chiliä viipaloituna)",
+    "(seesaminsiemeniä)"
+  ],
+  "instructions": [
+    "Leikkaa tofu neljäksi viipaleeksi. Kuivaa tofu laittamalla viipaleet kahden talouspaperin väliin ja nosta painoksi esimerkiksi leikkuulauta.",
+    "Valmista kastike. Purista appelsiinin mehu. Kuori ja raasta valkosipulit sekä inkivääri. Sekoita kastikkeen ainekset keskenään.",
+    "Kuutioi tofu. Siirrä kuutiot kulhoon ja sekoita joukkoon maissitärkkelys, öljy ja soija. Paista kuutiot rapeaksi pannulla. Lisää kastike ja hauduta miedolla lämmöllä, kunnes kastike sakenee. Tarjoa tofu keitetyn riisin ja limen kanssa. Viimeistele halutessasi kevätsipulilla, chilillä ja seesaminsiemenillä."
+  ],
+  "nutrition": {
+    "calories": "369 kcal",
+    "carbohydrateContent": 77,
+    "fatContent": 37,
+    "fiberContent": 4,
+    "proteinContent": 21
+  }
+}

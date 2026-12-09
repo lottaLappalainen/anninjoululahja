@@ -1,0 +1,53 @@
+{
+  "id": "helppo-raejuustomunakas-mtit",
+  "url": "https://www.valio.fi/reseptit/helppo-raejuustomunakas/",
+  "research": {
+    "fi": "Helppo raejuustomunakas",
+    "title": "Helppo raejuustomunakas",
+    "source": "Valio",
+    "url": "https://www.valio.fi/reseptit/helppo-raejuustomunakas/",
+    "lang": "fi",
+    "diet": "kasvis",
+    "meals": [
+      "aamiainen",
+      "lounas"
+    ],
+    "ingredientCat": "Aamiainen",
+    "proteinG": 15,
+    "carbsG": 4,
+    "kcal": 200,
+    "nutritionBasis": "estimate",
+    "serving": null,
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:37.616Z",
+  "format": "structured",
+  "name": "Helppo raejuustomunakas",
+  "yield": "1, 1 annosta",
+  "totalTime": "PT15M",
+  "prepTime": "PT15M",
+  "cookTime": null,
+  "ingredients": [
+    "3 kananmunaa",
+    "½ dl Valio Keittiön kevytkermaa",
+    "1 rkl Valio Oivariini® rasvaa",
+    "ripaus suolaa",
+    "½ prk (à 200 g) Valio raejuustoa",
+    "1 tomaatti",
+    "50 g salaattia",
+    "25 g punasipulia"
+  ],
+  "instructions": [
+    "Paloittele täytteen tomaatti, pese ja kuivaa salaatti sekä viipaloi sipuli ennen munakkaan paistamista.",
+    "Sekoita munat ja kevytkerma kulhossa.",
+    "Kuumenna Oivariini pannulla. Kaada seos pannulle. Vedä puulastalla hyytyvää seosta pohjaa pitkin keskustaan päin. Kun munakas on hyytynyt, mausta se suolalla.",
+    "Siirrä munakas lautaselle, lisää täyte ja taita halutessasi kahtia."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "87 kcal"
+  }
+}

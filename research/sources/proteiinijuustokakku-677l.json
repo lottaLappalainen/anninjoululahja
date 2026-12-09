@@ -1,0 +1,59 @@
+{
+  "id": "proteiinijuustokakku-677l",
+  "url": "https://chocolatecoveredkatie.com/protein-cheesecake-recipe/",
+  "research": {
+    "fi": "Proteiinijuustokakku",
+    "title": "Protein Cheesecake",
+    "source": "Chocolate Covered Katie",
+    "url": "https://chocolatecoveredkatie.com/protein-cheesecake-recipe/",
+    "lang": "en",
+    "diet": "kasvis",
+    "meals": [
+      "jälkiruoka"
+    ],
+    "ingredientCat": "Välipalat ja jälkiruoat",
+    "proteinG": 16.7,
+    "carbsG": 3.4,
+    "kcal": 230,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": false,
+    "popularity": "5.0 ★ (14)",
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:38.359Z",
+  "format": "structured",
+  "name": "Protein Cheesecake",
+  "yield": [
+    "8",
+    "8 - 12 slices"
+  ],
+  "totalTime": "PT420M",
+  "prepTime": "PT390M",
+  "cookTime": "PT30M",
+  "ingredients": [
+    "24 oz cream cheese (or vegan cream cheese)",
+    "2 cups Greek yogurt (or dairy free alternative)",
+    "1/2 cup protein powder",
+    "2/3 cup sweetener (of choice)",
+    "2 1/2 tsp pure vanilla extract",
+    "crust ideas are listed above"
+  ],
+  "instructions": [
+    "To make the protein cheesecake recipe, preheat your oven to 350 F. Fill any baking pan around two thirds up with water. Place this pan on the oven's lower rack. Bring cream cheese to room temperature. Prepare your crust of choice, if using, in a 9-inch springform pan. Beat all ingredients in a food processor or with beaters or a blender just until smooth. Spread filling into the springform, then place on the center rack of the oven (above the rack with the water pan). Bake 30 minutes, then turn off the heat without ever opening the oven. Let sit inside the oven an additional five minutes. Remove and let cool on the counter before placing the still-underbaked cheesecake into the fridge for at least six hours, during which time it will firm up considerably. The gradual cooling steps (no sudden temperature changes) and water pan step (adding moisture to the oven) are tricks to help the finished cheesecake not crack.View Nutrition Facts"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "230 kcal",
+    "servingSize": "1 slice",
+    "fatContent": "19 g",
+    "saturatedFatContent": "12 g",
+    "sodiumContent": "176 mg",
+    "fiberContent": "0.4 g",
+    "sugarContent": "1.4 g",
+    "proteinContent": "16.7 g",
+    "carbohydrateContent": "3.4 g",
+    "unsaturatedFatContent": "7 g"
+  }
+}

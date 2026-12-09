@@ -1,0 +1,62 @@
+{
+  "id": "paahdettu-kikhernepasta-vutq",
+  "url": "https://yhteishyva.fi/reseptit/paahdettu-kikhernepasta/3OS5ciQxwvO4VYy4hfLVPX",
+  "research": {
+    "fi": "Paahdettu kikhernepasta",
+    "title": "Paahdettu kikhernepasta",
+    "source": "Yhteishyvä",
+    "url": "https://yhteishyva.fi/reseptit/paahdettu-kikhernepasta/3OS5ciQxwvO4VYy4hfLVPX",
+    "lang": "fi",
+    "diet": "kasvis",
+    "meals": [
+      "päivällinen",
+      "lounas"
+    ],
+    "ingredientCat": "Kikherneet ja pavut",
+    "proteinG": 17,
+    "carbsG": 65.5,
+    "kcal": 466,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": true,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:35.870Z",
+  "format": "structured",
+  "name": "Paahdettu kikhernepasta",
+  "yield": "4 portion",
+  "totalTime": "PT30M",
+  "prepTime": "PT15M",
+  "cookTime": "PT15M",
+  "ingredients": [
+    "230 g (1 prk, á 380/230 g) kikherneitä",
+    "500 g (2 rs) kirsikkatomaatteja",
+    "1 kpl sipuli",
+    "2 kpl valkosipulinkynttä",
+    "2 rkl oliiviöljyä",
+    "0,75 tl suolaa",
+    "0,5 tl savupaprikajauhetta",
+    "0,5 tl sokeria",
+    "0,25 tl mustapippuria rouhittuna",
+    "0,25 tl chilihiutaleita",
+    "300 g pastaa (esim. gnocchi)",
+    "(½ dl pastan keitinvettä)",
+    "50 g fetajuustoa",
+    "0,5 kpl ruukkua lehtipersiljaa"
+  ],
+  "instructions": [
+    "Valuta ja kuivaa kikherneet. Huuhtele tomaatit. Kuori ja kuutioi sipulit. Levitä kikherneet, tomaatit ja sipulit uunipellille. Kääntele joukkoon öljy ja mausteet. Paahda 200-asteisessa uunissa 15 minuuttia.",
+    "Keitä pasta pakkauksen ohjeen mukaan. Ota talteen ½ desilitraa keitinvettä.",
+    "Soseuta paahdetut kasvikset ja kikherneet kastikkeeksi sauvasekoittimella. Lisää keitinvettä, mikäli kastike on liian paksua.",
+    "Sekoita kastike pastan joukkoon. Viimeistele annokset murustetulla fetalla ja hienonnetulla lehtipersiljalla."
+  ],
+  "nutrition": {
+    "calories": "466 kcal",
+    "carbohydrateContent": 262,
+    "fatContent": 52,
+    "fiberContent": 30,
+    "proteinContent": 68
+  }
+}

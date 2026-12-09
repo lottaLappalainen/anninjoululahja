@@ -1,0 +1,78 @@
+{
+  "id": "maapahkina-sobanuudelit-tofulla-ybkr",
+  "url": "https://cookingforpeanuts.com/peanut-soba-noodles-with-tofu/",
+  "research": {
+    "fi": "Maapähkinä-sobanuudelit tofulla",
+    "title": "Peanut Soba Noodles with Tofu",
+    "source": "Cooking For Peanuts",
+    "url": "https://cookingforpeanuts.com/peanut-soba-noodles-with-tofu/",
+    "lang": "en",
+    "diet": "vegaani",
+    "meals": [
+      "päivällinen",
+      "lounas"
+    ],
+    "ingredientCat": "Pasta ja nuudelit",
+    "proteinG": 34,
+    "carbsG": 23,
+    "kcal": 455,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": false,
+    "popularity": null,
+    "note": "Check that the noodles have no egg.",
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:36.196Z",
+  "format": "structured",
+  "name": "Tofu Peanut Noodles Recipe",
+  "yield": [
+    "3",
+    "3 servings"
+  ],
+  "totalTime": "PT30M",
+  "prepTime": "PT10M",
+  "cookTime": "PT20M",
+  "ingredients": [
+    "16 ounces super firm (or extra firm tofu)",
+    "2 tablespoons tamari (or soy sauce (preferably low sodium))",
+    "1 to 2 teaspoon dark soy sauce (optional)",
+    "1 1/2 tablespoons sriracha",
+    "2 teaspoons ground cumin",
+    "1 tablespoon curry powder",
+    "2 teaspoons garlic powder",
+    "2 teaspoons rice vinegar (or white vinegar)",
+    "2 teaspoons white pepper (or black pepper)",
+    "2 teaspoons gochugaru (or crushed red pepper)",
+    "1/3 cup unsweetened creamy peanut butter (or nut or seed nutter or tahini)",
+    "1 tablespoon maple syrup (or date syrup)",
+    "2 teaspoons rice vinegar (or lime juice)",
+    "2 teaspoons tamari (or soy sauce (preferably low sodium))",
+    "1/4 cup warm water (or noodle water, plus more as needed)",
+    "1 teaspoon gochugaru (or crushed red pepper)",
+    "8 ounces noodles (soba, ramen, or vermicelli noodles)",
+    "3 cups chopped bok choy (or 2 to 3 small heads)"
+  ],
+  "instructions": [
+    "Cook the noodles: Bring a large pot of water to a boil. Cook the noodles according to package directions. Reserve about 1/3 cup of the noodle cooking water, then drain.",
+    "Crumble and season the tofu: Crumble the tofu into crumb-size pieces. Season with the tamari, dark soy sauce (if using), sriracha, cumin, curry powder, garlic powder, vinegar, white pepper, and chili flakes or gochugaru. Stir well.",
+    "Cook the tofu: Heat a large nonstick skillet over medium-high heat. Add a drizzle of oil or water. Cook the tofu for 8 to 10 minutes, stirring occasionally, until golden brown.",
+    "Add the bok choy: Add chopped bok choy and cook for 2–3 minutes until just wilted. Or add whole baby bok choy to the noodle cooking water for 2 to 3 minutes.",
+    "Make the peanut sauce: In a bowl, whisk together the peanut butter, date or maple syrup, chili flakes or gochugaru, and warm noodle water until smooth and pourable.",
+    "Combine: Add the cooked noodles to the skillet with the tofu and bok choy. Pour the peanut sauce over the noodles and toss until everything is evenly coated. Add more noodle water if needed to loosen the sauce.",
+    "Serve: Divide into bowls and serve warm. Top with scallions, sesame seeds, cilantro, or extra chili flakes if desired."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "455 kcal",
+    "carbohydrateContent": "23 g",
+    "proteinContent": "34 g",
+    "fatContent": "28 g",
+    "saturatedFatContent": "6 g",
+    "sodiumContent": "829 mg",
+    "fiberContent": "8 g",
+    "sugarContent": "9 g",
+    "unsaturatedFatContent": "12 g",
+    "servingSize": "1 serving"
+  }
+}

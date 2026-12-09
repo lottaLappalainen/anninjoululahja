@@ -1,0 +1,57 @@
+{
+  "id": "pakastettu-jogurttilevy-kj4f",
+  "url": "https://chocolatecoveredkatie.com/frozen-yogurt-bark-recipe/",
+  "research": {
+    "fi": "Pakastettu jogurttilevy (frozen yogurt bark)",
+    "title": "Frozen Yogurt Bark",
+    "source": "Chocolate Covered Katie",
+    "url": "https://chocolatecoveredkatie.com/frozen-yogurt-bark-recipe/",
+    "lang": "en",
+    "diet": "kasvis",
+    "meals": [
+      "jälkiruoka",
+      "välipala"
+    ],
+    "ingredientCat": "Välipalat ja jälkiruoat",
+    "proteinG": 10,
+    "carbsG": 3,
+    "kcal": 56,
+    "nutritionBasis": "source",
+    "serving": "4 pieces",
+    "highCarb": false,
+    "popularity": "Viral snack",
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:38.355Z",
+  "format": "structured",
+  "name": "Frozen Yogurt Bark",
+  "yield": [
+    "24",
+    "24 pieces"
+  ],
+  "totalTime": "PT5M",
+  "prepTime": "PT5M",
+  "cookTime": null,
+  "ingredients": [
+    "2 cups Greek yogurt (or coconut yogurt)",
+    "2 tbsp sweetener (of choice)",
+    "1 tsp pure vanilla extract ((optional))",
+    "strawberries, blueberries, chocolate chips, or toppings of choice"
+  ],
+  "instructions": [
+    "To make frozen yogurt bark, whisk the yogurt, sweetener, and vanilla in a bowl. Spread onto a parchment lined baking sheet. Sprinkle on toppings as desired. Freeze for four hours or until fully chilled. Break apart with your hands, or slice into bars with a knife. Store leftovers in the freezer. Enjoy!View Nutrition Facts"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "14 kcal",
+    "servingSize": "1 piece",
+    "fatContent": "0.4 g",
+    "saturatedFatContent": "0.2 g",
+    "sodiumContent": "7 mg",
+    "carbohydrateContent": "0.7 g",
+    "proteinContent": "2.5 g",
+    "sugarContent": "0.6 g",
+    "unsaturatedFatContent": "0.2 g"
+  }
+}

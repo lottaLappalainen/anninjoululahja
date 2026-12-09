@@ -1,0 +1,45 @@
+{
+  "id": "kaurainen-raejuustoherkku-mlmf",
+  "url": "https://www.valio.fi/reseptit/kaurainen-raejuustoherkku/",
+  "research": {
+    "fi": "Kaurainen raejuustoherkku",
+    "title": "Kaurainen raejuustoherkku",
+    "source": "Valio",
+    "url": "https://www.valio.fi/reseptit/kaurainen-raejuustoherkku/",
+    "lang": "fi",
+    "diet": "kasvis",
+    "meals": [
+      "välipala"
+    ],
+    "ingredientCat": "Välipalat ja jälkiruoat",
+    "proteinG": 15,
+    "carbsG": 15,
+    "kcal": 150,
+    "nutritionBasis": "estimate",
+    "serving": "~200 g",
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:37.391Z",
+  "format": "structured",
+  "name": "Kaurainen raejuustoherkku",
+  "yield": "2, 2 annosta",
+  "totalTime": "PT5M",
+  "prepTime": "PT5M",
+  "cookTime": null,
+  "ingredients": [
+    "2 dl Valio Gefilus® mustikka-vadelmakeittoa",
+    "1 prk (200 g) Valio Eila® raejuustoa",
+    "2-3 rkl kaurakeksimuruja"
+  ],
+  "instructions": [
+    "Kaada lautaselle tai murokuppiin marjakeittoa. Lusikoi päälle raejuustoa.",
+    "Koristele annos kaurakeksin puolikkaalla tai keksimuruilla."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "77 kcal"
+  }
+}

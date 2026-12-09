@@ -1,0 +1,66 @@
+{
+  "id": "tomaattinen-cashew-tofupasta-tygg",
+  "url": "https://yhteishyva.fi/reseptit/tomaattinen-cashew-tofupasta/45sT20drFtS4Wv1ANrAjOP",
+  "research": {
+    "fi": "Tomaattinen cashew-tofupasta",
+    "title": "Tomaattinen cashew-tofupasta",
+    "source": "Yhteishyvä",
+    "url": "https://yhteishyva.fi/reseptit/tomaattinen-cashew-tofupasta/45sT20drFtS4Wv1ANrAjOP",
+    "lang": "fi",
+    "diet": "vegaani",
+    "meals": [
+      "päivällinen",
+      "lounas"
+    ],
+    "ingredientCat": "Pasta ja nuudelit",
+    "proteinG": 18.5,
+    "carbsG": 62.8,
+    "kcal": 468,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": true,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:36.882Z",
+  "format": "structured",
+  "name": "Tomaattinen cashew-tofupasta",
+  "yield": "4 portion",
+  "totalTime": "PT30M",
+  "prepTime": "PT",
+  "cookTime": "PT30M",
+  "ingredients": [
+    "1 dl cashewpähkinöitä + 3 dl vettä liotukseen",
+    "1 kpl sipuli",
+    "3 kpl valkosipulinkynttä",
+    "400 g (2 rs, à 200 g) kirsikkaterttutomaatteja",
+    "1 kpl punainen paprika",
+    "1 rkl rypsiöljyä",
+    "70 g (1 tlk) tomaattipyreetä",
+    "1 rkl punaviinietikkaa",
+    "2 tl agavesiirappia",
+    "0,75 tl suolaa",
+    "0,25 tl mustapippuria rouhittuna",
+    "0,5 ruukkua basilikaa",
+    "200 g (1 pkt) tofua",
+    "300 g pastaa (esim. Lumache rigate )",
+    "0,5 ruukkua basilikaa",
+    "(chilihiutaleita)"
+  ],
+  "instructions": [
+    "Kiehauta vesi ja lisää pähkinät, liota niitä vähintään 15 minuuttia.",
+    "Kuori ja hienonna sipulit. Irrota tomaatit tertuista. Huuhtele ja kuutioi tomaatit ja paprika.",
+    "Keitä pasta miedosti suolatussa vedessä (½ tl suolaa/2 l vettä) pakkauksen keittoajan mukaan.",
+    "Kuullota sipuleita öljyssä kattilassa muutama minuutti. Lisää tomaattipyree ja paista minuutti. Lisää tomaatit ja paprika, hauduta pehmeäksi 5–10 minuuttia. Mausta etikalla, siirapilla, suolalla ja pippurilla.",
+    "Siivilöi liotetut pähkinät. Irrota basilikan lehdet. Lisää pähkinät, basilika ja tofu kasvisten joukkoon. Soseuta sauvasekoittimella tai tehosekoittimessa kastikkeeksi.",
+    "Sekoita valutettu pasta kastikkeeseen. Viimeistele basilikanlehdillä ja halutessasi chilihiutaleilla."
+  ],
+  "nutrition": {
+    "calories": "468 kcal",
+    "carbohydrateContent": 251,
+    "fatContent": 55,
+    "fiberContent": 23,
+    "proteinContent": 74
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "fenkolissa-haudutetut-voipavut-i8bh",
+  "url": "https://www.liveeatlearn.com/fennel-braised-butter-beans/",
+  "research": {
+    "fi": "Fenkolissa haudutetut voipavut",
+    "title": "Fennel Braised Butter Beans",
+    "source": "Live Eat Learn",
+    "url": "https://www.liveeatlearn.com/fennel-braised-butter-beans/",
+    "lang": "en",
+    "diet": "kasvis",
+    "meals": [
+      "päivällinen",
+      "lounas"
+    ],
+    "ingredientCat": "Kikherneet ja pavut",
+    "proteinG": 18,
+    "carbsG": 33,
+    "kcal": 406,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:35.396Z",
+  "format": "structured",
+  "name": "Fennel Braised Butter Beans",
+  "yield": [
+    "4",
+    "4 servings"
+  ],
+  "totalTime": "PT30M",
+  "prepTime": "PT10M",
+  "cookTime": "PT20M",
+  "ingredients": [
+    "2 Tbsp olive oil (30 mL)",
+    "1 small bulb fennel (cored and sliced)",
+    "1 medium yellow onion (diced)",
+    "4 cloves garlic (minced)",
+    "½ cup sun-dried tomatoes (packed in oil, roughly chopped)",
+    "¼ tsp each salt, pepper, crushed red pepper flakes",
+    "2 15-oz cans butter beans (drained)",
+    "2 cups vegetable broth (473 mL)",
+    "¼ cup apple cider vinegar (60 mL)",
+    "½ cup cream cheese (115 g)",
+    "½ cup grated parmesan (60 g)"
+  ],
+  "instructions": [
+    "Flavor Base: In a large skillet, heat 2 Tbsp olive oil. Add 1 small bulb fennel (sliced), 1 medium yellow onion (diced), and 4 cloves garlic (minced). Cook until onion is soft, about 5 to 7 minutes.Stir in ½ cup sun-dried tomatoes (chopped) and ¼ tsp each salt, pepper, crushed red pepper flakes and cook for another minute.",
+    "Simmer: Stir in 2 15-oz cans butter beans, 2 cups vegetable broth, and ¼ cup apple cider vinegar. Cover and simmer for 15 minutes.",
+    "Finish: Remove from heat, then stir in ½ cup cream cheese until melted, finishing with ½ cup grated parmesan before serving with crusty bread."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 serving",
+    "calories": "406 kcal",
+    "carbohydrateContent": "33 g",
+    "proteinContent": "18 g",
+    "fatContent": "22 g",
+    "saturatedFatContent": "8 g",
+    "cholesterolContent": "38 mg",
+    "sodiumContent": "625 mg",
+    "fiberContent": "9 g",
+    "sugarContent": "6 g",
+    "unsaturatedFatContent": "12 g"
+  }
+}

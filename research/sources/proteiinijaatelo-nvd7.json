@@ -1,0 +1,65 @@
+{
+  "id": "proteiinijaatelo-nvd7",
+  "url": "https://www.wellplated.com/protein-ice-cream/",
+  "research": {
+    "fi": "Proteiinijäätelö",
+    "title": "Protein Ice Cream",
+    "source": "Well Plated",
+    "url": "https://www.wellplated.com/protein-ice-cream/",
+    "lang": "en",
+    "diet": "kasvis",
+    "meals": [
+      "jälkiruoka"
+    ],
+    "ingredientCat": "Välipalat ja jälkiruoat",
+    "proteinG": 18,
+    "carbsG": 32,
+    "kcal": 209,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": true,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:37.379Z",
+  "format": "structured",
+  "name": "Protein Ice Cream (Vanilla or Chocolate)",
+  "yield": [
+    "2",
+    "2 servings"
+  ],
+  "totalTime": "PT245M",
+  "prepTime": "PT5M",
+  "cookTime": null,
+  "ingredients": [
+    "2 large frozen bananas (cut into chunks and frozen)",
+    "½ cup low-fat cottage cheese (do not use fat free)",
+    "1 scoop vanilla or chocolate protein powder",
+    "1 ½ tablespoons unsweetened cocoa powder (for chocolate flavor only)",
+    "2 teaspoons pure maple syrup (for chocolate flavor only)",
+    "1 teaspoon pure vanilla extract (increase to 2 teaspoons for vanilla flavor)",
+    "¼ teaspoon ground cinnamon",
+    "1 to 2 tablespoons peanut butter or peanut butter powder",
+    "½ teaspoon instant espresso powder",
+    "1 tablespoon chocolate chips or cacoa nibs"
+  ],
+  "instructions": [
+    "Place the banana, cottage cheese, protein powder, cocoa powder (if using), maple syrup (if using), and vanilla in a high powered blender or a food processor. Add any additional flavors (except chocolate chips).",
+    "Blend until smooth and creamy—it will be very thick and at the beginning, you will need to stop and move everything around a few times. If using chocolate chips, sprinkle them in, then pulse a few times to combine.",
+    "Pour into a loaf pan, then freeze until hard, about 4 hours. Let stand at room temperature to soften for 5 to 10 minutes before scooping."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 (of 2)",
+    "calories": "209 kcal",
+    "carbohydrateContent": "32 g",
+    "proteinContent": "18 g",
+    "fatContent": "2 g",
+    "saturatedFatContent": "1 g",
+    "cholesterolContent": "33 mg",
+    "fiberContent": "3 g",
+    "sugarContent": "17 g",
+    "unsaturatedFatContent": "0.3 g"
+  }
+}

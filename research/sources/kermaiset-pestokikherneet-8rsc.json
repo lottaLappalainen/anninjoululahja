@@ -1,0 +1,62 @@
+{
+  "id": "kermaiset-pestokikherneet-8rsc",
+  "url": "https://www.liveeatlearn.com/pesto-chickpeas/",
+  "research": {
+    "fi": "Kermaiset pestokikherneet (raejuustokastike)",
+    "title": "Creamy High Protein Pesto Chickpeas",
+    "source": "Live Eat Learn",
+    "url": "https://www.liveeatlearn.com/pesto-chickpeas/",
+    "lang": "en",
+    "diet": "kasvis",
+    "meals": [
+      "päivällinen",
+      "lounas"
+    ],
+    "ingredientCat": "Kikherneet ja pavut",
+    "proteinG": 34,
+    "carbsG": 45,
+    "kcal": 567,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:35.279Z",
+  "format": "structured",
+  "name": "Creamy High Protein Pesto Chickpea Skillet",
+  "yield": [
+    "4",
+    "4 servings"
+  ],
+  "totalTime": "PT15M",
+  "prepTime": "PT5M",
+  "cookTime": "PT10M",
+  "ingredients": [
+    "1 24-oz tub low-fat cottage cheese",
+    "1 6.5-oz jar pesto",
+    "2 to 3 handfuls fresh spinach",
+    "2 15-oz cans chickpeas (drained)",
+    "To serve: freshly grated parmesan"
+  ],
+  "instructions": [
+    "Blend: Add 1 24-oz tub low-fat cottage cheese, 1 6.5-oz jar pesto, and 2 to 3 handfuls fresh spinach to a blender. Blend on high-speed until smooth, about 1 to 2 minutes.",
+    "Heat: Pour mixture into a pot or high-sided saute pan. Stir in 2 15-oz cans chickpeas (drained) and gently warm over low heat for about 10 minutes, stirring often.",
+    "Serve: Top with grated parmesan and serve warm with good crusty bread, over rice or pasta, or with veggies!"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 serving",
+    "calories": "567 kcal",
+    "carbohydrateContent": "45 g",
+    "proteinContent": "34 g",
+    "fatContent": "28 g",
+    "saturatedFatContent": "6.6 g",
+    "cholesterolContent": "10 mg",
+    "sodiumContent": "1455 mg",
+    "fiberContent": "11 g",
+    "sugarContent": "13 g",
+    "unsaturatedFatContent": "17.8 g"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "vatkattu-raejuustokulho-hedelmilla-wxlv",
+  "url": "https://www.skinnytaste.com/high-protein-whipped-cottage-cheese-bowls/",
+  "research": {
+    "fi": "Vatkattu raejuustokulho hedelmillä",
+    "title": "Whipped Cottage Cheese Bowls",
+    "source": "Skinnytaste",
+    "url": "https://www.skinnytaste.com/high-protein-whipped-cottage-cheese-bowls/",
+    "lang": "en",
+    "diet": "kasvis",
+    "meals": [
+      "aamiainen",
+      "välipala"
+    ],
+    "ingredientCat": "Aamiainen",
+    "proteinG": 32.5,
+    "carbsG": 45.5,
+    "kcal": 328,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": true,
+    "popularity": "4.8 ★ (43)",
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:37.476Z",
+  "format": "structured",
+  "name": "Whipped Cottage Cheese Bowls",
+  "yield": [
+    "2",
+    "2 servings"
+  ],
+  "totalTime": "PT10M",
+  "prepTime": "PT10M",
+  "cookTime": null,
+  "ingredients": [
+    "1 16-ounce container low-fat cottage cheese (I love Good Culture)",
+    "½ teaspoon vanilla bean paste ( or vanilla extract)",
+    "3 tablespoons monk fruit sweetener ( such as Lakanto, or sugar, honey or maple syrup)",
+    "1 cup strawberries (sliced and divided)",
+    "1 cup blueberries (or raspberries, blackberries (or a mix of each))",
+    "3 tablespoons slivered almonds (for topping)"
+  ],
+  "instructions": [
+    "Add cottage cheese, vanilla, and sweetener into a blender.",
+    "Blend on medium high until smooth, roughly 30 seconds. You may need to scrape down the sides.",
+    "Pour into 2 bowls and top with fresh berries and slivered almonds."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 bowl",
+    "calories": "328 kcal",
+    "carbohydrateContent": "45.5 g",
+    "proteinContent": "32.5 g",
+    "fatContent": "10 g",
+    "saturatedFatContent": "3.5 g",
+    "cholesterolContent": "30 mg",
+    "sodiumContent": "697 mg",
+    "fiberContent": "7 g",
+    "sugarContent": "13 g"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "punainen-linssikeitto-xrzp",
+  "url": "https://yhteishyva.fi/reseptit/punainen-linssikeitto/recipe-2109",
+  "research": {
+    "fi": "Punainen linssikeitto",
+    "title": "Punainen linssikeitto",
+    "source": "Yhteishyvä",
+    "url": "https://yhteishyva.fi/reseptit/punainen-linssikeitto/recipe-2109",
+    "lang": "fi",
+    "diet": "vegaani",
+    "meals": [
+      "lounas",
+      "päivällinen"
+    ],
+    "ingredientCat": "Keitot",
+    "proteinG": 11.3,
+    "carbsG": 23.3,
+    "kcal": 221,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:37.342Z",
+  "format": "structured",
+  "name": "Punainen linssikeitto",
+  "yield": "4 portion",
+  "totalTime": "PT30M",
+  "prepTime": null,
+  "cookTime": null,
+  "ingredients": [
+    "2 kpl valkosipulinkynttä",
+    "2 kpl Porkkanaa",
+    "1 kpl Sipuli",
+    "1 kpl Paprika",
+    "2 rkl rypsiöljyä",
+    "50 g (2 rkl) tomaattipyreetä",
+    "2 tl Paprikajauhetta",
+    "1,2 l Vettä",
+    "1 kpl kasvisliemikuutio (gluteeniton)",
+    "2 dl punaisia linssejä",
+    "1 kpl ruukku persiljaa",
+    "0,5 tl Suolaa",
+    "0,25 tl valkopippuria"
+  ],
+  "instructions": [
+    "Kuori ja hienonna valkosipulinkynnet. Kuori porkkanat ja sipuli. Suikaloi sipuli ja viipaloi porkkanat. Huuhtele paprika, halkaise, poista siemenet ja suikaloi paprika.",
+    "Kuumenna öljy kattilassa. Kuullota sipuleita ja valkosipulia hetki, lisää porkkanat ja paprikat. Paista sekoitellen 1–2 minuuttia. Lisää tomaattipyree ja paprikajauhe. Paista vielä 1 minuutti.",
+    "Lisää vesi ja liemikuutio kattilaan. Keitä noin 5 minuuttia. Huuhtele linssit ja lisää ne keittoon. Kypsennä vielä 15 minuuttia, kunnes linssit ovat kypsyneet pehmeiksi.",
+    "Hienonna persilja. Mausta keitto suolalla, pippurilla ja persiljalla."
+  ],
+  "nutrition": {
+    "calories": "221 kcal",
+    "carbohydrateContent": 93,
+    "fatContent": 33,
+    "fiberContent": 15,
+    "proteinContent": 45
+  }
+}

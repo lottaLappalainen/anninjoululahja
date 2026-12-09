@@ -1,0 +1,66 @@
+{
+  "id": "vegaaniset-proteiiniblondiet-zlcx",
+  "url": "https://plantyou.com/vegan-blondies/",
+  "research": {
+    "fi": "Vegaaniset proteiiniblondiet",
+    "title": "Vegan Protein Blondies",
+    "source": "PlantYou",
+    "url": "https://plantyou.com/vegan-blondies/",
+    "lang": "en",
+    "diet": "vegaani",
+    "meals": [
+      "jälkiruoka",
+      "välipala"
+    ],
+    "ingredientCat": "Välipalat ja jälkiruoat",
+    "proteinG": 7.8,
+    "carbsG": 33.7,
+    "kcal": 271,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:38.401Z",
+  "format": "structured",
+  "name": "Vegan Protein Blondies",
+  "yield": [
+    "8"
+  ],
+  "totalTime": null,
+  "prepTime": "PT10M",
+  "cookTime": "PT25M",
+  "ingredients": [
+    "1 1/2 cups chickpeas (drained & rinsed)",
+    "1/2 cup peanut butter",
+    "1/4 cup maple syrup",
+    "1/4 cup rolled oats",
+    "1 tbsp water",
+    "3 medjool dates",
+    "1/2 tsp baking powder",
+    "1 tsp vanilla",
+    "1/2 cup dark chocolate chips",
+    "1/2 cup fresh raspberies"
+  ],
+  "instructions": [
+    "Preheat the oven to 400F and line an 8x8 baking pan with parchment paper.",
+    "Add all listed ingredients apart from the chocolate chips and raspberries to a high speed blender or food processor. Combine until smooth.",
+    "Mix in half the chocolate chips and half the raspberries. Transfer to the baking dish. Top with the remaining chocolate and raspberries. Bake for 25 minutes until cooked through."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "270.7 kcal",
+    "carbohydrateContent": "33.7 g",
+    "proteinContent": "7.8 g",
+    "fatContent": "12.7 g",
+    "saturatedFatContent": "5 g",
+    "cholesterolContent": "0.1 mg",
+    "sodiumContent": "111.2 mg",
+    "fiberContent": "4.4 g",
+    "sugarContent": "19.1 g",
+    "unsaturatedFatContent": "6.8 g",
+    "servingSize": "1 serving"
+  }
+}

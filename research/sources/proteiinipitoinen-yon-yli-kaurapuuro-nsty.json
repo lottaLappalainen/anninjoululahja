@@ -1,0 +1,61 @@
+{
+  "id": "proteiinipitoinen-yon-yli-kaurapuuro-nsty",
+  "url": "https://www.liveeatlearn.com/high-protein-overnight-oats/",
+  "research": {
+    "fi": "Proteiinipitoinen yön yli -kaurapuuro",
+    "title": "High Protein Overnight Oats",
+    "source": "Live Eat Learn",
+    "url": "https://www.liveeatlearn.com/high-protein-overnight-oats/",
+    "lang": "en",
+    "diet": "kasvis",
+    "meals": [
+      "aamiainen",
+      "välipala"
+    ],
+    "ingredientCat": "Aamiainen",
+    "proteinG": 28.9,
+    "carbsG": 36.8,
+    "kcal": 328,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:34.983Z",
+  "format": "structured",
+  "name": "High Protein Overnight Oats (29 Grams Protein Per Serving!)",
+  "yield": [
+    "1",
+    "1 serving"
+  ],
+  "totalTime": "PT5M",
+  "prepTime": "PT5M",
+  "cookTime": null,
+  "ingredients": [
+    "½ cup rolled oats (40 g)",
+    "½ cup milk (120 mL)",
+    "¼ cup vanilla protein powder",
+    "1 Tbsp chia seeds (7 g)",
+    "¼ tsp vanilla extract",
+    "Pinch salt"
+  ],
+  "instructions": [
+    "Assemble: Add all ingredients to a jar and stir to combine. Seal shut with a lid.",
+    "Refrigerate: Set in the fridge for at least 2 hours, but preferably overnight, or until oats are soft.",
+    "Serve: Serve chilled straight from the jar!"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 serving",
+    "calories": "328 kcal",
+    "carbohydrateContent": "36.8 g",
+    "proteinContent": "28.9 g",
+    "fatContent": "6.9 g",
+    "saturatedFatContent": "0.5 g",
+    "sodiumContent": "468 mg",
+    "fiberContent": "9.1 g",
+    "sugarContent": "3.5 g"
+  }
+}

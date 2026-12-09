@@ -1,0 +1,75 @@
+{
+  "id": "falafelit-y9ja",
+  "url": "https://www.loveandlemons.com/falafel/",
+  "research": {
+    "fi": "Falafelit",
+    "title": "Falafel",
+    "source": "Love and Lemons",
+    "url": "https://www.loveandlemons.com/falafel/",
+    "lang": "en",
+    "diet": "vegaani",
+    "meals": [
+      "päivällinen",
+      "lounas"
+    ],
+    "ingredientCat": "Kikherneet ja pavut",
+    "proteinG": 11,
+    "carbsG": 38,
+    "kcal": 248,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": true,
+    "popularity": "4.87 ★ (204)",
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:38.047Z",
+  "format": "structured",
+  "name": "Falafel",
+  "yield": [
+    "4"
+  ],
+  "totalTime": "PT1480M",
+  "prepTime": "PT15M",
+  "cookTime": "PT25M",
+  "ingredients": [
+    "1 cup uncooked chickpeas (soaked 24 hours, drained, rinsed, and patted dry* (see note))",
+    "½ cup chopped shallot or yellow onion",
+    "3 garlic cloves",
+    "1 teaspoon lemon zest",
+    "1 teaspoon ground cumin",
+    "1 teaspoon ground coriander",
+    "¾ teaspoon sea salt",
+    "¼ teaspoon cayenne pepper",
+    "¼ teaspoon baking powder",
+    "1 cup chopped fresh cilantro leaves and stems (patted dry)",
+    "1 cup chopped fresh parsley leaves and stems (patted dry)",
+    "1 tablespoon extra-virgin olive oil (plus more for drizzling)",
+    "Pita bread (use gluten-free pita if needed)",
+    "Hummus",
+    "Diced veggies (tomato, cucumber)",
+    "Fresh herbs (chopped parsley, fresh mint)",
+    "Pickled Red Onions",
+    "Tahini Sauce"
+  ],
+  "instructions": [
+    "Preheat the oven to 400°F and line a large baking sheet with parchment paper.",
+    "In a large food processor, place the chickpeas (note: the chickpeas will have expanded during the soak time, be sure to use ALL of them here), shallot, garlic, lemon zest, cumin, coriander, salt, cayenne, baking powder, cilantro, parsley, and olive oil. Pulse until well combined but not pureed. Use a spatula to scrape down the sides of the bowl as needed.",
+    "Use a 2-tablespoon scoop and your hands to form the mixture into 12 to 15 thick patties (be careful not to pack them too tight or your falafel will be dense). If they're not holding together, give the mixture a few more pulses in the food processor.",
+    "Place the patties on the baking sheet. Drizzle generously with olive oil (this is the key to making these moist and crisp since we're not frying) and bake for 14 minutes. Flip and bake for 10 to 12 minutes more or until golden brown and crisp on the outside. During the last few minutes of baking, wrap the pita in foil and warm in the oven.",
+    "Assemble pitas with a slather of hummus, diced veggies, falafel, herbs, pickled red onions, and generous drizzles of tahini sauce."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "248 kcal",
+    "carbohydrateContent": "38 g",
+    "proteinContent": "11 g",
+    "fatContent": "7 g",
+    "saturatedFatContent": "1 g",
+    "sodiumContent": "490 mg",
+    "fiberContent": "11 g",
+    "sugarContent": "8 g",
+    "unsaturatedFatContent": "5 g",
+    "servingSize": "1 serving"
+  }
+}

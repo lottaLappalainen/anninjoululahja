@@ -1,0 +1,46 @@
+{
+  "id": "mustaherukka-proteiinismoothie-abyb",
+  "url": "https://www.valio.fi/reseptit/mustaherukka-proteiinismoothie/",
+  "research": {
+    "fi": "Mustaherukka-proteiinismoothie",
+    "title": "Mustaherukka-proteiinismoothie",
+    "source": "Valio",
+    "url": "https://www.valio.fi/reseptit/mustaherukka-proteiinismoothie/",
+    "lang": "fi",
+    "diet": "kasvis",
+    "meals": [
+      "aamiainen",
+      "välipala"
+    ],
+    "ingredientCat": "Juomat",
+    "proteinG": 12.5,
+    "carbsG": 14,
+    "kcal": 170,
+    "nutritionBasis": "source",
+    "serving": "1 glass",
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:37.734Z",
+  "format": "structured",
+  "name": "Mustaherukka-proteiinismoothie",
+  "yield": "2, 2 annosta",
+  "totalTime": "PT5M",
+  "prepTime": "PT5M",
+  "cookTime": null,
+  "ingredients": [
+    "1 prk Valio pehmeä maitorahkaa",
+    "3 dl Valio sokeroimatonta mustaherukkakeittoa"
+  ],
+  "instructions": [
+    "Mittaa ainekset kannuun. Sekoita ainekset vispilällä. Jos haluat juomaan kuohkeutta, käytä sauvasekoitinta.",
+    "Nauti välipalaksi tai aamujuomaksi. Maistuu myös raikkaana jälkiruokajuomana.",
+    "Lasillinen juomaa sisältää proteiinia 12,5 g, koko valmistusannos 25 g."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "32 kcal"
+  }
+}

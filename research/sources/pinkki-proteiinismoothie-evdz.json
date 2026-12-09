@@ -1,0 +1,61 @@
+{
+  "id": "pinkki-proteiinismoothie-evdz",
+  "url": "https://plantyou.com/pink-smoothie-vegan-and-protein-packed/",
+  "research": {
+    "fi": "Pinkki proteiinismoothie",
+    "title": "Pink Smoothie (Vegan and Protein Packed)",
+    "source": "PlantYou",
+    "url": "https://plantyou.com/pink-smoothie-vegan-and-protein-packed/",
+    "lang": "en",
+    "diet": "vegaani",
+    "meals": [
+      "aamiainen",
+      "välipala"
+    ],
+    "ingredientCat": "Juomat",
+    "proteinG": 14.9,
+    "carbsG": 54.5,
+    "kcal": 375,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": true,
+    "popularity": "5.0 ★ (10)",
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:37.677Z",
+  "format": "structured",
+  "name": "Pink Smoothie (Vegan and Protein Packed)",
+  "yield": [
+    "1"
+  ],
+  "totalTime": null,
+  "prepTime": "PT5M",
+  "cookTime": null,
+  "ingredients": [
+    "1 1/2 cups frozen strawberries",
+    "1/2 cup frozen mango (or frozen banana)",
+    "1 tsp hemp hearts",
+    "1 tsp flax seeds",
+    "1 tsp chia seeds",
+    "3/4 cup vegan yogurt",
+    "3/4 cup non dairy milk"
+  ],
+  "instructions": [
+    "Combine all ingredients in a blender until smooth. Serve with yogurt and melted peanut butter on top, if desired."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "375.1 kcal",
+    "carbohydrateContent": "54.5 g",
+    "proteinContent": "14.9 g",
+    "fatContent": "12.2 g",
+    "saturatedFatContent": "1.2 g",
+    "transFatContent": "0.01 g",
+    "sodiumContent": "115.2 mg",
+    "fiberContent": "9.4 g",
+    "sugarContent": "35.4 g",
+    "unsaturatedFatContent": "7.7 g",
+    "servingSize": "1 serving"
+  }
+}

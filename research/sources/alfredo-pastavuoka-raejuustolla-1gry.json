@@ -1,0 +1,70 @@
+{
+  "id": "alfredo-pastavuoka-raejuustolla-1gry",
+  "url": "https://www.liveeatlearn.com/alfredo-casserole/",
+  "research": {
+    "fi": "Alfredo-pastavuoka raejuustolla",
+    "title": "Alfredo Casserole",
+    "source": "Live Eat Learn",
+    "url": "https://www.liveeatlearn.com/alfredo-casserole/",
+    "lang": "en",
+    "diet": "kasvis",
+    "meals": [
+      "päivällinen",
+      "lounas"
+    ],
+    "ingredientCat": "Pasta ja nuudelit",
+    "proteinG": 39,
+    "carbsG": 53,
+    "kcal": 543,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:36.366Z",
+  "format": "structured",
+  "name": "Cottage Cheese Alfredo Casserole (Vegetarian)",
+  "yield": [
+    "6",
+    "6 servings"
+  ],
+  "totalTime": "PT45M",
+  "prepTime": "PT15M",
+  "cookTime": "PT30M",
+  "ingredients": [
+    "1 ½ cups cottage cheese",
+    "1 cup milk",
+    "½ cup heavy cream",
+    "½ cup grated parmesan",
+    "1 Tbsp cornstarch",
+    "½ tsp each salt, pepper, garlic powder, onion powder",
+    "16 oz penne pasta (can use high protein pasta)",
+    "4 cups broccoli florets",
+    "2 15-oz cans cannellini beans",
+    "2 cups shredded mozzarella (divided)"
+  ],
+  "instructions": [
+    "Preheat oven to 400°F (204°C).",
+    "Sauce: Blend all Cottage Cheese Alfredo Sauce ingredients until smooth, about 1 minute of blending.",
+    "Boil Pasta: Cook 16 oz penne pasta in salted water according to package instructions. Cook until al dente (stop and drain 1 or 2 minutes before it's done).",
+    "Microwave Broccoli: Add 4 cups broccoli florets to a large microwave-safe bowl. Add a splash of water, cover tightly (either with plastic wrap or with a plate), and microwave for 2 to 3 minutes, until bright green and tender.If you prefer not to microwave, the broccoli can also be steamed or quickly boiled until tender.",
+    "Assemble: In a large bowl, gently stir together boiled pasta, cooked broccoli, 2 15-oz cans cannellini beans, half of the mozzarella, and sauce. Transfer to a large casserole dish. Top with remaining mozzarella.",
+    "Bake for 15 to 20 minutes, or until top is golden and melty and sauce is bubbling at the edges. Serve warm!"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 serving (using high protein pasta)",
+    "calories": "543 kcal",
+    "carbohydrateContent": "53 g",
+    "proteinContent": "39 g",
+    "fatContent": "20 g",
+    "saturatedFatContent": "10 g",
+    "cholesterolContent": "53 mg",
+    "sodiumContent": "630 mg",
+    "fiberContent": "10 g",
+    "sugarContent": "6 g",
+    "unsaturatedFatContent": "7 g"
+  }
+}

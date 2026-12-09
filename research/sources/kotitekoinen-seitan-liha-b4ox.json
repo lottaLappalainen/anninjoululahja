@@ -1,0 +1,70 @@
+{
+  "id": "kotitekoinen-seitan-liha-b4ox",
+  "url": "https://pickuplimes.com/recipe/homemade-seitan-mock-meat-1850",
+  "research": {
+    "fi": "Kotitekoinen seitan-\"liha\"",
+    "title": "Homemade Seitan Mock Meat",
+    "source": "Pick Up Limes",
+    "url": "https://pickuplimes.com/recipe/homemade-seitan-mock-meat-1850",
+    "lang": "en",
+    "diet": "vegaani",
+    "meals": [
+      "päivällinen",
+      "lounas"
+    ],
+    "ingredientCat": "Tempeh ja seitan",
+    "proteinG": 41.1,
+    "carbsG": 15.3,
+    "kcal": 259,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:34.658Z",
+  "format": "structured",
+  "name": "Homemade Seitan - Mock Meat",
+  "yield": "4 servings",
+  "totalTime": "PT45M",
+  "prepTime": "PT15M",
+  "cookTime": "PT30M",
+  "ingredients": [
+    "1 cup hot water",
+    "1 vegetable bouillon cube",
+    "&#189; Tbsp vegetable oil",
+    "2 tsp reduced-sodium soy sauce",
+    "1 tsp liquid smoke",
+    "1&#189; cup vital wheat gluten",
+    "&#188; cup chickpea flour",
+    "2 tsp onion powder",
+    "2 tsp garlic powder",
+    "2 tsp chicken spice mix",
+    "1 tsp sweet paprika powder"
+  ],
+  "instructions": [
+    "Combine all the wet ingredients in a jar or small bowl. Set aside.",
+    "In a large bowl, mix together the remaining dry ingredients.",
+    "Add the wet mixture to the dry mixture and mix until it combines into a dough.",
+    "Knead the dough for 4 to 5 minutes.",
+    "Bring a pot of water to a boil and insert a steamer basket. Place the seitan in the middle of the basket and steam, covered, for 30 minutes.",
+    "Remove from the heat and allow to cool before using in your favourite recipes. Tear, shred, cut, or pulse in a food processor to make pieces of any size. Enjoy!"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "259 calories",
+    "fatContent": "3.9 g",
+    "saturatedFatContent": "0.7 g",
+    "transFatContent": "0.0 g",
+    "cholesterolContent": "0.0 mg",
+    "carbohydrateContent": "15.3 g",
+    "fiberContent": "1.9 g",
+    "sugarContent": "1.5 g",
+    "proteinContent": "41.1 g",
+    "calciumContent": "93.8 mg",
+    "ironContent": "3.52 mg",
+    "zincContent": "0.82 mg",
+    "omega3Content": "0.1 g"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "linssi-sloppy-joes-2fu0",
+  "url": "https://minimalistbaker.com/vegan-sloppy-joes/",
+  "research": {
+    "fi": "Linssi-sloppy joes",
+    "title": "Vegan Sloppy Joes",
+    "source": "Minimalist Baker",
+    "url": "https://minimalistbaker.com/vegan-sloppy-joes/",
+    "lang": "en",
+    "diet": "vegaani",
+    "meals": [
+      "päivällinen",
+      "lounas"
+    ],
+    "ingredientCat": "Linssit",
+    "proteinG": 14.4,
+    "carbsG": 44.6,
+    "kcal": 298,
+    "nutritionBasis": "source",
+    "serving": "without bun",
+    "highCarb": true,
+    "popularity": "4.89 ★ (380)",
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:38.079Z",
+  "format": "structured",
+  "name": "Vegan Sloppy Joes",
+  "yield": [
+    "4"
+  ],
+  "totalTime": "PT30M",
+  "prepTime": "PT5M",
+  "cookTime": "PT25M",
+  "ingredients": [
+    "2 cups water",
+    "1 cup green or red lentils, well rinsed ((red lentils for quicker/more tender result or green lentils for more bite/texture))",
+    "2 Tbsp olive, grape seed, or avocado oil",
+    "1/2 medium white or yellow onion, minced ((plus more for serving))",
+    "2 cloves garlic, minced ((2 cloves yield ~1 Tbsp))",
+    "1/2 medium red or green bell pepper, diced",
+    "Sea salt and black pepper ((to taste))",
+    "1 (15-ounce) can tomato sauce*",
+    "1-2 Tbsp coconut sugar ((plus more to taste // or sub brown sugar))",
+    "1-2 Tbsp vegan-friendly Worcestershire sauce*",
+    "1-2 tsp chili powder ((plus more to taste))",
+    "1 tsp ground cumin ((plus more to taste))",
+    "1 pinch smoked or regular paprika ((optional))",
+    "Gluten-free or whole-wheat hamburger buns*"
+  ],
+  "instructions": [
+    "If using green lentils: To a small saucepan, add liquid (I used 1 cup water, 1 cup vegetable broth for added flavor // amount as original recipe is written // adjust if altering batch size) and rinsed green lentils and heat over medium-high heat. Bring to a low boil, then reduce heat to a simmer and cook covered for about 18-22 minutes, or until tender. The water should have a constant simmer (not boil). Drain off any excess liquid and set aside.",
+    "If using red lentils: To a small saucepan, add liquid (water and/or vegetable broth) and bring to a boil over high heat. Once boiling, add rinsed red lentils and bring back to a gentle boil. Reduce heat to a simmer and cook uncovered, stirring occasionally, for 7-10 minutes, or until just tender. You want them to be cooked through but not mushy. Drain well and set aside.",
+    "In the meantime, heat a large skillet over medium heat. Once hot, add oil, onion, garlic, and bell pepper. Season with a pinch each salt and pepper and stir to combine.",
+    "Sautè for 4-5 minutes, stirring frequently, or until the peppers and onions are tender and slightly browned.",
+    "Next add tomato sauce, coconut sugar, vegan worcestershire sauce, chili powder, cumin, and paprika (optional). Stir to combine.",
+    "Once the lentils are cooked, add them to the skillet as well, and stir to combine.",
+    "Continue cooking the mixture over medium-low heat until completely warmed through and thick, stirring occasionally - about 5-10 minutes.",
+    "Taste and adjust flavor as needed, adding more chili powder and/or cumin for smokiness, salt for saltiness, coconut sugar for sweetness, or worcestershire for depth of flavor.",
+    "Serve the mixture on toasted buns with sliced onion. Best when fresh, though leftover sloppy joe mixture will keep in the refrigerator up to 4-5 days, or in the freezer for 1 month. Reheat in the microwave, or on the stovetop, adding water or vegetable broth if the mixture has dried out."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 serving",
+    "calories": "298 kcal",
+    "carbohydrateContent": "44.6 g",
+    "proteinContent": "14.4 g",
+    "fatContent": "8 g",
+    "saturatedFatContent": "1.1 g",
+    "sodiumContent": "614 mg",
+    "fiberContent": "17.1 g",
+    "sugarContent": "13.5 g"
+  }
+}

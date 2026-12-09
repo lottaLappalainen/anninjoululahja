@@ -1,0 +1,60 @@
+{
+  "id": "suklaa-chia-proteiinivanukas-bvh1",
+  "url": "https://runningonrealfood.com/chocolate-chia-protein-pudding/",
+  "research": {
+    "fi": "Suklaa-chia-proteiinivanukas",
+    "title": "Chocolate Chia Protein Pudding",
+    "source": "Running on Real Food",
+    "url": "https://runningonrealfood.com/chocolate-chia-protein-pudding/",
+    "lang": "en",
+    "diet": "vegaani",
+    "meals": [
+      "jälkiruoka",
+      "aamiainen",
+      "välipala"
+    ],
+    "ingredientCat": "Välipalat ja jälkiruoat",
+    "proteinG": 28,
+    "carbsG": 23,
+    "kcal": 279,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": false,
+    "popularity": "4.97 ★ (29)",
+    "note": "Needs vegan protein powder.",
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:38.803Z",
+  "format": "structured",
+  "name": "Chocolate Chia Protein Pudding",
+  "yield": [
+    "1"
+  ],
+  "totalTime": "PT65M",
+  "prepTime": "PT5M",
+  "cookTime": null,
+  "ingredients": [
+    "3/4 cup unsweetened almond milk (or other milk of choice)",
+    "2 tbsp chia seeds (24 g)",
+    "1 scoop chocolate vegan protein powder (30-40g)",
+    "2 tbsp cocoa powder (14 g)",
+    "2 packets stevia or liquid stevia drops to taste (or 1 tbsp maple syrup)"
+  ],
+  "instructions": [
+    "Add the milk to the blender first, then add the chia seeds and blend for about 30 seconds.",
+    "Add the rest of the ingredients to the blender.",
+    "Blend until very smooth and creamy, adding a bit of extra milk if it's too thick to blend.",
+    "Scoop the mixture into a container or bowl and place in the fridge for at least 60 minutes up to overnight."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 batch",
+    "calories": "279 kcal",
+    "sugarContent": "0.2 g",
+    "sodiumContent": "145 mg",
+    "fatContent": "12 g",
+    "carbohydrateContent": "23 g",
+    "fiberContent": "15 g",
+    "proteinContent": "28 g"
+  }
+}

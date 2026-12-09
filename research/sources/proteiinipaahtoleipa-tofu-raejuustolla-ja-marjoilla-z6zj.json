@@ -1,0 +1,64 @@
+{
+  "id": "proteiinipaahtoleipa-tofu-raejuustolla-ja-marjoilla-z6zj",
+  "url": "https://bosh.tv/recipes/cottage-cheese-style-protein-toast-smashed-berries",
+  "research": {
+    "fi": "Proteiinipaahtoleipä \"tofu-raejuustolla\" ja marjoilla",
+    "title": "5-Minute Cottage Cheese Style Protein Toast with Smashed Berries",
+    "source": "BOSH!",
+    "url": "https://bosh.tv/recipes/cottage-cheese-style-protein-toast-smashed-berries",
+    "lang": "en",
+    "diet": "vegaani",
+    "meals": [
+      "aamiainen",
+      "välipala"
+    ],
+    "ingredientCat": "Aamiainen",
+    "proteinG": 21,
+    "carbsG": 40,
+    "kcal": 380,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:34.281Z",
+  "format": "structured",
+  "name": "5-Minute Cottage Cheese Style Protein Toast with Smashed Berries",
+  "yield": "2 servings",
+  "totalTime": "PT5M",
+  "prepTime": "PT3M",
+  "cookTime": "PT2M",
+  "ingredients": [
+    "280g firm tofu",
+    "200g silken tofu, drained",
+    "2 tbsp soya yoghurt (unsweetened)",
+    "1 tbsp lemon juice",
+    "Pinch of salt",
+    "1 /2 tbsp maple syrup",
+    "150g mixed fresh berries (raspberries, blueberries, strawberries)",
+    "1 tbsp maple syrup, plus extra to drizzle",
+    "1/2 tsp vanilla extract",
+    "4 thick slices sourdough or seeded bread",
+    "2 tbsp pumpkin seeds",
+    "Lemon zest, to finish",
+    "Fresh mint leaves (optional)"
+  ],
+  "instructions": [
+    "Prep the tofu Crumble the firm tofu into small pieces. This bit gets folded in later for proper curd texture.",
+    "Blitz the base Tip the remaining cottage cheese ingredients into a small blender. Blitz for 10-15 seconds only. You want it creamy but still loose, like proper cottage cheese, not a smooth puree.",
+    "Build the curds Pour the blitzed mixture into the bowl with the reserved tofu and mix together.",
+    "Mix the berries In a separate bowl, add the berries, maple syrup and vanilla. Stir to combine.",
+    "Toast and load Toast the sourdough until deeply golden with crisp edges. Slather each slice with a generous heap of the cottage cheese spread.",
+    "Top and finish Spoon the smashed berries over the top, letting the juices run into the spread. Scatter with pumpkin seeds, a fine grating of lemon zest and a few mint leaves. Drizzle with extra maple syrup and serve straight away."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "410 calories",
+    "proteinContent": "40g",
+    "carbohydrateContent": "48g",
+    "fatContent": "14g",
+    "fiberContent": "9g"
+  }
+}

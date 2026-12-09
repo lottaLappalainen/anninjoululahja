@@ -1,0 +1,66 @@
+{
+  "id": "btlt-bbq-tempeh-salaatti-tomaattileipa-2wrs",
+  "url": "https://www.pickuplimes.com/recipe/btlt-bbq-tempeh-lettuce-tomato-sandwich-172",
+  "research": {
+    "fi": "BTLT: BBQ-tempeh-salaatti-tomaattileipä",
+    "title": "BTLT: BBQ Tempeh Lettuce & Tomato Sandwich",
+    "source": "Pick Up Limes",
+    "url": "https://www.pickuplimes.com/recipe/btlt-bbq-tempeh-lettuce-tomato-sandwich-172",
+    "lang": "en",
+    "diet": "vegaani",
+    "meals": [
+      "päivällinen",
+      "lounas"
+    ],
+    "ingredientCat": "Tempeh ja seitan",
+    "proteinG": 28,
+    "carbsG": 66.2,
+    "kcal": 566,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": true,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:34.550Z",
+  "format": "structured",
+  "name": "BTLT: BBQ Tempeh Lettuce & Tomato Sandwich",
+  "yield": "3 servings",
+  "totalTime": "PT02H25M",
+  "prepTime": "PT10M",
+  "cookTime": "PT15M",
+  "ingredients": [
+    "8.818 oz tempeh",
+    "&#189; cup barbecue sauce",
+    "2 tsp vegetable oil",
+    "6 slice whole wheat bread",
+    "2 Tbsp vegan mayonnaise",
+    "3 romaine lettuce leaf",
+    "1 jarred roasted red pepper",
+    "1 medium tomato",
+    "1 avocado"
+  ],
+  "instructions": [
+    "Optional step: bring a medium pan of water to a boil. Cut the tempeh into ¼ inch (½ cm) thin strips. The thinner they are, the crispier they will be! Add the strips to the boiling water and cook for 5 minutes to reduce the bitterness. Drain and pat dry.",
+    "Mix the tempeh and BBQ sauce and let sit for at least 5 minutes, or ideally for 2 hours or overnight for maximum flavour.",
+    "Drizzle the oil in a large pan over medium-high heat. Once hot, add the tempeh strips and cook until golden on both sides. Keep an eye on it as BBQ sauce can quickly burn. Remove from heat when crisped to your liking.",
+    "Top the toasted bread with mayo. Add the tempeh strips, lettuce, roasted pepper, tomatoes, and avocado. Enjoy!"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "566 calories",
+    "fatContent": "23.8 g",
+    "saturatedFatContent": "4.4 g",
+    "transFatContent": "0.0 g",
+    "cholesterolContent": "0.0 mg",
+    "carbohydrateContent": "66.2 g",
+    "fiberContent": "9.3 g",
+    "sugarContent": "22.4 g",
+    "proteinContent": "28.0 g",
+    "calciumContent": "242.2 mg",
+    "ironContent": "5.05 mg",
+    "zincContent": "2.80 mg",
+    "omega3Content": "0.7 g"
+  }
+}

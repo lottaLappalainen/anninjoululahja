@@ -1,0 +1,58 @@
+{
+  "id": "omenaiset-proteiinipannarit-pannulla-zqnt",
+  "url": "https://www.valio.fi/reseptit/omenaiset-proteiinipannarit-pannulla/",
+  "research": {
+    "fi": "Omenaiset proteiinipannarit pannulla",
+    "title": "Omenaiset proteiinipannarit pannulla",
+    "source": "Valio",
+    "url": "https://www.valio.fi/reseptit/omenaiset-proteiinipannarit-pannulla/",
+    "lang": "fi",
+    "diet": "kasvis",
+    "meals": [
+      "aamiainen",
+      "välipala"
+    ],
+    "ingredientCat": "Aamiainen",
+    "proteinG": 16,
+    "carbsG": 27,
+    "kcal": 249,
+    "nutritionBasis": "estimate",
+    "serving": "3 pancakes",
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:34.201Z",
+  "format": "structured",
+  "name": "Omenaiset proteiinipannarit pannulla",
+  "yield": "14, 14 pikkupannaria",
+  "totalTime": "PT1H",
+  "prepTime": "PT30M",
+  "cookTime": "PT30M",
+  "ingredients": [
+    "2-3 (300 g) hapahkoa omenaa",
+    "250 g Valio maitorahkaa",
+    "½ prk (à 200 g) Valio rasvatonta raejuustoa",
+    "2 kananmunaa",
+    "1 dl Valio maitoa",
+    "½ rkl siirappia",
+    "1½ dl kaurahiutaleita",
+    "1 dl vehnäjauhoja",
+    "1 tl leivinjauhetta",
+    "½ tl suolaa",
+    "¼ tl jauhettua kanelia",
+    "1½ rkl Valio Oivariini® juoksevaa"
+  ],
+  "instructions": [
+    "Pese ja raasta kotimaiset omenat kuorineen karkeaksi raasteeksi, kuori ulkomaiset omenat. Sekoita raaste, rahka, raejuusto, munat, maito ja siirappi kulhossa.",
+    "Lisää kuivat aineet seoksena.",
+    "Anna taikinan tekeytyä 30 - 45 min.",
+    "Kuumenna Oivariini lettupannulla. Paista siinä pannarit molemmin puolin keskilämpöä käyttäen.",
+    "Nauti pannarit sellaisenaan tai omenasoseen kera."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "118 kcal"
+  }
+}

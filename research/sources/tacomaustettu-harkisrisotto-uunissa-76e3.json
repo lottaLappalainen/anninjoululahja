@@ -1,0 +1,62 @@
+{
+  "id": "tacomaustettu-harkisrisotto-uunissa-76e3",
+  "url": "https://yhteishyva.fi/reseptit/tacomaustettu-harkisrisotto-uunissa/recipe-23100",
+  "research": {
+    "fi": "Tacomaustettu härkisrisotto uunissa",
+    "title": "Tacomaustettu härkisrisotto uunissa",
+    "source": "Yhteishyvä",
+    "url": "https://yhteishyva.fi/reseptit/tacomaustettu-harkisrisotto-uunissa/recipe-23100",
+    "lang": "fi",
+    "diet": "vegaani",
+    "meals": [
+      "päivällinen",
+      "lounas"
+    ],
+    "ingredientCat": "Härkis, soijarouhe ja nyhtökaura",
+    "proteinG": 15.8,
+    "carbsG": 63,
+    "kcal": 426,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": true,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:36.072Z",
+  "format": "structured",
+  "name": "Tacomaustettu härkisrisotto uunissa",
+  "yield": "4 portion",
+  "totalTime": "PT1H",
+  "prepTime": "PT30M",
+  "cookTime": "PT30M",
+  "ingredients": [
+    "250 g härkistä",
+    "2 kpl Porkkanaa",
+    "0,5 kpl Punaista paprikaa",
+    "1 kpl Sipuli",
+    "2 kpl Valkosipulinkynttä",
+    "1 rkl Öljyä",
+    "2 tl Tacomausteseosta",
+    "1 rkl Soijakastiketta",
+    "2 tl Siirappia",
+    "0,5 tl Suolaa",
+    "1 l Vettä",
+    "2 kpl Kasvisliemikuutiota (gluteenitonta)",
+    "3 dl Risottoriisiä",
+    "2 rkl Basilikaa"
+  ],
+  "instructions": [
+    "Kuumenna uuni 200 asteeseen. Kuori ja kuutioi porkkanat. Kuutioi paprika. Kuori ja hienonna sipuli ja valkosipulit. Kuullota kasviksia ja härkistä öljyssä pannulla, kunnes sipuli pehmenee. Lisää mausteet.",
+    "Kaada seos uunivuokaan. Kuumenna vesi ja liuota siihen liemikuutiot.",
+    "Lisää riisi ja liemi vuokaan. Kypsennä risottoa uunissa 30 minuuttia tai kunnes riisi on kypsää. Lisää nestettä tarvittaessa kypsennyksen aikana.",
+    "Ripottele pinnalle hienonnettua basilikaa. Tarjoa esimerkiksi kaaliraasteen kanssa."
+  ],
+  "nutrition": {
+    "calories": "426 kcal",
+    "carbohydrateContent": 252,
+    "fatContent": 43,
+    "fiberContent": 20,
+    "proteinContent": 63
+  }
+}

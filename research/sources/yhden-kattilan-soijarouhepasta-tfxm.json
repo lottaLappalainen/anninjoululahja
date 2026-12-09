@@ -1,0 +1,63 @@
+{
+  "id": "yhden-kattilan-soijarouhepasta-tfxm",
+  "url": "https://yhteishyva.fi/reseptit/yhden-kattilan-soijarouhepasta/7h5TGnUaB3HfEqKl2IBqmf",
+  "research": {
+    "fi": "Yhden kattilan soijarouhepasta",
+    "title": "Vegaaninen soijarouhepasta",
+    "source": "Yhteishyvä",
+    "url": "https://yhteishyva.fi/reseptit/yhden-kattilan-soijarouhepasta/7h5TGnUaB3HfEqKl2IBqmf",
+    "lang": "fi",
+    "diet": "vegaani",
+    "meals": [
+      "päivällinen",
+      "lounas"
+    ],
+    "ingredientCat": "Härkis, soijarouhe ja nyhtökaura",
+    "proteinG": 18.7,
+    "carbsG": 39.7,
+    "kcal": 359,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:36.186Z",
+  "format": "structured",
+  "name": "Yhden kattilan soijarouhepasta",
+  "yield": "6 portion",
+  "totalTime": "PT30M",
+  "prepTime": "PT",
+  "cookTime": "PT30M",
+  "ingredients": [
+    "1 kpl sipuli",
+    "2 - 3 kpl valkosipulinkynttä",
+    "200 g (1 rs) herkkusieniä",
+    "1 kpl (ruukku) basilikaa",
+    "2 rkl rypsiöljyä",
+    "3 dl tummaa soijarouhetta",
+    "70 g (1 tlk ) tomaattipyreetä",
+    "2 tl sokeria",
+    "2 tl paprikajauhetta",
+    "1 tl suolaa",
+    "0,5 tl mustapippuria rouhittuna",
+    "800 g (2 tlk) tomaattimurskaa",
+    "6 dl vettä",
+    "1 kpl kasvisannosfondi",
+    "300 g täysjyväspagettia",
+    "1 dl vegaanista juustoraastetta (Nurishh Gran Vegiano)"
+  ],
+  "instructions": [
+    "Kuori ja hienonna sipulit. Puhdista ja lohko sienet. Irrota basilikasta lehdet. Hienonna basilikan varret.",
+    "Kuumenna öljy isossa kattilassa tai padassa (vetoisuus 3 litraa). Lisää sipulit ja sienet. Kuullota keskilämmöllä muutaman minuutin ajan. Lisää soijarouhe, tomaattipyree ja mausteet. Paista pari minuuttia. Lisää basilikanvarret, puolet basilikan lehdistä, tomaattimurska, vesi ja fondi pataan. Pätki spagetti joukkoon. Keitä bolognesea välillä sekoitellen noin 10 minuuttia, kunnes pasta on kypsää. Anna vetäytyä 5 minuuttia kannen alla.",
+    "Viimeistele bolognese basilikan lehdillä. Ripottele annosten pinnalle vegaanista juustoraastetta."
+  ],
+  "nutrition": {
+    "calories": "359 kcal",
+    "carbohydrateContent": 238,
+    "fatContent": 68,
+    "fiberContent": 63,
+    "proteinContent": 112
+  }
+}

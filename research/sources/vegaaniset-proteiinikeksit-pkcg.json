@@ -1,0 +1,62 @@
+{
+  "id": "vegaaniset-proteiinikeksit-pkcg",
+  "url": "https://plantyou.com/protein-cookies/",
+  "research": {
+    "fi": "Vegaaniset proteiinikeksit",
+    "title": "Protein Cookies",
+    "source": "PlantYou",
+    "url": "https://plantyou.com/protein-cookies/",
+    "lang": "en",
+    "diet": "vegaani",
+    "meals": [
+      "jälkiruoka",
+      "välipala"
+    ],
+    "ingredientCat": "Välipalat ja jälkiruoat",
+    "proteinG": 12.3,
+    "carbsG": 18.7,
+    "kcal": 301,
+    "nutritionBasis": "source",
+    "serving": "1 cookie",
+    "highCarb": false,
+    "popularity": "5.0 ★ (1)",
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:38.734Z",
+  "format": "structured",
+  "name": "Protein Cookies",
+  "yield": [
+    "8"
+  ],
+  "totalTime": "PT25M",
+  "prepTime": "PT15M",
+  "cookTime": "PT10M",
+  "ingredients": [
+    "2 brown bananas (mashed)",
+    "1 cup peanut butter (drippy)",
+    "3/4 cup almond flour",
+    "1/2 cup peanut butter powder (sub for more almond flour if not available)",
+    "1 handful chocolate chips (measure with your heart)"
+  ],
+  "instructions": [
+    "Preheat the oven to 375F and prepare a baking sheet with parchment or a reusable liner.",
+    "In a bowl, combine all ingredients except the chocolate chips until a smooth thick batter is formed.",
+    "Fold in the chocolate chips, then scoop the dough onto the baking sheet in 2 tablespoon mounds. This recipe will lend 8 to 10 cookies, depending on how big you want them. Flatten with a spatula or your hands, as these will not spread.",
+    "Bake for 10 minutes, until slightly browned. Enjoy immediately or store in a sealed container in your fridge for up to 3 days."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "301.3 kcal",
+    "carbohydrateContent": "18.7 g",
+    "proteinContent": "12.3 g",
+    "fatContent": "22.6 g",
+    "saturatedFatContent": "3.7 g",
+    "cholesterolContent": "0.01 mg",
+    "sodiumContent": "185.8 mg",
+    "fiberContent": "4.4 g",
+    "sugarContent": "7.9 g",
+    "unsaturatedFatContent": "12.2 g",
+    "servingSize": "1 serving"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "varikas-edamamesalaatti-jxaz",
+  "url": "https://yhteishyva.fi/reseptit/varikas-edamamesalaatti/OAAvn47NxxmyC39zo7Fuv",
+  "research": {
+    "fi": "Värikäs edamamesalaatti",
+    "title": "Värikäs edamamesalaatti",
+    "source": "Yhteishyvä",
+    "url": "https://yhteishyva.fi/reseptit/varikas-edamamesalaatti/OAAvn47NxxmyC39zo7Fuv",
+    "lang": "fi",
+    "diet": "vegaani",
+    "meals": [
+      "lounas",
+      "päivällinen"
+    ],
+    "ingredientCat": "Salaatit ja kulhot",
+    "proteinG": 15.7,
+    "carbsG": 22.7,
+    "kcal": 300,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:37.698Z",
+  "format": "structured",
+  "name": "Värikäs edamamesalaatti",
+  "yield": "6 portion",
+  "totalTime": "PT30M",
+  "prepTime": "PT",
+  "cookTime": "PT30M",
+  "ingredients": [
+    "300 g (1 ps) edamamepapuja (pakaste)",
+    "300 g (1 pkt) marinoitua tofua",
+    "1 dl kvinoaa",
+    "200 g punakaalia",
+    "1 kpl paprika",
+    "1 kpl porkkana",
+    "1 kpl pieni punasipuli",
+    "1 kpl ruukku korianteria",
+    "1 dl suolapähkinöitä",
+    "1 kpl valkosipulinkynsi",
+    "1 - 2 kpl limeä",
+    "1 dl maapähkinävoita",
+    "1 dl kiehuvaa vettä",
+    "2 rkl soijakastiketta (gluteeniton)",
+    "2 tl vaahterasiirappia",
+    "0,5 tl chilihiutaleita",
+    "1 tl rypsiöljyä"
+  ],
+  "instructions": [
+    "Sulata edamamepavut pakkauksen ohjeen mukaan.",
+    "Leikkaa tofu neljäksi viipaleeksi. Laita viipaleet kahden talouspaperin väliin ja nosta painoksi esimerkiksi leikkuulauta 5–10 minuutiksi. Kuutioi tofu. Ruskista tofu öljyssä pannulla.",
+    "Keitä kvinoa pakkauksen ohjeen mukaan.",
+    "Huuhtele kaali ja paprika. Pese porkkana. Suikaloi kaali. Kuori ja viipaloi porkkana. Halkaise paprika, poista siemenet ja kuutioi paprika. Kuori, halkaise ja viipaloi sipuli. Hienonna korianteri.",
+    "Valmista kastike. Kuori ja raasta valkosipuli. Purista limen mehua (3 rkl). Sekoita kastikkeen ainekset. Sekoita salaatin ainekset isossa kulhossa ja kääntele kastike salaattiin."
+  ],
+  "nutrition": {
+    "calories": "300 kcal",
+    "carbohydrateContent": 136,
+    "fatContent": 85,
+    "fiberContent": 41,
+    "proteinContent": 94
+  }
+}

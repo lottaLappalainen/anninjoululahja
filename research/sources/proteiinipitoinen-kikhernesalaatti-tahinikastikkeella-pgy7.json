@@ -1,0 +1,69 @@
+{
+  "id": "proteiinipitoinen-kikhernesalaatti-tahinikastikkeella-pgy7",
+  "url": "https://bosh.tv/recipes/high-protein-chickpea-salad",
+  "research": {
+    "fi": "Proteiinipitoinen kikhernesalaatti tahinikastikkeella",
+    "title": "High Protein Chickpea Salad with Tahini Dressing",
+    "source": "BOSH!",
+    "url": "https://bosh.tv/recipes/high-protein-chickpea-salad",
+    "lang": "en",
+    "diet": "vegaani",
+    "meals": [
+      "lounas",
+      "päivällinen"
+    ],
+    "ingredientCat": "Salaatit ja kulhot",
+    "proteinG": 15,
+    "carbsG": 40,
+    "kcal": 450,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:37.049Z",
+  "format": "structured",
+  "name": "High Protein Chickpea Salad with Tahini Dressing",
+  "yield": "4 servings",
+  "totalTime": "PT15M",
+  "prepTime": "PT15M",
+  "cookTime": null,
+  "ingredients": [
+    "2 x 400g tins chickpeas, drained and rinsed",
+    "200g cherry tomatoes, halved",
+    "1 large cucumber, diced",
+    "150g red pepper, finely diced",
+    "100g red onion, finely diced",
+    "1 tbsp lemon juice",
+    "80g fresh parsley, roughly chopped",
+    "60g pitted Kalamata olives, halved",
+    "2 tbsp toasted pumpkin seeds",
+    "4 tbsp tahini",
+    "Juice of 1/2 lemon",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp maple syrup",
+    "2 garlic cloves, minced",
+    "1 tsp ground cumin",
+    "1/2 tsp smoked paprika",
+    "Salt and black pepper to taste",
+    "3-4 tbsp warm water"
+  ],
+  "instructions": [
+    "Pickle the onions Toss the sliced red onion with the lemon juice and set aside while you get on with everything else.",
+    "Make the dressing In a small bowl, whisk together tahini, lemon juice, olive oil, maple syrup, minced garlic, cumin, and smoked paprika. Gradually add warm water, one tbsp at a time, whisking constantly until you get a creamy, pourable consistency.",
+    "Combine the salad In a large mixing bowl, combine the drained chickpeas, cherry tomatoes, cucumber, red pepper, red onion, and chopped parsley.",
+    "Add the dressing Pour the tahini dressing over the chickpea mixture and toss thoroughly until everything is well coated. The salad should look glossy and well combined.",
+    "Finish and season Fold in the olives and pumpkin seeds. Season generously with salt and pepper, then taste and adjust with more lemon juice or salt as needed.",
+    "Rest and serve Let the salad sit for 10 minutes to allow the flavours to meld. Serve immediately or refrigerate in airtight containers for up to 4 days."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "520 calories",
+    "proteinContent": "15g",
+    "carbohydrateContent": "45g",
+    "fatContent": "28g",
+    "fiberContent": "12g"
+  }
+}

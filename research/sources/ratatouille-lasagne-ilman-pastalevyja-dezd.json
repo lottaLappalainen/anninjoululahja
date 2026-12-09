@@ -1,0 +1,80 @@
+{
+  "id": "ratatouille-lasagne-ilman-pastalevyja-dezd",
+  "url": "https://www.skinnytaste.com/ratatouille-lasagna/",
+  "research": {
+    "fi": "Ratatouille-lasagne ilman pastalevyjä",
+    "title": "Ratatouille Lasagna (Noodle-Less & High Protein)",
+    "source": "Skinnytaste",
+    "url": "https://www.skinnytaste.com/ratatouille-lasagna/",
+    "lang": "en",
+    "diet": "kasvis",
+    "meals": [
+      "päivällinen",
+      "lounas"
+    ],
+    "ingredientCat": "Muna, raejuusto ja juusto",
+    "proteinG": 39,
+    "carbsG": 37,
+    "kcal": 415,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:37.181Z",
+  "format": "structured",
+  "name": "Ratatouille Lasagna",
+  "yield": [
+    "4",
+    "4 servings"
+  ],
+  "totalTime": "PT120M",
+  "prepTime": "PT30M",
+  "cookTime": "PT80M",
+  "ingredients": [
+    "14 ounces part skim cottage cheese",
+    "2 cups shredded part-skim mozzarella cheese ((7 ½ ounces) )",
+    "⅓ cup grated Parmesan cheese ((1 ½ oz) )",
+    "1 large egg",
+    "½ teaspoon kosher salt",
+    "¼ teaspoon black pepper",
+    "½ tablespoon extra virgin olive oil",
+    "½ small onion (diced)",
+    "3 garlic cloves (minced)",
+    "1 teaspoon kosher salt",
+    "⅛ teaspoon fresh black pepper",
+    "28 ounce can crushed tomatoes (I love Tuttorosso)",
+    "⅛ teaspoon crushed red pepper flakes",
+    "1 bay leaf",
+    "1 teaspoon fresh thyme leaves",
+    "½ cup chopped fresh basil leaves (divided)",
+    "1 small red bell pepper (diced)",
+    "1 small yellow bell pepper (diced)",
+    "1 small zucchini (about 7 ounces, sliced ⅛th inch thick lengthwise)",
+    "1 small yellow squash (about 7 ounces, sliced ⅛th inch thick lengthwise)",
+    "1 medium eggplant (sliced ¼ inch thick lengthwise, 9 ounces total)"
+  ],
+  "instructions": [
+    "Preheat oven to 375°F. Drain the cottage cheese in a mesh sieve while preparing the vegetables.",
+    "In a large non-stick skillet add olive oil and sauté onions and garlic over medium heat 2 to 3 minutes, until fragrant. Add 1 teaspoon salt, black pepper, crushed tomatoes, red pepper flakes, bay leaf, thyme, half of the basil, red and yellow bell pepper and cook another 8 to 10 minutes, partially covered on medium-low heat.",
+    "Meanwhile, spray a large nonstick grill pan with oil and grill the zucchini, squash and eggplant 2 to 3 minutes on each side. Set aside on paper towels.",
+    "In a medium bowl, mix the drained cottage cheese, half of the mozzarella, Parmesan cheese, remaining basil and egg until thoroughly combined, then season with the ½ teaspoon of salt and ¼ teaspoon black pepper.",
+    "Assemble the dish: Spread ½ cup of the sauce to the bottom of a glass 11 x 7 ½ x 3 inch casserole dish. Layer the eggplant, overlapping as needed to make the first layer, coming up a little on the sides. Top with half of the cheese mixture, 1 cup sauce then add the layer of zucchini. Top with another cup of sauce, the remaining cheese mixture, then the yellow squash. Finish with the remaining sauce and cover with foil, and bake 25 minutes until the vegetables start to get tender. Uncover, and bake 30 minutes more until the liquid dries up and the vegetables are tender. Top with the remaining mozzarella cheese and bake 10 more minutes, until the cheese melts.",
+    "Remove from the oven and let it rest 10 to 15 minutes before cutting. Slice into 4 pieces."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 /4th",
+    "calories": "415 kcal",
+    "fatContent": "16.5 g",
+    "saturatedFatContent": "8 g",
+    "cholesterolContent": "95 mg",
+    "sodiumContent": "1500 mg",
+    "fiberContent": "12 g",
+    "sugarContent": "20 g",
+    "proteinContent": "39 g",
+    "carbohydrateContent": "37 g"
+  }
+}

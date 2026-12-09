@@ -1,0 +1,66 @@
+{
+  "id": "proteiinikuskus-a9ri",
+  "url": "https://bosh.tv/recipes/punchy-protein-couscous",
+  "research": {
+    "fi": "Proteiinikuskus (tofu + kikherneet)",
+    "title": "Punchy Protein Couscous",
+    "source": "BOSH!",
+    "url": "https://bosh.tv/recipes/punchy-protein-couscous",
+    "lang": "en",
+    "diet": "vegaani",
+    "meals": [
+      "lounas",
+      "päivällinen"
+    ],
+    "ingredientCat": "Salaatit ja kulhot",
+    "proteinG": 35,
+    "carbsG": 70,
+    "kcal": 650,
+    "nutritionBasis": "estimate",
+    "serving": "the page says 64 g; that looks too high",
+    "highCarb": true,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:37.058Z",
+  "format": "structured",
+  "name": "Punchy Protein Couscous",
+  "yield": "2 servings",
+  "totalTime": "PT30M",
+  "prepTime": null,
+  "cookTime": "PT30M",
+  "ingredients": [
+    "2 tbsp olive oil",
+    "2 tbsp cumin",
+    "1 tsp garlic powder",
+    "½ tsp chilli powder",
+    "2 x 280g block of firm tofu",
+    "Salt & pepper to taste",
+    "1 x 400g can of chickpeas - drained and rinsed",
+    "1 tbsp Urfa paste - Turkish chilli paste",
+    "120g couscous",
+    "8 cherry tomatoes",
+    "1 Juice of 1 lemon",
+    "1 red bell pepper",
+    "4 tbsp hummus",
+    "2 tsp Urfa paste - Turkish chilli paste",
+    "2 tbsp mixed seeds",
+    "Handful of baby spinach"
+  ],
+  "instructions": [
+    "Prepare the chickpeas and tofu Open, drain, rinse and shake dry the chickpeas Open the tofu, drain and squeeze out a little more water, without breaking up the tofu Rip the tofu in rough 2cm pieces and spread them over a baking sheet with the chickpeas Drizzle over the oil, sprinkle with cumin, garlic powder, chilli powder and salt and pepper to taste Stir to combine and coat, put the tray in the oven and roast for 25-30 minutes, turning halfway through",
+    "Prepare the remaining ingredients Quarter the cherry tomatoes Core the pepper and dice",
+    "Prepare the couscous Add the couscous, Urfa paste, olive oil and a little salt and pepper to a mixing bowl Cover the couscous with boiling water making sure it's covered by at least 1/2cm water Stir everything together so it's well mixed, put a plate on top of the bowl and leave to hydrate for as long as it takes the roasting ingredients to cook through",
+    "Finish the couscous Halve the lemon Take the lid off the couscous, squeeze over the lemon juice, catching any pips in your free hand and fluff with a fork Add the cherry tomatoes and pepper to the bowl and fold into the couscous",
+    "Plate and serve Mix the hummus, olive oil and remaining Urfa paste in a bowl to combine Spoon the couscous into serving bowls, top with the tofu and chickpeas, add the spinach and Urfa hummus, sprinkle over the seeds and serve immediately"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "820 calories",
+    "proteinContent": "64g",
+    "carbohydrateContent": "68g",
+    "fatContent": "38g",
+    "fiberContent": "24g"
+  }
+}

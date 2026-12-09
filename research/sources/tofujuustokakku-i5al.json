@@ -1,0 +1,68 @@
+{
+  "id": "tofujuustokakku-i5al",
+  "url": "https://chocolatecoveredkatie.com/tofu-cheesecake-recipe/",
+  "research": {
+    "fi": "Tofujuustokakku",
+    "title": "Tofu Cheesecake",
+    "source": "Chocolate Covered Katie",
+    "url": "https://chocolatecoveredkatie.com/tofu-cheesecake-recipe/",
+    "lang": "en",
+    "diet": "vegaani",
+    "meals": [
+      "jälkiruoka"
+    ],
+    "ingredientCat": "Välipalat ja jälkiruoat",
+    "proteinG": 11.5,
+    "carbsG": 19,
+    "kcal": 222,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:38.365Z",
+  "format": "structured",
+  "name": "Tofu Cheesecake",
+  "yield": [
+    "10",
+    "10 slices"
+  ],
+  "totalTime": "PT30M",
+  "prepTime": null,
+  "cookTime": "PT30M",
+  "ingredients": [
+    "32 oz soft tofu ((2 lb))",
+    "2/3 cup unsalted cashew butter (or almond butter or coconut butter (160g))",
+    "1/3 cup sugar (or granulated sugar free sweetener (60g))",
+    "1 tsp pure vanilla extract ((5g))",
+    "3/4 tsp salt",
+    "1 tbsp lemon juice ((optional) (15g))",
+    "1 9 inch pie crust (of choice (see options above))"
+  ],
+  "instructions": [
+    "1. Preheat oven to 350° Fahrenheit (176° Celsius).",
+    "2. Prepare optional crust ahead of time in a 9 inch springform pan or pie pan, then set this pan aside.",
+    "3. Drain silken tofu. Process tofu, nut butter, salt, sweetener, and vanilla in a blender or food processor until smooth.",
+    "4. Spread the tofu cheesecake filling into your prepared crust (or directly into a pan for a crustless cheesecake).",
+    "5. Bake 30 minutes, then carefully remove the still under-baked pie from the oven and let cool.",
+    "6. Refrigerated, uncovered, until cold. The texture will firm up considerably as it chills.",
+    "7. Garnish as desired, and serve.",
+    "8. Refrigerated leftover cheesecake in a covered container for up to five days, or freeze for longer storage.",
+    "View Nutrition Facts"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 slice",
+    "calories": "120 kcal",
+    "carbohydrateContent": "4 g",
+    "fiberContent": "2 g",
+    "sugarContent": "1 g",
+    "fatContent": "8 g",
+    "saturatedFatContent": "1 g",
+    "proteinContent": "10.8 g",
+    "sodiumContent": "180 mg",
+    "unsaturatedFatContent": "7 g"
+  }
+}

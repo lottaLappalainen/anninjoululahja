@@ -1,0 +1,52 @@
+{
+  "id": "proteiinivanukas-bk5i",
+  "url": "https://chocolatecoveredkatie.com/protein-pudding-recipe/",
+  "research": {
+    "fi": "Proteiinivanukas",
+    "title": "Protein Pudding",
+    "source": "Chocolate Covered Katie",
+    "url": "https://chocolatecoveredkatie.com/protein-pudding-recipe/",
+    "lang": "en",
+    "diet": "kasvis",
+    "meals": [
+      "jälkiruoka"
+    ],
+    "ingredientCat": "Välipalat ja jälkiruoat",
+    "proteinG": 10,
+    "carbsG": 19,
+    "kcal": 200,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": false,
+    "popularity": "5.0 ★ (73)",
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:38.361Z",
+  "format": "structured",
+  "name": "Protein Pudding",
+  "yield": [
+    "3",
+    "3 - 4 servings"
+  ],
+  "totalTime": "PT5M",
+  "prepTime": "PT5M",
+  "cookTime": null,
+  "ingredients": [
+    "12 oz soft tofu",
+    "1 tbsp cocoa powder or chocolate protein powder",
+    "4 - 6 oz chocolate chips or broken up chocolate",
+    "1/8 tsp salt",
+    "2 - 3 tbsp sweetener of choice",
+    "optional 1/2 cup peanut butter",
+    "optional 1/4 tsp instant coffee"
+  ],
+  "instructions": [
+    "*For a sugar free pudding, use Sugar Free Chocolate Chips.To make the protein pudding, carefully melt the chocolate, either on the stovetop or in the microwave. Drain the tofu, and let it come to room temperature. Combine all ingredients in a blender or food processor (I like this food processor) until smooth. Pour into ramekins. Refrigerate until firm, and store leftovers in the refrigerator for up to five days.View Nutrition Facts"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "150 kcal",
+    "servingSize": "1 serving"
+  }
+}

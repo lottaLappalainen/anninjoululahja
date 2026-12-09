@@ -1,0 +1,64 @@
+{
+  "id": "proteiinirieska-tofusta-b4kj",
+  "url": "https://plantyou.com/high-protein-flatbread/",
+  "research": {
+    "fi": "Proteiinirieska tofusta (\"naan\")",
+    "title": "High Protein Flatbread",
+    "source": "PlantYou",
+    "url": "https://plantyou.com/high-protein-flatbread/",
+    "lang": "en",
+    "diet": "vegaani",
+    "meals": [
+      "lounas",
+      "päivällinen"
+    ],
+    "ingredientCat": "Leivät ja leivonnaiset",
+    "proteinG": 14.2,
+    "carbsG": 50.6,
+    "kcal": 354,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": true,
+    "popularity": "5.0 ★ (19)",
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:38.008Z",
+  "format": "structured",
+  "name": "High Protein Flatbread",
+  "yield": [
+    "4"
+  ],
+  "totalTime": null,
+  "prepTime": "PT5M",
+  "cookTime": "PT20M",
+  "ingredients": [
+    "1½ cups extra firm tofu",
+    "½ cup plant-based milk",
+    "2 cups all-purpose flour",
+    "2 tbsp olive oil",
+    "vegan butter (melted)",
+    "fresh cilantro (chopped)",
+    "garlic (minced)"
+  ],
+  "instructions": [
+    "In a food processor, add the tofu and plant-based milk and blend into a smooth paste.",
+    "Add the flour to the food processor along with the oil, and combine until a dough is formed.",
+    "Separate into four to six equal balls (depending on the size you want), and then using a pizza roller or a bottle of wine, roll into wrap sized flat breads.",
+    "In a skillet over medium heat, add a little bit of oil. Working one at a time, cook the flat breads for 3 to 4 minutes on each side until golden.",
+    "Enjoy immediately, or store in a sealed container in your pantry for a few days."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "353.8 kcal",
+    "carbohydrateContent": "50.6 g",
+    "proteinContent": "14.2 g",
+    "fatContent": "10 g",
+    "saturatedFatContent": "1.4 g",
+    "sodiumContent": "74.7 mg",
+    "fiberContent": "1.9 g",
+    "sugarContent": "1.8 g",
+    "unsaturatedFatContent": "7.9 g",
+    "servingSize": "1 serving"
+  }
+}

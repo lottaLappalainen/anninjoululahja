@@ -1,0 +1,74 @@
+{
+  "id": "proteiinikeitto-slfa",
+  "url": "https://cookingforpeanuts.com/high-protein-vegan-soup/",
+  "research": {
+    "fi": "Proteiinikeitto (pavut + silkkitofu)",
+    "title": "High Protein Vegan Soup",
+    "source": "Cooking For Peanuts",
+    "url": "https://cookingforpeanuts.com/high-protein-vegan-soup/",
+    "lang": "en",
+    "diet": "vegaani",
+    "meals": [
+      "lounas",
+      "päivällinen"
+    ],
+    "ingredientCat": "Keitot",
+    "proteinG": 28,
+    "carbsG": 77,
+    "kcal": 445,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": true,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:36.728Z",
+  "format": "structured",
+  "name": "High-Protein Vegan Soup Recipe",
+  "yield": [
+    "4",
+    "4 to 6 servings"
+  ],
+  "totalTime": "PT40M",
+  "prepTime": "PT10M",
+  "cookTime": "PT30M",
+  "ingredients": [
+    "1 medium yellow onion (peeled)",
+    "2 large red bell peppers (stem and core removed)",
+    "6 small plum tomatoes (or Roma, or vine )",
+    "6 large garlic cloves",
+    "3 cups low-sodium vegetable broth (plus more as needed)",
+    "2 tablespoons tomato paste",
+    "1 1/2 teaspoon smoked paprika",
+    "1 teaspoon cumin",
+    "1 teaspoon dried thyme (or Italian seasoning)",
+    "1 large bay leaf",
+    "4 1/2 cups cooked beans ((or 3 cans, rinsed and drained) cannellini, navy, pinto, or chickpeas)",
+    "Salt and freshly ground black pepper (to taste)",
+    "14 ounces silken tofu (or 1 1/2 cups cooked chickpeas (see note))",
+    "3 tablespoons nutritional yeast",
+    "3 tablespoons lemon juice (plus more to taste)",
+    "1 tablespoon mellow miso (or 2 teaspoons Dijon)"
+  ],
+  "instructions": [
+    "Load the pot: Add the whole onion, whole seeded peppers, whole tomatoes, garlic, broth, tomato paste, smoked paprika, cumin, thyme, and bay leaf. Bring to a boil, then cover and simmer gently 30–35 minutes, until the onion and peppers are very soft and the tomatoes burst. Flip the veggies over after 15 minutes using a pair of tongs for even cooking.",
+    "Blend the veggies: Remove the bay leaf and use an immersion blender to blend the veggies in the pot until smooth.",
+    "Make the cream: Add silken tofu (or chickpeas), nutritional yeast, lemon juice, and miso to a tall jar. Blend with the immersion blender until completely smooth. (If using chickpeas, add 3/4 cup vegetable broth plus more as needed.)",
+    "Add the cream and beans: Stir in the cream and beans, and blend using the immersion blender until mostly smooth with some whole beans and chunks remaining.",
+    "Finish: Stir over low heat 2–3 minutes (do not boil). Adjust thickness with broth as needed. Season it with salt, black pepper, and a final squeeze of lemon. Top with pesto as desired."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "445 kcal",
+    "carbohydrateContent": "77 g",
+    "proteinContent": "28 g",
+    "fatContent": "5 g",
+    "saturatedFatContent": "1 g",
+    "sodiumContent": "135 mg",
+    "fiberContent": "28 g",
+    "sugarContent": "11 g",
+    "unsaturatedFatContent": "4 g",
+    "servingSize": "1 serving"
+  }
+}

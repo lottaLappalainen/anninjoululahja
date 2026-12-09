@@ -1,0 +1,54 @@
+{
+  "id": "nopeat-proteiini-porkkanasampylat-mebo",
+  "url": "https://www.valio.fi/reseptit/nopeat-proteiini-porkkanasampylat/",
+  "research": {
+    "fi": "Nopeat proteiini-porkkanasämpylät",
+    "title": "Nopeat proteiini-porkkanasämpylät",
+    "source": "Valio",
+    "url": "https://www.valio.fi/reseptit/nopeat-proteiini-porkkanasampylat/",
+    "lang": "fi",
+    "diet": "kasvis",
+    "meals": [
+      "aamiainen",
+      "välipala"
+    ],
+    "ingredientCat": "Leivät ja leivonnaiset",
+    "proteinG": 8,
+    "carbsG": 13,
+    "kcal": 123,
+    "nutritionBasis": "estimate",
+    "serving": "1 bun",
+    "highCarb": false,
+    "popularity": null,
+    "note": null,
+    "isNew": false
+  },
+  "fetchedAt": "2026-12-09T19:15:37.321Z",
+  "format": "structured",
+  "name": "Nopeat proteiini-porkkanasämpylät",
+  "yield": "6, 6 sämpylää",
+  "totalTime": "PT30M",
+  "prepTime": "PT10M",
+  "cookTime": "PT20M",
+  "ingredients": [
+    "250 g Valio maitorahkaa",
+    "1 kananmuna",
+    "1 dl (100 g) porkkanaraastetta",
+    "1 dl täysjyvävehnäjauhoja",
+    "1 dl kauraleseitä",
+    "1 dl vehnänalkioita",
+    "1 rkl hunajaa",
+    "1 tl leivinjauhetta",
+    "½ tl suolaa",
+    "2 rkl auringonkukansiemeniä"
+  ],
+  "instructions": [
+    "Sekoita kaikki sämpylöiden ainekset kulhossa tasaiseksi taikinaksi.",
+    "Lusikoi leivinpaperille uunipellille kuusi taikinakasaa. Ripottele päälle siemenet.",
+    "Paista uunin keskiosassa 200 asteessa n. 20 min."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "175 kcal"
+  }
+}

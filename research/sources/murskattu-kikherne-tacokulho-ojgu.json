@@ -1,0 +1,78 @@
+{
+  "id": "murskattu-kikherne-tacokulho-ojgu",
+  "url": "https://minimalistbaker.com/30-minute-smashed-chickpea-taco-bowls/",
+  "research": {
+    "fi": "Murskattu kikherne -tacokulho",
+    "title": "30-Minute Smashed Chickpea Taco Bowls",
+    "source": "Minimalist Baker",
+    "url": "https://minimalistbaker.com/30-minute-smashed-chickpea-taco-bowls/",
+    "lang": "en",
+    "diet": "vegaani",
+    "meals": [
+      "lounas",
+      "päivällinen"
+    ],
+    "ingredientCat": "Salaatit ja kulhot",
+    "proteinG": 13.1,
+    "carbsG": 53.9,
+    "kcal": 436,
+    "nutritionBasis": "source",
+    "serving": null,
+    "highCarb": false,
+    "popularity": "4.41 ★ (15)",
+    "note": null,
+    "isNew": true
+  },
+  "fetchedAt": "2026-12-09T19:15:37.842Z",
+  "format": "structured",
+  "name": "30-Minute Smashed Chickpea Taco Bowls",
+  "yield": [
+    "4",
+    "4 (Servings)"
+  ],
+  "totalTime": "PT30M",
+  "prepTime": "PT10M",
+  "cookTime": "PT20M",
+  "ingredients": [
+    "2 (15-oz.) cans chickpeas, drained, rinsed and well dried",
+    "2 Tbsp olive oil",
+    "1 Tbsp lime juice",
+    "1 Tbsp aji amarillo paste ((or sriracha))",
+    "1 tsp ground cumin",
+    "1 tsp garlic powder",
+    "1/2 tsp smoked paprika",
+    "1/2 tsp dried oregano",
+    "1/2-3/4 tsp sea salt",
+    "2 medium bell peppers, seeds and stems removed, sliced lengthwise ((we used green and red))",
+    "1 large onion (red or yellow), peeled and sliced lengthwise",
+    "1 ½ Tbsp olive oil",
+    "1/2 tsp sea salt",
+    "1/4 tsp garlic powder",
+    "1 cup dry quinoa",
+    "Aji Verde Sauce",
+    "Fresh cilantro ((optional))"
+  ],
+  "instructions": [
+    "CHICKPEAS: Preheat the oven to 425 degrees F (218 C) and line two baking sheets with parchment paper. Set aside.",
+    "In a mixing bowl, toss the chickpeas with olive oil, lime juice, aji amarillo paste (or sriracha), cumin, garlic powder, paprika, oregano, and salt until evenly coated. Mash with a fork until well broken down and cohesive.",
+    "Transfer to one of the parchment-lined baking sheets and spread into an even layer with some spaces between the groupings to encourage crisping.",
+    "VEGGIES: On the other baking sheet, add the sliced bell peppers and onions. Toss with olive oil, salt, and garlic powder. Spread evenly over the pan. Roast the chickpeas and vegetables for 20-25 minutes until crispy, stirring/flipping halfway through.",
+    "QUINOA: Meanwhile, prepare your quinoa on the stovetop or in the Instant Pot. 1 cup dry quinoa yields ~3 cups cooked.",
+    "SAUCE: Make your aji verde sauce.",
+    "Serve the vegetables and chickpeas over quinoa and top with aji verde sauce. Sprinkle with optional cilantro and serve.",
+    "Leftovers can be stored separately in the refrigerator for up to 3-4 days. The quinoa and chickpea taco “meat” can be stored in the freezer for up to 1 month."
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 serving",
+    "calories": "436 kcal",
+    "carbohydrateContent": "53.9 g",
+    "proteinContent": "13.1 g",
+    "fatContent": "20 g",
+    "saturatedFatContent": "2.8 g",
+    "sodiumContent": "995 mg",
+    "fiberContent": "9.4 g",
+    "sugarContent": "11.2 g",
+    "unsaturatedFatContent": "15.6 g"
+  }
+}
