@@ -1,0 +1,241 @@
+{
+  "id": "kikherne-linssi-kvinoa-pinaattipata-qi2g",
+  "title": "Kikherne-linssi-kvinoapata pinaatilla",
+  "source": {
+    "name": "Vegan Richa",
+    "url": "https://www.veganricha.com/chickpea-lentil-quinoa-spinach-stew/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [],
+  "vegan": true,
+  "preWorkout": false,
+  "totalTimeMin": 45,
+  "servings": 3,
+  "proteinPerServingG": 14,
+  "carbsPerServingG": 38,
+  "nutritionEstimated": true,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "0,6 dl",
+      "name": "punaisia linssejä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "0,6 dl",
+      "name": "kvinoaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "1 tlk (400 g)",
+      "name": "kikherneitä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1 tl",
+      "name": "öljyä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "1,2 dl",
+      "name": "punasipulia hienonnettuna",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "1",
+      "name": "mieto vihreä chili (halutessa)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "1 tl",
+      "name": "garam masalaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "¼ tl",
+      "name": "kanelia",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "¼ tl",
+      "name": "kardemummaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "½ tl",
+      "name": "juustokuminaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "2",
+      "name": "isoa tomaattia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "5 dl",
+      "name": "pinaattia (tai 85 g pakastepinaattia)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "3",
+      "name": "valkosipulinkynttä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i14",
+      "amount": "2 cm",
+      "name": "inkivääriä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i15",
+      "amount": "¼ tl",
+      "name": "mustapippuria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i16",
+      "amount": "5 dl",
+      "name": "vettä tai kasvislientä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i17",
+      "amount": "¾ tl",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i18",
+      "amount": "½ tl",
+      "name": "sokeria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i19",
+      "amount": "2 rkl",
+      "name": "cashewpähkinöitä paloiteltuna",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i20",
+      "amount": "",
+      "name": "tarjoiluun kasvijogurttia, chilihiutaleita tai hampunsiemeniä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Huuhtele ja valuta linssit ja kvinoa. Valuta kikherneet.",
+    "Kuullota sipulia ja chiliä öljyssä kattilassa keskilämmöllä 5 minuuttia. Lisää mausteet ja paista minuutti.",
+    "Soseuta tomaatit, pinaatti, valkosipuli, inkivääri ja pippuri tehosekoittimessa noin 1,2 dl:n kanssa vettä.",
+    "Kaada sose kattilaan ja lisää linssit, kvinoa, kikherneet, suola, sokeri ja loput vedestä.",
+    "Keitä kannen alla 20 minuuttia, sekoita kerran välissä.",
+    "Lisää cashewpähkinät ja tarkista maku. Lisää vettä tai kasvimaitoa, jos haluat keittomaisemman padan.",
+    "Tarjoa kuumana kasvijogurtin, chilihiutaleiden tai hampunsiementen kanssa, halutessasi leivän kera."
+  ],
+  "notes": "Ravintoarvot ilman leipää. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:58:04Z",
+  "updatedAt": "2026-12-09T19:58:04Z"
+}

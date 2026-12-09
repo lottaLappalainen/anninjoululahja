@@ -1,0 +1,90 @@
+{
+  "id": "kermaiset-pestokikherneet-8rsc",
+  "title": "Kermaiset pestokikherneet raejuustokastikkeessa",
+  "source": {
+    "name": "Live Eat Learn",
+    "url": "https://www.liveeatlearn.com/pesto-chickpeas/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [
+    "nopea"
+  ],
+  "vegan": false,
+  "preWorkout": false,
+  "totalTimeMin": 15,
+  "servings": 4,
+  "proteinPerServingG": 34,
+  "carbsPerServingG": 45,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "680 g",
+      "name": "raejuustoa (kevyt)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "185 g",
+      "name": "pestoa (1 prk)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "2–3 kourallista",
+      "name": "tuoretta pinaattia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "2 tlk (à 400 g)",
+      "name": "kikherneitä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "",
+      "name": "parmesaaniraastetta tarjoiluun",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Soseuta raejuusto, pesto ja pinaatti tehosekoittimessa tasaiseksi, noin 1–2 minuuttia.",
+    "Kaada kastike kattilaan ja lisää valutetut kikherneet.",
+    "Lämmitä miedolla lämmöllä usein sekoittaen noin 10 minuuttia.",
+    "Ripottele pinnalle parmesaania ja tarjoa leivän, riisin, pastan tai kasvisten kanssa."
+  ],
+  "notes": "Pestossa ja parmesaanissa on yleensä eläinperäistä juoksetetta. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:58:04Z",
+  "updatedAt": "2026-12-09T19:58:04Z"
+}

@@ -1,0 +1,179 @@
+{
+  "id": "linssi-saksanpahkina-tacot-akzy",
+  "title": "Linssi-saksanpähkinätacot",
+  "source": {
+    "name": "Tasting Table",
+    "url": "https://www.tastingtable.com/1321185/lentil-walnut-vegan-tacos-recipe/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [],
+  "vegan": true,
+  "preWorkout": false,
+  "totalTimeMin": 25,
+  "servings": 4,
+  "proteinPerServingG": 23,
+  "carbsPerServingG": 71,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "2,4 dl",
+      "name": "saksanpähkinöitä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "4",
+      "name": "valkosipulinkynttä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "2",
+      "name": "chipotlechiliä (purkista)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1 rkl",
+      "name": "öljyä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "7 dl",
+      "name": "keitettyjä linssejä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "400 g",
+      "name": "tomaattimurskaa (grillattu)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "1 tl",
+      "name": "juustokuminaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "1 tl",
+      "name": "oreganoa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "1 tl",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "1",
+      "name": "tomaatti",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "1",
+      "name": "avokado",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "5",
+      "name": "roomansalaatin lehteä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "¼",
+      "name": "punasipuli",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i14",
+      "amount": "12",
+      "name": "tacokuorta (pehmeää tai kovaa)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Hienonna saksanpähkinät, valkosipuli ja chipotlet.",
+    "Kuumenna öljy pannulla keskilämmöllä ja paista valkosipulia 2 minuuttia. Lisää pähkinät ja paista vielä 3 minuuttia.",
+    "Lisää chipotlet, linssit, tomaattimurska ja mausteet. Hauduta kannen alla miedolla lämmöllä 15 minuuttia.",
+    "Kuumenna uuni 150 asteeseen. Pilko tomaatti, avokado, salaatti ja punasipuli.",
+    "Lämmitä tacokuoret uunissa ja täytä ne linssiseoksella ja kasviksilla."
+  ],
+  "notes": "Annos on 3 tacoa. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:58:04Z",
+  "updatedAt": "2026-12-09T19:58:04Z"
+}

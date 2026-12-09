@@ -1,0 +1,144 @@
+{
+  "id": "raejuustolla-taytetyt-pastakuoret-dw8m",
+  "title": "Raejuustolla täytetyt pastakuoret",
+  "source": {
+    "name": "Skinnytaste",
+    "url": "https://www.skinnytaste.com/stuffed-shells/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [
+    "pasta",
+    "uuniruoka"
+  ],
+  "vegan": false,
+  "preWorkout": false,
+  "totalTimeMin": 60,
+  "servings": 5,
+  "proteinPerServingG": 28,
+  "carbsPerServingG": 44,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "20",
+      "name": "isoa pastakuorta (conchiglioni)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "115 g",
+      "name": "babypinaattia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "450 g",
+      "name": "raejuustoa (valutettuna)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1,2 dl",
+      "name": "parmesaaniraastetta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "2 rkl",
+      "name": "pestoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "1",
+      "name": "iso kananmuna",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "½ tl",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "5,5 dl",
+      "name": "tomaattista pastakastiketta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "2,4 dl",
+      "name": "mozzarellaraastetta (kevyt)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "",
+      "name": "tuoretta basilikaa tai persiljaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Kuumenna uuni 200 asteeseen.",
+    "Höyrytä pinaattia kannen alla kattilassa 3 rkl:ssa vettä noin minuutti. Purista nesteet pois ja hienonna.",
+    "Keitä pastakuoret suolatussa vedessä pakkauksen ohjeen mukaan ja valuta erilleen, etteivät ne tartu toisiinsa.",
+    "Sekoita raejuusto, parmesaani, pesto, kananmuna, suola ja pinaatti.",
+    "Levitä noin 2,4 dl kastiketta uunivuoan pohjalle. Täytä kuoret noin 2 rkl:lla täytettä ja asettele ne vuokaan.",
+    "Kaada loput kastikkeesta päälle ja ripottele jokaiselle kuorelle ruokalusikallinen mozzarellaa. Peitä foliolla ja paista 40 minuuttia.",
+    "Viimeistele tuoreilla yrteillä."
+  ],
+  "notes": "Annos on 4 täytettyä kuorta. Parmesaanissa on eläinperäistä juoksetetta; kasvisversioon sopii kasvijuoksetteella tehty kovajuusto. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:58:04Z",
+  "updatedAt": "2026-12-09T19:58:04Z"
+}

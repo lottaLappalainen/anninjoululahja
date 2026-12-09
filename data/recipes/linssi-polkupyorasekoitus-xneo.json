@@ -1,0 +1,285 @@
+{
+  "id": "linssi-polkupyorasekoitus-xneo",
+  "title": "Rapeat linssinaposteltavat kolmella maulla",
+  "source": {
+    "name": "Vegan Richa",
+    "url": "https://www.veganricha.com/lentil-trail-mix/"
+  },
+  "image": null,
+  "mealTypes": [
+    "iltapala"
+  ],
+  "tags": [
+    "välipala",
+    "uuniruoka"
+  ],
+  "vegan": true,
+  "preWorkout": false,
+  "totalTimeMin": 60,
+  "servings": 6,
+  "proteinPerServingG": 16,
+  "carbsPerServingG": 42,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "3,6 dl",
+      "name": "punaisia linssejä (kuivia)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "1,2 l",
+      "name": "vettä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "½ tl",
+      "name": "suolaa (keitinveteen)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "10",
+      "name": "curryn lehteä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "1",
+      "name": "vihreä chili",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "1 rkl",
+      "name": "öljyä (intialainen)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "¼ tl",
+      "name": "kurkumaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "½ tl",
+      "name": "chaat masalaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "0,6 dl",
+      "name": "cashewpähkinöitä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "2 rkl",
+      "name": "kookoslastuja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "2 rkl",
+      "name": "rusinoita",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "1–2 tl",
+      "name": "sokeria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "1 rkl",
+      "name": "gochujangia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i14",
+      "amount": "1 rkl",
+      "name": "vaahterasiirappia",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i15",
+      "amount": "2 tl",
+      "name": "öljyä (gochujang)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i16",
+      "amount": "0,6 dl",
+      "name": "paahdettuja suolattomia maapähkinöitä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i17",
+      "amount": "½ tl",
+      "name": "sitruunankuorta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i18",
+      "amount": "1 rkl",
+      "name": "kandeerattua inkivääriä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i19",
+      "amount": "2 tl",
+      "name": "paprikajauhetta (nacho)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i20",
+      "amount": "1 tl",
+      "name": "valkosipuli- ja sipulijauhetta (nacho)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i21",
+      "amount": "½ tl",
+      "name": "cayennepippuria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i22",
+      "amount": "1 rkl",
+      "name": "ravintohiivahiutaleita",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i23",
+      "amount": "3 tl",
+      "name": "öljyä (nacho)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i24",
+      "amount": "",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Huuhtele linssit ja keitä niitä suolatussa vedessä 6–7 minuuttia, kunnes ne ovat kypsiä mutta eivät hajoa. Valuta hyvin vähintään 15 minuuttia.",
+    "Jaa linssit kolmeen osaan ja levitä kukin omalle leivinpaperilla vuoratulle pellille ohueksi kerrokseksi.",
+    "Intialainen maku: kaada kuuma öljy hienonnettujen curryn lehtien ja chilin päälle ja sekoita joukkoon kurkuma ja chaat masala.",
+    "Gochujang-maku: sekoita gochujang, siirappi, öljy ja ripaus suolaa ja kääntele kolme neljäsosaa siitä yhteen linssierään.",
+    "Nacho-maku: sekoita mausteet, ravintohiiva ja suola ja kääntele ne öljyn kanssa kolmanteen linssierään.",
+    "Paista pellejä 160 asteessa noin 20–25 minuuttia, kunnes linssit alkavat kuivua.",
+    "Lisää intialaiseen erään maustettu öljy, cashewt ja kookos ja gochujang-erään maapähkinät loppukastikkeen kanssa.",
+    "Jatka paistamista 140–145 asteessa sekoitellen 15–30 minuuttia, kunnes linssit ovat rapeita. Seuraa tarkasti, etteivät ne tummu liikaa.",
+    "Sekoita kuumiin linsseihin rusinat ja sokeri (intialainen) sekä sitruunankuori ja inkivääri (gochujang). Anna jäähtyä täysin ennen säilyttämistä."
+  ],
+  "notes": "Säilytä jäähtyneet linssit tiiviissä rasiassa. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:58:04Z",
+  "updatedAt": "2026-12-09T19:58:04Z"
+}

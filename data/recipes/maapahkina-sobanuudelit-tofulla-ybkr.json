@@ -1,0 +1,221 @@
+{
+  "id": "maapahkina-sobanuudelit-tofulla-ybkr",
+  "title": "Maapähkinä-sobanuudelit tofulla",
+  "source": {
+    "name": "Cooking For Peanuts",
+    "url": "https://cookingforpeanuts.com/peanut-soba-noodles-with-tofu/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [],
+  "vegan": true,
+  "preWorkout": false,
+  "totalTimeMin": 30,
+  "servings": 3,
+  "proteinPerServingG": 40,
+  "carbsPerServingG": 67,
+  "nutritionEstimated": true,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "450 g",
+      "name": "erittäin kiinteää tofua",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "2 rkl",
+      "name": "soijakastiketta (tofuun)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "1–2 tl",
+      "name": "tummaa soijakastiketta (halutessa)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1,5 rkl",
+      "name": "srirachaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "2 tl",
+      "name": "juustokuminaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "1 rkl",
+      "name": "curryjauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "2 tl",
+      "name": "valkosipulijauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "2 tl",
+      "name": "riisiviinietikkaa (tofuun)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "2 tl",
+      "name": "valkopippuria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "2 tl",
+      "name": "gochugarua tai chilihiutaleita (tofuun)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "0,8 dl",
+      "name": "maapähkinävoita",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "1 rkl",
+      "name": "vaahterasiirappia",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "2 tl",
+      "name": "riisiviinietikkaa (kastikkeeseen)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i14",
+      "amount": "2 tl",
+      "name": "soijakastiketta (kastikkeeseen)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i15",
+      "amount": "0,6 dl",
+      "name": "lämmintä nuudelien keitinvettä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i16",
+      "amount": "1 tl",
+      "name": "gochugarua (kastikkeeseen)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i17",
+      "amount": "225 g",
+      "name": "soba-nuudeleita (munattomia)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i18",
+      "amount": "7 dl",
+      "name": "paksoita pilkottuna",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Keitä nuudelit pakkauksen ohjeen mukaan. Ota talteen noin 0,8 dl keitinvettä ja valuta.",
+    "Murenna tofu pieneksi muruksi ja sekoita joukkoon soijat, sriracha, mausteet ja etikka.",
+    "Paista tofua kuumalla pannulla tilkassa öljyä tai vettä 8–10 minuuttia välillä sekoittaen kullanruskeaksi.",
+    "Lisää paksoi ja paista 2–3 minuuttia, kunnes se juuri pehmenee.",
+    "Vatkaa kastikkeeksi maapähkinävoi, siirappi, etikka, soija, gochugaru ja lämmin keitinvesi.",
+    "Lisää nuudelit pannulle, kaada kastike päälle ja sekoita. Ohenna keitinvedellä tarvittaessa.",
+    "Tarjoa kevätsipulin, seesaminsiementen tai korianterin kanssa."
+  ],
+  "notes": "Tarkista, että nuudelit ovat munattomia. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:58:04Z",
+  "updatedAt": "2026-12-09T19:58:04Z"
+}

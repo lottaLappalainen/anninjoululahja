@@ -1,0 +1,210 @@
+{
+  "id": "kasvischili-lf1y",
+  "title": "Kasvischili",
+  "source": {
+    "name": "Love and Lemons",
+    "url": "https://www.loveandlemons.com/vegetarian-chili-recipe/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [],
+  "vegan": true,
+  "preWorkout": false,
+  "totalTimeMin": 45,
+  "servings": 4,
+  "proteinPerServingG": 11,
+  "carbsPerServingG": 33,
+  "nutritionEstimated": true,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "2 rkl",
+      "name": "oliiviöljyä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "1",
+      "name": "pieni keltasipuli",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "1",
+      "name": "punainen paprika",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "2",
+      "name": "valkosipulinkynttä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "1 tl",
+      "name": "chilijauhetta (halutessa)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "1 tl",
+      "name": "juustokuminaa (halutessa)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "400 g",
+      "name": "tomaattimurskaa (grillattu)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "1 tlk (400 g)",
+      "name": "kidneypapuja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "1 tlk (400 g)",
+      "name": "pintopapuja tai borlottipapuja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "2,4 dl",
+      "name": "vettä tai kasvislientä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "3",
+      "name": "chipotlechiliä adobokastikkeessa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "3 rkl",
+      "name": "adobokastiketta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "2,4 dl",
+      "name": "maissia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i14",
+      "amount": "½ tl",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i15",
+      "amount": "",
+      "name": "mustapippuria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i16",
+      "amount": "1 rkl",
+      "name": "limen mehua",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i17",
+      "amount": "",
+      "name": "tarjoiluun avokadoa, jalapenoa, korianteria ja kasvijogurttia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Kuumenna öljy isossa kattilassa keskilämmöllä. Lisää hienonnettu sipuli, ripaus suolaa ja pippuria ja kuullota 5 minuuttia.",
+    "Lisää kuutioitu paprika ja kypsennä 5–8 minuuttia pehmeäksi.",
+    "Lisää valkosipuli, chilijauhe ja kumina ja sekoita 30 sekuntia.",
+    "Lisää tomaatit, valutetut pavut, vesi, pilkotut chipotlet, adobokastike, maissi, suola ja pippuri.",
+    "Hauduta kannen alla miedolla lämmöllä noin 25 minuuttia välillä sekoittaen.",
+    "Sekoita joukkoon limen mehu, tarkista maku ja tarjoa haluamiesi lisukkeiden kanssa."
+  ],
+  "notes": "Ravintoarvot ilman lisukkeita. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:58:04Z",
+  "updatedAt": "2026-12-09T19:58:04Z"
+}

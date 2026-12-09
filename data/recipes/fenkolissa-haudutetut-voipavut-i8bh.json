@@ -1,0 +1,148 @@
+{
+  "id": "fenkolissa-haudutetut-voipavut-i8bh",
+  "title": "Fenkolissa haudutetut voipavut",
+  "source": {
+    "name": "Live Eat Learn",
+    "url": "https://www.liveeatlearn.com/fennel-braised-butter-beans/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [],
+  "vegan": false,
+  "preWorkout": false,
+  "totalTimeMin": 30,
+  "servings": 4,
+  "proteinPerServingG": 18,
+  "carbsPerServingG": 33,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "2 rkl",
+      "name": "oliiviöljyä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "1",
+      "name": "pieni fenkoli",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "1",
+      "name": "keltasipuli",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "4",
+      "name": "valkosipulinkynttä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "1,2 dl",
+      "name": "aurinkokuivattuja tomaatteja öljyssä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "¼ tl",
+      "name": "suolaa, pippuria ja chilihiutaleita",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "2 tlk (à 400 g)",
+      "name": "voipapuja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "5 dl",
+      "name": "kasvislientä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "0,6 dl",
+      "name": "omenaviinietikkaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "115 g",
+      "name": "tuorejuustoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "60 g",
+      "name": "parmesaaniraastetta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Kuumenna öljy isossa pannussa. Lisää viipaloitu fenkoli, kuutioitu sipuli ja hienonnettu valkosipuli ja paista 5–7 minuuttia, kunnes sipuli pehmenee.",
+    "Lisää pilkotut aurinkokuivatut tomaatit ja mausteet ja paista vielä minuutti.",
+    "Lisää valutetut pavut, liemi ja etikka. Hauduta kannen alla 15 minuuttia.",
+    "Nosta pois liedeltä ja sekoita joukkoon tuorejuusto. Viimeistele parmesaanilla ja tarjoa rapean leivän kanssa."
+  ],
+  "notes": "Parmesaanissa on eläinperäistä juoksetetta; kasvisversioon sopii kasvijuoksetteella tehty kovajuusto. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:58:04Z",
+  "updatedAt": "2026-12-09T19:58:04Z"
+}

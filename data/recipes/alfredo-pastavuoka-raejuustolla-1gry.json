@@ -1,0 +1,144 @@
+{
+  "id": "alfredo-pastavuoka-raejuustolla-1gry",
+  "title": "Alfredo-pastavuoka raejuustolla",
+  "source": {
+    "name": "Live Eat Learn",
+    "url": "https://www.liveeatlearn.com/alfredo-casserole/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [
+    "pasta",
+    "uuniruoka",
+    "meal prep"
+  ],
+  "vegan": false,
+  "preWorkout": false,
+  "totalTimeMin": 45,
+  "servings": 6,
+  "proteinPerServingG": 36,
+  "carbsPerServingG": 65,
+  "nutritionEstimated": true,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "3,6 dl",
+      "name": "raejuustoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "2,4 dl",
+      "name": "maitoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "1,2 dl",
+      "name": "kuohukermaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1,2 dl",
+      "name": "parmesaaniraastetta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "1 rkl",
+      "name": "maissitärkkelystä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "½ tl",
+      "name": "suolaa, pippuria, valkosipuli- ja sipulijauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "450 g",
+      "name": "pennepastaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "1 l",
+      "name": "parsakaalin kukintoja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "2 tlk (à 400 g)",
+      "name": "valkoisia papuja (cannellini)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "4,8 dl",
+      "name": "mozzarellaraastetta (jaettuna)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Kuumenna uuni 200 asteeseen.",
+    "Soseuta raejuusto, maito, kerma, parmesaani, maissitärkkelys ja mausteet tehosekoittimessa tasaiseksi kastikkeeksi.",
+    "Keitä pasta suolatussa vedessä ja valuta 1–2 minuuttia ennen kuin se on täysin kypsää.",
+    "Kypsennä parsakaali mikrossa tilkassa vettä kannen alla 2–3 minuuttia tai höyrytä se.",
+    "Sekoita isossa kulhossa pasta, parsakaali, valutetut pavut, puolet mozzarellasta ja kastike. Kaada uunivuokaan ja ripottele pinnalle loput mozzarellasta.",
+    "Paista 15–20 minuuttia, kunnes pinta on kullanruskea."
+  ],
+  "notes": "Proteiinipastalla proteiinia tulee noin 39 g annokseen. Parmesaanissa on eläinperäistä juoksetetta; kasvisversioon sopii kasvijuoksetteella tehty kovajuusto. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:58:04Z",
+  "updatedAt": "2026-12-09T19:58:04Z"
+}

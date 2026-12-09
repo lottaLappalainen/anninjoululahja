@@ -1,0 +1,192 @@
+{
+  "id": "proteiinipitoinen-alfredo-pasta-ff4i",
+  "title": "Vegaaninen proteiinialfredo",
+  "source": {
+    "name": "Pick Up Limes",
+    "url": "https://www.pickuplimes.com/recipe/creamy-alfredo-style-high-protein-pasta-2417"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [
+    "pasta"
+  ],
+  "vegan": true,
+  "preWorkout": false,
+  "totalTimeMin": 35,
+  "servings": 4,
+  "proteinPerServingG": 35,
+  "carbsPerServingG": 104,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "250 g",
+      "name": "kiinteää tofua",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "1,2 dl",
+      "name": "cashewpähkinöitä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "7 dl",
+      "name": "makeuttamatonta soijamaitoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "0,8 dl",
+      "name": "ravintohiivahiutaleita",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "2",
+      "name": "kasvisliemikuutiota",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "½ rkl",
+      "name": "maissitärkkelystä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "½ rkl",
+      "name": "kuivattua oreganoa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "320 g",
+      "name": "fettuccinea",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "½ rkl",
+      "name": "öljyä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "1",
+      "name": "iso salottisipuli",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "4",
+      "name": "valkosipulinkynttä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "4,8 dl",
+      "name": "keitettyjä voipapuja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "0,6 dl",
+      "name": "maustettuja korppujauhoja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i14",
+      "amount": "0,6 dl",
+      "name": "tuoretta basilikaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i15",
+      "amount": "2 rkl",
+      "name": "vegaanista parmesaania",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Soseuta kastikkeen ainekset (tofu, cashewt, soijamaito, ravintohiiva, liemikuutiot, maissitärkkelys ja oregano) tehosekoittimessa tasaiseksi.",
+    "Keitä pasta al denteksi ja valuta.",
+    "Kuumenna öljy pannulla ja paista hienonnettua salottisipulia kullanruskeaksi. Lisää valkosipuli ja paista 2 minuuttia.",
+    "Lisää pavut ja paista 3–5 minuuttia kevyesti ruskeiksi.",
+    "Laske lämpöä, lisää kastike ja kuumenna sekoittaen 4–5 minuuttia. Kastike paksuuntuu, joten älä keitä sitä liian kauan.",
+    "Sekoita pasta joukkoon. Ripottele päälle basilikaa, korppujauhoja ja vegaanista parmesaania ja mausta suolalla ja pippurilla."
+  ],
+  "notes": "Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:58:04Z",
+  "updatedAt": "2026-12-09T19:58:04Z"
+}

@@ -1,0 +1,160 @@
+{
+  "id": "butter-chickpeas-pazr",
+  "title": "Butter chickpeas",
+  "source": {
+    "name": "Vegan Richa",
+    "url": "https://www.veganricha.com/butter-chickpeas-1-pan-30-min/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [
+    "nopea"
+  ],
+  "vegan": true,
+  "preWorkout": false,
+  "totalTimeMin": 30,
+  "servings": 4,
+  "proteinPerServingG": 8,
+  "carbsPerServingG": 17,
+  "nutritionEstimated": true,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "225 g",
+      "name": "tomaattipyreetä (passata)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "400 ml",
+      "name": "täysrasvaista kookosmaitoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "1 tlk (400 g)",
+      "name": "kikherneitä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "2 tl",
+      "name": "garam masalaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "½ tl",
+      "name": "paprikajauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "½ tl",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "½ tl",
+      "name": "sokeria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "¾ tl",
+      "name": "valkosipulijauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "2",
+      "name": "laakerinlehteä (halutessa)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "1 tl",
+      "name": "kuivattuja sarviapilan lehtiä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "2 rkl",
+      "name": "kasvikermaa tai kasvijogurttia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "",
+      "name": "korianteria, vihreää chiliä ja limeä tarjoiluun",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Laita kaikki ainekset paitsi kasvikerma isoon pannuun, sekoita hyvin ja kiehauta keskilämmöllä.",
+    "Tarkista suola ja mausteet.",
+    "Keitä vielä 5–8 minuuttia, kunnes kastike paksuuntuu. Kastike sakenee lisää jäähtyessään.",
+    "Viimeistele kasvikermalla, korianterilla, chilillä ja limellä. Tarjoa riisin, kvinoan tai naanin kanssa."
+  ],
+  "notes": "Ravintoarvot ilman lisuketta. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:58:04Z",
+  "updatedAt": "2026-12-09T19:58:04Z"
+}

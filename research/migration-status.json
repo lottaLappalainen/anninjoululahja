@@ -839,9 +839,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Source says 22 g protein/serving; ingredient sum gives ~14 g. Recomputed."
+    ]
   },
   {
     "url": "https://www.tastingtable.com/1321185/lentil-walnut-vegan-tacos-recipe/",
@@ -851,7 +853,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -935,7 +937,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -947,7 +949,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -959,7 +961,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -971,7 +973,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -995,7 +997,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -1019,9 +1021,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Source says 13 g protein/serving; 1 can chickpeas + coconut milk for 4 gives ~8 g. Recomputed (low for a main dish)."
+    ]
   },
   {
     "url": "https://www.ambitiouskitchen.com/mamas-chickpeas-in-sofrito-with-arroz-con-gandules/",
@@ -1067,7 +1071,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -1385,7 +1389,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -1421,9 +1425,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Source carbs (23 g) can't include 225 g noodles; protein and carbs recomputed from ingredients (40 g / 67 g)."
+    ]
   },
   {
     "url": "https://cadryskitchen.com/peanut-butter-noodles",
@@ -1433,7 +1439,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -1457,7 +1463,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -1505,7 +1511,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -1517,9 +1523,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Source nutrition (39 g) assumes high-protein pasta; recomputed for ordinary penne (36 g / 65 g)."
+    ]
   },
   {
     "url": "https://www.k-ruoka.fi/reseptit/raejuustopasta",
@@ -1565,7 +1573,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -1577,9 +1585,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "text",
-    "stage": "todo",
+    "stage": "skipped",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Source shows ingredient names but hides the amounts (paywall); can't be converted without inventing amounts."
+    ]
   },
   {
     "url": "https://www.mashed.com/454473/easy-palak-paneer-recipe",
@@ -1589,7 +1599,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -1601,9 +1611,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Research had 45 g carbs; source page now says 58 g (with rice). Used the page values."
+    ]
   },
   {
     "url": "https://www.noracooks.com/ultimate-vegan-chili/",
@@ -1625,7 +1637,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },

@@ -1,0 +1,131 @@
+{
+  "id": "maapahkinavoinuudelit-ja-hoisin-tofu-sbee",
+  "title": "Maapähkinävoinuudelit ja hoisin-tofu",
+  "source": {
+    "name": "Cadry's Kitchen",
+    "url": "https://cadryskitchen.com/peanut-butter-noodles"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [],
+  "vegan": true,
+  "preWorkout": false,
+  "totalTimeMin": 65,
+  "servings": 2,
+  "proteinPerServingG": 39,
+  "carbsPerServingG": 95,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "1,2 dl",
+      "name": "hoisinkastiketta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "4 rkl",
+      "name": "soijakastiketta (jaettuna)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "225 g",
+      "name": "kiinteää tofua",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "0,6 dl",
+      "name": "maissi- tai perunatärkkelystä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "2 rkl",
+      "name": "kookosöljyä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "200 g",
+      "name": "udon-nuudeleita",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "1,5 dl",
+      "name": "kasvislientä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "0,6 dl",
+      "name": "maapähkinävoita",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "140 g",
+      "name": "babypinaattia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Sekoita hoisin ja 2 rkl soijaa. Kuutioi puristettu tofu, sekoita marinadiin ja anna maustua 30 minuuttia.",
+    "Nosta tofukuutiot marinadista lautaselle tärkkelyksen päälle ja kierittele ne kauttaaltaan tärkkelyksessä. Säästä marinadi.",
+    "Paista tofua kuumassa öljyssä pannulla joka puolelta rapeaksi ja nosta sivuun.",
+    "Keitä udon-nuudeleita 5 minuuttia ja valuta.",
+    "Kiehauta samassa kattilassa liemi, maapähkinävoi ja loput soijasta ja keitä 2 minuuttia. Lisää nuudelit ja sekoita kastikkeeseen.",
+    "Lisää pinaatti ja kuumenna miedolla lämmöllä noin 3 minuuttia, kunnes se nuutuu.",
+    "Jaa kahteen kulhoon, nosta päälle tofu ja valuta päälle loput hoisinmarinadista."
+  ],
+  "notes": "Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:58:04Z",
+  "updatedAt": "2026-12-09T19:58:04Z"
+}

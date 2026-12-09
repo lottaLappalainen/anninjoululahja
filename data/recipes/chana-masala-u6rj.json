@@ -1,0 +1,210 @@
+{
+  "id": "chana-masala-u6rj",
+  "title": "Chana masala",
+  "source": {
+    "name": "Love and Lemons",
+    "url": "https://www.loveandlemons.com/chana-masala/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [],
+  "vegan": true,
+  "preWorkout": false,
+  "totalTimeMin": 55,
+  "servings": 4,
+  "proteinPerServingG": 13,
+  "carbsPerServingG": 40,
+  "nutritionEstimated": true,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "2 rkl",
+      "name": "oliiviöljyä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "1",
+      "name": "keltasipuli",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "1 tl",
+      "name": "kuminansiemeniä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1 tl",
+      "name": "garam masalaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "½ tl",
+      "name": "jauhettua korianteria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "½ tl",
+      "name": "kurkumaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "¼ tl",
+      "name": "kardemummaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "ripaus",
+      "name": "cayennepippuria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "2",
+      "name": "valkosipulinkynttä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "½ tl",
+      "name": "raastettua inkivääriä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "1 tl",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "1,2 dl",
+      "name": "vettä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "800 g",
+      "name": "kokonaisia kuorittuja tomaatteja (2 tlk)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i14",
+      "amount": "7 dl (2 tlk)",
+      "name": "kikherneitä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i15",
+      "amount": "1,2 dl",
+      "name": "tuoretta korianteria",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i16",
+      "amount": "1 tl",
+      "name": "sitruunamehua",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i17",
+      "amount": "",
+      "name": "keitettyä riisiä tarjoiluun",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Kuullota hienonnettua sipulia öljyssä keskilämmöllä noin 8 minuuttia pehmeäksi ja ruskeaksi.",
+    "Laske lämpöä, lisää kumina, garam masala, korianteri, kurkuma, kardemumma ja cayenne ja paista 30 sekuntia.",
+    "Lisää raastettu valkosipuli, inkivääri, suola ja puolet vedestä.",
+    "Lisää tomaatit ja murskaa ne lusikalla. Hauduta 8–10 minuuttia, kunnes kastike paksuuntuu.",
+    "Lisää kikherneet ja loput vedestä ja hauduta välillä sekoittaen 20–25 minuuttia.",
+    "Sekoita joukkoon korianteri ja sitruunamehu ja tarjoa riisin kanssa."
+  ],
+  "notes": "Ravintoarvot ilman riisiä. Alkuperäinen ohje tarjoilee päälle kreikkalaista jogurttia; vegaanisena käytä kasvijogurttia. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:58:04Z",
+  "updatedAt": "2026-12-09T19:58:04Z"
+}

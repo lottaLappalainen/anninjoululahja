@@ -1,0 +1,202 @@
+{
+  "id": "nopea-misoramen-tofulla-tznr",
+  "title": "Nopea misoramen tofulla",
+  "source": {
+    "name": "BOSH!",
+    "url": "https://bosh.tv/recipes/ready-steady-ramen"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [
+    "keitto"
+  ],
+  "vegan": true,
+  "preWorkout": false,
+  "totalTimeMin": 25,
+  "servings": 4,
+  "proteinPerServingG": 24,
+  "carbsPerServingG": 52,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "1 rkl",
+      "name": "paahdettua seesamiöljyä (liemeen)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "1 rkl",
+      "name": "misotahnaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "½",
+      "name": "sipuli",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "3",
+      "name": "valkosipulinkynttä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "½ tl",
+      "name": "raastettua inkivääriä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "1 l",
+      "name": "kasvislientä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "0,6 dl",
+      "name": "soijakastiketta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "1",
+      "name": "noriarkki",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "1 rkl",
+      "name": "paahdettua seesamiöljyä (paistamiseen)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "300 g",
+      "name": "siitakesieniä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "1 pkt (n. 280 g)",
+      "name": "kiinteää tofua",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "2",
+      "name": "paksoita",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "240 g",
+      "name": "soba-nuudeleita",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i14",
+      "amount": "1 rkl",
+      "name": "seesaminsiemeniä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i15",
+      "amount": "4",
+      "name": "kevätsipulia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i16",
+      "amount": "",
+      "name": "maapähkinöitä ja chiliä tarjoiluun",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Kuullota hienonnettua sipulia seesamiöljyssä kattilassa 6 minuuttia. Lisää valkosipuli ja inkivääri ja paista hetki.",
+    "Lisää liemi, kiehauta ja hauduta 15 minuuttia. Lisää soija, miso ja noriarkki.",
+    "Paista kuutioitu tofu sillä välin seesamiöljyssä pannulla rapeaksi ja nosta sivuun.",
+    "Paista viipaloituja sieniä samalla pannulla 3 minuuttia, lisää paksoi ja paista, kunnes se pehmenee.",
+    "Keitä nuudelit suolatussa vedessä al denteksi, valuta ja jaa neljään kulhoon.",
+    "Kuumenna liemi, kaada se kulhoihin ja nosta päälle sienet, paksoi ja tofu. Viimeistele kevätsipulilla, chilillä, seesaminsiemenillä ja murskatuilla maapähkinöillä."
+  ],
+  "notes": "Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:58:04Z",
+  "updatedAt": "2026-12-09T19:58:04Z"
+}

@@ -1,0 +1,281 @@
+{
+  "id": "paneer-tikka-masala-nppv",
+  "title": "Paneer tikka masala",
+  "source": {
+    "name": "Swasthi's (Indian Healthy Recipes)",
+    "url": "https://www.indianhealthyrecipes.com/paneer-tikka-masala/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [],
+  "vegan": false,
+  "preWorkout": false,
+  "totalTimeMin": 55,
+  "servings": 4,
+  "proteinPerServingG": 13,
+  "carbsPerServingG": 10,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "250 g",
+      "name": "paneeria",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "1,2 dl",
+      "name": "kreikkalaista jogurttia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "1 tl",
+      "name": "inkivääri-valkosipulitahnaa (marinadiin)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "¼–½ tl",
+      "name": "kashmirinchilijauhetta tai savupaprikaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "½ tl",
+      "name": "garam masalaa (marinadiin)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "¼ tl",
+      "name": "kuivattuja sarviapilan lehtiä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "⅛ tl",
+      "name": "kurkumaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "¼ tl",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "1 tl",
+      "name": "sitruunamehua",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "1 tl",
+      "name": "öljyä (marinadiin)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "½",
+      "name": "pieni paprika",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "½",
+      "name": "pieni sipuli (tikkaan)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "2 rkl",
+      "name": "öljyä (kastikkeeseen)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i14",
+      "amount": "2",
+      "name": "viherkardemummaa, pala kanelia, 2 neilikkaa ja laakerinlehti (halutessa)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i15",
+      "amount": "2,4 dl",
+      "name": "sipulia kuutioituna (2 kpl)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i16",
+      "amount": "3,6 dl",
+      "name": "kypsiä tomaatteja pilkottuna (3 isoa)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i17",
+      "amount": "1,5 tl",
+      "name": "inkivääri-valkosipulitahnaa (kastikkeeseen)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i18",
+      "amount": "14",
+      "name": "cashewpähkinää",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i19",
+      "amount": "¾–1 tl",
+      "name": "chilijauhetta tai paprikaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i20",
+      "amount": "¾–1 tl",
+      "name": "garam masalaa (kastikkeeseen)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i21",
+      "amount": "1 tl",
+      "name": "sokeria (halutessa)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i22",
+      "amount": "3,6 dl",
+      "name": "vettä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i23",
+      "amount": "3 rkl",
+      "name": "kuohukermaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i24",
+      "amount": "2 rkl",
+      "name": "tuoretta korianteria",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Sekoita jogurtti ja marinadin mausteet, sitruunamehu ja öljy. Kääntele joukkoon paneerikuutiot ja halutessasi samankokoiset paprika- ja sipulipalat.",
+    "Kuullota sipulikuutioita puolessa öljystä pehmeiksi. Lisää tomaatit, cashewt, sokeri ja suola ja paista, kunnes tomaatit hajoavat.",
+    "Lisää chilijauhe ja garam masala ja paista 2 minuuttia. Jäähdytä ja soseuta tasaiseksi osan vedestä kanssa.",
+    "Kuumenna loput öljystä, lisää kokonaiset mausteet ja sitten inkivääri-valkosipulitahna. Paista 1–2 minuuttia.",
+    "Kaada sose pannulle, lisää loput vedestä ja hauduta kannen alla noin 10 minuuttia välillä sekoittaen. Lisää lopuksi murskatut sarviapilan lehdet.",
+    "Paista marinoitu paneeri ja kasvikset kuumalla pannulla tai 220-asteisessa uunissa 8–10 minuuttia kullanruskeiksi.",
+    "Sekoita paneeri ja kasvikset kastikkeeseen, lisää kerma ja viimeistele korianterilla. Tarjoa riisin tai naanin kanssa."
+  ],
+  "notes": "Ravintoarvot ilman riisiä. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:58:04Z",
+  "updatedAt": "2026-12-09T19:58:04Z"
+}

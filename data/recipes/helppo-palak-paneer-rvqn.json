@@ -1,0 +1,170 @@
+{
+  "id": "helppo-palak-paneer-rvqn",
+  "title": "Helppo palak paneer",
+  "source": {
+    "name": "Mashed",
+    "url": "https://www.mashed.com/454473/easy-palak-paneer-recipe"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [],
+  "vegan": false,
+  "preWorkout": false,
+  "totalTimeMin": 30,
+  "servings": 4,
+  "proteinPerServingG": 16,
+  "carbsPerServingG": 14,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "400 g",
+      "name": "paneeria",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "2 rkl",
+      "name": "öljyä (jaettuna)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "450 g",
+      "name": "tuoretta pinaattia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1",
+      "name": "sipuli",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "4",
+      "name": "valkosipulinkynttä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "1 rkl",
+      "name": "hienonnettua inkivääriä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "1",
+      "name": "serranochili tai muu vihreä chili",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "1 tl",
+      "name": "kuminansiemeniä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "2 tl",
+      "name": "garam masalaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "½ tl",
+      "name": "kurkumaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "¼ tl",
+      "name": "cayennepippuria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "1,2 dl",
+      "name": "kuohukermaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "1 tl",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Kuutioi paneeri noin sentin kuutioiksi.",
+    "Paista paneeria 1 rkl:ssa öljyä keskilämmöllä ensin sekoittamatta noin 4 minuuttia ja sitten käännellen, kunnes se on joka puolelta kullanruskea.",
+    "Kiehauta isossa kattilassa vettä ja keitä pinaattia noin minuutti, kunnes se nuutuu. Valuta ja soseuta tasaiseksi.",
+    "Kuumenna loput öljystä ja paista sipulia, valkosipulia, inkivääriä, chiliä ja kuminaa noin 5 minuuttia.",
+    "Lisää garam masala, kurkuma ja cayenne ja sekoita.",
+    "Lisää pinaattisose, kerma ja suola ja sekoita lopuksi joukkoon paneeri. Tarjoa sellaisenaan tai riisin kanssa."
+  ],
+  "notes": "Ravintoarvot ilman riisiä. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:58:04Z",
+  "updatedAt": "2026-12-09T19:58:04Z"
+}
