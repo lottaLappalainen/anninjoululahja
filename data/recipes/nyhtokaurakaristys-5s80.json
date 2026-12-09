@@ -1,0 +1,151 @@
+{
+  "id": "nyhtokaurakaristys-5s80",
+  "title": "Nyhtökaurakäristys",
+  "source": {
+    "name": "Valio",
+    "url": "https://www.valio.fi/reseptit/nyhtokaura-karistys/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [
+    "nopea"
+  ],
+  "vegan": true,
+  "preWorkout": false,
+  "totalTimeMin": 20,
+  "servings": 4,
+  "proteinPerServingG": 17,
+  "carbsPerServingG": 9,
+  "nutritionEstimated": true,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "1",
+      "name": "sipuli",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "2 rkl",
+      "name": "öljyä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "½ tl",
+      "name": "kuivattua rosmariinia",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "240 g",
+      "name": "maustamatonta nyhtökauraa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "2 dl",
+      "name": "tummaa olutta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "1 dl",
+      "name": "vettä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "½",
+      "name": "kasvisliemikuutio",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "½ tl",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "",
+      "name": "mustapippuria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "ripaus",
+      "name": "sokeria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "",
+      "name": "perunamuusia ja puolukoita tarjoiluun",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Hienonna sipuli. Kuumenna öljy pannulla ja kuullota sipulia ja rosmariinia hetki.",
+    "Lisää nyhtökaura ja paista käännellen muutama minuutti.",
+    "Lisää olut, vesi ja liemikuutio ja anna kiehahtaa.",
+    "Mausta suolalla, pippurilla ja ripauksella sokeria.",
+    "Tarjoa perunamuusin ja puolukoiden kanssa."
+  ],
+  "notes": "Ravintoarvot ilman muusia.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:22:49Z",
+  "updatedAt": "2026-12-09T19:22:49Z"
+}

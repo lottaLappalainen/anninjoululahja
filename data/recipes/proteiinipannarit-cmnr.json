@@ -1,0 +1,91 @@
+{
+  "id": "proteiinipannarit-cmnr",
+  "title": "Proteiinipannarit",
+  "source": {
+    "name": "Valio",
+    "url": "https://www.valio.fi/reseptit/proteiinipannarit/"
+  },
+  "image": null,
+  "mealTypes": [
+    "aamupala",
+    "iltapala"
+  ],
+  "tags": [
+    "nopea",
+    "välipala"
+  ],
+  "vegan": false,
+  "preWorkout": false,
+  "totalTimeMin": 15,
+  "servings": 2,
+  "proteinPerServingG": 21,
+  "carbsPerServingG": 37,
+  "nutritionEstimated": true,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "2,5 dl",
+      "name": "vaniljanmakuista proteiinipirtelöä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "1",
+      "name": "kananmuna",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "1,5 dl",
+      "name": "vehnäjauhoja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "½ tl",
+      "name": "leivinjauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "",
+      "name": "juoksevaa margariinia tai voita paistamiseen",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Vatkaa proteiinipirtelö, kananmuna, vehnäjauhot ja leivinjauhe kulhossa tasaiseksi taikinaksi.",
+    "Kuumenna pannulla vähän rasvaa ja kaada pannulle noin 1 dl taikinaa kerrallaan.",
+    "Paista keskilämmöllä noin 2 minuuttia, kunnes pinta alkaa kuplia. Käännä ja paista toinen puoli.",
+    "Tarjoa lämpiminä esimerkiksi marjojen tai pienen voinokareen kanssa."
+  ],
+  "notes": "Taikinasta tulee 4 pannaria eli 2 annosta.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:22:49Z",
+  "updatedAt": "2026-12-09T19:22:49Z"
+}

@@ -1,0 +1,142 @@
+{
+  "id": "iltapalaproteiinivohvelit-x6he",
+  "title": "Proteiinivohvelit",
+  "source": {
+    "name": "Valio",
+    "url": "https://www.valio.fi/reseptit/iltapalaproteiinivohvelit/"
+  },
+  "image": null,
+  "mealTypes": [
+    "aamupala",
+    "iltapala"
+  ],
+  "tags": [
+    "välipala"
+  ],
+  "vegan": false,
+  "preWorkout": false,
+  "totalTimeMin": 65,
+  "servings": 7,
+  "proteinPerServingG": 20,
+  "carbsPerServingG": 31,
+  "nutritionEstimated": true,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "250 g",
+      "name": "pehmeää maitorahkaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "6 dl",
+      "name": "kevytmaitoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "3",
+      "name": "kananmunaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "3 dl",
+      "name": "vehnäjauhoja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "1,5 dl",
+      "name": "grahamjauhoja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "1 tl",
+      "name": "leivinjauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "½ tl",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "150 g",
+      "name": "cheddarjuustoraastetta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "1–2 rkl",
+      "name": "juoksevaa margariinia + paistamiseen",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "",
+      "name": "raejuustoa ja kasviksia tarjoiluun",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Sekoita kulhossa rahka, maito, kananmunat ja rasva.",
+    "Sekoita jauhot ja leivinjauhe keskenään ja lisää taikinaan. Kääntele lopuksi joukkoon juustoraaste.",
+    "Anna taikinan seistä 20–30 minuuttia.",
+    "Kuumenna vohvelirauta ja voitele sen pinnat rasvalla.",
+    "Paista taikinasta vohveleita kullanruskeiksi.",
+    "Tarjoa raejuuston ja kasvisten kanssa."
+  ],
+  "notes": "Taikinasta tulee noin 14 vohvelia, 2 per annos (yhdessä vohvelissa noin 10 g proteiinia). Taikina säilyy jääkaapissa pari päivää, sekoita ennen paistamista.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:22:49Z",
+  "updatedAt": "2026-12-09T19:22:49Z"
+}

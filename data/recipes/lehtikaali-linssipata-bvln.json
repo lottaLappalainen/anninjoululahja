@@ -1,0 +1,180 @@
+{
+  "id": "lehtikaali-linssipata-bvln",
+  "title": "Lehtikaali-linssipata",
+  "source": {
+    "name": "Yhteishyvä",
+    "url": "https://yhteishyva.fi/reseptit/terveellinen-lehtikaali-linssipata/685vtxY38ihSPshk5V0qsg"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [],
+  "vegan": false,
+  "preWorkout": false,
+  "totalTimeMin": 45,
+  "servings": 4,
+  "proteinPerServingG": 24,
+  "carbsPerServingG": 47,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "100 g",
+      "name": "lehtikaalia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "1",
+      "name": "keltainen paprika",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "1",
+      "name": "iso sipuli",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "3",
+      "name": "valkosipulinkynttä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "30 g",
+      "name": "tuoretta kurkumaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "1 rkl",
+      "name": "rypsiöljyä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "500 g",
+      "name": "paseerattua tomaattia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "2 dl",
+      "name": "vettä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "1",
+      "name": "kasvisliemikuutio",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "1 tl",
+      "name": "cayennepippuria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "1 tl",
+      "name": "jauhettua korianteria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "2 tl",
+      "name": "juustokuminaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "760 g",
+      "name": "punaisia linssejä (säilyke, 2 pkt)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i14",
+      "amount": "2 dl",
+      "name": "paksua jogurttia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Revi lehtikaalista lehdet suupaloiksi ja poista kovat ruodit. Suikaloi paprika ja hienonna sipuli ja valkosipuli.",
+    "Kuori kurkuma lusikalla ja raasta se hienoksi.",
+    "Kuullota paprikaa, sipuleita ja kurkumaa öljyssä kattilassa muutama minuutti.",
+    "Lisää paseerattu tomaatti, vesi, liemikuutio ja mausteet. Hauduta kannen alla noin 20 minuuttia välillä sekoittaen.",
+    "Valuta linssit ja lisää ne pataan lehtikaalin kanssa. Kypsennä vielä noin 10 minuuttia, kunnes kaali pehmenee.",
+    "Tarjoa jogurtin kanssa."
+  ],
+  "notes": "Vegaaninen versio: korvaa jogurtti kaurajogurtilla.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:22:49Z",
+  "updatedAt": "2026-12-09T19:22:49Z"
+}

@@ -1,0 +1,169 @@
+{
+  "id": "nyhtokaura-wrapit-vghc",
+  "title": "Nyhtökaura-wrapit",
+  "source": {
+    "name": "Yhteishyvä",
+    "url": "https://yhteishyva.fi/reseptit/nyhtokaura-wraps/fmh-recipe-3030"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [],
+  "vegan": true,
+  "preWorkout": false,
+  "totalTimeMin": 25,
+  "servings": 4,
+  "proteinPerServingG": 28,
+  "carbsPerServingG": 58,
+  "nutritionEstimated": true,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "240 g",
+      "name": "nyhtökauraa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "400 g",
+      "name": "tomaattimurskaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "¼ tl",
+      "name": "chilihiutaleita",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "2",
+      "name": "avokadoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "4",
+      "name": "tomaattia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "1 pss",
+      "name": "jääsalaattia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "1",
+      "name": "punasipuli",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "1 prk",
+      "name": "jalapenoja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "1 ruukku",
+      "name": "korianteria",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "1",
+      "name": "lime",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "8",
+      "name": "fajitastortillaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "1 prk",
+      "name": "kaurapohjaista ranskankermaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "",
+      "name": "öljyä, suolaa ja pippuria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Paista nyhtökauraa hetki öljyssä pannulla ja mausta suolalla ja pippurilla.",
+    "Lisää tomaattimurska ja chilihiutaleet ja anna hautua muutama minuutti.",
+    "Kuutioi tomaatit ja avokadot, suikaloi punasipuli ja valuta jalapenot. Leikkaa lime lohkoiksi.",
+    "Lämmitä tortillat pakkauksen ohjeen mukaan.",
+    "Kokoa wrapit salaatista, nyhtökaurasta ja kasviksista. Tarjoa kaurakerman, korianterin ja limen kanssa."
+  ],
+  "notes": "Annos on 2 wrapia.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:22:49Z",
+  "updatedAt": "2026-12-09T19:22:49Z"
+}

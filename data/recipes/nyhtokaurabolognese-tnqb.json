@@ -1,0 +1,161 @@
+{
+  "id": "nyhtokaurabolognese-tnqb",
+  "title": "Nyhtökaurabolognese",
+  "source": {
+    "name": "Valio",
+    "url": "https://www.valio.fi/reseptit/nyhtokaura-bolognese/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [
+    "pasta"
+  ],
+  "vegan": false,
+  "preWorkout": true,
+  "totalTimeMin": 30,
+  "servings": 4,
+  "proteinPerServingG": 40,
+  "carbsPerServingG": 83,
+  "nutritionEstimated": true,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "4 rkl",
+      "name": "oliiviöljyä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "1",
+      "name": "sipuli",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "2",
+      "name": "valkosipulinkynttä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1 rkl",
+      "name": "tuoretta timjamia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "240 g",
+      "name": "maustamatonta nyhtökauraa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "500 g",
+      "name": "paseerattua tomaattia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "1 rkl",
+      "name": "balsamiviinietikkaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "1",
+      "name": "kasvisliemikuutio",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "",
+      "name": "suolaa ja mustapippuria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "400 g",
+      "name": "pastaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "100 g",
+      "name": "parmesaania",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "1 ruukku",
+      "name": "lehtipersiljaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Hienonna sipuli, valkosipuli ja timjami ja kuullota ne öljyssä pannulla.",
+    "Lisää nyhtökaura ja paista pari minuuttia.",
+    "Lisää paseerattu tomaatti, balsamietikka ja murennettu liemikuutio. Anna hautua miedolla lämmöllä muutama minuutti ja mausta suolalla ja pippurilla.",
+    "Keitä pasta pakkauksen ohjeen mukaan ja valuta.",
+    "Annostele pasta lautasille, lisää kastike ja viimeistele raastetulla parmesaanilla ja persiljalla."
+  ],
+  "notes": "Parmesaanissa on eläinperäistä juoksetetta. Kasvisversioon sopii kasvijuoksetteella tehty kovajuusto, vegaaniseen vegaaninen raaste.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:22:49Z",
+  "updatedAt": "2026-12-09T19:22:49Z"
+}

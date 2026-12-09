@@ -247,7 +247,7 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -259,7 +259,7 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -271,7 +271,7 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -283,7 +283,7 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -619,9 +619,11 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Source protein (11 g/serving) looks low for 100 g tofu per serving; kept as given by the source."
+    ]
   },
   {
     "url": "https://yhteishyva.fi/reseptit/kasviswokki/recipe-2138",
@@ -631,7 +633,7 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -643,7 +645,7 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -655,7 +657,7 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -907,7 +909,7 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -919,7 +921,7 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -1123,7 +1125,7 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -1243,7 +1245,7 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -1255,9 +1257,11 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Source page nutrition is broken (7 kcal); protein and carbs computed from the ingredients."
+    ]
   },
   {
     "url": "https://yhteishyva.fi/reseptit/yhden-kattilan-soijarouhepasta/7h5TGnUaB3HfEqKl2IBqmf",
@@ -1267,7 +1271,7 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -1279,7 +1283,7 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -1303,7 +1307,7 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -1315,9 +1319,11 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Research estimate was 12 g protein; recomputed from ingredients (240 g nyhtökaura ≈ 28 % protein + 8 tortillas) → 28 g per 2 wraps. Check nyhtökaura protein on the package."
+    ]
   },
   {
     "url": "https://www.valio.fi/reseptit/nyhtokaura-karistys/",
@@ -1327,9 +1333,11 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Research estimate was 25 g protein; recomputed per 1/4 of the recipe → 17 g."
+    ]
   },
   {
     "url": "https://www.valio.fi/reseptit/nyhtokaura-bolognese/",
@@ -1339,7 +1347,7 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -1543,7 +1551,7 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },

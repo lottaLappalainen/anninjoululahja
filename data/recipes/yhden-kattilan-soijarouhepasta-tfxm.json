@@ -1,0 +1,202 @@
+{
+  "id": "yhden-kattilan-soijarouhepasta-tfxm",
+  "title": "Yhden kattilan soijarouhepasta",
+  "source": {
+    "name": "Yhteishyvä",
+    "url": "https://yhteishyva.fi/reseptit/yhden-kattilan-soijarouhepasta/7h5TGnUaB3HfEqKl2IBqmf"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [
+    "pasta"
+  ],
+  "vegan": true,
+  "preWorkout": false,
+  "totalTimeMin": 30,
+  "servings": 6,
+  "proteinPerServingG": 19,
+  "carbsPerServingG": 40,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "1",
+      "name": "sipuli",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "2–3",
+      "name": "valkosipulinkynttä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "200 g",
+      "name": "herkkusieniä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1 ruukku",
+      "name": "basilikaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "2 rkl",
+      "name": "rypsiöljyä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "3 dl",
+      "name": "tummaa soijarouhetta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "70 g",
+      "name": "tomaattipyreetä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "2 tl",
+      "name": "sokeria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "2 tl",
+      "name": "paprikajauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "1 tl",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "½ tl",
+      "name": "mustapippuria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "800 g",
+      "name": "tomaattimurskaa (2 tlk)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "6 dl",
+      "name": "vettä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i14",
+      "amount": "1",
+      "name": "kasvisannosfondi",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i15",
+      "amount": "300 g",
+      "name": "täysjyväspagettia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i16",
+      "amount": "1 dl",
+      "name": "vegaanista juustoraastetta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Hienonna sipuli ja valkosipuli ja lohko sienet. Irrota basilikasta lehdet ja hienonna varret.",
+    "Kuumenna öljy isossa kattilassa ja kuullota sipuleita ja sieniä muutama minuutti.",
+    "Lisää soijarouhe, tomaattipyree ja mausteet ja paista pari minuuttia.",
+    "Lisää basilikan varret, puolet lehdistä, tomaattimurska, vesi ja fondi. Katkaise spagetti kattilaan.",
+    "Keitä välillä sekoittaen noin 10 minuuttia, kunnes pasta on kypsää. Anna vetäytyä kannen alla 5 minuuttia.",
+    "Viimeistele basilikanlehdillä ja ripottele annoksille vegaanista juustoraastetta."
+  ],
+  "notes": "",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:22:49Z",
+  "updatedAt": "2026-12-09T19:22:49Z"
+}

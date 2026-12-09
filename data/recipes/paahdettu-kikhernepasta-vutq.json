@@ -1,0 +1,173 @@
+{
+  "id": "paahdettu-kikhernepasta-vutq",
+  "title": "Paahdettu kikhernepasta",
+  "source": {
+    "name": "Yhteishyvä",
+    "url": "https://yhteishyva.fi/reseptit/paahdettu-kikhernepasta/3OS5ciQxwvO4VYy4hfLVPX"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [
+    "pasta",
+    "uuniruoka"
+  ],
+  "vegan": false,
+  "preWorkout": true,
+  "totalTimeMin": 30,
+  "servings": 4,
+  "proteinPerServingG": 17,
+  "carbsPerServingG": 66,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "1 tlk (230 g)",
+      "name": "kikherneitä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "500 g",
+      "name": "kirsikkatomaatteja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "1",
+      "name": "sipuli",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "2",
+      "name": "valkosipulinkynttä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "2 rkl",
+      "name": "oliiviöljyä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "¾ tl",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "½ tl",
+      "name": "savupaprikajauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "½ tl",
+      "name": "sokeria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "¼ tl",
+      "name": "mustapippuria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "¼ tl",
+      "name": "chilihiutaleita",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "300 g",
+      "name": "pastaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "50 g",
+      "name": "fetajuustoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "½ ruukkua",
+      "name": "lehtipersiljaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Kuumenna uuni 200 asteeseen.",
+    "Valuta ja kuivaa kikherneet. Kuori ja kuutioi sipuli ja valkosipuli.",
+    "Levitä kikherneet, tomaatit ja sipulit uunipellille, lisää öljy ja mausteet ja sekoita. Paahda 15 minuuttia.",
+    "Keitä pasta pakkauksen ohjeen mukaan ja ota talteen ½ dl keitinvettä.",
+    "Soseuta paahdetut kasvikset ja kikherneet sauvasekoittimella kastikkeeksi. Ohenna tarvittaessa keitinvedellä.",
+    "Sekoita kastike pastaan ja viimeistele murustetulla fetalla ja persiljalla."
+  ],
+  "notes": "Vegaaninen versio: jätä feta pois tai käytä vegaanista fetaa.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:22:49Z",
+  "updatedAt": "2026-12-09T19:22:49Z"
+}

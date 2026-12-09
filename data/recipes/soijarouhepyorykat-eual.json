@@ -1,0 +1,119 @@
+{
+  "id": "soijarouhepyorykat-eual",
+  "title": "Soijarouhepyörykät",
+  "source": {
+    "name": "Yhteishyvä",
+    "url": "https://yhteishyva.fi/reseptit/maukkaat-soijarouhepyorykat/koqdzomxcs7WpomDxardO"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [],
+  "vegan": true,
+  "preWorkout": false,
+  "totalTimeMin": 30,
+  "servings": 4,
+  "proteinPerServingG": 14,
+  "carbsPerServingG": 29,
+  "nutritionEstimated": true,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "1",
+      "name": "sipuli",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "2,5 dl",
+      "name": "tummaa soijarouhetta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "1 dl",
+      "name": "maustekorppujauhoja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "2,5 dl",
+      "name": "kiehuvaa vettä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "1 rkl",
+      "name": "rypsiöljyä (massaan)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "1 tl",
+      "name": "timjamia",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "1 rkl",
+      "name": "rypsiöljyä paistamiseen",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "780 g",
+      "name": "pastakastiketta (2 tlk)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Hienonna sipuli ja sekoita kulhossa soijarouheen, korppujauhojen, kiehuvan veden, öljyn ja timjamin kanssa.",
+    "Anna massan turvota noin 15 minuuttia.",
+    "Muotoile massasta noin 20 pyörykkää.",
+    "Paista pyörykät öljyssä pannulla noin 5 minuuttia välillä käännellen.",
+    "Kuumenna pastakastike ja tarjoa pyöryköiden kanssa."
+  ],
+  "notes": "Annos on 5 pyörykkää ja kastiketta. Tarjoa esimerkiksi pastan tai perunoiden kanssa. Tarkista vegaanisuus korppujauhon ja pastakastikkeen pakkauksesta.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:22:49Z",
+  "updatedAt": "2026-12-09T19:22:49Z"
+}

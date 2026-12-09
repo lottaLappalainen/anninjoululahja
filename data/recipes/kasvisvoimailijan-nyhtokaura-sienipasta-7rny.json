@@ -1,0 +1,142 @@
+{
+  "id": "kasvisvoimailijan-nyhtokaura-sienipasta-7rny",
+  "title": "Nyhtökaura-sienipasta",
+  "source": {
+    "name": "Yhteishyvä",
+    "url": "https://yhteishyva.fi/reseptit/kasvisvoimailijan-nyhtokaura-sienipasta/recipe-23067"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [
+    "pasta"
+  ],
+  "vegan": true,
+  "preWorkout": true,
+  "totalTimeMin": 30,
+  "servings": 4,
+  "proteinPerServingG": 20,
+  "carbsPerServingG": 71,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "400 g",
+      "name": "pastaa (esim. simpukkapasta)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "150 g",
+      "name": "pakastepinaattia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "2",
+      "name": "sipulia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "2",
+      "name": "valkosipulinkynttä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "200 g",
+      "name": "herkkusieniä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "4 rkl",
+      "name": "oliiviöljyä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "240 g",
+      "name": "nyhtökauraa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "1 tl",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "¾ tl",
+      "name": "kuivattua timjamia",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "¾ tl",
+      "name": "mustapippuria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Keitä pasta napakaksi ja valuta.",
+    "Sulata pinaatti. Viipaloi sipulit, hienonna valkosipuli ja viipaloi sienet.",
+    "Paista sienet puolessa öljystä kovalla lämmöllä tummanruskeiksi, noin 5 minuuttia, ja nosta sivuun.",
+    "Paista sipuleita lopussa öljyssä kovalla lämmöllä muutama minuutti ja hauduta sitten miedommalla lämmöllä pehmeiksi.",
+    "Lisää pannulle sienet, nyhtökaura, pinaatti ja mausteet ja paista 2–3 minuuttia.",
+    "Sekoita pasta kasvisseoksen joukkoon."
+  ],
+  "notes": "",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:22:49Z",
+  "updatedAt": "2026-12-09T19:22:49Z"
+}

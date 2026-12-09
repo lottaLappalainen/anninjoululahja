@@ -1,0 +1,171 @@
+{
+  "id": "kasviswokki-rapealla-tofulla-pizz",
+  "title": "Kasviswokki rapealla tofulla",
+  "source": {
+    "name": "Yhteishyvä",
+    "url": "https://yhteishyva.fi/reseptit/kasviswokki/recipe-2138"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [],
+  "vegan": true,
+  "preWorkout": false,
+  "totalTimeMin": 30,
+  "servings": 4,
+  "proteinPerServingG": 15,
+  "carbsPerServingG": 48,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "270 g",
+      "name": "maustamatonta tofua",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "1",
+      "name": "valkosipulinkynsi",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "2",
+      "name": "sipulia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "200 g",
+      "name": "porkkanoita (2 kpl)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "200 g",
+      "name": "parsakaalia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "200 g",
+      "name": "keräkaalia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "1",
+      "name": "lime",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "2 rkl",
+      "name": "soijakastiketta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "2 rkl",
+      "name": "makeaa chilikastiketta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "1 tl",
+      "name": "sokeria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "4 rkl",
+      "name": "rypsiöljyä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "1 ruukku",
+      "name": "korianteria",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "100–200 g",
+      "name": "nuudeleita (munattomia)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Purista tofusta nestettä talouspaperin välissä kevyen painon alla noin 15 minuuttia ja kuutioi se.",
+    "Hienonna valkosipuli. Suikaloi sipulit ja porkkanat, pilko parsakaali pieniksi kukinnoiksi ja suikaloi kaali.",
+    "Sekoita kastikkeeksi limen mehu, soija, chilikastike ja sokeri.",
+    "Paista tofukuutiot 2 rkl:ssa öljyä rapeiksi ja nosta sivuun.",
+    "Lisää pannulle loput öljystä ja paista sipuleita ja porkkanoita hetki. Lisää kaalit ja paista, kunnes kasvikset ovat puolikypsiä.",
+    "Keitä nuudelit pakkauksen ohjeen mukaan.",
+    "Lisää tofu ja kastike kasvisten joukkoon ja paista vielä hetki. Sekoita joukkoon nuudelit ja hienonnettu korianteri."
+  ],
+  "notes": "Tarkista, että nuudelit ovat munattomia, jos teet vegaanisen version.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:22:49Z",
+  "updatedAt": "2026-12-09T19:22:49Z"
+}

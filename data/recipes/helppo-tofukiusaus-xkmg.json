@@ -1,0 +1,90 @@
+{
+  "id": "helppo-tofukiusaus-xkmg",
+  "title": "Helppo tofukiusaus",
+  "source": {
+    "name": "Kotikokki",
+    "url": "https://www.kotikokki.net/reseptit/nayta/872039/Helppo%20tofukiusaus/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [
+    "uuniruoka"
+  ],
+  "vegan": true,
+  "preWorkout": false,
+  "totalTimeMin": 50,
+  "servings": 3,
+  "proteinPerServingG": 13,
+  "carbsPerServingG": 33,
+  "nutritionEstimated": true,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "180 g",
+      "name": "marinoituja tofupaloja (thai)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "500 g",
+      "name": "peruna-sipulisekoitusta (pakaste)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "2 dl",
+      "name": "pippurikaurakermaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "",
+      "name": "valkosipulijauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Kuumenna uuni 200 asteeseen.",
+    "Levitä puolet peruna-sipulisekoituksesta uunivuokaan. Lisää tofupalat ja mausta suolalla ja valkosipulilla.",
+    "Levitä loput peruna-sipulisekoituksesta päälle ja mausta vielä kevyesti.",
+    "Kaada kaurakerma pinnalle ja paista uunin alatasolla noin 45 minuuttia."
+  ],
+  "notes": "Lähteessä ei ole annosmäärää; ravintoarvot on laskettu kolmelle annokselle.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:22:49Z",
+  "updatedAt": "2026-12-09T19:22:49Z"
+}

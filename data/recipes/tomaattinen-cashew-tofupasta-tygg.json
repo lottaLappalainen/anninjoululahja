@@ -1,0 +1,203 @@
+{
+  "id": "tomaattinen-cashew-tofupasta-tygg",
+  "title": "Tomaattinen cashew-tofupasta",
+  "source": {
+    "name": "Yhteishyvä",
+    "url": "https://yhteishyva.fi/reseptit/tomaattinen-cashew-tofupasta/45sT20drFtS4Wv1ANrAjOP"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [
+    "pasta"
+  ],
+  "vegan": true,
+  "preWorkout": true,
+  "totalTimeMin": 30,
+  "servings": 4,
+  "proteinPerServingG": 19,
+  "carbsPerServingG": 63,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "1 dl",
+      "name": "cashewpähkinöitä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "3 dl",
+      "name": "vettä liotukseen",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "1",
+      "name": "sipuli",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "3",
+      "name": "valkosipulinkynttä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "400 g",
+      "name": "kirsikkatomaatteja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "1",
+      "name": "punainen paprika",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "1 rkl",
+      "name": "rypsiöljyä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "70 g",
+      "name": "tomaattipyreetä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "1 rkl",
+      "name": "punaviinietikkaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "2 tl",
+      "name": "agavesiirappia",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "¾ tl",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "¼ tl",
+      "name": "mustapippuria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "1 ruukku",
+      "name": "basilikaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i14",
+      "amount": "200 g",
+      "name": "tofua",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i15",
+      "amount": "300 g",
+      "name": "pastaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i16",
+      "amount": "",
+      "name": "chilihiutaleita (halutessa)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Kiehauta vesi, lisää cashewpähkinät ja anna liota vähintään 15 minuuttia.",
+    "Hienonna sipuli ja valkosipuli. Kuutioi tomaatit ja paprika.",
+    "Keitä pasta miedosti suolatussa vedessä pakkauksen ohjeen mukaan.",
+    "Kuullota sipuleita öljyssä kattilassa muutama minuutti. Lisää tomaattipyree ja paista minuutti.",
+    "Lisää tomaatit ja paprika ja hauduta pehmeiksi 5–10 minuuttia. Mausta etikalla, siirapilla, suolalla ja pippurilla.",
+    "Valuta pähkinät ja lisää ne kattilaan puolen basilikan ja tofun kanssa. Soseuta tasaiseksi kastikkeeksi.",
+    "Sekoita pasta kastikkeeseen ja viimeistele loppujen basilikanlehtien ja halutessasi chilihiutaleiden kanssa."
+  ],
+  "notes": "",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:22:49Z",
+  "updatedAt": "2026-12-09T19:22:49Z"
+}

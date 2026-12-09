@@ -1,0 +1,200 @@
+{
+  "id": "sticky-tofu-ud3q",
+  "title": "Sticky tofu",
+  "source": {
+    "name": "Yhteishyvä",
+    "url": "https://yhteishyva.fi/reseptit/sticky-tofu/4uhNiNt2URvhY0rM9pdVlI"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [],
+  "vegan": true,
+  "preWorkout": false,
+  "totalTimeMin": 30,
+  "servings": 2,
+  "proteinPerServingG": 11,
+  "carbsPerServingG": 39,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "200 g",
+      "name": "kiinteää tofua",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "3 rkl",
+      "name": "maissitärkkelystä (tofuun)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "2 rkl",
+      "name": "rypsiöljyä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "2 tl",
+      "name": "soijakastiketta (tofuun)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "1",
+      "name": "appelsiini",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "2",
+      "name": "valkosipulinkynttä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "1 rkl",
+      "name": "raastettua inkivääriä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "2 rkl",
+      "name": "maissitärkkelystä (kastikkeeseen)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "2 rkl",
+      "name": "tomaattipyreetä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "2 rkl",
+      "name": "seesamiöljyä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "2 rkl",
+      "name": "ruokosokeria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "2 rkl",
+      "name": "soijakastiketta (kastikkeeseen)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "1 rkl",
+      "name": "omenaviinietikkaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i14",
+      "amount": "",
+      "name": "keitettyä jasmiiniriisiä tarjoiluun",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i15",
+      "amount": "",
+      "name": "limelohkoja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i16",
+      "amount": "",
+      "name": "kevätsipulia, punaista chiliä ja seesaminsiemeniä (halutessa)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Leikkaa tofu neljäksi viipaleeksi ja purista niistä nestettä talouspaperin välissä painon alla.",
+    "Tee kastike: purista appelsiinista mehu, raasta valkosipuli ja inkivääri ja sekoita ne tomaattipyreen, seesamiöljyn, sokerin, soijan, etikan ja 2 rkl maissitärkkelystä kanssa.",
+    "Kuutioi tofu ja sekoita kuutiot kulhossa maissitärkkelyksen, öljyn ja soijan kanssa.",
+    "Paista tofukuutiot pannulla rapeiksi.",
+    "Kaada kastike pannulle ja anna hautua miedolla lämmöllä, kunnes se paksuuntuu.",
+    "Tarjoa riisin ja limen kanssa. Ripottele pinnalle halutessasi kevätsipulia, chiliä ja seesaminsiemeniä."
+  ],
+  "notes": "Ravintoarvot ilman riisiä.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:22:49Z",
+  "updatedAt": "2026-12-09T19:22:49Z"
+}
