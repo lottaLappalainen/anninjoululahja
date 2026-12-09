@@ -1,0 +1,151 @@
+{
+  "id": "kotitekoinen-seitan-liha-b4ox",
+  "title": "Kotitekoinen seitan",
+  "source": {
+    "name": "Pick Up Limes",
+    "url": "https://pickuplimes.com/recipe/homemade-seitan-mock-meat-1850"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [
+    "meal prep"
+  ],
+  "vegan": true,
+  "preWorkout": false,
+  "totalTimeMin": 45,
+  "servings": 4,
+  "proteinPerServingG": 41,
+  "carbsPerServingG": 15,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "2,4 dl",
+      "name": "kuumaa vettä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "1",
+      "name": "kasvisliemikuutio",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "½ rkl",
+      "name": "öljyä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "2 tl",
+      "name": "soijakastiketta (vähäsuolainen)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "1 tl",
+      "name": "nestesavua",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "3,5 dl",
+      "name": "vehnägluteenijauhoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "0,6 dl",
+      "name": "kikhernejauhoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "2 tl",
+      "name": "sipulijauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "2 tl",
+      "name": "valkosipulijauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "2 tl",
+      "name": "broilermaustetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "1 tl",
+      "name": "paprikajauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Sekoita märät ainekset purkissa: vesi, liemikuutio, öljy, soija ja nestesavu.",
+    "Sekoita kuivat aineet isossa kulhossa.",
+    "Kaada nesteet kuiviin aineisiin ja sekoita taikinaksi. Vaivaa 4–5 minuuttia.",
+    "Höyrytä seitania kannen alla höyrytyskorissa kiehuvan veden päällä 30 minuuttia.",
+    "Anna jäähtyä. Revi, leikkaa tai pilko seitan sopiviksi paloiksi ja käytä ruoissa lihan tapaan."
+  ],
+  "notes": "Seitan on raaka-aine muihin ruokiin, esimerkiksi wokkeihin, kastikkeisiin ja leipien väliin. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:31:40Z",
+  "updatedAt": "2026-12-09T19:31:40Z"
+}

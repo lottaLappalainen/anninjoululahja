@@ -1,0 +1,123 @@
+{
+  "id": "tandoori-tofu-uunipellilla-bysn",
+  "title": "Tandoori-tofu ja bataatit uunipellillä",
+  "source": {
+    "name": "Minimalist Baker",
+    "url": "https://minimalistbaker.com/tandoori-tofu-sheet-pan-dinner/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [
+    "uuniruoka"
+  ],
+  "vegan": true,
+  "preWorkout": false,
+  "totalTimeMin": 50,
+  "servings": 2,
+  "proteinPerServingG": 20,
+  "carbsPerServingG": 62,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "200 g",
+      "name": "kiinteää tofua",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "2",
+      "name": "pientä bataattia (yht. noin 450 g)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "5 dl",
+      "name": "pieniä kukkakaalin kukintoja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "½",
+      "name": "punasipuli",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "2 rkl",
+      "name": "oliiviöljyä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "2 rkl",
+      "name": "tandoori-maustesekoitusta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "½ tl",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "",
+      "name": "vihreää chutneyta tarjoiluun (halutessa)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Kuumenna uuni 220 asteeseen ja vuoraa iso uunipelti leivinpaperilla.",
+    "Kääri tofu imukykyiseen pyyhkeeseen ja purista siitä nestettä painon alla 15 minuuttia.",
+    "Leikkaa bataatit lohkoiksi, kukkakaali pieniksi kukinnoiksi ja viipaloi punasipuli ohuesti. Asettele bataatit omaksi alueekseen ja sipuli ja kukkakaali omakseen pellille.",
+    "Murenna tofu alle sentin paloiksi pellille kasvisten viereen.",
+    "Pirskottele kaikkien päälle öljyä, tandoori-maustetta ja suolaa ja sekoita kukin osa käsin.",
+    "Paista 20 minuuttia, sekoita ja paista vielä 10–15 minuuttia, kunnes kasvikset ovat kypsiä ja tofu rapeaa.",
+    "Tarjoa lämpimänä, halutessasi chutneyn kanssa."
+  ],
+  "notes": "Säilyy jääkaapissa 2–3 päivää. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:31:40Z",
+  "updatedAt": "2026-12-09T19:31:40Z"
+}

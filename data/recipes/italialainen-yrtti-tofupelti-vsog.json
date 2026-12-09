@@ -1,0 +1,173 @@
+{
+  "id": "italialainen-yrtti-tofupelti-vsog",
+  "title": "Italialainen yrtti-tofupelti",
+  "source": {
+    "name": "Minimalist Baker",
+    "url": "https://minimalistbaker.com/italian-tofu-veggie-sheet-pan-meal/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [
+    "uuniruoka",
+    "meal prep"
+  ],
+  "vegan": true,
+  "preWorkout": false,
+  "totalTimeMin": 60,
+  "servings": 4,
+  "proteinPerServingG": 18,
+  "carbsPerServingG": 32,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "850 g",
+      "name": "myskikurpitsaa kuutioituna",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "290 g",
+      "name": "punakaalia (½ kaalia)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "1",
+      "name": "iso punasipuli",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "2 rkl",
+      "name": "oliiviöljyä (kasviksiin)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "2 tl",
+      "name": "soijakastiketta (kasviksiin)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "400 g",
+      "name": "kiinteää tofua",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "3 rkl",
+      "name": "balsamiviinietikkaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "1,5 rkl",
+      "name": "soijakastiketta (tofuun)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "1,5 rkl",
+      "name": "oliiviöljyä (tofuun)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "1,5 rkl",
+      "name": "tomaattipyreetä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "1 rkl",
+      "name": "italialaista yrttisekoitusta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "4–5",
+      "name": "valkosipulinkynttä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "",
+      "name": "hummusta ja persiljaa tarjoiluun (halutessa)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Kuumenna uuni 220 asteeseen.",
+    "Sekoita isossa kulhossa kurpitsakuutiot, kaalisuikaleet, sipulilohkot, öljy ja soija. Levitä kasvikset pellille ja paahda 15–20 minuuttia.",
+    "Purista sillä välin tofusta nestettä pyyhkeen välissä painon alla 15 minuuttia.",
+    "Vatkaa samassa kulhossa balsamietikka, soija, öljy, tomaattipyree, yrtit ja murskattu valkosipuli. Murenna tofu kastikkeeseen ja sekoita.",
+    "Sekoita kasvikset ja levitä tofu niiden päälle. Paahda vielä 25–30 minuuttia välillä sekoittaen, kunnes tofu on rapeaa.",
+    "Tarjoa halutessasi hummuksen ja persiljan kanssa."
+  ],
+  "notes": "Säilyy jääkaapissa 3 päivää. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:31:40Z",
+  "updatedAt": "2026-12-09T19:31:40Z"
+}

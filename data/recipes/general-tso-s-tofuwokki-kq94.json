@@ -1,0 +1,242 @@
+{
+  "id": "general-tso-s-tofuwokki-kq94",
+  "title": "General Tso -tofu",
+  "source": {
+    "name": "Minimalist Baker",
+    "url": "https://minimalistbaker.com/general-tsos-tofu/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [],
+  "vegan": true,
+  "preWorkout": false,
+  "totalTimeMin": 30,
+  "servings": 2,
+  "proteinPerServingG": 29,
+  "carbsPerServingG": 47,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "340 g",
+      "name": "kiinteää tofua",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "3 rkl",
+      "name": "soijakastiketta (marinadiin)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "1 tl",
+      "name": "chili-valkosipulikastiketta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1 tl",
+      "name": "seesamiöljyä (marinadiin)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "1 rkl",
+      "name": "vaahterasiirappia (marinadiin)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "4–5 rkl",
+      "name": "maissitärkkelystä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "2 rkl",
+      "name": "öljyä paistamiseen",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "2 tl",
+      "name": "seesamiöljyä (kastikkeeseen)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "2 tl",
+      "name": "maissitärkkelystä (kastikkeeseen)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "2",
+      "name": "isoa valkosipulinkynttä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "1 rkl",
+      "name": "hienonnettua inkivääriä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "1 rkl",
+      "name": "riisiviinietikkaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "0,6 dl",
+      "name": "vaahterasiirappia (kastikkeeseen)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i14",
+      "amount": "3 rkl",
+      "name": "soijakastiketta (kastikkeeseen)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i15",
+      "amount": "1 rkl",
+      "name": "vettä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i16",
+      "amount": "1 rkl",
+      "name": "seesamiöljyä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i17",
+      "amount": "1 nippu",
+      "name": "kevätsipulia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i18",
+      "amount": "4–7",
+      "name": "kuivattua chiliä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i19",
+      "amount": "",
+      "name": "seesaminsiemeniä (halutessa)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i20",
+      "amount": "",
+      "name": "keitettyä riisiä ja höyrytettyä parsakaalia tarjoiluun",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Keitä riisi ja höyrytä parsakaali, jos tarjoat niitä.",
+    "Purista tofusta nestettä pyyhkeen välissä painon alla noin 10 minuuttia. Pilko kevätsipulit, valkosipuli ja inkivääri.",
+    "Vatkaa kastikkeen ainekset keskenään: seesamiöljy, maissitärkkelys, valkosipuli, inkivääri, etikka, siirappi, soija ja vesi.",
+    "Leikkaa tofu kuutioiksi ja sekoita marinadin kanssa. Anna maustua 2–3 minuuttia.",
+    "Nosta tofu rasiaan ilman marinadia ja ravistele siihen maissitärkkelystä ruokalusikka kerrallaan, kunnes kuutiot ovat kauttaaltaan peittyneet.",
+    "Paista tofukuutiot öljyssä keskilämmöllä joka puolelta kullanruskeiksi ja nosta sivuun.",
+    "Nosta lämpöä, lisää seesamiöljy, kevätsipulit ja chilit ja paista 1–2 minuuttia.",
+    "Lisää kastike ja tofu ja sekoita 1–2 minuuttia, kunnes kastike paksuuntuu. Ripottele pinnalle seesaminsiemeniä ja tarjoa riisin ja parsakaalin kanssa."
+  ],
+  "notes": "Ravintoarvot ilman riisiä ja parsakaalia. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:31:40Z",
+  "updatedAt": "2026-12-09T19:31:40Z"
+}

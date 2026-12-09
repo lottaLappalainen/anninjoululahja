@@ -1,0 +1,231 @@
+{
+  "id": "tempeh-tacot-ja-cashew-limekerma-pbbo",
+  "title": "Tempehtacot ja cashew-limekerma",
+  "source": {
+    "name": "Pick Up Limes",
+    "url": "https://www.pickuplimes.com/recipe/tempeh-tacos-with-cashew-lime-cream-174"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [
+    "nopea"
+  ],
+  "vegan": true,
+  "preWorkout": false,
+  "totalTimeMin": 15,
+  "servings": 3,
+  "proteinPerServingG": 35,
+  "carbsPerServingG": 78,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "2 tl",
+      "name": "öljyä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "2",
+      "name": "salottisipulia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "3",
+      "name": "valkosipulinkynttä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "300 g",
+      "name": "tempeä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "2 tl",
+      "name": "sipulijauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "1 tl",
+      "name": "paprikajauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "1 tl",
+      "name": "juustokuminaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "½ tl",
+      "name": "kuivattua oreganoa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "½ tl",
+      "name": "chilijauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "ripaus",
+      "name": "mustapippuria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "400 g",
+      "name": "tomaattimurskaa (1 tlk)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "2 rkl",
+      "name": "soijakastiketta (vähäsuolainen)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "9",
+      "name": "pientä vehnätortillaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i14",
+      "amount": "2,4 dl",
+      "name": "kirsikkatomaatteja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i15",
+      "amount": "1",
+      "name": "avokado",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i16",
+      "amount": "¼",
+      "name": "pieni punasipuli",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i17",
+      "amount": "1,2 dl",
+      "name": "cashewpähkinöitä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i18",
+      "amount": "0,8 dl",
+      "name": "kiehuvaa vettä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i19",
+      "amount": "1",
+      "name": "lime",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Kuumenna öljy pannulla kovalla lämmöllä ja paista hienonnettuja salottisipuleita ja valkosipulia 2 minuuttia.",
+    "Murenna tempeh pannulle ja paista sekoitellen 6–7 minuuttia kevyesti kullanruskeaksi. Lisää tilkka vettä tarvittaessa.",
+    "Surauta cashewpähkinät, kiehuva vesi ja limen mehu tehosekoittimessa tasaiseksi kermaksi.",
+    "Lisää pannulle mausteet ja paahda 30 sekuntia. Lisää tomaattimurska ja soija ja kypsennä 3–5 minuuttia.",
+    "Lämmitä tortillat pannulla. Täytä ne tempehillä, tomaateilla, avokadolla ja punasipulilla ja tarjoa cashew-kerman kanssa."
+  ],
+  "notes": "Annos on 3 tacoa. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:31:40Z",
+  "updatedAt": "2026-12-09T19:31:40Z"
+}

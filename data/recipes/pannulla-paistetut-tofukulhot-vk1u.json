@@ -1,0 +1,142 @@
+{
+  "id": "pannulla-paistetut-tofukulhot-vk1u",
+  "title": "Paistetut tofukulhot",
+  "source": {
+    "name": "Skinnytaste",
+    "url": "https://www.skinnytaste.com/pan-seared-tofu-bowls/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [
+    "nopea",
+    "meal prep"
+  ],
+  "vegan": false,
+  "preWorkout": false,
+  "totalTimeMin": 25,
+  "servings": 2,
+  "proteinPerServingG": 22,
+  "carbsPerServingG": 35,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "225 g",
+      "name": "kiinteää tofua",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "2 rkl",
+      "name": "soijakastiketta (vähäsuolainen)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "1 rkl",
+      "name": "riisiviinietikkaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1 tl",
+      "name": "seesamiöljyä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "",
+      "name": "öljysuihketta paistamiseen",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "2,4 dl",
+      "name": "keitettyä täysjyväriisiä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "5 dl",
+      "name": "parsakaalin kukintoja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "1,2 dl",
+      "name": "edamamepapuja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "2 tl",
+      "name": "chiliöljyä rapealla valkosipulilla",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "1",
+      "name": "kevätsipuli",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Leikkaa tofu neljäksi viipaleeksi ja purista niistä nestettä pyyhkeiden välissä.",
+    "Sekoita soija, etikka ja seesamiöljy ja marinoi tofuviipaleita vähintään 10 minuuttia. Säästä marinadi.",
+    "Paista tofua kuumalla öljytyllä pannulla noin 2 minuuttia kummaltakin puolelta.",
+    "Lämmitä riisi. Sekoita parsakaali jäljelle jääneeseen marinadiin ja höyrytä mikrossa noin minuutti.",
+    "Jaa riisi kulhoihin ja lisää edamamet, parsakaali ja kaksi tofuviipaletta. Valuta tofun päälle chiliöljyä ja ripottele kevätsipulia."
+  ],
+  "notes": "Vegaaninen, jos chiliöljy on vegaanista (tarkista ainekset). Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:31:40Z",
+  "updatedAt": "2026-12-09T19:31:40Z"
+}

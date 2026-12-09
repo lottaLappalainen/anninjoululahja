@@ -79,7 +79,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -91,7 +91,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -103,7 +103,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -115,9 +115,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Research estimate was 21 g protein; source page says 40 g (480 g tofu for 2) — used the source."
+    ]
   },
   {
     "url": "https://rainbowplantlife.com/20-minute-high-protein-vegan-meals/",
@@ -139,7 +141,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -187,7 +189,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -379,7 +381,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -391,7 +393,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -403,7 +405,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -463,7 +465,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -475,7 +477,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -487,7 +489,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -499,7 +501,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -535,7 +537,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -547,7 +549,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -669,7 +671,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -681,7 +683,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -693,7 +695,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -729,7 +731,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -801,7 +803,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },

@@ -1,0 +1,170 @@
+{
+  "id": "tofu-rosti-zcsh",
+  "title": "Tofu-perunaröstit ja avokadomurska",
+  "source": {
+    "name": "BOSH!",
+    "url": "https://bosh.tv/recipes/protein-packed-tofu-hash-browns"
+  },
+  "image": null,
+  "mealTypes": [
+    "aamupala",
+    "lounas"
+  ],
+  "tags": [],
+  "vegan": true,
+  "preWorkout": false,
+  "totalTimeMin": 40,
+  "servings": 4,
+  "proteinPerServingG": 16,
+  "carbsPerServingG": 33,
+  "nutritionEstimated": true,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "50 g",
+      "name": "kasvimargariinia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "280 g",
+      "name": "kiinteää tofua",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "700 g",
+      "name": "jauhoisia perunoita",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1 rkl",
+      "name": "vehnäjauhoja",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "",
+      "name": "öljyä paistamiseen",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "",
+      "name": "suolaa ja pippuria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "1",
+      "name": "punasipuli",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "100 g",
+      "name": "kirsikkatomaatteja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "3",
+      "name": "kypsää avokadoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "20 g",
+      "name": "tuoretta korianteria",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "2",
+      "name": "limeä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "50 g",
+      "name": "kookosjogurttia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "1",
+      "name": "punainen chili",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Sulata margariini. Raasta kuoritut perunat ja tofu kulhoon ja purista seoksesta mahdollisimman paljon nestettä puhtaan keittiöpyyhkeen läpi.",
+    "Siirrä seos kuivaan kulhoon, mausta suolalla ja pippurilla ja sekoita joukkoon sulatettu margariini ja jauhot.",
+    "Puristele seoksesta tiiviitä, enintään 10 cm:n kokoisia röstejä pellille ja jäähdytä niitä pakastimessa 15 minuuttia.",
+    "Tee avokadomurska: hienonna punasipuli, tomaatit ja puolet korianterista. Survo avokadot haarukalla, mausta limen mehulla ja suolalla ja sekoita joukkoon sipuli, tomaatit ja korianteri.",
+    "Kuumenna pannulla reilusti öljyä. Paista röstejä erissä 3–4 minuuttia kummaltakin puolelta kullanruskeiksi ja nosta talouspaperille.",
+    "Tarjoa röstit avokadomurskan, kookosjogurtin, chiliviipaleiden ja korianterin kanssa."
+  ],
+  "notes": "Proteiini lähteen mukaan, hiilihydraatit laskettu. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:31:40Z",
+  "updatedAt": "2026-12-09T19:31:40Z"
+}

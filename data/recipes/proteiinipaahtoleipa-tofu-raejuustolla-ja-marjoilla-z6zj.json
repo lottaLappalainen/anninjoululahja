@@ -1,0 +1,163 @@
+{
+  "id": "proteiinipaahtoleipa-tofu-raejuustolla-ja-marjoilla-z6zj",
+  "title": "Tofu\"raejuusto\"paahtoleivät ja marjat",
+  "source": {
+    "name": "BOSH!",
+    "url": "https://bosh.tv/recipes/cottage-cheese-style-protein-toast-smashed-berries"
+  },
+  "image": null,
+  "mealTypes": [
+    "aamupala",
+    "iltapala"
+  ],
+  "tags": [
+    "nopea",
+    "välipala"
+  ],
+  "vegan": true,
+  "preWorkout": false,
+  "totalTimeMin": 10,
+  "servings": 2,
+  "proteinPerServingG": 40,
+  "carbsPerServingG": 48,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "280 g",
+      "name": "kiinteää tofua",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "200 g",
+      "name": "silkkitofua",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "2 rkl",
+      "name": "maustamatonta soijajogurttia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1 rkl",
+      "name": "sitruunamehua",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "ripaus",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "½ rkl",
+      "name": "vaahterasiirappia (tofuun)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "150 g",
+      "name": "tuoreita marjoja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "1 rkl",
+      "name": "vaahterasiirappia (marjoihin)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "½ tl",
+      "name": "vaniljauutetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "4 paksua viipaletta",
+      "name": "hapanjuurileipää tai siemenleipää",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "2 rkl",
+      "name": "kurpitsansiemeniä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "",
+      "name": "sitruunankuorta ja minttua (halutessa)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Murenna kiinteä tofu pieniksi paloiksi kulhoon.",
+    "Surauta silkkitofu, jogurtti, sitruunamehu, suola ja siirappi tehosekoittimessa vain 10–15 sekuntia, jotta seos jää hieman löysäksi.",
+    "Sekoita seos murennetun tofun joukkoon.",
+    "Survo marjat kevyesti vaahterasiirapin ja vaniljan kanssa.",
+    "Paahda leivät rapeiksi ja levitä niille reilusti tofuseosta.",
+    "Lusikoi marjat päälle ja viimeistele kurpitsansiemenillä, sitruunankuorella ja mintulla."
+  ],
+  "notes": "Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:31:40Z",
+  "updatedAt": "2026-12-09T19:31:40Z"
+}

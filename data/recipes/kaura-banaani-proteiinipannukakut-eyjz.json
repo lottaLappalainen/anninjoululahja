@@ -1,0 +1,111 @@
+{
+  "id": "kaura-banaani-proteiinipannukakut-eyjz",
+  "title": "Kaura-banaaniproteiinipannukakut",
+  "source": {
+    "name": "BOSH!",
+    "url": "https://bosh.tv/recipes/protein-pancakes"
+  },
+  "image": null,
+  "mealTypes": [
+    "aamupala",
+    "iltapala"
+  ],
+  "tags": [
+    "nopea",
+    "välipala"
+  ],
+  "vegan": true,
+  "preWorkout": true,
+  "totalTimeMin": 10,
+  "servings": 2,
+  "proteinPerServingG": 20,
+  "carbsPerServingG": 62,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "1 tl",
+      "name": "leivinjauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "120 g",
+      "name": "kaurahiutaleita",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "30 g",
+      "name": "vaniljanmakuista vegaanista proteiinijauhetta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "½",
+      "name": "banaani",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "2,4 dl",
+      "name": "mantelimaitoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "",
+      "name": "öljyä paistamiseen",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "",
+      "name": "täytteeksi esim. banaania, marjoja, maapähkinävoita ja vaahterasiirappia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Soseuta kaikki taikinan ainekset tehosekoittimessa tasaiseksi.",
+    "Kuumenna pannu ja voitele se kevyesti öljyllä. Kaada pannulle noin 2 rkl taikinaa kerrallaan.",
+    "Paista minuutti tai kaksi, käännä ja paista vielä noin minuutti.",
+    "Tarjoa haluamiesi täytteiden kanssa."
+  ],
+  "notes": "Ravintoarvot ilman täytteitä. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:31:40Z",
+  "updatedAt": "2026-12-09T19:31:40Z"
+}

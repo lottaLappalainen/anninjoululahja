@@ -1,0 +1,281 @@
+{
+  "id": "linssikulho-mkpn",
+  "title": "Linssikulho kuskusilla ja tofulla",
+  "source": {
+    "name": "Pick Up Limes",
+    "url": "https://www.pickuplimes.com/recipe/lentil-harvest-bowl-1552"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [],
+  "vegan": true,
+  "preWorkout": false,
+  "totalTimeMin": 60,
+  "servings": 2,
+  "proteinPerServingG": 31,
+  "carbsPerServingG": 109,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "1 tl",
+      "name": "öljyä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "1",
+      "name": "pieni sipuli",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "½ tl",
+      "name": "raastettua inkivääriä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "0,8 dl",
+      "name": "punaisia linssejä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "1",
+      "name": "tomaatti",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "0,8 dl",
+      "name": "vettä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "½",
+      "name": "kasvisliemikuutio (linsseihin)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "165 g",
+      "name": "kiinteää tofua",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "1 rkl",
+      "name": "maissitärkkelystä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "ripaus",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "½ rkl",
+      "name": "öljyä (tofuun)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "1,8 dl",
+      "name": "kuskusia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "1,8 dl",
+      "name": "kiehuvaa vettä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i14",
+      "amount": "½",
+      "name": "kasvisliemikuutio (kuskusiin)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i15",
+      "amount": "½ rkl",
+      "name": "öljyä (kurpitsaan)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i16",
+      "amount": "1",
+      "name": "kesäkurpitsa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i17",
+      "amount": "1 tl",
+      "name": "curryjauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i18",
+      "amount": "¼ tl",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i19",
+      "amount": "1",
+      "name": "porkkana",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i20",
+      "amount": "1",
+      "name": "grillattu paprika (purkista)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i21",
+      "amount": "1,2 dl",
+      "name": "hummusta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i22",
+      "amount": "1,5 rkl",
+      "name": "soijakastiketta (vähäsuolainen)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i23",
+      "amount": "1 rkl",
+      "name": "väkiviinaetikkaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i24",
+      "amount": "ripaus",
+      "name": "mustapippuria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Kuullota hienonnettua sipulia öljyssä pannulla 4–5 minuuttia kullanruskeaksi. Lisää inkivääri ja paista minuutti.",
+    "Lisää linssit, kuutioitu tomaatti, vesi ja liemikuutio. Keitä kannen alla välillä sekoittaen noin 15 minuuttia, kunnes linssit ovat kypsiä.",
+    "Kuutioi tofu ja sekoita se maissitärkkelyksen ja suolan kanssa. Paista öljyssä noin 5 minuuttia kummaltakin puolelta kullanruskeaksi.",
+    "Sekoita kuskus, kiehuva vesi ja liemikuutio kulhossa ja peitä.",
+    "Paista kesäkurpitsakuutioita öljyssä 4–5 minuuttia. Lisää curry ja suola ja paista vielä 2–3 minuuttia.",
+    "Soseuta kastikkeeksi grillattu paprika, hummus, soija, etikka ja pippuri.",
+    "Jaa kuskus kulhoihin ja lisää linssit, kesäkurpitsa, raastettu porkkana, tofu ja kastike."
+  ],
+  "notes": "Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:31:40Z",
+  "updatedAt": "2026-12-09T19:31:40Z"
+}

@@ -1,0 +1,191 @@
+{
+  "id": "proteiinipitoiset-vegaaniset-pannukakut-trrx",
+  "title": "Vegaaniset proteiinipannukakut",
+  "source": {
+    "name": "Pick Up Limes",
+    "url": "https://www.pickuplimes.com/recipe/high-protein-vegan-pancakes-714"
+  },
+  "image": null,
+  "mealTypes": [
+    "aamupala",
+    "iltapala"
+  ],
+  "tags": [
+    "välipala"
+  ],
+  "vegan": true,
+  "preWorkout": true,
+  "totalTimeMin": 30,
+  "servings": 4,
+  "proteinPerServingG": 29,
+  "carbsPerServingG": 89,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "300 g",
+      "name": "silkkitofua",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "3,5 dl",
+      "name": "makeuttamatonta kasvimaitoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "2 rkl",
+      "name": "vaahterasiirappia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "2 tl",
+      "name": "vaniljauutetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "2 tl",
+      "name": "sitruunamehua",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "8 dl",
+      "name": "spelttijauhoja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "2 tl",
+      "name": "leivinjauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "1 tl",
+      "name": "ruokasoodaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "1 tl",
+      "name": "kanelia",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "¼ tl",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "1 rkl",
+      "name": "öljyä paistamiseen",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "2,5 dl",
+      "name": "maustamatonta soijajogurttia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "2,5 dl",
+      "name": "marjoja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i14",
+      "amount": "0,8 dl",
+      "name": "paahdettuja suolattomia pähkinöitä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i15",
+      "amount": "2 rkl",
+      "name": "paahdettuja kurpitsansiemeniä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Soseuta tofu, kasvimaito, vaahterasiirappi, vanilja ja sitruunamehu tehosekoittimessa tasaiseksi.",
+    "Sekoita isossa kulhossa jauhot, leivinjauhe, sooda, kaneli ja suola.",
+    "Kaada tofuseos kuiviin aineisiin ja sekoita vain sen verran, että taikina on tasaista. Ohenna tilkalla kasvimaitoa, jos se on liian paksua.",
+    "Kuumenna lettupannu ja voitele se kevyesti öljyllä. Paista noin 0,6 dl taikinaa kerrallaan noin 2 minuuttia kummaltakin puolelta.",
+    "Tarjoa jogurtin, marjojen, pähkinöiden ja siementen kanssa, halutessasi vaahterasiirapin kera."
+  ],
+  "notes": "Ravintoarvot täytteiden kanssa. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:31:40Z",
+  "updatedAt": "2026-12-09T19:31:40Z"
+}

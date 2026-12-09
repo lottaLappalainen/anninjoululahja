@@ -1,0 +1,193 @@
+{
+  "id": "chipotle-vatkattu-tofu-rapeat-linssit-ja-kesakurpitsa-yjkh",
+  "title": "Chipotle-tofuvaahto, rapeat linssit ja kesäkurpitsa",
+  "source": {
+    "name": "Vegan Richa",
+    "url": "https://www.veganricha.com/chipotle-whipped-tofu-crispy-lentils/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [
+    "uuniruoka"
+  ],
+  "vegan": true,
+  "preWorkout": false,
+  "totalTimeMin": 35,
+  "servings": 3,
+  "proteinPerServingG": 22,
+  "carbsPerServingG": 41,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "2",
+      "name": "kesäkurpitsaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "3 tl",
+      "name": "oliiviöljyä (kurpitsaan)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "",
+      "name": "suolaa ja mustapippuria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1",
+      "name": "kokonainen valkosipuli",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "1 tlk (400 g)",
+      "name": "linssejä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "3 tl",
+      "name": "öljyä (linsseihin)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "¼ tl",
+      "name": "valkosipulijauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "1 tl",
+      "name": "chilimaustesekoitusta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "1",
+      "name": "lime",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "425 g",
+      "name": "silkkitofua",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "½ tl",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "1 tl",
+      "name": "limen kuorta raastettuna",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "1–2 tl",
+      "name": "misoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i14",
+      "amount": "1–2",
+      "name": "chipotlechiliä adobokastikkeessa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i15",
+      "amount": "",
+      "name": "tarjoiluun sipulia, tomaattia, korianteria ja hampunsiemeniä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Kuumenna uuni 200 asteeseen. Viipaloi kesäkurpitsat ohuiksi vuokaan, lisää 2 tl öljyä, suolaa ja pippuria ja sekoita.",
+    "Leikkaa valkosipulista yläosa pois, laita sipuli vuoan keskelle, valuta päälle 1 tl öljyä ja peitä foliolla.",
+    "Valuta linssit huolellisesti, levitä ne leivinpaperilla vuoratulle pellille ja sekoita 2 tl öljyä, suola ja valkosipulijauhe joukkoon.",
+    "Paahda kurpitsaa ja linssejä 20–25 minuuttia. Sekoita linssit ja paahda niitä vielä 5–10 minuuttia rapeiksi.",
+    "Sekoita linsseihin loput öljystä, limen mehua ja chilimauste.",
+    "Soseuta tofu, chipotle, miso, limen kuori, suola ja paahtuneet valkosipulinkynnet tasaiseksi vaahdoksi. Tarkista maku.",
+    "Kokoa kulhoihin pohjaksi tofuvaahtoa, päälle kurpitsaa ja linssejä sekä sipulia, tomaattia, korianteria, hampunsiemeniä ja limeä."
+  ],
+  "notes": "Sopii myös tacojen tai burritojen täytteeksi. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:31:40Z",
+  "updatedAt": "2026-12-09T19:31:40Z"
+}

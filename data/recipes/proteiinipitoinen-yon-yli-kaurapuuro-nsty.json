@@ -1,0 +1,98 @@
+{
+  "id": "proteiinipitoinen-yon-yli-kaurapuuro-nsty",
+  "title": "Proteiinituorepuuro",
+  "source": {
+    "name": "Live Eat Learn",
+    "url": "https://www.liveeatlearn.com/high-protein-overnight-oats/"
+  },
+  "image": null,
+  "mealTypes": [
+    "aamupala"
+  ],
+  "tags": [
+    "nopea"
+  ],
+  "vegan": false,
+  "preWorkout": false,
+  "totalTimeMin": 5,
+  "servings": 1,
+  "proteinPerServingG": 29,
+  "carbsPerServingG": 37,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "1 dl (40 g)",
+      "name": "kaurahiutaleita",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "1,2 dl",
+      "name": "maitoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "0,6 dl",
+      "name": "vaniljanmakuista proteiinijauhetta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1 rkl",
+      "name": "chiansiemeniä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "¼ tl",
+      "name": "vaniljauutetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "ripaus",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Laita kaikki ainekset purkkiin ja sekoita hyvin.",
+    "Sulje kansi ja anna tekeytyä jääkaapissa vähintään 2 tuntia, mieluiten yön yli.",
+    "Syö kylmänä suoraan purkista."
+  ],
+  "notes": "Puuro tekeytyy jääkaapissa yön yli. Vegaaninen versio: kasvimaito ja vegaaninen proteiinijauhe. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:31:40Z",
+  "updatedAt": "2026-12-09T19:31:40Z"
+}

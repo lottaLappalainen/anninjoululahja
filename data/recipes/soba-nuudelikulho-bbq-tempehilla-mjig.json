@@ -1,0 +1,221 @@
+{
+  "id": "soba-nuudelikulho-bbq-tempehilla-mjig",
+  "title": "Soba-nuudelikulho ja BBQ-tempeh",
+  "source": {
+    "name": "Pick Up Limes",
+    "url": "https://www.pickuplimes.com/recipe/soba-noodle-bowl-with-bbq-tempeh-210"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [],
+  "vegan": true,
+  "preWorkout": false,
+  "totalTimeMin": 50,
+  "servings": 4,
+  "proteinPerServingG": 29,
+  "carbsPerServingG": 86,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "250 g",
+      "name": "tempeä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "2,4 dl",
+      "name": "barbecuekastiketta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "3 rkl",
+      "name": "soijakastiketta (vähäsuolainen)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "2 rkl",
+      "name": "tahinia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "1",
+      "name": "valkosipulinkynsi (kastikkeeseen)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "½",
+      "name": "lime",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "1 rkl",
+      "name": "riisiviinietikkaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "1 rkl",
+      "name": "agavesiirappia",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "1 tl",
+      "name": "raastettua inkivääriä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "1 tl",
+      "name": "sambal oelekia",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "1 tl",
+      "name": "paahdettua seesamiöljyä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "180 g",
+      "name": "soba-nuudeleita",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "2,4 dl",
+      "name": "edamamepapuja (pakaste)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i14",
+      "amount": "1 rkl",
+      "name": "öljyä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i15",
+      "amount": "2",
+      "name": "valkosipulinkynttä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i16",
+      "amount": "1",
+      "name": "porkkana",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i17",
+      "amount": "100 g",
+      "name": "siitakesieniä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i18",
+      "amount": "1",
+      "name": "iso parsakaali",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Keitä tai höyrytä tempehiä 10 minuuttia, huuhtele ja kuivaa.",
+    "Sekoita tempeh vuoassa barbecuekastikkeeseen, peitä ja anna maustua jääkaapissa 2–24 tuntia.",
+    "Kuumenna uuni 190 asteeseen. Paista tempeh leivinpaperilla vuoratulla pellillä 25 minuuttia, kääntäen kerran.",
+    "Vatkaa kastikkeeksi soija, tahini, murskattu valkosipuli, limen mehu, etikka, siirappi, inkivääri, sambal ja seesamiöljy.",
+    "Keitä nuudelit ja edamamet samassa kattilassa noin 5 minuuttia. Valuta ja huuhtele.",
+    "Paista valkosipulia öljyssä 2 minuuttia, lisää porkkana ja sienet ja paista 5 minuuttia. Lisää parsakaali ja paista vielä 2 minuuttia.",
+    "Lisää nuudelit, edamamet ja kastike pannulle ja sekoita. Jaa kulhoihin ja nosta päälle tempeh."
+  ],
+  "notes": "Tempeh marinoidaan jääkaapissa 2–24 tuntia ennen paistamista. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:31:40Z",
+  "updatedAt": "2026-12-09T19:31:40Z"
+}

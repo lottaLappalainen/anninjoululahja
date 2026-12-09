@@ -1,0 +1,170 @@
+{
+  "id": "revitty-bbq-tofu-wrap-bhx8",
+  "title": "Revitty BBQ-tofuwrap",
+  "source": {
+    "name": "Pick Up Limes",
+    "url": "https://www.pickuplimes.com/recipe/shredded-bbq-tofu-wrap-1852"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [],
+  "vegan": true,
+  "preWorkout": false,
+  "totalTimeMin": 35,
+  "servings": 4,
+  "proteinPerServingG": 19,
+  "carbsPerServingG": 72,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "0,8 dl",
+      "name": "pitkäjyväistä riisiä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "450 g",
+      "name": "kiinteää tofua",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "1 rkl",
+      "name": "öljyä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "4",
+      "name": "valkosipulinkynttä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "½ tl",
+      "name": "savupaprikajauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "0,8 dl",
+      "name": "barbecuekastiketta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "4",
+      "name": "isoa vehnätortillaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "3,5 dl",
+      "name": "pinaattia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "3,5 dl",
+      "name": "punakaalia suikaleina",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "1,2 dl",
+      "name": "maissia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "1",
+      "name": "kevätsipulin varsi",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "0,8 dl",
+      "name": "vegaanista majoneesia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "1 rkl",
+      "name": "chipotlekastiketta (adobo)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Keitä riisi pakkauksen ohjeen mukaan.",
+    "Raasta tofu karkeaksi raasteeksi.",
+    "Kuumenna öljy pannulla ja paista tofua, murskattua valkosipulia ja savupaprikaa 4–5 minuuttia.",
+    "Lisää barbecuekastike, paista vielä 1–2 minuuttia ja nosta pois liedeltä.",
+    "Kokoa wrapit: riisiä keskelle, päälle tofua, pinaattia, kaalia, maissia ja kevätsipulia. Kääri ja paahda halutessasi parilapannulla.",
+    "Sekoita majoneesi ja chipotlekastike ja tarjoa wrapien kanssa."
+  ],
+  "notes": "Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:31:40Z",
+  "updatedAt": "2026-12-09T19:31:40Z"
+}

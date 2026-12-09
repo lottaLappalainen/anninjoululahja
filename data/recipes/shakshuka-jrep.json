@@ -1,0 +1,180 @@
+{
+  "id": "shakshuka-jrep",
+  "title": "Shakshuka",
+  "source": {
+    "name": "Love and Lemons",
+    "url": "https://www.loveandlemons.com/shakshuka-recipe/"
+  },
+  "image": null,
+  "mealTypes": [
+    "aamupala",
+    "lounas"
+  ],
+  "tags": [],
+  "vegan": false,
+  "preWorkout": false,
+  "totalTimeMin": 35,
+  "servings": 4,
+  "proteinPerServingG": 11,
+  "carbsPerServingG": 7,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "2 rkl",
+      "name": "oliiviöljyä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "1",
+      "name": "pieni sipuli",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "1",
+      "name": "punainen paprika",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "3",
+      "name": "valkosipulinkynttä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "1 tl",
+      "name": "juustokuminaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "½ tl",
+      "name": "paprikajauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "ripaus",
+      "name": "cayennepippuria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "800 g",
+      "name": "tomaattimurskaa (2 tlk)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "½ tl",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "",
+      "name": "mustapippuria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "6",
+      "name": "kananmunaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "0,6 dl",
+      "name": "tuoretta persiljaa tai korianteria",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "0,6 dl",
+      "name": "murennettua fetaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i14",
+      "amount": "",
+      "name": "pitaleipää tarjoiluun",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Kuutioi sipuli ja paprika ja hienonna valkosipuli.",
+    "Kuumenna öljy isossa kannellisessa pannussa keskilämmöllä ja kuullota sipulia ja paprikaa 5–8 minuuttia pehmeiksi.",
+    "Lisää valkosipuli, kumina, paprikajauhe ja cayenne ja paista sekoittaen noin 30 sekuntia.",
+    "Lisää tomaattimurska, suola ja pippuri. Hauduta miedolla lämmöllä välillä sekoittaen noin 15 minuuttia, kunnes kastike paksuuntuu.",
+    "Tee kastikkeeseen kuusi kuoppaa ja riko jokaiseen kananmuna. Kypsennä kannen alla 4–8 minuuttia, kunnes munat ovat haluamasi kypsiä.",
+    "Mausta, ripottele päälle yrtit ja feta ja tarjoa pitaleivän kanssa."
+  ],
+  "notes": "Ravintoarvot ilman pitaleipää. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:31:40Z",
+  "updatedAt": "2026-12-09T19:31:40Z"
+}
