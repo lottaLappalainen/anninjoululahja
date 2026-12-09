@@ -1,0 +1,181 @@
+{
+  "id": "soijabolognese-wxj4",
+  "title": "Soijabolognese",
+  "source": {
+    "name": "Vegaanihaaste",
+    "url": "https://vegaanihaaste.fi/reseptit/soijabolognese/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [
+    "pasta"
+  ],
+  "vegan": true,
+  "preWorkout": true,
+  "totalTimeMin": 25,
+  "servings": 4,
+  "proteinPerServingG": 18,
+  "carbsPerServingG": 65,
+  "nutritionEstimated": true,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "1",
+      "name": "sipuli",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "2",
+      "name": "valkosipulinkynttä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "2 dl",
+      "name": "tummaa soijarouhetta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "2 rkl",
+      "name": "soijakastiketta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "1 tlk (400 g)",
+      "name": "tomaattimurskaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "2 dl",
+      "name": "vettä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "½ dl",
+      "name": "ketsuppia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "1",
+      "name": "kasvisliemikuutio",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "1 rkl",
+      "name": "kuivattua oreganoa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "1 tl",
+      "name": "kuivattua basilikaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "½ tl",
+      "name": "paprikajauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "",
+      "name": "mustapippuria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "",
+      "name": "rypsiöljyä paistamiseen",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i14",
+      "amount": "300 g",
+      "name": "pastaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Hienonna sipuli ja valkosipuli ja kuullota ne reilussa öljyssä pannulla.",
+    "Lisää soijarouhe ja soijakastike ja paista hetki.",
+    "Lisää tomaattimurska. Täytä tölkki puolilleen vedellä ja kaada pannulle.",
+    "Lisää ketsuppi, liemikuutio ja mausteet ja hauduta miedolla lämmöllä 15 minuuttia. Lisää vettä tarvittaessa.",
+    "Keitä pasta pakkauksen ohjeen mukaan ja tarjoa kastikkeen kanssa."
+  ],
+  "notes": "Pastan määrä on lisätty alkuperäiseen ohjeeseen (noin 75 g per annos). Kastike maistuu vielä paremmalta, kun sen hauduttaa uunissa 150 asteessa 30–40 minuuttia.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:27:55Z",
+  "updatedAt": "2026-12-09T19:27:55Z"
+}

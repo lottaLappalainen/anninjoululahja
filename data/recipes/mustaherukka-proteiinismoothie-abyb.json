@@ -1,0 +1,59 @@
+{
+  "id": "mustaherukka-proteiinismoothie-abyb",
+  "title": "Mustaherukka-proteiinismoothie",
+  "source": {
+    "name": "Valio",
+    "url": "https://www.valio.fi/reseptit/mustaherukka-proteiinismoothie/"
+  },
+  "image": null,
+  "mealTypes": [
+    "aamupala",
+    "iltapala"
+  ],
+  "tags": [
+    "nopea",
+    "välipala"
+  ],
+  "vegan": false,
+  "preWorkout": false,
+  "totalTimeMin": 5,
+  "servings": 2,
+  "proteinPerServingG": 13,
+  "carbsPerServingG": 13,
+  "nutritionEstimated": true,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "250 g",
+      "name": "pehmeää maitorahkaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "3 dl",
+      "name": "sokeroimatonta mustaherukkakeittoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Mittaa rahka ja mustaherukkakeitto kannuun.",
+    "Sekoita vispilällä tasaiseksi. Sauvasekoittimella juomasta tulee kuohkeampi."
+  ],
+  "notes": "Annos on yksi lasillinen.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:27:55Z",
+  "updatedAt": "2026-12-09T19:27:55Z"
+}

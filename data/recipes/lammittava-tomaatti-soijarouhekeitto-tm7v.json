@@ -1,0 +1,201 @@
+{
+  "id": "lammittava-tomaatti-soijarouhekeitto-tm7v",
+  "title": "Lämmittävä tomaatti-soijarouhekeitto",
+  "source": {
+    "name": "Vegaanihaaste",
+    "url": "https://vegaanihaaste.fi/reseptit/lammittava-tomaatti-soijarouhekeitto/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [
+    "keitto"
+  ],
+  "vegan": true,
+  "preWorkout": false,
+  "totalTimeMin": 40,
+  "servings": 4,
+  "proteinPerServingG": 15,
+  "carbsPerServingG": 50,
+  "nutritionEstimated": true,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "6–8",
+      "name": "kiinteää perunaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "2 rkl",
+      "name": "rypsiöljyä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "1",
+      "name": "sipuli",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1",
+      "name": "valkosipulinkynsi",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "2",
+      "name": "porkkanaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "1",
+      "name": "punainen paprika",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "1 tl",
+      "name": "paprikajauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "1 tl",
+      "name": "savupaprikajauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "1 tl",
+      "name": "mustapippuria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "1,5 dl",
+      "name": "tummaa soijarouhetta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "1 rkl",
+      "name": "soijakastiketta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "1 l",
+      "name": "vettä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "1",
+      "name": "kasvisliemikuutio",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i14",
+      "amount": "1 tlk (400 g)",
+      "name": "tomaattimurskaa (chili)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i15",
+      "amount": "1 tlk (380 g)",
+      "name": "ruskeita papuja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i16",
+      "amount": "",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Kuori ja pilko perunat ja porkkanat ja laita ne kylmään veteen odottamaan.",
+    "Hienonna sipuli ja valkosipuli ja kuullota ne öljyssä kattilassa.",
+    "Lisää mausteet ja kuiva soijarouhe, mausta soijakastikkeella ja paista hetki polttamatta.",
+    "Lisää perunat, porkkanat, vesi, liemikuutio ja tomaattimurska. Keitä noin 10 minuuttia.",
+    "Kuutioi paprika, huuhtele pavut ja lisää ne keittoon. Keitä vielä 10 minuuttia ja tarkista suola."
+  ],
+  "notes": "Miedompaan keittoon käy tavallinen tomaattimurska. Ruskeiden papujen tilalle sopii mikä tahansa esikeitetty papu.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:27:55Z",
+  "updatedAt": "2026-12-09T19:27:55Z"
+}

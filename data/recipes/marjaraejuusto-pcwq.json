@@ -1,0 +1,79 @@
+{
+  "id": "marjaraejuusto-pcwq",
+  "title": "Marjaraejuusto",
+  "source": {
+    "name": "Valio",
+    "url": "https://www.valio.fi/reseptit/marjaraejuusto/"
+  },
+  "image": null,
+  "mealTypes": [
+    "iltapala"
+  ],
+  "tags": [
+    "nopea",
+    "välipala"
+  ],
+  "vegan": false,
+  "preWorkout": false,
+  "totalTimeMin": 5,
+  "servings": 2,
+  "proteinPerServingG": 14,
+  "carbsPerServingG": 18,
+  "nutritionEstimated": true,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "2 dl",
+      "name": "marjoja (esim. vadelmia tai herukoita)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "",
+      "name": "sokeria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "200 g",
+      "name": "raejuustoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "½ dl",
+      "name": "mysliä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Sekoita marjoihin halutessasi vähän sokeria.",
+    "Lusikoi raejuustoa ja marjoja kerroksittain kahteen lasiin tai kulhoon.",
+    "Ripottele pinnalle mysli."
+  ],
+  "notes": "",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:27:55Z",
+  "updatedAt": "2026-12-09T19:27:55Z"
+}

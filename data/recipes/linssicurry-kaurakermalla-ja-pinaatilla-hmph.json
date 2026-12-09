@@ -1,0 +1,170 @@
+{
+  "id": "linssicurry-kaurakermalla-ja-pinaatilla-hmph",
+  "title": "Linssicurry kaurakermalla ja pinaatilla",
+  "source": {
+    "name": "Vegaanihaaste",
+    "url": "https://vegaanihaaste.fi/reseptit/linssicurry/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [],
+  "vegan": true,
+  "preWorkout": false,
+  "totalTimeMin": 25,
+  "servings": 4,
+  "proteinPerServingG": 15,
+  "carbsPerServingG": 33,
+  "nutritionEstimated": true,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "1",
+      "name": "sipuli",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "3",
+      "name": "valkosipulinkynttä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "2",
+      "name": "tomaattia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "2 tl",
+      "name": "paprikajauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "2 tl",
+      "name": "curryjauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "2 dl",
+      "name": "punaisia linssejä (kuivia)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "3 dl",
+      "name": "vettä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "1",
+      "name": "kasvisliemikuutio",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "4 kuutiota",
+      "name": "pakastepinaattia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "2 dl",
+      "name": "kaurakermaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "200 g",
+      "name": "pakasteherneitä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "",
+      "name": "rypsiöljyä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "",
+      "name": "täysjyväriisiä tarjoiluun",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Hienonna sipuli ja valkosipuli ja kuutioi tomaatit.",
+    "Kuumenna kattilassa reilusti öljyä ja kuullota sipulit. Lisää tomaatit ja mausteet.",
+    "Huuhtele linssit hyvin ja lisää ne kattilaan veden, liemikuution ja pinaatin kanssa.",
+    "Hauduta kannen alla 10 minuuttia välillä sekoittaen.",
+    "Lisää kaurakerma ja herneet ja hauduta vielä 5 minuuttia.",
+    "Tarjoa täysjyväriisin kanssa."
+  ],
+  "notes": "Ravintoarvot ilman riisiä. Gluteeniton versio: käytä gluteenitonta kaurakermaa.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:27:55Z",
+  "updatedAt": "2026-12-09T19:27:55Z"
+}

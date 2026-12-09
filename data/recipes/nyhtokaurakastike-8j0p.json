@@ -1,0 +1,130 @@
+{
+  "id": "nyhtokaurakastike-8j0p",
+  "title": "Nyhtökaurakastike",
+  "source": {
+    "name": "Valio",
+    "url": "https://www.valio.fi/reseptit/nyhtokaurakastike/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [
+    "nopea"
+  ],
+  "vegan": false,
+  "preWorkout": false,
+  "totalTimeMin": 15,
+  "servings": 4,
+  "proteinPerServingG": 18,
+  "carbsPerServingG": 12,
+  "nutritionEstimated": true,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "2 rkl",
+      "name": "rypsiöljyä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "240 g",
+      "name": "maustamatonta nyhtökauraa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "1",
+      "name": "sipuli",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1 rkl",
+      "name": "soijakastiketta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "1 rkl",
+      "name": "tomaattipyreetä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "½ rkl",
+      "name": "sinappia",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "3 dl",
+      "name": "valmista kermaista ruskeaa kastiketta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "1 dl",
+      "name": "vettä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "",
+      "name": "perunamuusia ja suolakurkkua tarjoiluun",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Hienonna sipuli. Kuumenna öljy pannulla ja ruskista nyhtökaura ja sipuli. Mausta soijalla.",
+    "Lisää tomaattipyree ja sinappi ja paista vielä hetki.",
+    "Lisää ruskea kastike. Huuhtele purkki vedellä ja kaada vesi pannulle. Anna hautua hetki.",
+    "Tarjoa perunamuusin ja suolakurkkujen kanssa."
+  ],
+  "notes": "Ravintoarvot ilman muusia.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:27:55Z",
+  "updatedAt": "2026-12-09T19:27:55Z"
+}

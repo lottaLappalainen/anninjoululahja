@@ -1,0 +1,91 @@
+{
+  "id": "tofu-kikhernekiusaus-ml18",
+  "title": "Tofu-kikhernekiusaus",
+  "source": {
+    "name": "Kotikokki",
+    "url": "https://www.kotikokki.net/reseptit/nayta/886179/Tofu-kikhernekiusaus/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [
+    "uuniruoka"
+  ],
+  "vegan": true,
+  "preWorkout": false,
+  "totalTimeMin": 75,
+  "servings": 4,
+  "proteinPerServingG": 15,
+  "carbsPerServingG": 41,
+  "nutritionEstimated": true,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "1 pss",
+      "name": "peruna-sipulisekoitusta (pakaste)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "1 pkt",
+      "name": "marinoituja tofukuutioita (thai)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "1 tlk",
+      "name": "kikherneitä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1 prk",
+      "name": "paksua kaurakermaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "2 tl",
+      "name": "broilermaustetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Kuumenna uuni 200 asteeseen.",
+    "Kaada peruna-sipulisekoitus uunivuokaan ja lisää tofukuutiot.",
+    "Huuhtele ja valuta kikherneet ja lisää ne vuokaan.",
+    "Ripottele päälle broilermauste ja sekoita. Jos mauste on suolaton, lisää vähän suolaa.",
+    "Kaada kaurakerma päälle ja paista noin tunti. Peitä vuoka foliolla, jos pinta tummuu liikaa."
+  ],
+  "notes": "",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:27:55Z",
+  "updatedAt": "2026-12-09T19:27:55Z"
+}

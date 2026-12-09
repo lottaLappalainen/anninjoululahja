@@ -1,0 +1,108 @@
+{
+  "id": "raejuustojalkiruoka-mantelilla-nard",
+  "title": "Raejuustojälkiruoka mantelilla",
+  "source": {
+    "name": "Arla",
+    "url": "https://www.arla.fi/reseptit/raejuustojalkiruoka/"
+  },
+  "image": null,
+  "mealTypes": [
+    "jalkiruoka"
+  ],
+  "tags": [
+    "nopea"
+  ],
+  "vegan": false,
+  "preWorkout": false,
+  "totalTimeMin": 10,
+  "servings": 4,
+  "proteinPerServingG": 14,
+  "carbsPerServingG": 13,
+  "nutritionEstimated": true,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "400 g",
+      "name": "raejuustoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "½ dl",
+      "name": "manteleita hienoksi hakattuna",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "½ dl",
+      "name": "tomusokeria",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1 tl",
+      "name": "vaniljasokeria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "2–3 tippaa",
+      "name": "karvasmanteliöljyä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "1 dl",
+      "name": "kuohukermaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "",
+      "name": "mansikkahilloa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Sekoita raejuusto, mantelit, tomusokeri, vaniljasokeri ja karvasmanteliöljy.",
+    "Vatkaa kerma vaahdoksi.",
+    "Annostele raejuustoseos laseihin ja tarjoa kermavaahdon ja hillon kanssa."
+  ],
+  "notes": "Ravintoarvot ilman hilloa.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:27:55Z",
+  "updatedAt": "2026-12-09T19:27:55Z"
+}

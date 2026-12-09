@@ -1,0 +1,120 @@
+{
+  "id": "raejuustopaistos-kdtd",
+  "title": "Raejuustopaistos",
+  "source": {
+    "name": "Yhteishyvä",
+    "url": "https://yhteishyva.fi/reseptit/raejuustopaistos/recipe-1468"
+  },
+  "image": null,
+  "mealTypes": [
+    "jalkiruoka",
+    "iltapala"
+  ],
+  "tags": [
+    "uuniruoka"
+  ],
+  "vegan": false,
+  "preWorkout": false,
+  "totalTimeMin": 60,
+  "servings": 6,
+  "proteinPerServingG": 12,
+  "carbsPerServingG": 11,
+  "nutritionEstimated": true,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "200 g",
+      "name": "raejuustoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "100 g",
+      "name": "maitorahkaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "½ dl",
+      "name": "mantelirouhetta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "2 dl",
+      "name": "ruokakermaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "½ dl",
+      "name": "sokeria",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "1 tl",
+      "name": "vaniljasokeria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "3",
+      "name": "kananmunaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "",
+      "name": "marjoja tai hilloa tarjoiluun",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Kuumenna uuni 200 asteeseen ja voitele uunivuoka.",
+    "Sekoita kaikki ainekset keskenään ja kaada seos vuokaan.",
+    "Paista uunin keskitasolla noin 40 minuuttia.",
+    "Anna jäähtyä 15 minuuttia ja tarjoa marjojen tai hillon kanssa."
+  ],
+  "notes": "",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:27:55Z",
+  "updatedAt": "2026-12-09T19:27:55Z"
+}

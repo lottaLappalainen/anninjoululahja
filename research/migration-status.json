@@ -897,7 +897,7 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "text",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -1137,7 +1137,7 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "text",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -1295,7 +1295,7 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "text",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -1719,7 +1719,7 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -1731,7 +1731,7 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "text",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -1839,9 +1839,11 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Source protein 16 g/serving; ingredient sum gives ~21 g. Kept the source value."
+    ]
   },
   {
     "url": "https://www.k-ruoka.fi/reseptit/falafelburgeri",
@@ -1863,7 +1865,7 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -1983,7 +1985,7 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -2127,7 +2129,7 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -2139,7 +2141,7 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -2151,7 +2153,7 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -2163,9 +2165,11 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "text",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Pineapple tin size not given in source; assumed 227 g."
+    ]
   },
   {
     "url": "https://www.eatingbirdfood.com/biscoff-overnight-oats/",
@@ -2427,7 +2431,7 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -2439,9 +2443,11 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Research estimate was 15 g protein; 3 eggs + 100 g raejuusto give ~38 g."
+    ]
   },
   {
     "url": "https://yhteishyva.fi/reseptit/raejuusto-banaaniletut/1y1NvYda7Rrqx8mMZqcPSE",
@@ -2451,9 +2457,11 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Source says 20 g protein/serving (79 g total), impossible from 2 eggs + 200 g raejuusto + oats (~44 g total). Recomputed: 11 g. Meals changed from aamiainen+lounas to aamupala+iltapala."
+    ]
   },
   {
     "url": "https://www.valio.fi/reseptit/raejuustobagelit/",
@@ -2463,9 +2471,11 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Research carbs (4 g) were wrong; 2 dl flour over 4 bagels gives ~23 g."
+    ]
   },
   {
     "url": "https://www.valio.fi/reseptit/proteiinismoothie/",
@@ -2475,7 +2485,7 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -2487,7 +2497,7 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -2511,7 +2521,7 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -2751,7 +2761,7 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "text",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -3099,9 +3109,11 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Package sizes not given in source; nutrition assumes 700 g potato mix and 180 g tofu."
+    ]
   },
   {
     "url": "https://www.kotikokki.net/reseptit/nayta/545455/Linssi-Kikherne%20py%C3%B6ryk%C3%A4t/",
@@ -3111,7 +3123,7 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "text",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -3123,9 +3135,11 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Source says 19 g protein/serving (115 g total); ingredients give ~69 g total → 12 g. Sweet dish: meals changed from lounas+päivällinen to jälkiruoka+iltapala."
+    ]
   },
   {
     "url": "https://www.valio.fi/reseptit/nyhtokaurakastike/",
@@ -3135,7 +3149,7 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -3375,7 +3389,7 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -3387,7 +3401,7 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -3663,7 +3677,7 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -3675,7 +3689,7 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "text",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -3687,7 +3701,7 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -3699,7 +3713,7 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "text",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -3711,7 +3725,7 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },

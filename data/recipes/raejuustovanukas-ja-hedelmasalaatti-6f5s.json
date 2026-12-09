@@ -1,0 +1,142 @@
+{
+  "id": "raejuustovanukas-ja-hedelmasalaatti-6f5s",
+  "title": "Raejuustovanukas ja sitrussalaatti",
+  "source": {
+    "name": "Yhteishyvä",
+    "url": "https://yhteishyva.fi/reseptit/raejuustovanukas-ja-hedelmasalaatti/4OmQ5YUWTTOcaxgZIjFmb7"
+  },
+  "image": null,
+  "mealTypes": [
+    "jalkiruoka",
+    "iltapala"
+  ],
+  "tags": [
+    "välipala"
+  ],
+  "vegan": false,
+  "preWorkout": false,
+  "totalTimeMin": 20,
+  "servings": 6,
+  "proteinPerServingG": 14,
+  "carbsPerServingG": 20,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "400 g",
+      "name": "raejuustoa (2 %)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "4 dl",
+      "name": "kevytmaitoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "2 rkl",
+      "name": "maissitärkkelystä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1",
+      "name": "kananmuna",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "1 rkl",
+      "name": "sokeria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "2 tl",
+      "name": "vaniljasokeria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "2",
+      "name": "appelsiinia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "1",
+      "name": "greippi",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "1",
+      "name": "lime",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "1 rkl",
+      "name": "juoksevaa hunajaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Valuta raejuusto siivilässä.",
+    "Vatkaa maito, maissitärkkelys ja kananmuna kattilassa. Kuumenna koko ajan sekoittaen, kunnes seos pulpahtaa, ja nosta pois levyltä.",
+    "Sekoita joukkoon sokeri ja vaniljasokeri ja jäähdytä kattila kylmässä vesihauteessa.",
+    "Sekoita raejuusto jäähtyneeseen vanukkaaseen.",
+    "Kuori appelsiinit ja greippi veitsellä, irrota lohkot kalvoista ja pilko ne kulhoon. Lisää 2 tl raastettua limen kuorta, limen mehu ja hunaja.",
+    "Tarjoa vanukas sitrussalaatin kanssa."
+  ],
+  "notes": "",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:27:55Z",
+  "updatedAt": "2026-12-09T19:27:55Z"
+}

@@ -1,0 +1,88 @@
+{
+  "id": "mansikkarahka-qkoo",
+  "title": "Mansikkarahka",
+  "source": {
+    "name": "Yhteishyvä",
+    "url": "https://yhteishyva.fi/reseptit/mansikkarahka/1m1vLnCSpEhn7sdvvN168r"
+  },
+  "image": null,
+  "mealTypes": [
+    "jalkiruoka"
+  ],
+  "tags": [
+    "nopea"
+  ],
+  "vegan": false,
+  "preWorkout": false,
+  "totalTimeMin": 15,
+  "servings": 4,
+  "proteinPerServingG": 8,
+  "carbsPerServingG": 15,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "250 g",
+      "name": "mansikoita (tuoreita tai pakaste)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "2 dl",
+      "name": "vispikermaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "2 rkl",
+      "name": "sokeria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1 tl",
+      "name": "vaniljasokeria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "250 g",
+      "name": "maitorahkaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Perkaa ja paloittele mansikat. Pakastemansikat kannattaa paloitella hieman sulaneina.",
+    "Vatkaa kerma ja sokerit vaahdoksi.",
+    "Sekoita rahka ja mansikat ja kääntele kermavaahto joukkoon."
+  ],
+  "notes": "",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:27:55Z",
+  "updatedAt": "2026-12-09T19:27:55Z"
+}

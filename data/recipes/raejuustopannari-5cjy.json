@@ -1,0 +1,121 @@
+{
+  "id": "raejuustopannari-5cjy",
+  "title": "Raejuustopannari",
+  "source": {
+    "name": "Valio",
+    "url": "https://www.valio.fi/reseptit/raejuustopannari/"
+  },
+  "image": null,
+  "mealTypes": [
+    "aamupala",
+    "iltapala"
+  ],
+  "tags": [
+    "uuniruoka",
+    "välipala"
+  ],
+  "vegan": false,
+  "preWorkout": false,
+  "totalTimeMin": 50,
+  "servings": 4,
+  "proteinPerServingG": 15,
+  "carbsPerServingG": 25,
+  "nutritionEstimated": true,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "3 dl",
+      "name": "maitoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "2",
+      "name": "kananmunaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "200 g",
+      "name": "raejuustoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "¼ tl",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "1 rkl",
+      "name": "sokeria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "1 tl",
+      "name": "vaniljasokeria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "1,5 dl",
+      "name": "vehnäjauhoja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "",
+      "name": "vaniljakastiketta ja hilloa tarjoiluun",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Kuumenna uuni 200 asteeseen ja voitele uuni- tai piirakkavuoka.",
+    "Sekoita kaikki pannarin ainekset kulhossa ja kaada seos vuokaan.",
+    "Paista noin 40 minuuttia, kunnes pannari on hyytynyt ja pinta ruskistunut.",
+    "Tarjoa lämpimänä vaniljakastikkeen ja hillon kanssa."
+  ],
+  "notes": "Ravintoarvot ilman vaniljakastiketta ja hilloa.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:27:55Z",
+  "updatedAt": "2026-12-09T19:27:55Z"
+}

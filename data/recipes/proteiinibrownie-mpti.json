@@ -1,0 +1,91 @@
+{
+  "id": "proteiinibrownie-mpti",
+  "title": "Nopea proteiinibrownie",
+  "source": {
+    "name": "Myprotein",
+    "url": "https://www.myprotein.fi/blog/ruokaohjeet/3-aineksen-brownie"
+  },
+  "image": null,
+  "mealTypes": [
+    "jalkiruoka",
+    "iltapala"
+  ],
+  "tags": [
+    "nopea",
+    "välipala"
+  ],
+  "vegan": false,
+  "preWorkout": false,
+  "totalTimeMin": 15,
+  "servings": 1,
+  "proteinPerServingG": 11,
+  "carbsPerServingG": 11,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "1 rkl",
+      "name": "vehnäjauhoja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "ripaus",
+      "name": "leivinjauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "1",
+      "name": "kananmuna",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1 rkl",
+      "name": "proteiinisuklaalevitettä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "",
+      "name": "öljyä vuoan voiteluun",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Kuumenna uuni 180 asteeseen ja voitele pieni vuoka öljyllä.",
+    "Vatkaa kaikki ainekset haarukalla kulhossa sekaisin.",
+    "Kaada taikina vuokaan ja paista noin 10 minuuttia.",
+    "Anna jäähtyä muutama minuutti ennen syömistä."
+  ],
+  "notes": "",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:27:55Z",
+  "updatedAt": "2026-12-09T19:27:55Z"
+}

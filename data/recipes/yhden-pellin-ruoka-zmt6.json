@@ -1,0 +1,132 @@
+{
+  "id": "yhden-pellin-ruoka-zmt6",
+  "title": "Yhden pellin ruoka kikherneillä",
+  "source": {
+    "name": "Vegaanihaaste",
+    "url": "https://vegaanihaaste.fi/reseptit/yhden-pellin-ruoka/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [
+    "uuniruoka"
+  ],
+  "vegan": true,
+  "preWorkout": false,
+  "totalTimeMin": 45,
+  "servings": 4,
+  "proteinPerServingG": 13,
+  "carbsPerServingG": 53,
+  "nutritionEstimated": true,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "6–8",
+      "name": "perunaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "",
+      "name": "rypsiöljyä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "",
+      "name": "suolaa ja mustapippuria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1 tlk",
+      "name": "artisokansydämiä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "½ rs",
+      "name": "kirsikkatomaatteja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "1",
+      "name": "punainen paprika",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "1",
+      "name": "parsakaali",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "1 tlk",
+      "name": "kikherneitä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "1 tl",
+      "name": "broilermaustetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Kuumenna uuni 225 asteeseen.",
+    "Kuori ja lohko perunat leivinpaperilla vuoratulle pellille. Pirskottele päälle öljyä ja mausta suolalla ja pippurilla.",
+    "Paista perunoita 10–15 minuuttia.",
+    "Valuta ja halkaise artisokat, halkaise tomaatit ja pilko paprika ja parsakaali suupaloiksi. Valuta kikherneet.",
+    "Käännä perunat ja lisää muut ainekset pellille. Pirskottele päälle öljyä, mausta kikherneet broilermausteella ja kasvikset suolalla ja pippurilla.",
+    "Paista vielä noin 15 minuuttia, kunnes perunat ovat kypsiä ja rapeita."
+  ],
+  "notes": "Sopii esimerkiksi raastesalaatin, hummuksen tai sitruunalla maustetun kaurafraichen kanssa. Kasviksia voi vaihtaa sesongin mukaan.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:27:55Z",
+  "updatedAt": "2026-12-09T19:27:55Z"
+}

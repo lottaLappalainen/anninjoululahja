@@ -1,0 +1,80 @@
+{
+  "id": "marjainen-raejuustorahka-vvdw",
+  "title": "Marjainen raejuustorahka",
+  "source": {
+    "name": "Kotikokki",
+    "url": "https://www.kotikokki.net/reseptit/nayta/154750/Marjainen%20raejuustorahka/"
+  },
+  "image": null,
+  "mealTypes": [
+    "jalkiruoka",
+    "iltapala"
+  ],
+  "tags": [
+    "välipala"
+  ],
+  "vegan": false,
+  "preWorkout": false,
+  "totalTimeMin": 10,
+  "servings": 5,
+  "proteinPerServingG": 11,
+  "carbsPerServingG": 14,
+  "nutritionEstimated": true,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "200 g",
+      "name": "rasvatonta raejuustoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "250 g",
+      "name": "maitorahkaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "200 g",
+      "name": "pakastemarjoja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "½ dl",
+      "name": "sokeria",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Sulata marjat huoneenlämmössä.",
+    "Sekoita rahka, sokeri ja raejuusto.",
+    "Lisää marjat ja sekoita tasaiseksi.",
+    "Anna vetäytyä jääkaapissa muutama tunti ennen tarjoilua."
+  ],
+  "notes": "Rahka maistuu parhaalta, kun se saa vetäytyä jääkaapissa muutaman tunnin.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:27:55Z",
+  "updatedAt": "2026-12-09T19:27:55Z"
+}

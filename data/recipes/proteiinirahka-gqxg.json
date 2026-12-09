@@ -1,0 +1,68 @@
+{
+  "id": "proteiinirahka-gqxg",
+  "title": "Ananas-banaanirahka",
+  "source": {
+    "name": "Kotikokki",
+    "url": "https://www.kotikokki.net/reseptit/nayta/513420/Proteiini%20rahka/"
+  },
+  "image": null,
+  "mealTypes": [
+    "iltapala"
+  ],
+  "tags": [
+    "nopea",
+    "välipala"
+  ],
+  "vegan": false,
+  "preWorkout": true,
+  "totalTimeMin": 5,
+  "servings": 1,
+  "proteinPerServingG": 30,
+  "carbsPerServingG": 64,
+  "nutritionEstimated": true,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "1",
+      "name": "banaani",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "1 tlk (227 g)",
+      "name": "ananaspaloja mehussa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "250 g",
+      "name": "rasvatonta maitorahkaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Pilko banaani kulhoon.",
+    "Lisää ananaspalat ja rahka ja sekoita."
+  ],
+  "notes": "",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:27:55Z",
+  "updatedAt": "2026-12-09T19:27:55Z"
+}

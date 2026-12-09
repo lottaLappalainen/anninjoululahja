@@ -1,0 +1,99 @@
+{
+  "id": "proteiinipatukat-cqto",
+  "title": "Maapähkinävoi-proteiinipatukat",
+  "source": {
+    "name": "Kotikokki",
+    "url": "https://www.kotikokki.net/reseptit/nayta/59540/Proteiinipatukat/"
+  },
+  "image": null,
+  "mealTypes": [
+    "iltapala"
+  ],
+  "tags": [
+    "välipala"
+  ],
+  "vegan": false,
+  "preWorkout": false,
+  "totalTimeMin": 15,
+  "servings": 4,
+  "proteinPerServingG": 13,
+  "carbsPerServingG": 8,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "1 dl",
+      "name": "sokeroimatonta maapähkinävoita",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "1 dl",
+      "name": "heraproteiinijauhetta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "1–2 tl",
+      "name": "makeutusainetta (jauhe)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "2 rkl",
+      "name": "kaakaojauhetta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "½ dl",
+      "name": "kaurahiutaleita",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "1–2 rkl",
+      "name": "vettä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Lämmitä maapähkinävoita hetki mikrossa, kunnes se on juoksevaa.",
+    "Sekoita kuivat aineet keskenään ja sekoita ne maapähkinävoihin.",
+    "Lisää vettä vain sen verran, että massa pysyy koossa.",
+    "Muotoile massasta neljä tiivistä patukkaa ja säilytä ne jääkaapissa kannellisessa rasiassa."
+  ],
+  "notes": "Annos on yksi patukka. Patukat maistuvat parhaimmilta seuraavana päivänä jääkaappikylminä.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:27:55Z",
+  "updatedAt": "2026-12-09T19:27:55Z"
+}

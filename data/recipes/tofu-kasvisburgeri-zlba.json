@@ -1,0 +1,160 @@
+{
+  "id": "tofu-kasvisburgeri-zlba",
+  "title": "Tofu-kasvisburgeri",
+  "source": {
+    "name": "Yhteishyvä",
+    "url": "https://yhteishyva.fi/reseptit/tofu-kasvisburgeri/recipe-4154"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [],
+  "vegan": false,
+  "preWorkout": false,
+  "totalTimeMin": 50,
+  "servings": 4,
+  "proteinPerServingG": 11,
+  "carbsPerServingG": 18,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "4",
+      "name": "sämpylää",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "1 pkt",
+      "name": "maustamatonta tofua",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "1",
+      "name": "limetin mehu",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "2 rkl",
+      "name": "rypsiöljyä (marinadiin)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "2 rkl",
+      "name": "soijakastiketta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "1",
+      "name": "munakoiso",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "1",
+      "name": "suippopaprika",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "2–3 rkl",
+      "name": "rypsiöljyä paistamiseen",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "",
+      "name": "jääsalaattia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "2 dl",
+      "name": "turkkilaista jogurttia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "½ dl",
+      "name": "tuoreita yrttejä silputtuna (basilika, persilja, tilli)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "",
+      "name": "suolaa, sokeria ja mustapippuria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Sekoita marinadiksi limetin mehu, öljy ja soija. Viipaloi tofu ja marinoi sitä vähintään puoli tuntia.",
+    "Viipaloi munakoiso ja paprika.",
+    "Paista tofu, munakoiso ja paprika öljyssä parilapannulla tai grillissä kauniin värisiksi. Mausta ripauksella suolaa, sokeria ja pippuria.",
+    "Sekoita kastikkeeksi jogurtti ja yrtit.",
+    "Halkaise sämpylät ja paahda ne pannulla.",
+    "Kokoa burgerit salaatista, kasviksista, tofusta ja kastikkeesta."
+  ],
+  "notes": "Tofun voi marinoida myös jääkaapissa pari tuntia. Vegaaninen versio: käytä kaurajogurttia ja tarkista sämpylöiden ainekset.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:27:55Z",
+  "updatedAt": "2026-12-09T19:27:55Z"
+}

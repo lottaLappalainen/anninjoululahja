@@ -1,0 +1,69 @@
+{
+  "id": "kaurainen-raejuustoherkku-mlmf",
+  "title": "Kaurainen raejuustoherkku",
+  "source": {
+    "name": "Valio",
+    "url": "https://www.valio.fi/reseptit/kaurainen-raejuustoherkku/"
+  },
+  "image": null,
+  "mealTypes": [
+    "iltapala"
+  ],
+  "tags": [
+    "nopea",
+    "välipala"
+  ],
+  "vegan": false,
+  "preWorkout": false,
+  "totalTimeMin": 5,
+  "servings": 2,
+  "proteinPerServingG": 13,
+  "carbsPerServingG": 18,
+  "nutritionEstimated": true,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "2 dl",
+      "name": "mustikka-vadelmakeittoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "200 g",
+      "name": "raejuustoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "2–3 rkl",
+      "name": "kaurakeksimuruja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Kaada marjakeitto kahteen kulhoon.",
+    "Lusikoi raejuusto keiton päälle.",
+    "Ripottele pinnalle kaurakeksimuruja."
+  ],
+  "notes": "",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:27:55Z",
+  "updatedAt": "2026-12-09T19:27:55Z"
+}

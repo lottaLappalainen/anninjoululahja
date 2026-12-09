@@ -1,0 +1,109 @@
+{
+  "id": "pina-colada-proteiinismoothie-hplt",
+  "title": "Piña colada -proteiinismoothie",
+  "source": {
+    "name": "Valio",
+    "url": "https://www.valio.fi/reseptit/pina-colada-proteiinismoothie/"
+  },
+  "image": null,
+  "mealTypes": [
+    "aamupala",
+    "iltapala"
+  ],
+  "tags": [
+    "nopea",
+    "välipala"
+  ],
+  "vegan": false,
+  "preWorkout": false,
+  "totalTimeMin": 10,
+  "servings": 2,
+  "proteinPerServingG": 12,
+  "carbsPerServingG": 28,
+  "nutritionEstimated": true,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "1 tlk (227 g)",
+      "name": "ananasta (liemineen)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "½",
+      "name": "banaani",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "175 g",
+      "name": "vaniljanmakuista proteiinirahkaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1 dl",
+      "name": "kookosmaitoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "1 tl",
+      "name": "kurkumaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "1 cm",
+      "name": "inkivääriä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "",
+      "name": "jääpaloja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Laita kaikki ainekset tehosekoittimeen, ananas liemineen.",
+    "Soseuta tasaiseksi ja nauti heti."
+  ],
+  "notes": "Säilykeananaksen sijaan voi käyttää tuoretta ananasta ja tilkan vettä.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:27:55Z",
+  "updatedAt": "2026-12-09T19:27:55Z"
+}

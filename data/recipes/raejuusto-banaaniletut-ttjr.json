@@ -1,0 +1,111 @@
+{
+  "id": "raejuusto-banaaniletut-ttjr",
+  "title": "Raejuusto-banaaniletut",
+  "source": {
+    "name": "Yhteishyvä",
+    "url": "https://yhteishyva.fi/reseptit/raejuusto-banaaniletut/1y1NvYda7Rrqx8mMZqcPSE"
+  },
+  "image": null,
+  "mealTypes": [
+    "aamupala",
+    "iltapala"
+  ],
+  "tags": [
+    "välipala"
+  ],
+  "vegan": false,
+  "preWorkout": false,
+  "totalTimeMin": 45,
+  "servings": 4,
+  "proteinPerServingG": 11,
+  "carbsPerServingG": 20,
+  "nutritionEstimated": true,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "2",
+      "name": "banaania",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "2",
+      "name": "kananmunaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "200 g",
+      "name": "raejuustoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1 dl",
+      "name": "kaurahiutaleita",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "1 rkl",
+      "name": "rypsiöljyä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "",
+      "name": "öljyä tai margariinia paistamiseen",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "",
+      "name": "pensasmustikoita tarjoiluun",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Kuori banaanit ja soseuta kaikki taikinan ainekset sauvasekoittimella tasaiseksi.",
+    "Kuumenna lettupannu ja voitele kolot kevyesti rasvalla.",
+    "Nostele jokaiseen koloon ruokalusikallinen taikinaa ja paista keskilämmöllä noin 3 minuuttia.",
+    "Kun pinta on hyytynyt, käännä letut ja paista vielä pari minuuttia. Paista loput taikinasta samoin.",
+    "Tarjoa mustikoiden kanssa."
+  ],
+  "notes": "",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-09T19:27:55Z",
+  "updatedAt": "2026-12-09T19:27:55Z"
+}
