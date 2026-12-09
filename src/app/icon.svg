@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe3f0"/>
+      <stop offset="1" stop-color="#ff9fcb"/>
+    </linearGradient>
+    <radialGradient id="bell" cx="50%" cy="30%" r="70%">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.98"/>
+      <stop offset="0.45" stop-color="#ffeaf5"/>
+      <stop offset="1" stop-color="#ffb6da"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#sea)"/>
+  <g fill="#fff" opacity="0.55">
+    <circle cx="92" cy="380" r="16"/>
+    <circle cx="124" cy="430" r="9"/>
+    <circle cx="420" cy="140" r="12"/>
+    <circle cx="438" cy="330" r="7"/>
+  </g>
+  <g transform="translate(118.5 41.0) scale(2.75)">
+    <g fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" opacity="0.9">
+      <path d="M26 58c-6 18 8 30 0 48s6 26 2 38"/>
+      <path d="M42 60c-4 20 8 32 2 52"/>
+      <path d="M58 60c4 20-8 32-2 52"/>
+      <path d="M74 58c6 18-8 30 0 48s-6 26-2 38"/>
+    </g>
+    <path d="M8 58C8 24 28 6 50 6s42 18 42 52c-8-5-14 4-21 0-7 5-14 5-21 0-7 5-14 5-21 0-7 4-13-5-21 0Z" fill="url(#bell)" stroke="#f58fc0" stroke-width="1.6" stroke-linejoin="round"/>
+    <ellipse cx="34" cy="24" rx="9" ry="5" fill="#fff" opacity="0.8" transform="rotate(-25 34 24)"/>
+    <circle cx="40" cy="40" r="3.2" fill="#5c2134"/>
+    <circle cx="60" cy="40" r="3.2" fill="#5c2134"/>
+    <path d="M45 46q5 4 10 0" stroke="#5c2134" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    <circle cx="33" cy="46" r="4" fill="#ff7fbd" opacity="0.55"/>
+    <circle cx="67" cy="46" r="4" fill="#ff7fbd" opacity="0.55"/>
+  </g>
+</svg>

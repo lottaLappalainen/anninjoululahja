@@ -56,6 +56,9 @@ export function PhotoField({
     abort.current = controller;
     setStatus({ kind: "uploading", percent: 0 });
     let timedOut = false;
+    // The Blob client throttles progress events and sends its last "100 %" ~100 ms after
+    // the upload has finished; without this flag that late event marks the photo busy again.
+    let finished = false;
     const timer = setTimeout(() => {
       timedOut = true;
       controller.abort();
@@ -69,13 +72,17 @@ export function PhotoField({
           handleUploadUrl: "/api/upload",
           contentType: photo.contentType,
           abortSignal: controller.signal,
-          onUploadProgress: ({ percentage }) =>
-            setStatus({ kind: "uploading", percent: Math.round(percentage) }),
+          onUploadProgress: ({ percentage }) => {
+            if (!finished)
+              setStatus({ kind: "uploading", percent: Math.round(percentage) });
+          },
         },
       );
+      finished = true;
       onChange(result.url);
       setStatus({ kind: "idle" });
     } catch {
+      finished = true;
       setStatus({ kind: "idle" });
       // Aborted by the user (new photo picked, photo removed, form closed): no message.
       if (controller.signal.aborted && !timedOut) return;

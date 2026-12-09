@@ -14,6 +14,9 @@ import { expect, test, type Page } from "@playwright/test";
  */
 
 test.describe.configure({ mode: "serial" });
+// Headless WebKit on Windows draws the animated ocean without a GPU, which made the edit
+// form take 4–9 s to appear after "Muokkaa" (0.85 s with motion off). Photos don't need it.
+test.use({ reducedMotion: "reduce" });
 test.skip(
   !process.env.E2E_FAKE_BLOB,
   "Needs a build with NEXT_PUBLIC_VERCEL_BLOB_API_URL=http://localhost:3199",
@@ -215,7 +218,10 @@ test("replace, then remove the photo", async ({ page }) => {
   await page.getByRole("searchbox", { name: "Hae reseptejä" }).fill(TITLE);
   await page.getByRole("link", { name: new RegExp(TITLE) }).click();
   await page.getByRole("link", { name: "Muokkaa" }).click();
-  await expect(page.getByRole("button", { name: "Vaihda kuva" })).toBeVisible();
+  // The edit form streams in after a skeleton; slow in software-rendered WebKit.
+  await expect(page.getByRole("button", { name: "Vaihda kuva" })).toBeVisible({
+    timeout: 15_000,
+  });
 
   await choosePhoto(page, 180);
   await expect(page.getByRole("button", { name: "Tallenna" })).toBeEnabled();

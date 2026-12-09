@@ -21,6 +21,12 @@ const nunito = Nunito({
 export const metadata: Metadata = {
   title: "Reseptit",
   description: "Omat reseptit, ostoslistat ja kokkausmuistiinpanot.",
+  // Home-screen app on iPhone: full screen, short name under the icon. "default" keeps
+  // dark status-bar text on the pink theme colour (the light sea is too pale for white text).
+  appleWebApp: { capable: true, title: "Reseptit", statusBarStyle: "default" },
+  formatDetection: { telephone: false },
+  // Next writes only the newer `mobile-web-app-capable`; iOS before 16.4 needs this one.
+  other: { "apple-mobile-web-app-capable": "yes" },
   // Anyone with the link can edit, so the app must never show up in search results.
   robots: {
     index: false,
