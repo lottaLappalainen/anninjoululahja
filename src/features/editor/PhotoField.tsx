@@ -40,7 +40,18 @@ export function PhotoField({
   const abort = useRef<AbortController | null>(null);
   const [status, setStatus] = useState<Status>({ kind: "idle" });
   const [preview, setPreview] = useState<string | null>(null);
-  const { show } = useToast();
+  const { show, dismiss } = useToast();
+  // The upload error toast's "Yritä uudelleen" uploads into this form; once the form has
+  // left the screen it would only leave an unused photo in storage, so it closes then.
+  // Every such toast is remembered, since two failed uploads can show two at once.
+  const errorToasts = useRef(new Set<number>());
+  useEffect(() => {
+    const ids = errorToasts.current;
+    return () => {
+      ids.forEach(dismiss);
+      ids.clear();
+    };
+  }, [dismiss]);
   const busy = status.kind !== "idle";
 
   useEffect(() => onBusyChange(busy), [busy, onBusyChange]);
@@ -87,16 +98,18 @@ export function PhotoField({
       // Aborted by the user (new photo picked, photo removed, form closed): no message.
       if (controller.signal.aborted && !timedOut) return;
       setPreview(null);
-      show({
-        tone: "error",
-        message: navigator.onLine
-          ? "Kuvan lataus ei onnistunut."
-          : "Kuvan lataus ei onnistunut. Tarkista nettiyhteys.",
-        onRetry: () => {
-          setPreview(URL.createObjectURL(photo.blob));
-          void send(photo);
-        },
-      });
+      errorToasts.current.add(
+        show({
+          tone: "error",
+          message: navigator.onLine
+            ? "Kuvan lataus ei onnistunut."
+            : "Kuvan lataus ei onnistunut. Tarkista nettiyhteys.",
+          onRetry: () => {
+            setPreview(URL.createObjectURL(photo.blob));
+            void send(photo);
+          },
+        }),
+      );
     } finally {
       clearTimeout(timer);
       if (abort.current === controller) abort.current = null;

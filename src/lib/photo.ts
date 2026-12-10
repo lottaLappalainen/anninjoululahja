@@ -45,15 +45,21 @@ export function photoPathname(
 }
 
 /**
- * Photos that are no longer used after a save: the old photo when it was replaced or
- * removed, or the photo of a deleted recipe (`after` = null). Only our own Blob photo
- * URLs are ever returned, so nothing else can be deleted.
+ * Photos that a save leaves unused: used by some recipe in the document before the save
+ * and by none after it (replaced, removed, or the recipe was deleted). Works on the whole
+ * documents the save read and wrote, so a photo another recipe still shows is never
+ * picked, and nothing depends on a cached copy. Only our own Blob photo URLs are ever
+ * returned, so nothing else can be deleted.
  */
-export function unusedPhotos(
-  before: Pick<Recipe, "image"> | null,
-  after: Pick<Recipe, "image"> | null,
+export function photosNoLongerUsed(
+  before: { recipes: Pick<Recipe, "image">[] },
+  after: { recipes: Pick<Recipe, "image">[] },
 ): string[] {
-  const old = before?.image ?? null;
-  if (!old || old === (after?.image ?? null)) return [];
-  return IMAGE_URL_PATTERN.test(old) ? [old] : [];
+  const stillUsed = new Set(after.recipes.map((r) => r.image));
+  const unused = new Set<string>();
+  for (const { image } of before.recipes) {
+    if (image && !stillUsed.has(image) && IMAGE_URL_PATTERN.test(image))
+      unused.add(image);
+  }
+  return [...unused];
 }

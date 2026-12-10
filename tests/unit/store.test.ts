@@ -195,3 +195,70 @@ describe("planImport", () => {
     expect(plan.added).toHaveLength(1);
   });
 });
+
+describe("pruning failures", () => {
+  it("still reports the save as done when deleting old versions fails", async () => {
+    const local = createLocalStorage(dir);
+    const storage = {
+      ...local,
+      deleteVersions: async () => {
+        throw new Error("Blob delete timed out");
+      },
+    };
+    const errors: unknown[] = [];
+    const original = console.error;
+    console.error = (...args: unknown[]) => void errors.push(args);
+    try {
+      const result = await commit(storage, [
+        { type: "upsertRecipe", recipe: makeRecipe({ id: "uusi-abcd" }) },
+      ]);
+      expect(result.ok).toBe(true);
+    } finally {
+      console.error = original;
+    }
+    const doc = await readLatestDocument(local);
+    expect(doc.recipes.map((r) => r.id)).toEqual(["uusi-abcd"]);
+    expect(errors).toHaveLength(1);
+  });
+});
+
+describe("photos a save leaves unused", () => {
+  const photo = (name: string) =>
+    `https://abc123.public.blob.vercel-storage.com/images/${name}.webp`;
+
+  it("come from the saved documents, and shared photos are kept", async () => {
+    const storage = createLocalStorage(dir);
+    const shared = photo("yhteinen-x1");
+    const own = photo("oma-x2");
+    await writeDocument(storage, {
+      version: 1,
+      updatedAt: "2026-12-01T10:00:00.000Z",
+      recipes: [
+        makeRecipe({ id: "eka-aaaa", image: own }),
+        makeRecipe({ id: "toka-bbbb", image: shared }),
+        makeRecipe({ id: "kolmas-cccc", image: shared }),
+      ],
+    });
+
+    // Replacing a photo frees the old one.
+    const replaced = await commit(storage, [
+      {
+        type: "upsertRecipe",
+        recipe: makeRecipe({ id: "eka-aaaa", image: photo("uusi-x3") }),
+      },
+    ]);
+    expect(replaced.ok && replaced.unusedPhotos).toEqual([own]);
+
+    // Deleting a recipe whose photo another recipe also shows frees nothing.
+    const deleted = await commit(storage, [
+      { type: "deleteRecipe", id: "toka-bbbb" },
+    ]);
+    expect(deleted.ok && deleted.unusedPhotos).toEqual([]);
+
+    // Changes that don't touch photos free nothing.
+    const cooked = await commit(storage, [
+      { type: "setCooked", id: "kolmas-cccc", cooked: true },
+    ]);
+    expect(cooked.ok && cooked.unusedPhotos).toEqual([]);
+  });
+});

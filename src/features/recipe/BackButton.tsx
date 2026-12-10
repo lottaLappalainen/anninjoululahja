@@ -15,7 +15,8 @@ export function markOpenedFromList(id: string) {
   }
 }
 
-function openedFromList(id: string): boolean {
+/** True when the recipe page for `id` was opened from the list (so the list is behind it). */
+export function openedFromList(id: string): boolean {
   try {
     return sessionStorage.getItem(KEY) === id;
   } catch {

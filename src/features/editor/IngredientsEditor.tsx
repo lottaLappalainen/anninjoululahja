@@ -57,9 +57,9 @@ export function IngredientsEditor() {
     <div className="flex flex-col gap-3">
       <div
         aria-hidden="true"
-        className="flex gap-2 pl-9 text-sm font-bold text-soft"
+        className="flex gap-1.5 pl-10 text-sm font-bold text-soft"
       >
-        <span className="w-[86px] flex-none">Määrä</span>
+        <span className="w-[72px] flex-none sm:w-[86px]">Määrä</span>
         <span>Aines</span>
       </div>
       {/* Reduce Motion: rows still follow the finger, but others jump instead of gliding. */}
@@ -166,17 +166,20 @@ function IngredientRow({
           aria-label={`Määrä, rivi ${index + 1}`}
           placeholder="200 g"
           enterKeyHint="next"
-          className={cn(textControl, "min-h-12 w-[86px] flex-none px-2.5")}
+          className={cn(
+            textControl,
+            "min-h-12 w-[72px] flex-none px-2.5 sm:w-[86px]",
+          )}
           {...register(`ingredients.${index}.amount`)}
         />
         <div className="min-w-0 flex-1">
           <input
             aria-label={`Aines, rivi ${index + 1}`}
             aria-invalid={errors?.name ? true : undefined}
-            placeholder={index === 0 ? "tofua" : ""}
+            placeholder={index === 0 ? "tofua" : "aines"}
             enterKeyHint={isLast ? "enter" : "next"}
             onKeyDown={onNameKeyDown}
-            className={cn(textControl, "min-h-12")}
+            className={cn(textControl, "min-h-12 w-full px-3.5")}
             {...register(`ingredients.${index}.name`)}
           />
         </div>

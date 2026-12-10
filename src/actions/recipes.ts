@@ -4,10 +4,9 @@ import { headers } from "next/headers";
 import { after } from "next/server";
 import { guardedSave, type SaveResult } from "@/lib/guardedSave";
 import type { Rating } from "@/lib/mutations";
-import { unusedPhotos } from "@/lib/photo";
 import { clientIp, writeRateLimiter } from "@/lib/rateLimit";
-import { applyMutation, getRecipe } from "@/lib/recipes";
-import type { Recipe, RecipeInput } from "@/lib/schema";
+import { applyMutation } from "@/lib/recipes";
+import type { RecipeInput } from "@/lib/schema";
 import { getStorage } from "@/lib/storage";
 
 /*
@@ -15,23 +14,30 @@ import { getStorage } from "@/lib/storage";
  * the values are untrusted and validated again in guardedSave.
  */
 
+/**
+ * Validates and saves one change, then deletes the photos that save left unused (replaced,
+ * removed, or the recipe was deleted). The save works them out from the document it read
+ * and the one it wrote, inside the save lock, so a cached copy can never decide which
+ * photo goes, and a photo another recipe still shows is kept.
+ */
 async function run(mutation: unknown): Promise<SaveResult> {
   const ip = clientIp(await headers());
-  return guardedSave(mutation, ip, {
+  let unused: string[] = [];
+  const result = await guardedSave(mutation, ip, {
     limiter: writeRateLimiter(),
-    apply: applyMutation,
+    apply: async (m) => {
+      const saved = await applyMutation(m);
+      if (saved.ok) unused = saved.unusedPhotos;
+      return saved;
+    },
   });
-}
-
-/** The recipe as saved now, read before a change so its old photo is known. */
-async function current(id: unknown): Promise<Recipe | null> {
-  return typeof id === "string" ? getRecipe(id) : null;
+  if (result.ok) deletePhotosAfterResponse(unused);
+  return result;
 }
 
 /**
- * Deletes photos the saved recipes no longer use (replaced, removed, or the recipe was
- * deleted), after the response is sent. Decided with the user: deleted right away, so a
- * recipe restored from an older backup may come back without its photo.
+ * Deletes the given photos after the response is sent. Decided with the user: deleted
+ * right away, so a recipe restored from an older backup may come back without its photo.
  */
 function deletePhotosAfterResponse(urls: string[]) {
   if (urls.length === 0) return;
@@ -47,17 +53,11 @@ function deletePhotosAfterResponse(urls: string[]) {
 }
 
 export async function saveRecipe(recipe: RecipeInput): Promise<SaveResult> {
-  const before = await current(recipe?.id);
-  const result = await run({ type: "upsertRecipe", recipe });
-  if (result.ok) deletePhotosAfterResponse(unusedPhotos(before, result.recipe));
-  return result;
+  return run({ type: "upsertRecipe", recipe });
 }
 
 export async function deleteRecipe(id: string): Promise<SaveResult> {
-  const before = await current(id);
-  const result = await run({ type: "deleteRecipe", id });
-  if (result.ok) deletePhotosAfterResponse(unusedPhotos(before, null));
-  return result;
+  return run({ type: "deleteRecipe", id });
 }
 
 export async function setCooked(

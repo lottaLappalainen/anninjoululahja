@@ -208,6 +208,7 @@ describe("guarded save", () => {
     doc: makeDoc([]),
     recipe: null,
     version: { name: "v", uploadedAt: new Date() },
+    unusedPhotos: [],
   };
 
   it("saves a valid mutation", async () => {

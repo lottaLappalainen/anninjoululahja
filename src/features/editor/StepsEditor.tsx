@@ -34,7 +34,7 @@ export function StepsEditor() {
                   aria-invalid={error ? true : undefined}
                   rows={2}
                   placeholder={index === 0 ? "Mitä tehdään ensin?" : ""}
-                  className={`${textControl} [field-sizing:content] min-h-20 resize-y py-2.5 leading-normal`}
+                  className={`${textControl} [field-sizing:content] min-h-20 w-full resize-y px-3.5 py-2.5 leading-normal`}
                   {...register(`steps.${index}.text`)}
                 />
                 {error && (

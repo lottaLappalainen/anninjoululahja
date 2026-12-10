@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type RefObject } from "react";
 import type { UseFormReturn } from "react-hook-form";
 import {
   draftKey,
@@ -27,6 +27,19 @@ function writeDraft(key: string, draft: Draft) {
   }
 }
 
+function buildDraft(
+  form: UseFormReturn<RecipeFormValues>,
+  baseUpdatedAt: string | null,
+  newIdRef: RefObject<string | null>,
+): Draft {
+  return {
+    savedAt: new Date().toISOString(),
+    baseUpdatedAt,
+    values: form.getValues(),
+    newId: newIdRef.current,
+  };
+}
+
 export function clearDraft(recipeId: string | null) {
   try {
     localStorage.removeItem(draftKey(recipeId));
@@ -39,11 +52,14 @@ export function clearDraft(recipeId: string | null) {
  * Keeps unsaved form values in localStorage (one draft per recipe, "uusi" for a new one)
  * so they survive a reload or the app being closed. On open, a draft that differs from
  * the recipe is offered back; nothing is saved over it until the user has answered.
+ * `newIdRef` holds the new recipe's id once a save has been tried (see RecipeForm); it is kept
+ * in the draft and put back when the draft is restored.
  */
 export function useDraft(
   form: UseFormReturn<RecipeFormValues>,
   recipeId: string | null,
   baseUpdatedAt: string | null,
+  newIdRef: RefObject<string | null>,
 ) {
   const key = draftKey(recipeId);
   const [offer, setOffer] = useState<Draft | null>(null);
@@ -72,11 +88,7 @@ export function useDraft(
         clearDraft(recipeId);
         return;
       }
-      writeDraft(key, {
-        savedAt: new Date().toISOString(),
-        baseUpdatedAt,
-        values: form.getValues(),
-      });
+      writeDraft(key, buildDraft(form, baseUpdatedAt, newIdRef));
     };
     const sub = form.watch(() => {
       clearTimeout(timer);
@@ -99,14 +111,23 @@ export function useDraft(
       document.removeEventListener("visibilitychange", onVisibility);
       window.removeEventListener("pagehide", flush);
     };
-  }, [form, key, recipeId, baseUpdatedAt]);
+  }, [form, key, recipeId, baseUpdatedAt, newIdRef]);
 
   return {
     offer,
+    /**
+     * Writes the draft now instead of after the usual pause, when there is something
+     * unsaved: used as a save request goes out, so the draft holds the new recipe's id.
+     */
+    saveNow() {
+      if (!ready.current || !form.formState.isDirty) return;
+      writeDraft(key, buildDraft(form, baseUpdatedAt, newIdRef));
+    },
     /** The recipe was changed after the draft was started. */
     offerIsOlder: offer !== null && offer.baseUpdatedAt !== baseUpdatedAt,
     restore() {
       if (!offer || ready.current) return;
+      if (offer.newId !== null) newIdRef.current = offer.newId;
       form.reset(offer.values, { keepDefaultValues: true });
       setOffer(null);
       ready.current = true;

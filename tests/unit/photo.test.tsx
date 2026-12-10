@@ -8,7 +8,7 @@ import {
 } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { ToastProvider } from "@/components/ui";
-import { fitWithin, photoPathname, unusedPhotos } from "@/lib/photo";
+import { fitWithin, photoPathname, photosNoLongerUsed } from "@/lib/photo";
 import { toFormValues, toRecipeInput } from "@/lib/recipeForm";
 import { RecipeInput } from "@/lib/schema";
 import { isAllowedImagePath } from "@/lib/uploads";
@@ -51,20 +51,23 @@ describe("photo helpers", () => {
     );
   });
 
-  it("finds the photo a save leaves unused", () => {
+  it("finds the photos a save leaves unused", () => {
     const a = { image: `${BLOB}/a-x1.webp` };
     const b = { image: `${BLOB}/b-x2.webp` };
     const none = { image: null };
-    expect(unusedPhotos(a, b)).toEqual([a.image]); // replaced
-    expect(unusedPhotos(a, none)).toEqual([a.image]); // removed
-    expect(unusedPhotos(a, null)).toEqual([a.image]); // recipe deleted
-    expect(unusedPhotos(a, a)).toEqual([]); // unchanged
-    expect(unusedPhotos(none, b)).toEqual([]); // added
-    expect(unusedPhotos(null, b)).toEqual([]); // new recipe
+    const doc = (...recipes: { image: string | null }[]) => ({ recipes });
+    expect(photosNoLongerUsed(doc(a), doc(b))).toEqual([a.image]); // replaced
+    expect(photosNoLongerUsed(doc(a), doc(none))).toEqual([a.image]); // removed
+    expect(photosNoLongerUsed(doc(a, b), doc(b))).toEqual([a.image]); // deleted
+    expect(photosNoLongerUsed(doc(a), doc(a))).toEqual([]); // unchanged
+    expect(photosNoLongerUsed(doc(none), doc(b))).toEqual([]); // added
+    expect(photosNoLongerUsed(doc(), doc(b))).toEqual([]); // new recipe
+    // A photo another recipe still shows stays, even when this recipe drops it.
+    expect(photosNoLongerUsed(doc(a, a), doc(none, a))).toEqual([]);
     // Never anything outside our own Blob photos.
-    expect(unusedPhotos({ image: "https://example.com/x.webp" }, null)).toEqual(
-      [],
-    );
+    expect(
+      photosNoLongerUsed(doc({ image: "https://example.com/x.webp" }), doc()),
+    ).toEqual([]);
   });
 
   it("saves the photo chosen in the form", () => {

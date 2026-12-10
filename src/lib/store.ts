@@ -4,6 +4,7 @@ import {
   type Mutation,
   type MutationError,
 } from "./mutations";
+import { photosNoLongerUsed } from "./photo";
 import { emptyDocument, RecipesDocument, type Recipe } from "./schema";
 import type { Storage, VersionInfo } from "./storage/types";
 
@@ -27,6 +28,12 @@ export type CommitResult =
       doc: RecipesDocument;
       recipe: Recipe | null;
       version: VersionInfo;
+      /**
+       * Photos no recipe uses after this save, worked out from the document the save
+       * read and the one it wrote (so never from a cached copy). Empty for whole-document
+       * writes (seed, restore), which never delete photos.
+       */
+      unusedPhotos: string[];
     }
   | { ok: false; error: MutationError }
   | { ok: false; error: "invalid"; issues: z.core.$ZodIssue[] }
@@ -79,7 +86,13 @@ export function commit(
     const applied = applyMutationsTo(doc, mutations, now());
     if (!applied.ok) return applied;
     const saved = await saveDocument(storage, applied.doc);
-    return saved.ok ? { ...saved, recipe: applied.recipe } : saved;
+    return saved.ok
+      ? {
+          ...saved,
+          recipe: applied.recipe,
+          unusedPhotos: photosNoLongerUsed(doc, saved.doc),
+        }
+      : saved;
   });
 }
 
@@ -90,7 +103,7 @@ export function writeDocument(
 ): Promise<CommitResult> {
   return serialize(async () => {
     const saved = await saveDocument(storage, doc);
-    return saved.ok ? { ...saved, recipe: null } : saved;
+    return saved.ok ? { ...saved, recipe: null, unusedPhotos: [] } : saved;
   });
 }
 
@@ -107,7 +120,14 @@ async function saveDocument(storage: Storage, candidate: unknown) {
   if (bytes > MAX_DOCUMENT_BYTES)
     return { ok: false as const, error: "too_large" as const, bytes };
   const version = await storage.writeVersion(json);
-  await pruneVersions(storage);
+  // The save is done once the version is written. Pruning is housekeeping: if it fails,
+  // the next save prunes again, and the save must not be reported as failed (the browser
+  // would show an error and the cache would not be refreshed for a change that was saved).
+  try {
+    await pruneVersions(storage);
+  } catch (e) {
+    console.error("Vanhojen versioiden poisto epäonnistui", e);
+  }
   return { ok: true as const, doc: parsed.data, version };
 }
 

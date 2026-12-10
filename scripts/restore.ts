@@ -53,13 +53,25 @@ async function main() {
         `${String(i + 1).padStart(3)}. ${time(v.uploadedAt)}  ${details[i].padEnd(14)} ${v.name}${mark}`,
       );
     });
+    const flag = storage.kind === "blob" ? "--blob " : "";
     console.log(
-      `\nPalauta: npm run restore -- ${storage.kind === "blob" ? "--blob " : ""}<numero>`,
+      `\nPalauta: npm run restore -- ${flag}<nimi>  (esim. ${versions[1]?.name ?? versions[0].name})\n` +
+        `tai numerolla: npm run restore -- ${flag}<numero> (numerot siirtyvät, jos välillä tallennetaan)`,
     );
     return;
   }
 
-  const index = /^\d+$/.test(arg)
+  // A number is a position in today's list, which shifts by one with every save in
+  // between; a name always means the same version. So a number always asks first.
+  const byNumber = /^\d+$/.test(arg);
+  if (byNumber && process.argv.includes("--yes")) {
+    console.error(
+      "Numerolla palautettaessa vahvistus kysytään aina (numerot voivat siirtyä).\n" +
+        "Käytä --yes-lipun kanssa version nimeä: npm run restore",
+    );
+    process.exit(1);
+  }
+  const index = byNumber
     ? Number(arg) - 1
     : versions.findIndex((v) => v.name === arg);
   const target = versions[index];
@@ -77,7 +89,8 @@ async function main() {
   if (
     !(await confirmWrite(
       storage,
-      `${time(target.uploadedAt)} tallennettu versio palautetaan uusimmaksi`,
+      // Name and recipe count too, so a version that shifted in the list is noticed.
+      `${time(target.uploadedAt)} tallennettu versio (${await describe(storage, target)}, ${target.name}) palautetaan uusimmaksi`,
     ))
   ) {
     console.log("Peruttu: mitään ei muutettu.");
