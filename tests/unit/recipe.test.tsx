@@ -8,7 +8,7 @@ import {
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { ToastProvider } from "@/components/ui";
 import { PriceFact } from "@/features/recipe/PriceFact";
-import { NoInstructions } from "@/features/recipe/RecipeView";
+import { NoInstructions, Source } from "@/features/recipe/RecipeView";
 import { ShoppingList } from "@/features/recipe/ShoppingList";
 import { Steps } from "@/features/recipe/Steps";
 import {
@@ -277,5 +277,32 @@ describe("recipe without instructions", () => {
     render(<NoInstructions source={null} />);
     expect(screen.queryByRole("link")).toBeNull();
     expect(screen.getByText(/kohdasta Muokkaa/)).toBeTruthy();
+  });
+});
+
+describe("recipe source", () => {
+  const valio = { name: "Valio", url: "https://www.valio.fi/reseptit/puuro/" };
+
+  it("shows the source name and a button to the original recipe", () => {
+    render(<Source source={valio} />);
+    expect(screen.getByText("Lähde: Valio")).toBeTruthy();
+    const link = screen.getByRole("link", {
+      name: /Avaa alkuperäinen resepti/,
+    });
+    expect(link.getAttribute("href")).toBe(valio.url);
+    expect(link.getAttribute("target")).toBe("_blank");
+    expect(link.getAttribute("rel")).toContain("noopener");
+  });
+
+  it("shows only the name when the page already links to the original", () => {
+    render(<Source source={valio} showLink={false} />);
+    expect(screen.getByText("Lähde: Valio")).toBeTruthy();
+    expect(screen.queryByRole("link")).toBeNull();
+  });
+
+  it("shows only the name for an own recipe without a link", () => {
+    render(<Source source={{ name: "Oma resepti", url: null }} />);
+    expect(screen.getByText("Lähde: Oma resepti")).toBeTruthy();
+    expect(screen.queryByRole("link")).toBeNull();
   });
 });

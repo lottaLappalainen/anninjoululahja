@@ -26,6 +26,8 @@ export function RecipeView({ recipe }: { recipe: Recipe }) {
     K: !priceIsComplete(recipe, "K"),
     S: !priceIsComplete(recipe, "S"),
   };
+  const noInstructions =
+    recipe.ingredients.length === 0 && recipe.steps.length === 0;
 
   return (
     <main className="mx-auto flex w-full max-w-[520px] flex-1 flex-col pt-safe px-safe pb-[calc(16vh+48px)]">
@@ -78,9 +80,7 @@ export function RecipeView({ recipe }: { recipe: Recipe }) {
             }}
           />
 
-          {recipe.ingredients.length === 0 && recipe.steps.length === 0 && (
-            <NoInstructions source={recipe.source} />
-          )}
+          {noInstructions && <NoInstructions source={recipe.source} />}
 
           <Steps steps={recipe.steps} />
           {recipe.steps.length > 0 && <WakeLockToggle />}
@@ -96,7 +96,9 @@ export function RecipeView({ recipe }: { recipe: Recipe }) {
             </section>
           )}
 
-          {recipe.source && <Source source={recipe.source} />}
+          {recipe.source && (
+            <Source source={recipe.source} showLink={!noInstructions} />
+          )}
         </div>
       </article>
     </main>
@@ -206,22 +208,36 @@ export function NoInstructions({ source }: { source: Recipe["source"] }) {
   );
 }
 
-function Source({ source }: { source: NonNullable<Recipe["source"]> }) {
+/**
+ * Where the recipe comes from. With a link, a clear button to the original recipe,
+ * unless the page already shows one (NoInstructions), then just the name.
+ */
+export function Source({
+  source,
+  showLink = true,
+}: {
+  source: NonNullable<Recipe["source"]>;
+  showLink?: boolean;
+}) {
   return (
-    <p className="mt-8 text-sm font-semibold text-soft">
-      Lähde:{" "}
-      {source.url ? (
+    <section aria-label="Lähde" className="mt-8">
+      <p className="text-sm font-semibold text-soft">Lähde: {source.name}</p>
+      {showLink && source.url && (
         <a
           href={source.url}
           target="_blank"
           rel="noopener noreferrer"
-          className="underline decoration-line-strong underline-offset-3 hover:text-ink"
+          className={buttonClasses({
+            variant: "secondary",
+            fullWidth: true,
+            className: "mt-2",
+          })}
         >
-          {source.name}
+          Avaa alkuperäinen resepti
+          <Icon name="external" size={18} />
+          <span className="sr-only"> (avautuu uuteen välilehteen)</span>
         </a>
-      ) : (
-        source.name
       )}
-    </p>
+    </section>
   );
 }

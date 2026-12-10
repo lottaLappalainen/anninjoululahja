@@ -1021,10 +1021,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "full",
+    "stage": "skipped",
     "photo": "placeholder",
     "issues": [
-      "Source says 13 g protein/serving; 1 can chickpeas + coconut milk for 4 gives ~8 g. Recomputed (low for a main dish)."
+      "Source says 13 g protein/serving; 1 can chickpeas + coconut milk for 4 gives ~8 g. Recomputed (low for a main dish).",
+      "Dropped: 8 g protein/serving is under the 10 g rule (user decision 2026-12-10)."
     ]
   },
   {
@@ -3403,9 +3404,11 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "full",
+    "stage": "skipped",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Dropped: 7 g protein/serving is under the 10 g rule (user decision 2026-12-10)."
+    ]
   },
   {
     "url": "https://yhteishyva.fi/reseptit/raejuustovanukas-ja-hedelmasalaatti/4OmQ5YUWTTOcaxgZIjFmb7",
@@ -3739,9 +3742,11 @@
     "lang": "fi",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "full",
+    "stage": "skipped",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Dropped: 8 g protein/serving is under the 10 g rule (user decision 2026-12-10)."
+    ]
   },
   {
     "url": "https://www.k-ruoka.fi/reseptit/marjarahka",
