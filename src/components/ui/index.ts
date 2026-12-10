@@ -4,6 +4,8 @@ export type { ButtonSize, ButtonVariant } from "./Button";
 export { Card } from "./Card";
 export { Chip, Tag } from "./Chip";
 export { ConfirmDialog } from "./ConfirmDialog";
+export { Dropdown } from "./Dropdown";
+export type { DropdownOption } from "./Dropdown";
 export { EmptyState } from "./EmptyState";
 export { Field, FieldLabel, NumberField, TextField, Textarea } from "./Field";
 export { Icon, ICON_NAMES } from "./Icon";

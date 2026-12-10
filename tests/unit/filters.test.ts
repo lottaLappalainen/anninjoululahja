@@ -28,7 +28,7 @@ const items: RecipeListItem[] = [
       title: "Proteiinipuuro",
       mealTypes: ["aamupala", "iltapala"],
       vegan: true,
-      preWorkout: true,
+      preWorkoutMin: 30,
       totalTimeMin: 10,
       proteinPerServingG: 31,
       ingredients: [ingredient("kaurahiutaleita", 2)],
@@ -112,11 +112,11 @@ describe("filters", () => {
     expect(run({ meals: ["aamupala", "lounas"], vegan: true })).toEqual([
       "puuro-aaaa",
     ]);
-    expect(run({ meals: ["lounas"], preWorkout: true })).toEqual([]);
+    expect(run({ meals: ["lounas"], workout: "30" })).toEqual([]);
   });
 
   test("quick toggles", () => {
-    expect(run({ preWorkout: true })).toEqual(["puuro-aaaa"]);
+    expect(run({ workout: "30" })).toEqual(["puuro-aaaa"]);
     expect(run({ vegan: true })).toEqual(["puuro-aaaa"]);
     expect(run({ tried: "yes" }).sort()).toEqual([
       "kakku-cccc",
@@ -215,7 +215,7 @@ describe("URL", () => {
     const state: FilterState = {
       q: "kana pasta",
       meals: ["paivallinen", "aamupala"],
-      preWorkout: true,
+      workout: "60",
       vegan: true,
       tried: "no",
       protein: 20,
@@ -238,6 +238,40 @@ describe("URL", () => {
       ),
     );
     expect(parsed).toEqual({ ...DEFAULT_FILTERS, meals: ["aamupala"] });
+  });
+
+  test("workout timing in the URL, and old pw=1 links mean 2 h before", () => {
+    for (const workout of ["30", "60", "120", "post"] as const) {
+      const query = serializeFilters({ ...DEFAULT_FILTERS, workout });
+      expect(query).toBe(`pw=${workout}`);
+      expect(parseFilters(new URLSearchParams(query)).workout).toBe(workout);
+    }
+    expect(parseFilters(new URLSearchParams("pw=1")).workout).toBe("120");
+  });
+});
+
+describe("workout filter", () => {
+  test("a pre-workout slot shows only recipes with exactly that slot", () => {
+    expect(run({ workout: "30" })).toEqual(["puuro-aaaa"]);
+    expect(run({ workout: "60" })).toEqual([]);
+    expect(run({ workout: "120" })).toEqual([]);
+  });
+
+  test("after training = at least 20 g protein per serving", () => {
+    // puuro 31 g, kanapasta 42 g; kakku has no protein figure.
+    expect(run({ workout: "post" }).sort()).toEqual([
+      "kanapasta-bbbb",
+      "puuro-aaaa",
+    ]);
+    const at = (g: number | null) =>
+      toListItem(makeRecipe({ proteinPerServingG: g })).postWorkout;
+    expect([at(19.9), at(20), at(null)]).toEqual([false, true, false]);
+  });
+
+  test("counts as one active filter and is cleared", () => {
+    const state = { ...DEFAULT_FILTERS, workout: "post" as const };
+    expect(countActiveFilters(state)).toBe(1);
+    expect(clearFilters(state).workout).toBeNull();
   });
 });
 

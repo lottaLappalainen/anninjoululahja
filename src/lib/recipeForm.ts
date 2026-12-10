@@ -4,7 +4,10 @@ import {
   IMAGE_URL_PATTERN,
   LIMITS,
   MEAL_TYPES,
+  PreWorkoutMin,
+  RecipeId,
   STORE_KEYS,
+  upgradeLegacyRecipe,
   type Ingredient,
   type MealType,
   type Product,
@@ -44,7 +47,7 @@ export type RecipeFormValues = {
   image: string | null;
   mealTypes: MealType[];
   vegan: boolean;
-  preWorkout: boolean;
+  preWorkoutMin: PreWorkoutMin;
   totalTimeMin: number | null;
   servings: number | null;
   proteinPerServingG: number | null;
@@ -58,7 +61,7 @@ export type RecipeFormValues = {
   sourceUrl: string;
 };
 
-/** Carbs per serving from which the form suggests "Treeniä ennen". */
+/** Carbs per serving from which the form suggests a pre-workout slot. */
 export const PRE_WORKOUT_CARBS_G = 40;
 
 export const emptyProduct = (): ProductFormValues => ({
@@ -96,7 +99,7 @@ export function toFormValues(recipe: Recipe | null): RecipeFormValues {
       image: null,
       mealTypes: [],
       vegan: false,
-      preWorkout: false,
+      preWorkoutMin: null,
       totalTimeMin: null,
       servings: null,
       proteinPerServingG: null,
@@ -115,7 +118,7 @@ export function toFormValues(recipe: Recipe | null): RecipeFormValues {
     image: recipe.image,
     mealTypes: [...recipe.mealTypes],
     vegan: recipe.vegan,
-    preWorkout: recipe.preWorkout,
+    preWorkoutMin: recipe.preWorkoutMin,
     totalTimeMin: recipe.totalTimeMin,
     servings: recipe.servings,
     proteinPerServingG: recipe.proteinPerServingG,
@@ -215,7 +218,7 @@ export function toRecipeInput(
     mealTypes: [...new Set(values.mealTypes)],
     tags: [...new Set(values.tags.map((t) => t.trim()).filter(Boolean))],
     vegan: values.vegan,
-    preWorkout: values.preWorkout,
+    preWorkoutMin: values.preWorkoutMin,
     totalTimeMin: values.totalTimeMin,
     servings: values.servings,
     proteinPerServingG: values.proteinPerServingG,
@@ -341,7 +344,7 @@ export const RecipeFormSchema = z.object({
     ),
   mealTypes: z.array(z.enum(MEAL_TYPES)),
   vegan: z.boolean(),
-  preWorkout: z.boolean(),
+  preWorkoutMin: PreWorkoutMin,
   totalTimeMin: optionalNumber(1, 1440, true),
   servings: optionalNumber(1, 100, true),
   proteinPerServingG: optionalNumber(0, 300, false),
@@ -389,6 +392,12 @@ export type Draft = {
   /** updatedAt of the recipe the draft was started from; null for a new recipe. */
   baseUpdatedAt: string | null;
   values: RecipeFormValues;
+  /**
+   * For a new recipe: the id its first save attempt used, or null before any attempt.
+   * Restoring the draft reuses it, so a save that went through unnoticed is updated,
+   * not copied.
+   */
+  newId: string | null;
 };
 
 /** Reads a draft back; anything that doesn't fit the form is ignored. */
@@ -397,6 +406,8 @@ export function parseDraft(raw: string | null): Draft | null {
   try {
     const data = JSON.parse(raw) as Partial<Draft>;
     if (typeof data.savedAt !== "string") return null;
+    // Drafts from before the workout timing have `preWorkout: boolean`.
+    data.values = upgradeLegacyRecipe(data.values) as RecipeFormValues;
     const values = RecipeFormSchema.safeParse(data.values);
     // A draft may hold values that don't validate yet (e.g. no title): accept the shape only.
     const shapeOk =
@@ -410,6 +421,10 @@ export function parseDraft(raw: string | null): Draft | null {
       savedAt: data.savedAt,
       baseUpdatedAt: data.baseUpdatedAt ?? null,
       values: data.values as RecipeFormValues,
+      // Drafts from before this field, or a broken id, simply have none.
+      newId: RecipeId.safeParse(data.newId).success
+        ? (data.newId as string)
+        : null,
     };
   } catch {
     return null;

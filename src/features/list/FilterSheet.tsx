@@ -1,16 +1,25 @@
 "use client";
 
 import type { ReactNode } from "react";
-import { Button, Chip, Sheet } from "@/components/ui";
+import { Button, Chip, SegmentedControl, Sheet } from "@/components/ui";
 import {
   PROTEIN_STEPS,
   RATING_STEPS,
   TIME_STEPS,
   countActiveFilters,
   type FilterState,
+  type Tried,
 } from "@/lib/filters";
 import { MEAL_LABELS, resultLabel } from "@/lib/labels";
 import { MEAL_TYPES } from "@/lib/schema";
+import { TRIED_CHOICES, WORKOUT_CHOICES } from "./choices";
+
+/** The segmented control needs a value for "all"; the filter state uses null. */
+const ALL = "all";
+const TRIED_SEGMENTS = [
+  { value: ALL, label: "Kaikki" },
+  ...TRIED_CHOICES,
+] as const;
 
 type FilterSheetProps = {
   open: boolean;
@@ -70,36 +79,38 @@ export function FilterSheet({
       }
     >
       <div className="flex flex-col gap-6">
-        <Group title="Pikavalinnat">
-          <Chip
-            icon="bolt"
-            pressed={state.preWorkout}
-            onPressedChange={(v) => set({ preWorkout: v })}
-          >
-            Treeniä ennen
-          </Chip>
+        <Group title="Treeni">
+          {WORKOUT_CHOICES.map((choice) => (
+            <Chip
+              key={choice.value}
+              icon="bolt"
+              pressed={state.workout === choice.value}
+              onPressedChange={() =>
+                set({ workout: toggleValue(state.workout, choice.value) })
+              }
+            >
+              {choice.label}
+            </Chip>
+          ))}
+        </Group>
+
+        <Group title="Kokeiltu">
+          <SegmentedControl
+            label="Kokeiltu"
+            className="w-full"
+            options={TRIED_SEGMENTS}
+            value={state.tried ?? ALL}
+            onChange={(v) => set({ tried: v === ALL ? null : (v as Tried) })}
+          />
+        </Group>
+
+        <Group title="Ruokavalio">
           <Chip
             icon="leaf"
             pressed={state.vegan}
             onPressedChange={(v) => set({ vegan: v })}
           >
             Vegaaninen
-          </Chip>
-          <Chip
-            pressed={state.tried === "yes"}
-            onPressedChange={() =>
-              set({ tried: toggleValue(state.tried, "yes") })
-            }
-          >
-            Kokeiltu
-          </Chip>
-          <Chip
-            pressed={state.tried === "no"}
-            onPressedChange={() =>
-              set({ tried: toggleValue(state.tried, "no") })
-            }
-          >
-            Ei vielä kokeiltu
           </Chip>
         </Group>
 

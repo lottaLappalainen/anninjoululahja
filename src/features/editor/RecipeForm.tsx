@@ -2,7 +2,14 @@
 
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useRouter } from "next/navigation";
-import { useCallback, useRef, useState, type ReactNode } from "react";
+import {
+  useCallback,
+  useEffect,
+  useRef,
+  useState,
+  type KeyboardEvent,
+  type ReactNode,
+} from "react";
 import {
   Controller,
   FormProvider,
@@ -15,21 +22,25 @@ import { CalmMode } from "@/components/ocean";
 import {
   Button,
   Card,
+  cn,
   Chip,
   ConfirmDialog,
   FieldLabel,
+  Icon,
   NumberField,
+  SegmentedControl,
   Textarea,
   TextField,
   Toggle,
   useToast,
   useToastOffset,
 } from "@/components/ui";
+import { openedFromList } from "@/features/recipe/BackButton";
 import { takeEditOrigin } from "@/features/recipe/editOrigin";
 import { estimatePrice, missingProducts } from "@/lib/derive";
 import { newRecipeId } from "@/lib/ids";
 import { formatApproxEur, formatDate } from "@/lib/format";
-import { MEAL_LABELS } from "@/lib/labels";
+import { MEAL_LABELS, PRE_WORKOUT_HELP } from "@/lib/labels";
 import {
   formIngredients,
   PRE_WORKOUT_CARBS_G,
@@ -38,7 +49,13 @@ import {
   toRecipeInput,
   type RecipeFormValues,
 } from "@/lib/recipeForm";
-import { MEAL_TYPES, STORE_KEYS, type Recipe } from "@/lib/schema";
+import {
+  isPostWorkout,
+  MEAL_TYPES,
+  POST_WORKOUT_PROTEIN_G,
+  STORE_KEYS,
+  type Recipe,
+} from "@/lib/schema";
 import { IngredientsEditor } from "./IngredientsEditor";
 import { PhotoField } from "./PhotoField";
 import { StepsEditor } from "./StepsEditor";
@@ -53,7 +70,21 @@ const OFFLINE_MESSAGE =
 /** The add and edit form: /uusi (recipe = null) and /resepti/[id]/muokkaa. */
 export function RecipeForm({ recipe }: { recipe: Recipe | null }) {
   const router = useRouter();
-  const { show } = useToast();
+  const { show, dismiss } = useToast();
+  // Error toasts whose "Yritä uudelleen" acts on this form. They close when the form leaves
+  // the screen (navigating away hides or unmounts it), so a retry can never save changes
+  // she has already discarded, or pull her away from the page she went to.
+  const errorToasts = useRef(new Set<number>());
+  const showError = (options: Parameters<typeof show>[0]) => {
+    errorToasts.current.add(show({ ...options, tone: "error" }));
+  };
+  useEffect(() => {
+    const ids = errorToasts.current;
+    return () => {
+      ids.forEach(dismiss);
+      ids.clear();
+    };
+  }, [dismiss]);
   const [defaults] = useState(() => toFormValues(recipe));
   const form = useForm<RecipeFormValues>({
     defaultValues: defaults,
@@ -67,23 +98,33 @@ export function RecipeForm({ recipe }: { recipe: Recipe | null }) {
   const [askDelete, setAskDelete] = useState(false);
   const [photoBusy, setPhotoBusy] = useState(false);
   const onPhotoBusy = useCallback((busy: boolean) => setPhotoBusy(busy), []);
-  const draft = useDraft(form, recipe?.id ?? null, recipe?.updatedAt ?? null);
+  // A new recipe gets its id on the first save attempt and keeps it for every retry, so
+  // a save that went through but whose answer was lost updates the recipe on retry
+  // instead of creating a second copy. The draft keeps it too, for a retry after a reload.
+  const newId = useRef<string | null>(null);
+  const draft = useDraft(
+    form,
+    recipe?.id ?? null,
+    recipe?.updatedAt ?? null,
+    newId,
+  );
   const guard = useLeaveGuard(formState.isDirty && !saving);
   const keyboard = useKeyboardInset();
   const bottomBar = useRef<HTMLDivElement>(null);
   useToastOffset(bottomBar);
   const backHref = recipe ? `/resepti/${recipe.id}` : "/";
-  // A new recipe gets its id on the first save attempt and keeps it for every retry, so
-  // a save that went through but whose answer was lost updates the recipe on retry
-  // instead of creating a second copy.
-  const newId = useRef<string | null>(null);
 
   /** Leaves the form after a save or delete without asking. */
-  const leaveTo = (href: string) => {
+  const leaveTo = (href: string, { deleted = false } = {}) => {
     draft.finish();
     guard.disable();
+    const fromRecipePage = recipe !== null && takeEditOrigin(recipe.id);
     // Opened from the recipe page: go back to it, so its back button still leads to the list.
-    if (recipe && href === backHref && takeEditOrigin(recipe.id)) router.back();
+    if (fromRecipePage && href === backHref) router.back();
+    // Deleted, with list → recipe page → editor behind: step back past the recipe page
+    // to the list, so a back swipe can't land on the page of the deleted recipe.
+    else if (recipe && fromRecipePage && deleted && openedFromList(recipe.id))
+      window.history.go(-2);
     else router.replace(href);
     // Next keeps recent pages mounted in the background, so "Lisää resepti" would show
     // this form again as it is. Start it over empty. (An edit form is replaced anyway:
@@ -100,7 +141,13 @@ export function RecipeForm({ recipe }: { recipe: Recipe | null }) {
     setSaving(true);
     try {
       const input = toRecipeInput(values, recipe);
-      if (!recipe) input.id = newId.current ??= newRecipeId(input.title);
+      if (!recipe && newId.current === null) {
+        newId.current = newRecipeId(input.title);
+        // Into the draft before the request goes out: if the answer is lost and she
+        // reloads, the restored draft saves over the same recipe instead of a copy.
+        draft.saveNow();
+      }
+      if (!recipe) input.id = newId.current ?? undefined;
       const result = await saveRecipe(input);
       if (result.ok && result.recipe) {
         show({ message: "Tallennettu", tone: "success" });
@@ -109,11 +156,10 @@ export function RecipeForm({ recipe }: { recipe: Recipe | null }) {
       }
       if (!result.ok) {
         console.warn("Tallennus hylättiin", result.issues);
-        show({ tone: "error", message: result.message, onRetry: submit });
+        showError({ message: result.message, onRetry: submit });
       }
     } catch {
-      show({
-        tone: "error",
+      showError({
         message: navigator.onLine
           ? "Tallennus ei onnistunut. Kirjoittamasi tiedot ovat tallessa."
           : OFFLINE_MESSAGE,
@@ -145,13 +191,12 @@ export function RecipeForm({ recipe }: { recipe: Recipe | null }) {
       const result = await deleteRecipe(recipe.id);
       if (result.ok || result.error === "not_found") {
         show({ message: "Resepti poistettu", tone: "success" });
-        leaveTo("/");
+        leaveTo("/", { deleted: true });
         return;
       }
-      show({ tone: "error", message: result.message, onRetry: onDelete });
+      showError({ message: result.message, onRetry: onDelete });
     } catch {
-      show({
-        tone: "error",
+      showError({
         message: "Poisto ei onnistunut. Tarkista nettiyhteys.",
         onRetry: onDelete,
       });
@@ -176,6 +221,7 @@ export function RecipeForm({ recipe }: { recipe: Recipe | null }) {
             e.preventDefault();
             submit();
           }}
+          onKeyDown={moveOnEnter}
           className="flex flex-col gap-4"
         >
           <Section title="Perustiedot">
@@ -213,7 +259,7 @@ export function RecipeForm({ recipe }: { recipe: Recipe | null }) {
                 />
               )}
             />
-            <PreWorkoutToggle />
+            <WorkoutTiming />
           </Section>
 
           <Section title="Määrät" hint="Kaikki valinnaisia.">
@@ -374,6 +420,36 @@ export function RecipeForm({ recipe }: { recipe: Recipe | null }) {
   );
 }
 
+/** One-line text fields and the textareas, in the order Enter moves through them. */
+const TYPING_FIELDS =
+  "input:not([type=hidden]):not([type=file]):not([type=checkbox]):not([type=radio]):not(:disabled), textarea:not(:disabled)";
+
+/**
+ * Enter in a one-line field would submit the form (the browser's "implicit submission"),
+ * and on iPhone that is the keyboard's "seuraava" key: she would save and leave the form
+ * when she meant to go on to the next field. Saving is only for the Tallenna button, so
+ * Enter moves to the next field instead, or closes the keyboard after the last one.
+ * Fields with their own Enter handling (ingredient rows, tags) prevent the default first
+ * and are left alone; Enter in a textarea still makes a new line.
+ *
+ * The ingredient sheet is drawn outside the form on the page, but React still passes its
+ * key presses up to the form. Its fields are not in the form's list, so the next field
+ * is looked up inside whatever holds the field: the sheet (a dialog) or the form.
+ */
+function moveOnEnter(e: KeyboardEvent<HTMLFormElement>) {
+  if (e.key !== "Enter" || e.defaultPrevented || e.nativeEvent.isComposing)
+    return;
+  const field = e.target;
+  if (!(field instanceof HTMLInputElement)) return;
+  e.preventDefault();
+  const scope =
+    field.closest<HTMLElement>('[role="dialog"]') ?? e.currentTarget;
+  const fields = Array.from(scope.querySelectorAll<HTMLElement>(TYPING_FIELDS));
+  const next = fields[fields.indexOf(field) + 1];
+  if (next) next.focus();
+  else field.blur();
+}
+
 function Section({
   title,
   hint,
@@ -432,26 +508,65 @@ function MealTypes() {
   );
 }
 
-function PreWorkoutToggle() {
-  const carbs = useWatch<RecipeFormValues, "carbsPerServingG">({
-    name: "carbsPerServingG",
-  });
+const NO_SLOT = "ei";
+const PRE_WORKOUT_SEGMENTS = [
+  { value: NO_SLOT, label: "Ei" },
+  { value: "30", label: "30 min" },
+  { value: "60", label: "1 h" },
+  { value: "120", label: "2 h" },
+] as const;
+type PreWorkoutSegment = (typeof PRE_WORKOUT_SEGMENTS)[number]["value"];
+
+/**
+ * When the recipe suits training. "Before" is chosen here; "after" follows from the
+ * protein per serving, so it is only shown, and updates as the protein field changes.
+ */
+function WorkoutTiming() {
+  const [carbs, protein] = useWatch<
+    RecipeFormValues,
+    ["carbsPerServingG", "proteinPerServingG"]
+  >({ name: ["carbsPerServingG", "proteinPerServingG"] });
+  const post = isPostWorkout(protein);
   return (
-    <Controller<RecipeFormValues, "preWorkout">
-      name="preWorkout"
-      render={({ field }) => (
-        <Toggle
-          label="Treeniä ennen"
-          description={
-            !field.value && carbs !== null && carbs >= PRE_WORKOUT_CARBS_G
-              ? "Paljon hiilihydraatteja – sopisiko treeniä ennen?"
-              : "Hiilihydraattipitoinen ja helposti sulava."
-          }
-          checked={field.value}
-          onCheckedChange={field.onChange}
-        />
-      )}
-    />
+    <div className="flex flex-col gap-2 px-1 py-2">
+      <span className="font-bold text-ink">Ennen treeniä</span>
+      <Controller<RecipeFormValues, "preWorkoutMin">
+        name="preWorkoutMin"
+        render={({ field }) => (
+          <>
+            <SegmentedControl<PreWorkoutSegment>
+              label="Ennen treeniä"
+              className="w-full"
+              options={PRE_WORKOUT_SEGMENTS}
+              value={field.value === null ? NO_SLOT : `${field.value}`}
+              onChange={(v) =>
+                field.onChange(
+                  v === NO_SLOT ? null : (Number(v) as 30 | 60 | 120),
+                )
+              }
+            />
+            <p className="text-sm text-soft" aria-live="polite">
+              {field.value !== null
+                ? `${PRE_WORKOUT_HELP[field.value]}. Pitkäkestoisia hiilihydraatteja energiaksi.`
+                : carbs !== null && carbs >= PRE_WORKOUT_CARBS_G
+                  ? "Paljon hiilihydraatteja – sopisiko treeniä ennen?"
+                  : "Pitkäkestoisia hiilihydraatteja energiaksi treeniin."}
+            </p>
+          </>
+        )}
+      />
+      <p
+        className={cn(
+          "mt-1 flex items-center gap-1.5 text-sm font-bold",
+          post ? "text-acc" : "text-soft",
+        )}
+      >
+        <Icon name={post ? "check" : "bolt"} size={16} />
+        {post
+          ? `Sopii treenin jälkeen (vähintään ${POST_WORKOUT_PROTEIN_G} g proteiinia / annos)`
+          : `Treenin jälkeen: tarvitaan vähintään ${POST_WORKOUT_PROTEIN_G} g proteiinia / annos`}
+      </p>
+    </div>
   );
 }
 

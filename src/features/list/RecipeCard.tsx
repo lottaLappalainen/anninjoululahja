@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Icon, StarsDisplay, Tag } from "@/components/ui";
 import { markOpenedFromList } from "@/features/recipe/BackButton";
-import { MEAL_LABELS } from "@/lib/labels";
+import { MEAL_LABELS, WORKOUT_LABELS } from "@/lib/labels";
 import type { RecipeListItem } from "@/lib/listItem";
 import { RecipeThumb } from "./RecipeThumb";
 
@@ -35,12 +35,21 @@ export function RecipeCard({
         {meta.length > 0 && (
           <p className="text-sm font-semibold text-soft">{meta.join(" · ")}</p>
         )}
-        {(item.preWorkout || item.vegan || item.cooked) && (
+        {(item.preWorkoutMin !== null ||
+          item.postWorkout ||
+          item.vegan ||
+          item.cooked) && (
           <div className="mt-1.5 flex flex-wrap items-center gap-1.5">
-            {item.preWorkout && (
+            {item.preWorkoutMin !== null && (
               <Tag>
                 <Icon name="bolt" size={12} />
-                Treeniä ennen
+                {WORKOUT_LABELS[`${item.preWorkoutMin}`]}
+              </Tag>
+            )}
+            {item.postWorkout && (
+              <Tag>
+                <Icon name="bolt" size={12} />
+                {WORKOUT_LABELS.post}
               </Tag>
             )}
             {item.vegan && (

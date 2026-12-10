@@ -6,6 +6,7 @@ import {
   Card,
   Chip,
   ConfirmDialog,
+  Dropdown,
   EmptyState,
   ICON_NAMES,
   Icon,
@@ -52,6 +53,8 @@ export function UiShowcase() {
     notTried: false,
   });
   const [store, setStore] = useState<"K" | "S">("K");
+  const [workout, setWorkout] = useState<string | null>(null);
+  const [sort, setSort] = useState("newest");
   const [rating, setRating] = useState<Rating | null>(4);
   const [title, setTitle] = useState("Kana-pestopasta");
   const [protein, setProtein] = useState<number | null>(38);
@@ -177,6 +180,35 @@ export function UiShowcase() {
             { value: "S", label: "S-kauppa" },
           ]}
         />
+      </Section>
+
+      <Section title="Pudotusvalikko">
+        <div className="flex flex-wrap items-center gap-2">
+          <Dropdown
+            label="Treeni"
+            icon="bolt"
+            clearLabel="Kaikki"
+            value={workout}
+            onChange={setWorkout}
+            options={[
+              { value: "30", label: "30 min ennen" },
+              { value: "60", label: "1 h ennen" },
+              { value: "120", label: "2 h ennen" },
+              { value: "post", label: "Treenin jälkeen" },
+            ]}
+          />
+          <Dropdown
+            label="Järjestys"
+            icon="sort"
+            variant="plain"
+            value={sort}
+            onChange={(v) => v && setSort(v)}
+            options={[
+              { value: "newest", label: "Uusimmat" },
+              { value: "rating", label: "Parhaiksi arvioidut" },
+            ]}
+          />
+        </div>
       </Section>
 
       <Section title="Kortti ja tähdet">

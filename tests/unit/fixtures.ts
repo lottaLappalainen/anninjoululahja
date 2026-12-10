@@ -15,7 +15,7 @@ export function makeRecipe(overrides: Partial<Recipe> = {}): Recipe {
     mealTypes: ["lounas"],
     tags: [],
     vegan: false,
-    preWorkout: false,
+    preWorkoutMin: null,
     totalTimeMin: 20,
     servings: 2,
     proteinPerServingG: 20,

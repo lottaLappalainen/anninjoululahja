@@ -4,9 +4,9 @@ import { buttonClasses, Icon, Tag } from "@/components/ui";
 import { BowlArt, paletteFor } from "@/features/list/RecipeThumb";
 import { cookStateOf } from "@/lib/cookLog";
 import { estimatePrice, priceIsComplete } from "@/lib/derive";
-import { MEAL_LABELS } from "@/lib/labels";
+import { MEAL_LABELS, PRE_WORKOUT_TAGS, WORKOUT_LABELS } from "@/lib/labels";
 import { recipeFacts } from "@/lib/recipeView";
-import type { Recipe } from "@/lib/schema";
+import { isPostWorkout, type Recipe } from "@/lib/schema";
 import { BackButton } from "./BackButton";
 import { CookedPanel } from "./CookedPanel";
 import { EditLink } from "./EditLink";
@@ -134,10 +134,12 @@ function Hero({ recipe }: { recipe: Recipe }) {
 
 function Tags({ recipe }: { recipe: Recipe }) {
   const meals = recipe.mealTypes.map((m) => MEAL_LABELS[m]);
+  const post = isPostWorkout(recipe.proteinPerServingG);
   if (
     meals.length === 0 &&
     !recipe.vegan &&
-    !recipe.preWorkout &&
+    recipe.preWorkoutMin === null &&
+    !post &&
     recipe.tags.length === 0
   ) {
     return null;
@@ -149,11 +151,19 @@ function Tags({ recipe }: { recipe: Recipe }) {
           <Tag>{m}</Tag>
         </li>
       ))}
-      {recipe.preWorkout && (
+      {recipe.preWorkoutMin !== null && (
         <li>
           <Tag>
             <Icon name="bolt" size={12} />
-            Treeniä ennen
+            {PRE_WORKOUT_TAGS[recipe.preWorkoutMin]}
+          </Tag>
+        </li>
+      )}
+      {post && (
+        <li>
+          <Tag>
+            <Icon name="bolt" size={12} />
+            {WORKOUT_LABELS.post}
           </Tag>
         </li>
       )}

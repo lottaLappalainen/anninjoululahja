@@ -39,6 +39,14 @@ const renderBrowser = (list = items) =>
     </ToastProvider>,
   );
 
+/** Opens a dropdown (Radix opens on keyboard or pointer, not on click) and picks an option. */
+const choose = (trigger: RegExp, option: string) => {
+  fireEvent.keyDown(screen.getByRole("button", { name: trigger }), {
+    key: "Enter",
+  });
+  fireEvent.click(screen.getByRole("menuitemradio", { name: option }));
+};
+
 beforeEach(() => {
   window.history.replaceState(null, "", "/");
 });
@@ -71,23 +79,62 @@ describe("recipe list", () => {
   test("a quick filter chip filters and shows in the URL", () => {
     renderBrowser();
     const chips = screen.getByRole("group", { name: "Pikasuodattimet" });
-    fireEvent.click(within(chips).getByRole("button", { name: "Kokeiltu" }));
+    fireEvent.click(within(chips).getByRole("button", { name: "Vegaaninen" }));
+    expect(screen.getByText("1 resepti")).toBeDefined();
+    expect(screen.getByText("Proteiinipuuro")).toBeDefined();
+    expect(window.location.search).toBe("?vegan=1");
+  });
+
+  test("the Kokeiltu menu has one choice: Kaikki, Kokeiltu or Kokeilematta", () => {
+    renderBrowser();
+    choose(/^Kokeiltu:/, "Kokeiltu");
     expect(screen.getByText("1 resepti")).toBeDefined();
     expect(screen.getByText("Kana-pestopasta")).toBeDefined();
     expect(window.location.search).toBe("?tried=yes");
+
+    choose(/^Kokeiltu:/, "Kokeilematta");
+    expect(screen.getByText("Proteiinipuuro")).toBeDefined();
+    expect(screen.queryByText("Kana-pestopasta")).toBeNull();
+    expect(window.location.search).toBe("?tried=no");
+
+    choose(/^Kokeiltu:/, "Kaikki");
+    expect(screen.getByText("2 reseptiä")).toBeDefined();
+    expect(window.location.search).toBe("");
   });
 
-  test("Kokeiltu and Ei vielä kokeiltu exclude each other", () => {
+  test("the Treeni menu filters by timing and its button shows the choice", () => {
+    renderBrowser([
+      ...items,
+      toListItem(
+        makeRecipe({
+          id: "pannari-cccc",
+          title: "Pannarit",
+          preWorkoutMin: 60,
+          proteinPerServingG: 12,
+        }),
+      ),
+    ]);
+    choose(/^Treeni:/, "1 h ennen");
+    expect(screen.getByText("1 resepti")).toBeDefined();
+    expect(screen.getByText("Pannarit")).toBeDefined();
+    expect(window.location.search).toBe("?pw=60");
+    expect(
+      screen.getByRole("button", { name: "Treeni: 1 h ennen" }).textContent,
+    ).toContain("1 h ennen");
+
+    // The fixtures have 20 g protein per serving, the pancakes 12 g.
+    choose(/^Treeni:/, "Treenin jälkeen");
+    expect(screen.getByText("2 reseptiä")).toBeDefined();
+    expect(screen.queryByText("Pannarit")).toBeNull();
+  });
+
+  test("the sort menu changes the order", () => {
     renderBrowser();
-    const chips = screen.getByRole("group", { name: "Pikasuodattimet" });
-    const tried = within(chips).getByRole("button", { name: "Kokeiltu" });
-    const notTried = within(chips).getByRole("button", {
-      name: "Ei vielä kokeiltu",
-    });
-    fireEvent.click(tried);
-    fireEvent.click(notTried);
-    expect(tried.getAttribute("aria-pressed")).toBe("false");
-    expect(notTried.getAttribute("aria-pressed")).toBe("true");
+    choose(/^Järjestys:/, "Parhaiksi arvioidut");
+    expect(window.location.search).toBe("?sort=rating");
+    expect(
+      screen.getByRole("button", { name: "Järjestys: Parhaiksi arvioidut" }),
+    ).toBeDefined();
   });
 
   test("no matches offers to clear everything", () => {
@@ -134,5 +181,17 @@ describe("recipe list", () => {
       </ToastProvider>,
     );
     expect(window.location.search).toBe("?vegan=1");
+  });
+});
+
+describe("filter sheet", () => {
+  test("loads on first tap and opens with the live result count", async () => {
+    renderBrowser();
+    const open = screen.getByRole("button", { name: /Suodattimet/ });
+    fireEvent.pointerDown(open);
+    fireEvent.click(open);
+    expect(
+      await screen.findByRole("button", { name: "Näytä 2 reseptiä" }),
+    ).toBeTruthy();
   });
 });

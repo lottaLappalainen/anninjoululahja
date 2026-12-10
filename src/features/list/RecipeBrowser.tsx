@@ -1,6 +1,5 @@
 "use client";
 
-import dynamic from "next/dynamic";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import {
@@ -13,35 +12,39 @@ import {
 import {
   Button,
   Chip,
+  Dropdown,
   EmptyState,
   Icon,
   buttonClasses,
   cn,
+  useToast,
 } from "@/components/ui";
 import {
   DEFAULT_FILTERS,
-  SORT_KEYS,
-  SORT_LABELS,
   applyFilters,
   clearFilters,
   countActiveFilters,
   parseFilters,
   serializeFilters,
   type FilterState,
-  type SortKey,
 } from "@/lib/filters";
 import { resultLabel } from "@/lib/labels";
 import type { RecipeListItem } from "@/lib/listItem";
+import { SORT_CHOICES, TRIED_CHOICES, WORKOUT_CHOICES } from "./choices";
+import type { FilterSheet as FilterSheetComponent } from "./FilterSheet";
 import { RecipeCard } from "./RecipeCard";
 
-// The filter sheet (and the sheet library) loads on first use, not with the list.
-const loadFilterSheet = () => import("./FilterSheet");
-const FilterSheet = dynamic(
-  () => loadFilterSheet().then((m) => m.FilterSheet),
-  {
-    ssr: false,
-  },
-);
+/**
+ * The filter sheet (and the sheet library) loads on first use, not with the list.
+ * Loaded by hand rather than with next/dynamic: a failed download (weak signal in a shop)
+ * must not reach the page's error boundary and hide the whole list, and next/dynamic
+ * would remember the failure, so a later tap could never load it.
+ */
+const loadFilterSheet = () =>
+  import("./FilterSheet").then((m) => m.FilterSheet);
+
+const SHEET_LOAD_FAILED =
+  "Suodattimia ei saatu auki. Tarkista nettiyhteys ja yritä uudelleen.";
 
 type RecipeBrowserProps = {
   items: RecipeListItem[];
@@ -58,8 +61,26 @@ export function RecipeBrowser({
 }: RecipeBrowserProps) {
   const [filters, setFilters] = useState(initialFilters);
   const [sheetOpen, setSheetOpen] = useState(false);
-  // Mounted from the first open on, so it can animate closed and open quickly again.
-  const [sheetUsed, setSheetUsed] = useState(false);
+  // The loaded sheet. Mounted from the first open on, so it can animate closed and open
+  // quickly again.
+  const [FilterSheet, setFilterSheet] = useState<
+    typeof FilterSheetComponent | null
+  >(null);
+  const { show } = useToast();
+  const openSheet = () => {
+    if (FilterSheet) {
+      setSheetOpen(true);
+      return;
+    }
+    loadFilterSheet().then(
+      (component) => {
+        // A function in setState is called as an updater, so wrap the component.
+        setFilterSheet(() => component);
+        setSheetOpen(true);
+      },
+      () => show({ tone: "error", message: SHEET_LOAD_FAILED }),
+    );
+  };
   const [showFab, setShowFab] = useState(false);
   const addButtonRef = useRef<HTMLAnchorElement>(null);
 
@@ -146,49 +167,18 @@ export function RecipeBrowser({
       </form>
 
       <div
-        className="-mx-4 scrollbar-none flex gap-2 overflow-x-auto px-4 pt-3 pb-1"
+        className="flex flex-wrap gap-2 pt-3 pb-1"
         aria-label="Pikasuodattimet"
         role="group"
       >
-        <Chip
-          icon="bolt"
-          pressed={filters.preWorkout}
-          onPressedChange={(v) => set({ preWorkout: v })}
-        >
-          Treeniä ennen
-        </Chip>
-        <Chip
-          icon="leaf"
-          pressed={filters.vegan}
-          onPressedChange={(v) => set({ vegan: v })}
-        >
-          Vegaaninen
-        </Chip>
-        <Chip
-          pressed={filters.tried === "yes"}
-          onPressedChange={(v) => set({ tried: v ? "yes" : null })}
-        >
-          Kokeiltu
-        </Chip>
-        <Chip
-          pressed={filters.tried === "no"}
-          onPressedChange={(v) => set({ tried: v ? "no" : null })}
-        >
-          Ei vielä kokeiltu
-        </Chip>
-      </div>
-
-      <div className="flex items-center gap-2 pt-3">
         <button
           type="button"
           // Start loading on touch, so the sheet is usually ready by the time of the click.
-          onPointerDown={() => void loadFilterSheet()}
-          onClick={() => {
-            setSheetUsed(true);
-            setSheetOpen(true);
-          }}
+          // A failure here is reported by the click, which tries again.
+          onPointerDown={() => void loadFilterSheet().catch(() => {})}
+          onClick={openSheet}
           className={cn(
-            "inline-flex min-h-11 flex-none items-center gap-1.5 rounded-full px-3.5 text-sm font-bold",
+            "inline-flex min-h-11 flex-none items-center gap-1.5 rounded-full px-3.5 text-sm font-bold whitespace-nowrap",
             activeCount ? "bg-main text-on-main" : "text-ink frosted",
           )}
         >
@@ -200,37 +190,47 @@ export function RecipeBrowser({
             </span>
           )}
         </button>
-        <label className="relative flex min-w-0 flex-1 items-center">
-          <span className="sr-only">Järjestys</span>
-          <Icon
-            name="sort"
-            size={16}
-            className="pointer-events-none absolute left-3 text-soft"
-          />
-          <select
-            value={filters.sort}
-            onChange={(e) => set({ sort: e.target.value as SortKey })}
-            className="min-h-11 w-full min-w-0 appearance-none truncate rounded-full py-0 pr-9 pl-9 text-sm font-bold text-ink frosted"
-          >
-            {SORT_KEYS.map((key) => (
-              <option key={key} value={key}>
-                {SORT_LABELS[key]}
-              </option>
-            ))}
-          </select>
-          <Icon
-            name="chevronDown"
-            size={16}
-            className="pointer-events-none absolute right-3 text-soft"
-          />
-        </label>
+        <Dropdown
+          label="Treeni"
+          icon="bolt"
+          clearLabel="Kaikki"
+          options={WORKOUT_CHOICES}
+          value={filters.workout}
+          onChange={(workout) => set({ workout })}
+        />
+        <Chip
+          icon="leaf"
+          pressed={filters.vegan}
+          onPressedChange={(v) => set({ vegan: v })}
+        >
+          Vegaaninen
+        </Chip>
+        <Dropdown
+          label="Kokeiltu"
+          clearLabel="Kaikki"
+          options={TRIED_CHOICES}
+          value={filters.tried}
+          onChange={(tried) => set({ tried })}
+        />
       </div>
-      <p
-        className="px-1 pt-3 pb-2 text-sm font-bold whitespace-nowrap text-soft"
-        aria-live="polite"
-      >
-        {resultLabel(results.length)}
-      </p>
+
+      <div className="flex items-center justify-between gap-3 px-1 pt-2 pb-1">
+        <p
+          className="text-sm font-bold whitespace-nowrap text-soft"
+          aria-live="polite"
+        >
+          {resultLabel(results.length)}
+        </p>
+        <Dropdown
+          label="Järjestys"
+          icon="sort"
+          variant="plain"
+          align="end"
+          options={SORT_CHOICES}
+          value={filters.sort}
+          onChange={(sort) => sort && set({ sort })}
+        />
+      </div>
 
       {items.length === 0 ? (
         <EmptyState
@@ -286,7 +286,7 @@ export function RecipeBrowser({
         <Icon name="plus" size={26} />
       </Link>
 
-      {sheetUsed && (
+      {FilterSheet && (
         <FilterSheet
           open={sheetOpen}
           onOpenChange={setSheetOpen}

@@ -1,6 +1,12 @@
 import { estimatePrice, priceIsComplete } from "./derive";
 import { MEAL_LABELS } from "./labels";
-import { STORE_KEYS, type MealType, type Recipe } from "./schema";
+import {
+  STORE_KEYS,
+  isPostWorkout,
+  type MealType,
+  type PreWorkoutMin,
+  type Recipe,
+} from "./schema";
 import { buildSearchText } from "./search";
 
 /**
@@ -13,7 +19,9 @@ export type RecipeListItem = {
   image: string | null;
   mealTypes: MealType[];
   vegan: boolean;
-  preWorkout: boolean;
+  preWorkoutMin: PreWorkoutMin;
+  /** At least POST_WORKOUT_PROTEIN_G protein per serving. */
+  postWorkout: boolean;
   totalTimeMin: number | null;
   proteinPerServingG: number | null;
   nutritionEstimated: boolean;
@@ -46,7 +54,8 @@ export function toListItem(recipe: Recipe): RecipeListItem {
     image: recipe.image,
     mealTypes: recipe.mealTypes,
     vegan: recipe.vegan,
-    preWorkout: recipe.preWorkout,
+    preWorkoutMin: recipe.preWorkoutMin,
+    postWorkout: isPostWorkout(recipe.proteinPerServingG),
     totalTimeMin: recipe.totalTimeMin,
     proteinPerServingG: recipe.proteinPerServingG,
     nutritionEstimated: recipe.nutritionEstimated,

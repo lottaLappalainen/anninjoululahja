@@ -3,6 +3,8 @@ import { MEAL_TYPES, type MealType } from "./schema";
 import { matchesSearch } from "./search";
 
 export const PROTEIN_STEPS = [10, 20, 30, 40] as const;
+/** When around training: 30 min / 1 h / 2 h before, or after. One at a time. */
+export const WORKOUT_OPTIONS = ["30", "60", "120", "post"] as const;
 export const TIME_STEPS = [15, 30, 60] as const;
 export const RATING_STEPS = [3, 4, 5] as const;
 export const SORT_KEYS = [
@@ -18,6 +20,7 @@ export type TimeStep = (typeof TIME_STEPS)[number];
 export type RatingStep = (typeof RATING_STEPS)[number];
 export type SortKey = (typeof SORT_KEYS)[number];
 export type Tried = "yes" | "no";
+export type Workout = (typeof WORKOUT_OPTIONS)[number];
 
 export const SORT_LABELS: Record<SortKey, string> = {
   newest: "Uusimmat",
@@ -30,7 +33,7 @@ export const SORT_LABELS: Record<SortKey, string> = {
 export type FilterState = {
   q: string;
   meals: MealType[];
-  preWorkout: boolean;
+  workout: Workout | null;
   vegan: boolean;
   tried: Tried | null;
   protein: ProteinStep | null;
@@ -42,7 +45,7 @@ export type FilterState = {
 export const DEFAULT_FILTERS: FilterState = {
   q: "",
   meals: [],
-  preWorkout: false,
+  workout: null,
   vegan: false,
   tried: null,
   protein: null,
@@ -74,7 +77,11 @@ export function parseFilters(params: ParamsLike): FilterState {
   return {
     q: params.get("q") ?? "",
     meals: MEAL_TYPES.filter((m) => meals.includes(m)),
-    preWorkout: params.get("pw") === "1",
+    // "pw=1" is from before the timing options; the old yes/no became the 2 h slot.
+    workout:
+      params.get("pw") === "1"
+        ? "120"
+        : pick(WORKOUT_OPTIONS, params.get("pw")),
     vegan: params.get("vegan") === "1",
     tried: pick(["yes", "no"] as const, params.get("tried")),
     protein: pick(PROTEIN_STEPS, params.get("protein")),
@@ -93,7 +100,7 @@ export function serializeFilters(state: FilterState): string {
       "meal",
       MEAL_TYPES.filter((m) => state.meals.includes(m)).join(","),
     );
-  if (state.preWorkout) params.set("pw", "1");
+  if (state.workout) params.set("pw", state.workout);
   if (state.vegan) params.set("vegan", "1");
   if (state.tried) params.set("tried", state.tried);
   if (state.protein !== null) params.set("protein", String(state.protein));
@@ -107,7 +114,7 @@ export function serializeFilters(state: FilterState): string {
 export function countActiveFilters(state: FilterState): number {
   return (
     state.meals.length +
-    Number(state.preWorkout) +
+    Number(state.workout !== null) +
     Number(state.vegan) +
     Number(state.tried !== null) +
     Number(state.protein !== null) +
@@ -135,7 +142,13 @@ export function matchesFilters(
     !state.meals.some((m) => item.mealTypes.includes(m))
   )
     return false;
-  if (state.preWorkout && !item.preWorkout) return false;
+  if (state.workout === "post" && !item.postWorkout) return false;
+  if (
+    state.workout !== null &&
+    state.workout !== "post" &&
+    item.preWorkoutMin !== Number(state.workout)
+  )
+    return false;
   if (state.vegan && !item.vegan) return false;
   if (state.tried === "yes" && !item.cooked) return false;
   if (state.tried === "no" && item.cooked) return false;

@@ -39,6 +39,34 @@ export const MealType = z.enum(MEAL_TYPES);
 export const STORE_KEYS = ["K", "S"] as const;
 export const StoreKey = z.enum(STORE_KEYS);
 
+/**
+ * How long before training the recipe suits, in minutes: 30 = a very light snack (porridge),
+ * 60 = a real meal but not a heavy one, 120 = a full, heavier portion. null = not before
+ * training. "After training" is not stored: it follows from the protein (isPostWorkout).
+ */
+export const PRE_WORKOUT_MINUTES = [30, 60, 120] as const;
+export const PreWorkoutMin = z
+  .union([z.literal(30), z.literal(60), z.literal(120)])
+  .nullable();
+
+/** Protein per serving (g) from which a recipe counts as an after-training meal. */
+export const POST_WORKOUT_PROTEIN_G = 20;
+
+export const isPostWorkout = (proteinPerServingG: number | null) =>
+  proteinPerServingG !== null && proteinPerServingG >= POST_WORKOUT_PROTEIN_G;
+
+/**
+ * Older data (stored versions, backups, recipe files) has `preWorkout: boolean` instead of
+ * `preWorkoutMin`. The old yes meant "a carb-rich meal", so it becomes the 2 h slot.
+ */
+export function upgradeLegacyRecipe(raw: unknown): unknown {
+  if (typeof raw !== "object" || raw === null || Array.isArray(raw)) return raw;
+  if (!("preWorkout" in raw) || "preWorkoutMin" in raw) return raw;
+  const { preWorkout, ...rest } = raw as Record<string, unknown>;
+  if (typeof preWorkout !== "boolean") return raw;
+  return { ...rest, preWorkoutMin: preWorkout ? 120 : null };
+}
+
 const httpUrl = z
   .string()
   .max(LIMITS.urlMax)
@@ -130,7 +158,7 @@ const recipeFields = {
     .max(LIMITS.tagsMax)
     .refine((a) => new Set(a).size === a.length, "Sama tunniste kahdesti"),
   vegan: z.boolean(),
-  preWorkout: z.boolean(),
+  preWorkoutMin: PreWorkoutMin,
   totalTimeMin: nullableInt(1, 1440),
   servings: nullableInt(1, 100),
   proteinPerServingG: nullableNumber(300),
@@ -166,19 +194,25 @@ const ingredientIdMessage = {
 
 const RecipeObject = z.strictObject(recipeFields);
 
-export const Recipe = RecipeObject.refine(
-  ratingNeedsCooked,
-  ratingMessage,
-).refine(uniqueIngredientIds, ingredientIdMessage);
+export const Recipe = z.preprocess(
+  upgradeLegacyRecipe,
+  RecipeObject.refine(ratingNeedsCooked, ratingMessage).refine(
+    uniqueIngredientIds,
+    ingredientIdMessage,
+  ),
+);
 
 /** A recipe as sent by the form or an import: the server sets the timestamps, and a new recipe gets its id there. */
-export const RecipeInput = RecipeObject.omit({
-  createdAt: true,
-  updatedAt: true,
-})
-  .extend({ id: RecipeId.optional() })
-  .refine(ratingNeedsCooked, ratingMessage)
-  .refine(uniqueIngredientIds, ingredientIdMessage);
+export const RecipeInput = z.preprocess(
+  upgradeLegacyRecipe,
+  RecipeObject.omit({
+    createdAt: true,
+    updatedAt: true,
+  })
+    .extend({ id: RecipeId.optional() })
+    .refine(ratingNeedsCooked, ratingMessage)
+    .refine(uniqueIngredientIds, ingredientIdMessage),
+);
 
 export const RecipesDocument = z
   .strictObject({
@@ -199,6 +233,7 @@ export type StoreKey = z.infer<typeof StoreKey>;
 export type Product = z.infer<typeof Product>;
 export type Ingredient = z.infer<typeof Ingredient>;
 export type Recipe = z.infer<typeof Recipe>;
+export type PreWorkoutMin = z.infer<typeof PreWorkoutMin>;
 export type RecipeInput = z.infer<typeof RecipeInput>;
 export type RecipesDocument = z.infer<typeof RecipesDocument>;
 
