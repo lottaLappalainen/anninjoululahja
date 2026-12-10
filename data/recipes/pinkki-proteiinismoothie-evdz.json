@@ -1,0 +1,111 @@
+{
+  "id": "pinkki-proteiinismoothie-evdz",
+  "title": "Pinkki mansikka-mangosmoothie",
+  "source": {
+    "name": "PlantYou",
+    "url": "https://plantyou.com/pink-smoothie-vegan-and-protein-packed/"
+  },
+  "image": null,
+  "mealTypes": [
+    "aamupala",
+    "iltapala"
+  ],
+  "tags": [
+    "nopea",
+    "välipala",
+    "gluteeniton"
+  ],
+  "vegan": true,
+  "preWorkoutMin": 30,
+  "totalTimeMin": 5,
+  "servings": 1,
+  "proteinPerServingG": 15,
+  "carbsPerServingG": 55,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "3,5 dl",
+      "name": "pakastemansikoita",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "1,2 dl",
+      "name": "pakastemangoa (tai pakastebanaania)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "1 tl",
+      "name": "hampunsiemeniä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1 tl",
+      "name": "pellavansiemeniä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "1 tl",
+      "name": "chiansiemeniä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "1,8 dl",
+      "name": "soijajogurttia (tai muuta kasvijogurttia)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "1,8 dl",
+      "name": "soijamaitoa (tai muuta kasvimaitoa)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Laita kaikki ainekset tehosekoittimeen.",
+    "Surauta sileäksi smoothieksi. Lisää tilkka maitoa, jos smoothie on liian paksu.",
+    "Kaada lasiin ja nauti heti. Pinnalle voi lisätä jogurttia ja sulatettua maapähkinävoita."
+  ],
+  "notes": "Proteiinia tulee lähteen arvon verran vain, kun jogurtti ja maito ovat soijapohjaisia; kaura- tai mantelimaidolla proteiinia jää selvästi vähemmän. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:05:28Z",
+  "updatedAt": "2026-12-10T19:05:28Z"
+}

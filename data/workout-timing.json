@@ -1,0 +1,557 @@
+{
+  "version": 1,
+  "recipes": {
+    "alfredo-pastavuoka-raejuustolla-1gry": {
+      "pre": 120,
+      "why": "Pasta bake with cream, parmesan and mozzarella; plenty of carbs but heavy."
+    },
+    "btlt-bbq-tempeh-salaatti-tomaattileipa-2wrs": {
+      "pre": 60,
+      "why": "Wholegrain sandwich, 66 g carbs; some fat from tempeh, avocado and mayo but still a sandwich (user: 1 h)."
+    },
+    "chana-masala-u6rj": {
+      "pre": 120,
+      "why": "Chickpea curry served with rice; legume-heavy and spiced, a full meal."
+    },
+    "chipotle-vatkattu-tofu-rapeat-linssit-ja-kesakurpitsa-yjkh": {
+      "pre": 120,
+      "why": "Lentils + roasted zucchini + silken tofu, ~30 g carbs (fixed from 41); lentil bulk needs 2 h."
+    },
+    "falafelit-y9ja": {
+      "pre": 120,
+      "why": "Baked chickpea falafel in pita with hummus; legume-heavy full meal."
+    },
+    "fenkolissa-haudutetut-voipavut-i8bh": {
+      "pre": 120,
+      "why": "Butter beans, 33 g carbs; rich with cream cheese and parmesan, so 2 h."
+    },
+    "general-tso-s-tofuwokki-kq94": {
+      "pre": 120,
+      "why": "Coated, pan-fried tofu with rice; sauce is sweet (maple syrup), rice gives the lasting carbs."
+    },
+    "gratinoitu-harkisvuoka-odsb": {
+      "pre": 120,
+      "why": "Pasta bake with two packs of mozzarella; 74 g carbs, heavy and cheesy."
+    },
+    "helppo-palak-paneer-rvqn": {
+      "pre": null,
+      "why": "Only 14 g carbs and rich paneer/cream; no energy for training."
+    },
+    "helppo-raejuustomunakas-mtit": {
+      "pre": null,
+      "why": "Omelette, 12 g carbs."
+    },
+    "helppo-tofukiusaus-xkmg": {
+      "pre": 120,
+      "why": "Potato bake with oat cream, 33 g carbs; creamy and filling, needs 2 h."
+    },
+    "iltapalaproteiinivohvelit-x6he": {
+      "pre": 60,
+      "why": "Waffles with wholemeal flour, 31 g carbs per serving; some cheddar, not heavy."
+    },
+    "italialainen-yrtti-tofupelti-vsog": {
+      "pre": 60,
+      "why": "Roasted squash, cabbage and tofu, 32 g carbs, moderate oil; not heavy."
+    },
+    "kasvischili-lf1y": {
+      "pre": 120,
+      "why": "Bean and corn chilli, 33 g carbs; fibre-heavy beans need 2 h."
+    },
+    "kasvismunamuffinit-cpl0": {
+      "pre": null,
+      "why": "Egg muffins, 3 g carbs."
+    },
+    "kasvisvoimailijan-nyhtokaura-sienipasta-7rny": {
+      "pre": 120,
+      "why": "Full 100 g pasta portion with oat protein and mushrooms, 71 g carbs; big plate."
+    },
+    "kasviswokki-rapealla-tofulla-pizz": {
+      "pre": 60,
+      "why": "Noodle stir-fry with vegetables and tofu, 48 g carbs, moderate oil."
+    },
+    "kaura-banaani-proteiinipannukakut-eyjz": {
+      "pre": 60,
+      "why": "Oat-banana pancakes, 62 g carbs, little fat; filling but not heavy."
+    },
+    "kaurainen-raejuustoherkku-mlmf": {
+      "pre": null,
+      "why": "18 g carbs, mostly from berry soup and biscuit crumbs."
+    },
+    "kermaiset-pestokikherneet-8rsc": {
+      "pre": 120,
+      "why": "Chickpeas in cottage cheese-pesto sauce, 45 g carbs; pesto makes it rich."
+    },
+    "kikherne-auringonkukansiemenleipa-c7e6": {
+      "pre": 60,
+      "why": "Chickpea salad sandwich on country bread, 62 g carbs; some mayo and seeds, still a sandwich."
+    },
+    "kikherne-cookie-dough-h6fg": {
+      "pre": null,
+      "why": "Dessert; carbs largely maple syrup and chocolate, plus peanut butter fat."
+    },
+    "kikherne-linssi-kvinoa-pinaattipata-qi2g": {
+      "pre": 120,
+      "why": "Lentil, chickpea and quinoa stew, 38 g carbs; legume-heavy, so 2 h."
+    },
+    "kikherne-shawarmapita-pwsk": {
+      "pre": 60,
+      "why": "Pita with a quarter can of roasted chickpeas, 64 g carbs, light on fat."
+    },
+    "kikherne-shawarmasalaatti-zxvt": {
+      "pre": 120,
+      "why": "Half a can of chickpeas each plus hummus and pita chips, 53 g carbs; legume-heavy."
+    },
+    "kikhernekulho-ja-vihrea-tahinikastike-l8f3": {
+      "pre": 120,
+      "why": "Roasted veg, chickpeas and quinoa/rice with oil and tahini sauce; filling and fairly oily."
+    },
+    "kikhernesalaattivoileipa-e7bw": {
+      "pre": 60,
+      "why": "Chickpea-tahini salad in a baguette, 60 g carbs; a sandwich."
+    },
+    "kotitekoinen-seitan-liha-b4ox": {
+      "pre": null,
+      "why": "Seitan on its own, 15 g carbs."
+    },
+    "kultainen-tempeh-kulho-z9hg": {
+      "pre": 120,
+      "why": "Full rice bowl with tempeh, tahini sauce and veg, 82 g carbs."
+    },
+    "lammittava-tomaatti-soijarouhekeitto-tm7v": {
+      "pre": 60,
+      "why": "Potato and soy mince soup, 50 g carbs, modest oil; a meal but not heavy."
+    },
+    "lehtikaali-linssipata-bvln": {
+      "pre": 120,
+      "why": "Red lentil stew, ~190 g lentils each, 47 g carbs; legume bulk needs 2 h."
+    },
+    "linssi-kikhernepyorykat-slwc": {
+      "pre": 120,
+      "why": "Lentil-chickpea balls, 35 g carbs; legume-based main course."
+    },
+    "linssi-papukastike-3dm0": {
+      "pre": null,
+      "why": "CHECK: lentil-bean sauce alone is 27 g carbs; with rice or pasta it would be a 2 h meal."
+    },
+    "linssi-polkupyorasekoitus-xneo": {
+      "pre": 60,
+      "why": "Crunchy lentil snack with nuts, 42 g carbs; legumes and nuts too much for 30 min."
+    },
+    "linssi-saksanpahkina-tacot-akzy": {
+      "pre": 120,
+      "why": "Lentil-walnut tacos with avocado, 71 g carbs; lots of nuts, heavy."
+    },
+    "linssi-sloppy-joes-2fu0": {
+      "pre": 60,
+      "why": "Lentil filling in a wholegrain bun, 45 g carbs; burger-sized sandwich."
+    },
+    "linssicurry-kaurakermalla-ja-pinaatilla-hmph": {
+      "pre": 120,
+      "why": "Creamy lentil curry with brown rice; full meal."
+    },
+    "linssikeitto-pnmp": {
+      "pre": 60,
+      "why": "Light lentil-vegetable soup, 38 g carbs, little fat."
+    },
+    "linssikulho-mkpn": {
+      "pre": 120,
+      "why": "Large couscous bowl with lentils, tofu and hummus, 109 g carbs."
+    },
+    "linssipasta-hny4": {
+      "pre": 120,
+      "why": "Large pasta portion with lentils and parmesan, 85 g carbs."
+    },
+    "maapahkina-sobanuudelit-tofulla-ybkr": {
+      "pre": 120,
+      "why": "Soba noodles, 67 g carbs, with peanut sauce and a lot of tofu; rich."
+    },
+    "maapahkinavoinuudelit-ja-hoisin-tofu-sbee": {
+      "pre": 120,
+      "why": "Udon with peanut butter and fried tofu, 95 g carbs; big, rich plate."
+    },
+    "marjainen-raejuustorahka-vvdw": {
+      "pre": null,
+      "why": "14 g carbs, mostly sugar and berries."
+    },
+    "marjaraejuusto-pcwq": {
+      "pre": null,
+      "why": "Too few carbs (18 g) to fuel training."
+    },
+    "marry-me-kikherneet-b3rn": {
+      "pre": 120,
+      "why": "Chickpeas in cream, butter and parmesan with bread, 44 g carbs; heavy."
+    },
+    "methi-thepla-uwea": {
+      "pre": 60,
+      "why": "Wholewheat-chickpea flour flatbreads, 40 g carbs; a real meal, modest oil."
+    },
+    "mini-frittatamuffinit-dbls": {
+      "pre": null,
+      "why": "Egg muffins, 3 g carbs."
+    },
+    "munapalat-ectc": {
+      "pre": null,
+      "why": "Egg bites, 3 g carbs."
+    },
+    "murskattu-kikherne-tacokulho-ojgu": {
+      "pre": 120,
+      "why": "Half a can of chickpeas each with quinoa and oily roast veg, 54 g carbs."
+    },
+    "mustaherukka-proteiinismoothie-abyb": {
+      "pre": null,
+      "why": "Light, but only 13 g carbs."
+    },
+    "mustapapuchili-ja-maustettu-jogurtti-8kzf": {
+      "pre": 120,
+      "why": "Black bean and corn chilli, 35 g carbs; beans need 2 h."
+    },
+    "mustapapulihapullasub-zvjs": {
+      "pre": 120,
+      "why": "Big sub: bean-rice balls, marinara and a baguette roll, 71 g carbs; full dinner."
+    },
+    "nopea-misoramen-tofulla-tznr": {
+      "pre": 60,
+      "why": "Noodle soup in a light broth, 52 g carbs."
+    },
+    "nopeat-proteiini-porkkanasampylat-mebo": {
+      "pre": 30,
+      "why": "Wholegrain-oat bran roll with quark, 18 g carbs, low fat; like a slice of rye bread."
+    },
+    "nyhtokaura-wrapit-vghc": {
+      "pre": 60,
+      "why": "Two tortillas with pulled oats, 58 g carbs; avocado and crème fraîche moderate."
+    },
+    "nyhtokaurabolognese-tnqb": {
+      "pre": 120,
+      "why": "100 g pasta each with parmesan and oil, 83 g carbs; full portion."
+    },
+    "nyhtokaurakaristys-5s80": {
+      "pre": 120,
+      "why": "CHECK: stew is 9 g carbs; served with mashed potato it is a full 2 h meal."
+    },
+    "nyhtokaurakastike-8j0p": {
+      "pre": 120,
+      "why": "CHECK: creamy sauce is 12 g carbs; served with mashed potato it is a full 2 h meal."
+    },
+    "omena-chiavanukas-maapahkinavoilla-oj75": {
+      "pre": 60,
+      "why": "Chia, yoghurt, apple and peanut butter, 46 g carbs; chia and nut butter too much for 30."
+    },
+    "omenaiset-proteiinipannarit-pannulla-zqnt": {
+      "pre": 60,
+      "why": "Apple-oat pancakes, 33 g carbs, fried in a little fat; small meal."
+    },
+    "paahdettu-kikhernepasta-vutq": {
+      "pre": 60,
+      "why": "75 g pasta with roasted tomatoes, a few chickpeas and a little feta, 66 g carbs; light sauce."
+    },
+    "paneer-tikka-masala-nppv": {
+      "pre": null,
+      "why": "Only 10 g carbs (no rice in the recipe); paneer and cream."
+    },
+    "pannulla-paistetut-tofukulhot-vk1u": {
+      "pre": 60,
+      "why": "Small brown rice bowl with tofu, broccoli and edamame, 35 g carbs, little oil."
+    },
+    "parhaat-vegaaniset-lihapullat-ztef": {
+      "pre": 120,
+      "why": "Black bean and quinoa balls, 40 g carbs; bean-based main course."
+    },
+    "parsakaali-juustomunamuffinit-5xal": {
+      "pre": null,
+      "why": "Egg muffins, 5 g carbs."
+    },
+    "pastasalaatti-kikherneilla-ja-fetalla-fpw2": {
+      "pre": 60,
+      "why": "Pasta salad, 43 g carbs; some feta, oil and pine nuts but per serving moderate."
+    },
+    "peruna-kikherne-tofusalaatti-239i": {
+      "pre": 120,
+      "why": "Potato-chickpea salad, 33 g carbs, with ~3 tbsp oil dressing each and olives; fatty."
+    },
+    "pina-colada-proteiinismoothie-hplt": {
+      "pre": null,
+      "why": "28 g carbs mostly from pineapple juice, plus coconut milk fat; no lasting carbs."
+    },
+    "pinkki-proteiinismoothie-evdz": {
+      "pre": 30,
+      "why": "Fruit and soy yoghurt smoothie, 55 g carbs from whole fruit, low fat; light."
+    },
+    "proteiinibrownie-mpti": {
+      "pre": null,
+      "why": "11 g carbs, a chocolate dessert."
+    },
+    "proteiinibrowniet-xkza": {
+      "pre": null,
+      "why": "Dessert; carbs from maple syrup and chocolate, lots of peanut butter."
+    },
+    "proteiinijaatelo-nvd7": {
+      "pre": 30,
+      "why": "Frozen banana and cottage cheese, 32 g carbs mostly from banana, light."
+    },
+    "proteiinijuustokakku-677l": {
+      "pre": null,
+      "why": "Cheesecake, 7 g carbs."
+    },
+    "proteiinikeitto-slfa": {
+      "pre": 120,
+      "why": "Bean soup with nearly a can of beans each, 77 g carbs; legume bulk needs 2 h."
+    },
+    "proteiinikuskus-a9ri": {
+      "pre": 120,
+      "why": "Couscous with 280 g tofu and half a can of chickpeas each, 68 g carbs; very big."
+    },
+    "proteiinipaahtoleipa-tofu-raejuustolla-ja-marjoilla-z6zj": {
+      "pre": 60,
+      "why": "Sourdough toast with tofu 'cottage cheese' and berries, 48 g carbs; a lot of tofu."
+    },
+    "proteiinipannarit-cmnr": {
+      "pre": 60,
+      "why": "Flour pancakes with protein shake, 37 g carbs, little fat."
+    },
+    "proteiinipatukat-cqto": {
+      "pre": null,
+      "why": "8 g carbs, mostly peanut butter."
+    },
+    "proteiinipitoinen-alfredo-pasta-ff4i": {
+      "pre": 120,
+      "why": "Fettuccine in cashew-tofu sauce with butter beans, 104 g carbs; rich and big."
+    },
+    "proteiinipitoinen-kikhernesalaatti-tahinikastikkeella-pgy7": {
+      "pre": 120,
+      "why": "Half a can of chickpeas each with tahini, oil and olives, 45 g carbs."
+    },
+    "proteiinipitoinen-yon-yli-kaurapuuro-nsty": {
+      "pre": 30,
+      "why": "Overnight oats, 37 g carbs, low fat; classic light snack."
+    },
+    "proteiinipitoiset-salaattikaareet-maapahkinakastikkeella-siyx": {
+      "pre": 120,
+      "why": "Rice noodles, tofu and chickpeas with a peanut-sesame sauce, 59 g carbs; rich."
+    },
+    "proteiinipitoiset-vegaaniset-pannukakut-trrx": {
+      "pre": 60,
+      "why": "Big spelt pancakes with yoghurt and berries, 89 g carbs; filling but not fatty."
+    },
+    "proteiinirahka-gqxg": {
+      "pre": 60,
+      "why": "Banana, pineapple and 250 g quark, 64 g carbs; light but a large bowl."
+    },
+    "proteiinirieska-tofusta-b4kj": {
+      "pre": 60,
+      "why": "Wheat-tofu flatbreads, 51 g carbs, some oil."
+    },
+    "proteiinismoothie-cu3s": {
+      "pre": 30,
+      "why": "Banana-strawberry quark smoothie, 36 g carbs, no fat; light."
+    },
+    "punainen-linssikeitto-xrzp": {
+      "pre": null,
+      "why": "Thin lentil soup, 23 g carbs; too little alone."
+    },
+    "raejuusto-banaaniletut-ttjr": {
+      "pre": 30,
+      "why": "Banana-oat-cottage cheese pancakes, 20 g carbs, light; small snack."
+    },
+    "raejuusto-cookie-dough-qofr": {
+      "pre": null,
+      "why": "10 g carbs; almond flour and chocolate."
+    },
+    "raejuusto-suklaamousse-rbgz": {
+      "pre": null,
+      "why": "18 g carbs, from syrup and cocoa."
+    },
+    "raejuustobagelit-5vjq": {
+      "pre": 30,
+      "why": "Wheat bagel, 23 g carbs, with a little cream cheese; light."
+    },
+    "raejuustobagelit-iwgu": {
+      "pre": 30,
+      "why": "Wholegrain bagel, 25 g carbs, light."
+    },
+    "raejuustoblinit-oshy": {
+      "pre": 60,
+      "why": "Crêpes filled with cottage and cream cheese, 33 g carbs; a bit sweet, not heavy."
+    },
+    "raejuustojalkiruoka-mantelilla-nard": {
+      "pre": null,
+      "why": "Dessert, 13 g carbs mostly sugar, with whipped cream."
+    },
+    "raejuustokakku-nssr": {
+      "pre": null,
+      "why": "Cheesecake, 4 g carbs."
+    },
+    "raejuustolla-taytetyt-pastakuoret-dw8m": {
+      "pre": 120,
+      "why": "Pasta bake with cottage cheese, parmesan and mozzarella, 44 g carbs; cheesy."
+    },
+    "raejuustopaistos-kdtd": {
+      "pre": null,
+      "why": "Sweet bake with cream and sugar, 11 g carbs."
+    },
+    "raejuustopannari-5cjy": {
+      "pre": 60,
+      "why": "Oven pancake, 25 g carbs, with vanilla sauce and jam; served sweet, too much for 30."
+    },
+    "raejuustotiramisu-tkur": {
+      "pre": null,
+      "why": "Dessert with cream and sugar."
+    },
+    "raejuustovanukas-ja-hedelmasalaatti-6f5s": {
+      "pre": null,
+      "why": "Dessert pudding with citrus, 20 g carbs; no lasting carbs."
+    },
+    "rahkapannari-9edv": {
+      "pre": 30,
+      "why": "Light oven pancake with quark and skim milk, 26 g carbs, little fat."
+    },
+    "ratatouille-lasagne-ilman-pastalevyja-dezd": {
+      "pre": null,
+      "why": "No pasta: carbs from vegetables only, lots of cheese; no lasting carbs."
+    },
+    "revitty-bbq-tofu-wrap-bhx8": {
+      "pre": 60,
+      "why": "Tortilla wrap with rice and tofu, 72 g carbs; some mayo, still a wrap."
+    },
+    "seesami-sobanuudelit-edamamella-6iha": {
+      "pre": 120,
+      "why": "Soba noodles, 70 g carbs, with a whole avocado each; fatty."
+    },
+    "shakshuka-jrep": {
+      "pre": 60,
+      "why": "CHECK: eggs in tomato is 7 g carbs; with the pita it is served with, an egg-and-bread meal."
+    },
+    "sitrus-raejuustoherkku-udbr": {
+      "pre": null,
+      "why": "Dessert with sugar and whipped cream, 18 g carbs."
+    },
+    "sitruunapippuri-voipavut-pannulla-delf": {
+      "pre": 120,
+      "why": "Butter beans in cream, butter and parmesan, 33 g carbs; heavy."
+    },
+    "soba-nuudelikulho-bbq-tempehilla-mjig": {
+      "pre": 120,
+      "why": "Soba noodles with BBQ tempeh, edamame and tahini sauce, 86 g carbs; big bowl."
+    },
+    "soijabolognese-wxj4": {
+      "pre": 60,
+      "why": "75 g pasta with soy mince tomato sauce, 65 g carbs; light sauce."
+    },
+    "soijarouhepyorykat-eual": {
+      "pre": 60,
+      "why": "Soy mince balls in tomato sauce, 29 g carbs; better with pasta, not heavy."
+    },
+    "sticky-tofu-ud3q": {
+      "pre": 120,
+      "why": "Pan-fried coated tofu with sweet sauce and jasmine rice; oily and sugary sauce."
+    },
+    "suklaa-chia-proteiinivanukas-bvh1": {
+      "pre": null,
+      "why": "Chia and cocoa, 23 g carbs; no lasting carbs."
+    },
+    "suklaajogurtti-proteiinijauheella-nfuo": {
+      "pre": null,
+      "why": "8 g carbs."
+    },
+    "suklaamukikakku-kreikkalaisella-jogurtilla-wej1": {
+      "pre": null,
+      "why": "Mug cake dessert; carbs from syrup and chocolate."
+    },
+    "suolainen-raejuustokulho-laec": {
+      "pre": null,
+      "why": "Cottage cheese with vegetables, 19 g carbs; no grain."
+    },
+    "tacomaustettu-harkisrisotto-uunissa-76e3": {
+      "pre": 60,
+      "why": "Oven risotto, 63 g carbs, little fat, no cheese; normal portion."
+    },
+    "tandoori-tofu-uunipellilla-bysn": {
+      "pre": 60,
+      "why": "Roasted sweet potato, cauliflower and tofu, 62 g carbs, 1 tbsp oil each."
+    },
+    "tempeh-tacot-ja-cashew-limekerma-pbbo": {
+      "pre": 120,
+      "why": "Three tortillas with tempeh, avocado and cashew cream, 78 g carbs; rich."
+    },
+    "tiivis-papusalaatti-sitruunajogurttikastikkeella-amht": {
+      "pre": 120,
+      "why": "Black bean and lentil salad, 38 g carbs; legume bulk needs 2 h."
+    },
+    "tofu-kasvisburgeri-zlba": {
+      "pre": 60,
+      "why": "CHECK: burger in a bun; stated 18 g carbs looks low since the bun alone is ~25 g."
+    },
+    "tofu-kasviscurry-wjhf": {
+      "pre": 120,
+      "why": "Coconut milk curry with tofu and chickpeas, served with rice; creamy."
+    },
+    "tofu-kikhernekiusaus-ml18": {
+      "pre": 120,
+      "why": "Potato and chickpea bake with thick oat cream, 41 g carbs; creamy and filling."
+    },
+    "tofu-rosti-zcsh": {
+      "pre": 120,
+      "why": "Potato rösti fried in margarine with lots of avocado, 33 g carbs; fatty."
+    },
+    "tofu-suklaamousse-prxq": {
+      "pre": null,
+      "why": "Dessert; carbs from maple syrup and cocoa."
+    },
+    "tofukatsu-ja-chilikastike-vmtq": {
+      "pre": null,
+      "why": "Breaded fried tofu with sweet chilli sauce, 27 g carbs; greasy, no lasting carbs."
+    },
+    "tomaattinen-cashew-tofupasta-tygg": {
+      "pre": 60,
+      "why": "75 g pasta in tomato sauce with a little cashew, 63 g carbs; not heavy."
+    },
+    "totaalinen-chili-pnmb": {
+      "pre": 120,
+      "why": "Tofu and bean chilli with brown rice, 58 g carbs; big and bean-heavy."
+    },
+    "tulinen-appelsiinitofu-egwh": {
+      "pre": 120,
+      "why": "Big rice plate with glazed tofu, 90 g carbs; low fat but a large portion."
+    },
+    "valimeren-kulho-bbyp": {
+      "pre": 120,
+      "why": "Five falafel each with hummus, olives, sauce and pita, 60 g carbs; heavy."
+    },
+    "varikas-edamamesalaatti-jxaz": {
+      "pre": null,
+      "why": "23 g carbs, with peanuts and peanut butter dressing."
+    },
+    "vatkattu-raejuustokulho-hedelmilla-wxlv": {
+      "pre": null,
+      "why": "Carbs from berries and sweetener/sugar, no grain."
+    },
+    "vegaaninen-butter-chicken-uunitofulla-vhx8": {
+      "pre": 120,
+      "why": "Coconut milk curry with tofu and naan, 49 g carbs; rich."
+    },
+    "vegaaninen-kvinoakulho-ja-uunikasvikset-b3wh": {
+      "pre": 60,
+      "why": "Quinoa, sweet potato and edamame bowl, 65 g carbs, little oil."
+    },
+    "vegaaninen-suklaa-proteiinivanukas-rvcu": {
+      "pre": null,
+      "why": "Cashew and date pudding; fat and sugar, no lasting carbs."
+    },
+    "vegaaniset-proteiinikeksit-pkcg": {
+      "pre": null,
+      "why": "Peanut butter cookies, 19 g carbs."
+    },
+    "yhden-annoksen-proteiinibrownie-bjd2": {
+      "pre": null,
+      "why": "15 g carbs, a dessert."
+    },
+    "yhden-kattilan-soijarouhepasta-tfxm": {
+      "pre": 60,
+      "why": "Wholegrain spaghetti with soy mince sauce, 40 g carbs, little fat."
+    },
+    "yhden-pellin-ruoka-zmt6": {
+      "pre": 60,
+      "why": "Roast potatoes, vegetables and a few chickpeas, 53 g carbs; moderate oil."
+    }
+  }
+}

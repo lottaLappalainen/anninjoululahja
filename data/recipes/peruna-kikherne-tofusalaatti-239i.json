@@ -14,7 +14,7 @@
     "salaatti"
   ],
   "vegan": true,
-  "preWorkout": false,
+  "preWorkoutMin": 120,
   "totalTimeMin": 40,
   "servings": 5,
   "proteinPerServingG": 13,

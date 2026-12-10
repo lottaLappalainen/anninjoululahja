@@ -1,0 +1,203 @@
+{
+  "id": "proteiinikuskus-a9ri",
+  "title": "Proteiinikuskus paahdetulla tofulla ja kikherneillä",
+  "source": {
+    "name": "BOSH!",
+    "url": "https://bosh.tv/recipes/punchy-protein-couscous"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [
+    "uuniruoka"
+  ],
+  "vegan": true,
+  "preWorkoutMin": 120,
+  "totalTimeMin": 30,
+  "servings": 2,
+  "proteinPerServingG": 64,
+  "carbsPerServingG": 68,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "2 rkl",
+      "name": "oliiviöljyä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "2 rkl",
+      "name": "juustokuminaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "1 tl",
+      "name": "valkosipulijauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "½ tl",
+      "name": "chilijauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "560 g",
+      "name": "kiinteää tofua (2 pkt)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "",
+      "name": "suolaa ja pippuria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "1 tlk (400 g)",
+      "name": "kikherneitä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "1 rkl",
+      "name": "urfa-chilitahnaa (kuskukseen)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "120 g",
+      "name": "kuskusia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "8",
+      "name": "kirsikkatomaattia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "1",
+      "name": "sitruuna",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "1",
+      "name": "punainen paprika",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "4 rkl",
+      "name": "hummusta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i14",
+      "amount": "2 tl",
+      "name": "urfa-chilitahnaa (hummukseen)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i15",
+      "amount": "2 rkl",
+      "name": "siemensekoitusta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i16",
+      "amount": "1 kourallinen",
+      "name": "babypinaattia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Kuumenna uuni 200 asteeseen. Valuta ja huuhtele kikherneet ja purista tofusta vähän nestettä.",
+    "Revi tofu noin 2 cm:n paloiksi pellille kikherneiden kanssa. Lisää öljy, kumina, valkosipulijauhe, chili, suola ja pippuri ja sekoita.",
+    "Paahda 25–30 minuuttia, kääntäen puolivälissä.",
+    "Sekoita kulhossa kuskus, chilitahna, tilkka öljyä, suola ja pippuri. Kaada päälle kiehuvaa vettä niin, että kuskus peittyy, ja anna turvota lautasen alla.",
+    "Purista kuskukseen sitruunan mehu, kuohkeuta haarukalla ja sekoita joukkoon neljännekset tomaatit ja kuutioitu paprika.",
+    "Sekoita hummus, tilkka öljyä ja loput chilitahnasta.",
+    "Jaa kuskus kulhoihin ja nosta päälle tofu, kikherneet, pinaatti ja chilihummus. Ripottele pinnalle siemenet."
+  ],
+  "notes": "Urfa-chilitahnan voi korvata muulla miedolla chilitahnalla. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:04:12Z",
+  "updatedAt": "2026-12-10T19:04:12Z"
+}

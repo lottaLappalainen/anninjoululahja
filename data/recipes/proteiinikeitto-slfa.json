@@ -1,0 +1,203 @@
+{
+  "id": "proteiinikeitto-slfa",
+  "title": "Kermainen papukeitto silkkitofulla",
+  "source": {
+    "name": "Cooking For Peanuts",
+    "url": "https://cookingforpeanuts.com/high-protein-vegan-soup/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [
+    "keitto",
+    "meal prep"
+  ],
+  "vegan": true,
+  "preWorkoutMin": 120,
+  "totalTimeMin": 40,
+  "servings": 4,
+  "proteinPerServingG": 28,
+  "carbsPerServingG": 77,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "1",
+      "name": "keltasipuli",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "2",
+      "name": "isoa punaista paprikaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "6",
+      "name": "pientä luumutomaattia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "6",
+      "name": "isoa valkosipulinkynttä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "7 dl",
+      "name": "vähäsuolaista kasvislientä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "2 rkl",
+      "name": "tomaattipyreetä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "1,5 tl",
+      "name": "savupaprikajauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "1 tl",
+      "name": "juustokuminaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "1 tl",
+      "name": "kuivattua timjamia",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "1",
+      "name": "iso laakerinlehti",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "11 dl (3 tlk)",
+      "name": "keitettyjä papuja (esim. valkoisia papuja tai kikherneitä)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "",
+      "name": "suolaa ja mustapippuria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "400 g",
+      "name": "silkkitofua",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i14",
+      "amount": "3 rkl",
+      "name": "ravintohiivahiutaleita",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i15",
+      "amount": "3 rkl",
+      "name": "sitruunamehua",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i16",
+      "amount": "1 rkl",
+      "name": "mietoa misoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Laita kattilaan kokonainen kuorittu sipuli, siemenistä puhdistetut paprikat, kokonaiset tomaatit, valkosipulit, liemi, tomaattipyree, mausteet ja laakerinlehti.",
+    "Kiehauta ja hauduta kannen alla miedolla lämmöllä 30–35 minuuttia, kunnes kasvikset ovat hyvin pehmeitä. Käännä kasvikset puolivälissä.",
+    "Poista laakerinlehti ja soseuta kasvikset sauvasekoittimella tasaiseksi.",
+    "Soseuta silkkitofu, ravintohiiva, sitruunamehu ja miso korkeassa astiassa sileäksi kermaksi.",
+    "Sekoita kerma ja huuhdellut pavut keittoon ja soseuta kevyesti, niin että osa pavuista jää kokonaisiksi.",
+    "Kuumenna miedolla lämmöllä 2–3 minuuttia keittämättä. Ohenna liemellä tarvittaessa ja mausta suolalla, pippurilla ja sitruunalla."
+  ],
+  "notes": "Päälle sopii halutessasi pestoa. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:04:12Z",
+  "updatedAt": "2026-12-10T19:04:12Z"
+}

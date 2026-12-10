@@ -1,0 +1,101 @@
+{
+  "id": "kikherne-cookie-dough-h6fg",
+  "title": "Kikherne-keksitaikina",
+  "source": {
+    "name": "PlantYou",
+    "url": "https://plantyou.com/vegan-cookie-dough/"
+  },
+  "image": null,
+  "mealTypes": [
+    "iltapala",
+    "jalkiruoka"
+  ],
+  "tags": [
+    "nopea",
+    "välipala"
+  ],
+  "vegan": true,
+  "preWorkoutMin": null,
+  "totalTimeMin": 15,
+  "servings": 6,
+  "proteinPerServingG": 10,
+  "carbsPerServingG": 34,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "1 tlk (400 g)",
+      "name": "kikherneitä (valutettuna n. 3,5 dl)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "1,2 dl",
+      "name": "maapähkinävoita",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "0,6 dl",
+      "name": "vaahterasiirappia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1 tl",
+      "name": "vaniljauutetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "1,2 dl",
+      "name": "tummaa suklaarouhetta (maidotonta)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "1 rkl",
+      "name": "kaurahiutaleita",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Valuta ja huuhtele kikherneet.",
+    "Soseuta kikherneet, maapähkinävoi, vaahterasiirappi, vanilja ja kaurahiutaleet monitoimikoneessa tasaiseksi.",
+    "Siirrä taikina kulhoon ja sekoita joukkoon suklaarouhe.",
+    "Jaa annoskulhoihin tai pyöritä palloiksi."
+  ],
+  "notes": "Syödään raakana, ei paisteta. Vegaanisuus edellyttää maidotonta tummaa suklaata. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:04:43Z",
+  "updatedAt": "2026-12-10T19:04:43Z"
+}

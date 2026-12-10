@@ -1,0 +1,254 @@
+{
+  "id": "ratatouille-lasagne-ilman-pastalevyja-dezd",
+  "title": "Ratatouille-lasagne ilman pastalevyjä",
+  "source": {
+    "name": "Skinnytaste",
+    "url": "https://www.skinnytaste.com/ratatouille-lasagna/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [
+    "uuniruoka",
+    "gluteeniton"
+  ],
+  "vegan": false,
+  "preWorkoutMin": null,
+  "totalTimeMin": 120,
+  "servings": 4,
+  "proteinPerServingG": 39,
+  "carbsPerServingG": 37,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "400 g",
+      "name": "raejuustoa (kevyt)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "4,8 dl (210 g)",
+      "name": "mozzarellaraastetta (kevyt, jaettuna)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "0,8 dl (40 g)",
+      "name": "parmesaaniraastetta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1",
+      "name": "iso kananmuna",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "½ tl",
+      "name": "suolaa (täytteeseen)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "¼ tl",
+      "name": "mustapippuria (täytteeseen)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "½ rkl",
+      "name": "oliiviöljyä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "½",
+      "name": "pieni sipuli",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "3",
+      "name": "valkosipulinkynttä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "1 tl",
+      "name": "suolaa (kastikkeeseen)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "⅛ tl",
+      "name": "mustapippuria (kastikkeeseen)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "800 g",
+      "name": "tomaattimurskaa (2 tlk)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "⅛ tl",
+      "name": "chilihiutaleita",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i14",
+      "amount": "1",
+      "name": "laakerinlehti",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i15",
+      "amount": "1 tl",
+      "name": "tuoreita timjaminlehtiä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i16",
+      "amount": "1,2 dl",
+      "name": "tuoretta basilikaa hienonnettuna (jaettuna)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i17",
+      "amount": "1",
+      "name": "pieni punainen paprika",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i18",
+      "amount": "1",
+      "name": "pieni keltainen paprika",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i19",
+      "amount": "1",
+      "name": "pieni kesäkurpitsa (n. 200 g)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i20",
+      "amount": "1",
+      "name": "pieni keltainen kesäkurpitsa (n. 200 g)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i21",
+      "amount": "1",
+      "name": "munakoiso (n. 250 g)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Kuumenna uuni 190 asteeseen ja valuta raejuusto siivilässä.",
+    "Kuullota hienonnettua sipulia ja valkosipulia öljyssä pannulla 2–3 minuuttia. Lisää tomaattimurska, mausteet, laakerinlehti, timjami, puolet basilikasta ja kuutioidut paprikat. Hauduta osittain kannen alla 8–10 minuuttia.",
+    "Viipaloi kesäkurpitsat ja munakoiso pitkittäin ohuiksi viipaleiksi ja grillaa ne öljytyllä parilapannulla 2–3 minuuttia kummaltakin puolelta.",
+    "Sekoita raejuusto, puolet mozzarellasta, parmesaani, loput basilikasta ja kananmuna ja mausta suolalla ja pippurilla.",
+    "Levitä vuoan pohjalle 1,2 dl kastiketta. Kerrosta munakoiso, puolet juustoseoksesta, 2,4 dl kastiketta, kesäkurpitsa, 2,4 dl kastiketta, loput juustoseoksesta, keltainen kurpitsa ja loput kastikkeesta.",
+    "Peitä foliolla ja paista 25 minuuttia. Poista folio ja paista vielä 30 minuuttia.",
+    "Ripottele pinnalle loput mozzarellasta ja paista 10 minuuttia. Anna vetäytyä 10–15 minuuttia ennen leikkaamista neljään osaan."
+  ],
+  "notes": "Parmesaanissa ja pecorinossa on eläinperäistä juoksetetta; kasvisversioon sopii kasvijuoksetteella tehty kovajuusto. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:04:12Z",
+  "updatedAt": "2026-12-10T19:04:12Z"
+}

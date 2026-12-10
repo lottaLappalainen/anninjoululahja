@@ -1,0 +1,121 @@
+{
+  "id": "proteiinirieska-tofusta-b4kj",
+  "title": "Tofurieskat",
+  "source": {
+    "name": "PlantYou",
+    "url": "https://plantyou.com/high-protein-flatbread/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [
+    "leivonnainen"
+  ],
+  "vegan": true,
+  "preWorkoutMin": 60,
+  "totalTimeMin": 30,
+  "servings": 4,
+  "proteinPerServingG": 14,
+  "carbsPerServingG": 51,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "3,5 dl",
+      "name": "maustamatonta tofua murennettuna",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "1,2 dl",
+      "name": "kasvimaitoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "5 dl",
+      "name": "vehnäjauhoja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "2 rkl",
+      "name": "oliiviöljyä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "",
+      "name": "öljyä paistamiseen",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "",
+      "name": "sulatettua vegaanista margariinia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "",
+      "name": "tuoretta korianteria hienonnettuna",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "",
+      "name": "valkosipulia hienonnettuna",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Soseuta tofu ja kasvimaito monitoimikoneessa tasaiseksi tahnaksi.",
+    "Lisää jauhot ja öljy ja aja, kunnes seos muodostaa taikinan.",
+    "Jaa taikina 4–6 palloksi ja kauli jokainen ohueksi tortillan kokoiseksi leiväksi.",
+    "Kuumenna pannulla tilkka öljyä keskilämmöllä. Paista rieskat yksi kerrallaan 3–4 minuuttia kummaltakin puolelta kullanruskeiksi.",
+    "Sivele pinnalle sulatettua margariinia ja ripottele päälle korianteria ja valkosipulia."
+  ],
+  "notes": "Annos on yksi iso rieska. Rieskat säilyvät suljetussa rasiassa muutaman päivän. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:05:28Z",
+  "updatedAt": "2026-12-10T19:05:28Z"
+}

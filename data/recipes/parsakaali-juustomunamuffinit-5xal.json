@@ -1,0 +1,123 @@
+{
+  "id": "parsakaali-juustomunamuffinit-5xal",
+  "title": "Parsakaali-juustomunamuffinit",
+  "source": {
+    "name": "Skinnytaste",
+    "url": "https://www.skinnytaste.com/broccoli-and-cheese-mini-egg-omelets-2/"
+  },
+  "image": null,
+  "mealTypes": [
+    "aamupala",
+    "iltapala"
+  ],
+  "tags": [
+    "uuniruoka",
+    "meal prep",
+    "gluteeniton"
+  ],
+  "vegan": false,
+  "preWorkoutMin": null,
+  "totalTimeMin": 35,
+  "servings": 4,
+  "proteinPerServingG": 18,
+  "carbsPerServingG": 5,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "1 l",
+      "name": "parsakaalin kukintoja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "4",
+      "name": "isoa kananmunaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "2,4 dl",
+      "name": "kananmunanvalkuaisia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "0,6 dl",
+      "name": "kevyttä cheddarraastetta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "0,6 dl",
+      "name": "pecorino- tai parmesaaniraastetta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "1 tl",
+      "name": "oliiviöljyä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "",
+      "name": "suolaa ja pippuria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "",
+      "name": "öljysuihketta vuokiin",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Kuumenna uuni 175 asteeseen.",
+    "Höyrytä parsakaalia tilkassa vettä 3–5 minuuttia. Murenna pienemmiksi paloiksi ja sekoita joukkoon öljy, suola ja pippuri.",
+    "Voitele muffinivuoka hyvin ja jaa parsakaali yhdeksään koloon.",
+    "Vatkaa valkuaiset, kananmunat, pecorino, suola ja pippuri ja kaada seos parsakaalien päälle runsaaseen ¾ korkeuteen.",
+    "Ripottele pinnalle cheddar ja paista noin 20 minuuttia, kunnes munaseos on hyytynyt."
+  ],
+  "notes": "Tästä tulee 9 muffinia; annos on 2 muffinia. Säilyy jääkaapissa muutaman päivän. Parmesaanissa ja pecorinossa on eläinperäistä juoksetetta; kasvisversioon sopii kasvijuoksetteella tehty kovajuusto. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:04:12Z",
+  "updatedAt": "2026-12-10T19:04:12Z"
+}

@@ -16,7 +16,7 @@
     "meal prep"
   ],
   "vegan": false,
-  "preWorkout": false,
+  "preWorkoutMin": 120,
   "totalTimeMin": 45,
   "servings": 6,
   "proteinPerServingG": 36,

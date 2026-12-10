@@ -1,0 +1,124 @@
+{
+  "id": "omena-chiavanukas-maapahkinavoilla-oj75",
+  "title": "Omena-chiavanukas maapähkinävoilla",
+  "source": {
+    "name": "Skinnytaste",
+    "url": "https://www.skinnytaste.com/apple-chia-pudding/"
+  },
+  "image": null,
+  "mealTypes": [
+    "aamupala",
+    "iltapala",
+    "jalkiruoka"
+  ],
+  "tags": [
+    "välipala",
+    "meal prep",
+    "gluteeniton"
+  ],
+  "vegan": false,
+  "preWorkoutMin": 60,
+  "totalTimeMin": 10,
+  "servings": 2,
+  "proteinPerServingG": 25,
+  "carbsPerServingG": 46,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "0,6 dl",
+      "name": "chiansiemeniä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "2,4 dl",
+      "name": "rasvatonta maitoa (tai mantelimaitoa)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "½ tl",
+      "name": "vaniljauutetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "2,4 dl",
+      "name": "rasvatonta kreikkalaista jogurttia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "1 rkl",
+      "name": "vaahterasiirappia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "½ tl",
+      "name": "kanelia",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "2 rkl",
+      "name": "maapähkinävoita (makeuttamaton)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "1",
+      "name": "iso omena",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Jaa chiansiemenet kahteen kannelliseen purkkiin.",
+    "Lisää kumpaankin puolet maidosta ja vaniljasta ja sekoita haarukalla, ettei siemenistä tule paakkuja.",
+    "Lisää purkkeihin jogurtti, vaahterasiirappi ja kaneli ja sekoita uudelleen pohjia myöten.",
+    "Sulje purkit ja nosta jääkaappiin vähintään 2 tunniksi.",
+    "Kuutioi omena ennen tarjoilua ja jaa purkkeihin. Lämmitä maapähkinävoi juoksevaksi, valuta päälle ja ripottele vähän kanelia."
+  ],
+  "notes": "Vanukas tekeytyy jääkaapissa vähintään 2 tuntia. Vegaaninen versio: käytä kasvimaitoa ja soijajogurttia (proteiinia jää vähemmän). Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:03:39Z",
+  "updatedAt": "2026-12-10T19:03:39Z"
+}

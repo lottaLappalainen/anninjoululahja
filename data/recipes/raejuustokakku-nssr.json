@@ -1,0 +1,142 @@
+{
+  "id": "raejuustokakku-nssr",
+  "title": "Raejuustokakku marjakastikkeella",
+  "source": {
+    "name": "Sweet As Honey",
+    "url": "https://www.sweetashoney.co/cottage-cheese-cake/"
+  },
+  "image": null,
+  "mealTypes": [
+    "jalkiruoka"
+  ],
+  "tags": [
+    "leivonnainen",
+    "gluteeniton"
+  ],
+  "vegan": false,
+  "preWorkoutMin": null,
+  "totalTimeMin": 55,
+  "servings": 10,
+  "proteinPerServingG": 11,
+  "carbsPerServingG": 4,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "8,5 dl (n. 800 g)",
+      "name": "raejuustoa (täysrasvainen)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "4",
+      "name": "kananmunaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "1,6 dl",
+      "name": "makeutusainetta (erytritolia tai sokeria)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "½ tl",
+      "name": "manteliaromia",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "2 tl",
+      "name": "vaniljauutetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "1 rkl",
+      "name": "maissitärkkelystä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "1 rkl",
+      "name": "sitruunamehua",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "¼ tl",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "0,8 dl",
+      "name": "marjakastiketta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "",
+      "name": "voita tai kookosöljyä vuoan voiteluun",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Kuumenna uuni 175 asteeseen ja voitele noin 23 cm:n piirakkavuoka.",
+    "Soseuta raejuusto, vanilja, sitruunamehu, suola, manteliaromi, maissitärkkelys ja makeutusaine tehosekoittimessa sileäksi, noin 30–45 sekuntia.",
+    "Siirrä seos kulhoon ja vatkaa kananmunat joukkoon yksi kerrallaan vain sen verran, että ne sekoittuvat.",
+    "Kaada vuokaan ja paista uunin keskitasolla noin 45 minuuttia, kunnes pinta on ruskea ja reunat kohoavat mutta keskusta vielä hieman hytkyy.",
+    "Anna jäähtyä vuoassa huoneenlämmössä tunti, peitä kelmulla ja siirrä jääkaappiin.",
+    "Leikkaa paloiksi ja tarjoa marjakastikkeen ja tuoreiden marjojen kanssa."
+  ],
+  "notes": "Kakku jähmettyy jääkaapissa vähintään 3 tuntia, mieluiten yön yli. Annos on yksi pala. Hiilihydraatit on laskettu erytritolilla tehtynä; sokerilla niitä on noin 13 g enemmän palaa kohden. Säilyy jääkaapissa 3–4 päivää. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:03:39Z",
+  "updatedAt": "2026-12-10T19:03:39Z"
+}

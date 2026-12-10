@@ -1,0 +1,93 @@
+{
+  "id": "vegaaniset-proteiinikeksit-pkcg",
+  "title": "Maapähkinävoi-proteiinikeksit",
+  "source": {
+    "name": "PlantYou",
+    "url": "https://plantyou.com/protein-cookies/"
+  },
+  "image": null,
+  "mealTypes": [
+    "iltapala",
+    "jalkiruoka"
+  ],
+  "tags": [
+    "leivonnainen",
+    "välipala",
+    "gluteeniton"
+  ],
+  "vegan": true,
+  "preWorkoutMin": null,
+  "totalTimeMin": 25,
+  "servings": 8,
+  "proteinPerServingG": 12,
+  "carbsPerServingG": 19,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "2",
+      "name": "ruskeaa banaania",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "2,4 dl",
+      "name": "juoksevaa maapähkinävoita",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "1,8 dl",
+      "name": "mantelijauhoja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1,2 dl",
+      "name": "maapähkinävoijauhetta (tai lisää mantelijauhoja)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "1 kourallinen",
+      "name": "maidotonta tummaa suklaarouhetta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Kuumenna uuni 190 asteeseen ja vuoraa pelti leivinpaperilla.",
+    "Muussaa banaanit ja sekoita joukkoon maapähkinävoi, mantelijauhot ja maapähkinävoijauhe paksuksi taikinaksi.",
+    "Kääntele suklaarouhe joukkoon.",
+    "Nostele taikinasta pellille 8 noin 2 rkl:n kokoista keoa ja litistä ne, sillä keksit eivät leviä uunissa.",
+    "Paista noin 10 minuuttia, kunnes keksit saavat hieman väriä."
+  ],
+  "notes": "Annos on yksi keksi. Säilyy jääkaapissa kannellisessa rasiassa 3 päivää. Tarkista, että suklaa on maidotonta. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:03:39Z",
+  "updatedAt": "2026-12-10T19:03:39Z"
+}

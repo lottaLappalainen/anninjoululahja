@@ -1,0 +1,181 @@
+{
+  "id": "linssipasta-hny4",
+  "title": "Linssi-sienipasta",
+  "source": {
+    "name": "Love and Lemons",
+    "url": "https://www.loveandlemons.com/lentil-pasta/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [
+    "pasta"
+  ],
+  "vegan": false,
+  "preWorkoutMin": 120,
+  "totalTimeMin": 30,
+  "servings": 4,
+  "proteinPerServingG": 26,
+  "carbsPerServingG": 85,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "280 g",
+      "name": "pappardellea (tai muuta leveää pastaa)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "2 rkl",
+      "name": "oliiviöljyä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "½",
+      "name": "keltasipuli",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1",
+      "name": "porkkana",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "225 g",
+      "name": "herkkusieniä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "3",
+      "name": "valkosipulinkynttä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "½ tl",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "",
+      "name": "mustapippuria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "1 tl",
+      "name": "balsamietikkaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "1 tl",
+      "name": "tamaria tai soijakastiketta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "3,5 dl",
+      "name": "keitettyjä vihreitä linssejä (1,2 dl kuivana)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "680 g",
+      "name": "tomaattikastiketta (marinara)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "1,2 dl",
+      "name": "parmesaaniraastetta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i14",
+      "amount": "",
+      "name": "tuoretta persiljaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Keitä pasta suolalla maustetussa vedessä al denteksi, valuta ja kääntele tilkassa öljyä.",
+    "Kuumenna öljy isolla pannulla ja kuullota hienonnettua sipulia ja porkkanaa 5–8 minuuttia pehmeiksi.",
+    "Lisää hienonnetut sienet, valkosipuli, suola ja pippuri ja paista vielä 5–8 minuuttia, kunnes sienet ovat kypsiä.",
+    "Lisää balsamietikka, tamari, linssit ja tomaattikastike ja kuumenna sekoittaen pari minuuttia.",
+    "Kääntele pasta kastikkeeseen ja tarjoa parmesaanin ja persiljan kanssa."
+  ],
+  "notes": "Ravintoarvot parmesaanin kanssa. Leveä pasta on usein munapastaa; vegaaniseen versioon valitse munaton pasta ja vegaaninen parmesaanin korvike. Parmesaanissa on eläinperäistä juoksetetta; kasvisversioon sopii kasvijuoksetteella tehty kovajuusto. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:04:43Z",
+  "updatedAt": "2026-12-10T19:04:43Z"
+}

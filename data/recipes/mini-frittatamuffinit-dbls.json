@@ -1,0 +1,163 @@
+{
+  "id": "mini-frittatamuffinit-dbls",
+  "title": "Mini-frittatat tillillä ja fetalla",
+  "source": {
+    "name": "Love and Lemons",
+    "url": "https://www.loveandlemons.com/veggie-frittata-muffins/"
+  },
+  "image": null,
+  "mealTypes": [
+    "aamupala",
+    "iltapala"
+  ],
+  "tags": [
+    "uuniruoka",
+    "meal prep",
+    "gluteeniton"
+  ],
+  "vegan": false,
+  "preWorkoutMin": null,
+  "totalTimeMin": 30,
+  "servings": 4,
+  "proteinPerServingG": 17,
+  "carbsPerServingG": 3,
+  "nutritionEstimated": true,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "",
+      "name": "öljyä tai öljysuihketta vuokiin",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "8",
+      "name": "isoa kananmunaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "0,8 dl",
+      "name": "makeuttamatonta mantelimaitoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1",
+      "name": "valkosipulinkynsi",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "¼ tl",
+      "name": "dijoninsinappia",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "2–4 rkl",
+      "name": "tuoretta tilliä hienonnettuna",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "½ tl",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "",
+      "name": "mustapippuria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "2",
+      "name": "pientä lehtikaalin lehteä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "2,4 dl",
+      "name": "kirsikkatomaatteja puolitettuina",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "0,6 dl",
+      "name": "kevätsipulia hienonnettuna",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "0,8 dl",
+      "name": "murennettua fetaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Kuumenna uuni 175 asteeseen ja voitele muffinivuoka.",
+    "Vatkaa kananmunat, mantelimaito, hienonnettu valkosipuli, sinappi, suurin osa tillistä, suola ja pippuri.",
+    "Kaada koloihin vähän munaseosta. Jaa päälle hienoksi suikaloitu lehtikaali, tomaatit, kevätsipuli ja feta ja kaada loput munaseoksesta päälle.",
+    "Paista 20–22 minuuttia, kunnes munaseos on hyytynyt.",
+    "Mausta suolalla ja pippurilla ja koristele lopulla tillillä."
+  ],
+  "notes": "Tästä tulee 12 frittataa; annos on 3 kappaletta. Säilyy jääkaapissa. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:04:12Z",
+  "updatedAt": "2026-12-10T19:04:12Z"
+}

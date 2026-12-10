@@ -1,0 +1,130 @@
+{
+  "id": "proteiinijaatelo-nvd7",
+  "title": "Banaani-raejuustoproteiinijäätelö",
+  "source": {
+    "name": "Well Plated",
+    "url": "https://www.wellplated.com/protein-ice-cream/"
+  },
+  "image": null,
+  "mealTypes": [
+    "jalkiruoka",
+    "iltapala"
+  ],
+  "tags": [
+    "välipala"
+  ],
+  "vegan": false,
+  "preWorkoutMin": 30,
+  "totalTimeMin": 10,
+  "servings": 2,
+  "proteinPerServingG": 18,
+  "carbsPerServingG": 32,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "2",
+      "name": "isoa pakastettua banaania paloina",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "1,2 dl",
+      "name": "kevyttä raejuustoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "1 mitallinen",
+      "name": "vanilja- tai suklaaproteiinijauhetta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1,5 rkl",
+      "name": "makeuttamatonta kaakaojauhetta (suklaaversioon)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "2 tl",
+      "name": "vaahterasiirappia (suklaaversioon)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "1 tl",
+      "name": "vaniljauutetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "¼ tl",
+      "name": "kanelia",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "1–2 rkl",
+      "name": "maapähkinävoita (halutessa)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "1 rkl",
+      "name": "suklaarouhetta (halutessa)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Laita pakastetut banaanit, raejuusto, proteiinijauhe, kaakao, siirappi, vanilja ja muut mausteet tehosekoittimeen tai monitoimikoneeseen.",
+    "Soseuta tasaiseksi. Massa on hyvin paksua, joten pysäytä ja kääntele sitä välillä.",
+    "Sekoita lopuksi joukkoon suklaarouhe muutamalla sykäyksellä.",
+    "Kaada vuokaan ja pakasta noin 4 tuntia kovaksi. Anna pehmetä huoneenlämmössä 5–10 minuuttia ennen annostelua."
+  ],
+  "notes": "Jäätelö kovettuu pakastimessa noin 4 tuntia. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:04:12Z",
+  "updatedAt": "2026-12-10T19:04:12Z"
+}

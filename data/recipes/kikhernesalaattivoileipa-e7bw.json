@@ -1,0 +1,211 @@
+{
+  "id": "kikhernesalaattivoileipa-e7bw",
+  "title": "Kikhernesalaattipatonki",
+  "source": {
+    "name": "Love and Lemons",
+    "url": "https://www.loveandlemons.com/chickpea-salad-sandwich/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "iltapala"
+  ],
+  "tags": [
+    "välipala"
+  ],
+  "vegan": true,
+  "preWorkoutMin": 60,
+  "totalTimeMin": 25,
+  "servings": 3,
+  "proteinPerServingG": 17,
+  "carbsPerServingG": 60,
+  "nutritionEstimated": true,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "3,5 dl",
+      "name": "keitettyjä kikherneitä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "2 rkl",
+      "name": "tahinia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "1 tl",
+      "name": "dijoninsinappia",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "½",
+      "name": "valkosipulinkynsi",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "1 tl",
+      "name": "kapriksia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "1",
+      "name": "kevätsipuli",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "2 rkl",
+      "name": "tuoretta korianteria hienonnettuna",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "2 rkl",
+      "name": "sitruunan mehua",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "",
+      "name": "suolaa ja mustapippuria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "1 kourallinen",
+      "name": "ohuita vihreitä papuja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "1",
+      "name": "pehmeä patonki",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "8–10",
+      "name": "kalamata-oliivia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "",
+      "name": "punasipulia ohuina viipaleina",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i14",
+      "amount": "",
+      "name": "vegaanista majoneesia levitykseen",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i15",
+      "amount": "¼",
+      "name": "kurkku",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i16",
+      "amount": "1",
+      "name": "retiisi",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i17",
+      "amount": "6–8",
+      "name": "tuoretta basilikanlehteä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Laita kikherneet, tahini, sinappi, valkosipuli, kaprikset, kevätsipuli, korianteri, sitruunan mehu, suola ja pippuri monitoimikoneeseen. Sykäytä karkeaksi seokseksi, älä soseeksi.",
+    "Keitä pavut suolalla maustetussa vedessä 1,5 minuuttia ja jäähdytä ne heti jäävedessä. Kuivaa ja paloittele noin 2 cm:n paloiksi.",
+    "Halkaise patonki. Levitä toiselle puolelle kikhernesalaatti ja painele pavut sen pintaan. Lisää oliivit ja punasipuli.",
+    "Levitä toiselle puolelle majoneesia ja lisää ohuet kurkku- ja retiisiviipaleet sekä basilika. Mausta suolalla ja pippurilla.",
+    "Painele puolikkaat yhteen ja leikkaa annospaloiksi."
+  ],
+  "notes": "Ravintoarvot patongin kanssa. Tarkista, ettei patongissa ole maitoa, jos teet vegaanisen version. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:05:28Z",
+  "updatedAt": "2026-12-10T19:05:28Z"
+}

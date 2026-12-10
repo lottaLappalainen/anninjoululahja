@@ -1,0 +1,110 @@
+{
+  "id": "tofukatsu-ja-chilikastike-vmtq",
+  "title": "Tofukatsu ja makea chilikastike",
+  "source": {
+    "name": "Lazy Cat Kitchen",
+    "url": "https://www.lazycatkitchen.com/tofu-katsu-with-chilli-sauce/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [],
+  "vegan": true,
+  "preWorkoutMin": null,
+  "totalTimeMin": 35,
+  "servings": 2,
+  "proteinPerServingG": 16,
+  "carbsPerServingG": 27,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "200 g",
+      "name": "maustamatonta tofua",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "",
+      "name": "soijakastiketta marinointiin",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "2 rkl",
+      "name": "vehnäjauhoja",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1,2 dl",
+      "name": "kikherneiden liemivettä (aquafabaa)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "1,2–2,4 dl",
+      "name": "korppujauhoja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "",
+      "name": "auringonkukka- tai rypsiöljyä paistamiseen",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "",
+      "name": "makeaa chilikastiketta tarjoiluun",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Kääri tofu talouspaperiin ja paina sitä raskaalla esineellä. Vaihda paperi kastuessa, kunnes se pysyy lähes kuivana.",
+    "Halkaise tofu kahdeksi ohuemmaksi levyksi ja leikkaa kumpikin 12 palaksi. Marinoi paloja soijakastikkeessa 30 minuuttia, käännä ja marinoi vielä 30 minuuttia.",
+    "Laita kolmelle lautaselle jauhot, aquafaba ja korppujauhot. Kääntele jokainen tofupala ensin jauhoissa, sitten aquafabassa ja lopuksi korppujauhoissa tiiviisti painellen.",
+    "Kuumenna pienessä pannussa noin 1 cm öljyä keskilämmöllä noin 175 °C:seen; korppujauhon pitää sihahtaa öljyssä.",
+    "Paista paloja muutama kerrallaan 2–3 minuuttia kummaltakin puolelta kullanruskeiksi ja nosta talouspaperille.",
+    "Tarjoa heti makean chilikastikkeen kanssa."
+  ],
+  "notes": "Tofu marinoituu lisäksi tunnin, jota ei ole laskettu aikaan. Resepti tekee 24 palaa; annos on 12 palaa. Ravintoarvot on laskettu lähteen palakohtaisista arvoista, ilman chilikastiketta ja lisukkeita; riisi ja salaatti sopivat kylkeen. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:05:28Z",
+  "updatedAt": "2026-12-10T19:05:28Z"
+}

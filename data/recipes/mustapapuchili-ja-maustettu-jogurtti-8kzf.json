@@ -1,0 +1,212 @@
+{
+  "id": "mustapapuchili-ja-maustettu-jogurtti-8kzf",
+  "title": "Mustapapuchili ja maustettu jogurtti",
+  "source": {
+    "name": "Skinnytaste",
+    "url": "https://www.skinnytaste.com/black-bean-vegetarian-chili/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [
+    "meal prep"
+  ],
+  "vegan": false,
+  "preWorkoutMin": 120,
+  "totalTimeMin": 25,
+  "servings": 6,
+  "proteinPerServingG": 11,
+  "carbsPerServingG": 35,
+  "nutritionEstimated": true,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "1¼ rkl",
+      "name": "juustokuminaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "1¼ rkl",
+      "name": "chilijauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "¼ tl",
+      "name": "valkosipulijauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "¼ tl",
+      "name": "sipulijauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "½ tl",
+      "name": "savupaprikajauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "1 tl",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "1,8 dl",
+      "name": "täysmaitojogurttia (maustamaton)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "2 tlk (à 400 g)",
+      "name": "mustapapuja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "1 rkl",
+      "name": "oliiviöljyä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "1",
+      "name": "sipuli",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "1",
+      "name": "punainen paprika",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "1",
+      "name": "jalapeño",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "280 g",
+      "name": "tomaattimurskaa vihreällä chilillä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i14",
+      "amount": "225 g",
+      "name": "pakastemaissia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i15",
+      "amount": "225 g",
+      "name": "tomaattikastiketta (passata)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i16",
+      "amount": "1,8 dl",
+      "name": "kasvislientä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i17",
+      "amount": "",
+      "name": "tarjoiluun esim. cheddarraastetta, punasipulia, korianteria ja avokadoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Sekoita mausteet keskenään. Sekoita 1½ tl mausteseosta jogurttiin ja laita sivuun.",
+    "Soseuta toinen papupurkki liemineen tehosekoittimessa 1,2 dl:n kanssa vettä. Valuta toinen purkki.",
+    "Kuullota pilkottua sipulia, paprikaa ja jalapeñoa öljyssä kattilassa keskilämmöllä 3–4 minuuttia.",
+    "Lisää tomaattimurska, maissi, pavut, papusose, tomaattikastike, liemi ja loput mausteista.",
+    "Kiehauta, peitä ja hauduta noin 15 minuuttia välillä sekoittaen, kunnes chili paksuuntuu.",
+    "Tarjoa maustetun jogurtin ja haluamiesi lisukkeiden kanssa."
+  ],
+  "notes": "Ravintoarvot ilman lisukkeita. Vegaaninen versio: käytä kasvijogurttia. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:04:12Z",
+  "updatedAt": "2026-12-10T19:04:12Z"
+}

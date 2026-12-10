@@ -1,0 +1,101 @@
+{
+  "id": "proteiinijuustokakku-677l",
+  "title": "Proteiinijuustokakku",
+  "source": {
+    "name": "Chocolate Covered Katie",
+    "url": "https://chocolatecoveredkatie.com/protein-cheesecake-recipe/"
+  },
+  "image": null,
+  "mealTypes": [
+    "jalkiruoka"
+  ],
+  "tags": [
+    "leivonnainen"
+  ],
+  "vegan": false,
+  "preWorkoutMin": null,
+  "totalTimeMin": 50,
+  "servings": 8,
+  "proteinPerServingG": 17,
+  "carbsPerServingG": 7,
+  "nutritionEstimated": true,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "680 g",
+      "name": "tuorejuustoa (maustamaton)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "5 dl",
+      "name": "kreikkalaista jogurttia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "1,2 dl",
+      "name": "proteiinijauhetta (vanilja)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1,6 dl",
+      "name": "makeutusainetta (esim. erytritolia tai sokeria)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "2,5 tl",
+      "name": "vaniljauutetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "",
+      "name": "keksipohja (halutessa)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Ota tuorejuusto huoneenlämpöön. Kuumenna uuni 175 asteeseen ja nosta alatasolle vuoka, joka on täytetty kahden kolmasosan verran vedellä.",
+    "Painele halutessasi keksipohja halkaisijaltaan 23 cm:n irtopohjavuokaan.",
+    "Vatkaa kaikki ainekset tasaiseksi, mutta älä vatkaa liikaa.",
+    "Levitä täyte vuokaan ja paista keskitasolla 30 minuuttia.",
+    "Sammuta uuni ja anna kakun olla suljetussa uunissa vielä 5 minuuttia.",
+    "Anna jäähtyä pöydällä ja siirrä sitten jääkaappiin vähintään kuudeksi tunniksi, jolloin kakku jähmettyy."
+  ],
+  "notes": "Kakku tarvitsee jääkaapissa vähintään 6 tuntia, mieluiten yön yli. Vesivuoka ja hidas jäähdytys estävät pintaa halkeilemasta. Annos on yksi pala (8 palaa). Ravintoarvot ilman pohjaa ja sokerittomalla makeutusaineella; sokerilla hiilihydraatteja tulee noin 16 g enemmän palaa kohden. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:04:43Z",
+  "updatedAt": "2026-12-10T19:04:43Z"
+}

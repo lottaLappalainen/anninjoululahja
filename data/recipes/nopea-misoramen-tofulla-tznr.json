@@ -14,7 +14,7 @@
     "keitto"
   ],
   "vegan": true,
-  "preWorkout": false,
+  "preWorkoutMin": 60,
   "totalTimeMin": 25,
   "servings": 4,
   "proteinPerServingG": 24,

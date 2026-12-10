@@ -14,7 +14,7 @@
     "pasta"
   ],
   "vegan": false,
-  "preWorkout": true,
+  "preWorkoutMin": 120,
   "totalTimeMin": 30,
   "servings": 4,
   "proteinPerServingG": 40,

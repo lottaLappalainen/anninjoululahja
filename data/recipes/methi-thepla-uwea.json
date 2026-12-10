@@ -1,0 +1,252 @@
+{
+  "id": "methi-thepla-uwea",
+  "title": "Methi thepla – kikhernejauhoinen yrttirieska",
+  "source": {
+    "name": "Vegan Richa",
+    "url": "https://www.veganricha.com/methi-thepla-high-protein-savory-herbed-flatbread/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [
+    "leivonnainen"
+  ],
+  "vegan": true,
+  "preWorkoutMin": 60,
+  "totalTimeMin": 75,
+  "servings": 5,
+  "proteinPerServingG": 12,
+  "carbsPerServingG": 40,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "2,4 dl",
+      "name": "täysjyvävehnäjauhoja (mieluiten intialaista atta-jauhoa)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "2,4 dl",
+      "name": "kikhernejauhoja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "0,6 dl",
+      "name": "kvinoajauhoja (tai kaura- tai hirssijauhoja)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "2 rkl",
+      "name": "pellavansiemeniä (halutessa)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "0,6 dl",
+      "name": "seesaminsiemeniä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "⅛ tl",
+      "name": "ruokasoodaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "⅛ tl",
+      "name": "asafetidaa (halutessa)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "¾ tl",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "½ tl",
+      "name": "kurkumaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "½ tl",
+      "name": "juustokuminaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "1 tl",
+      "name": "jauhettua korianteria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "½ tl",
+      "name": "sipulijauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "½ tl",
+      "name": "chilihiutaleita",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i14",
+      "amount": "3–4 rkl",
+      "name": "kuivattuja sarviapilan lehtiä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i15",
+      "amount": "0,6 dl",
+      "name": "tuoretta korianteria (halutessa)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i16",
+      "amount": "2 rkl",
+      "name": "öljyä + paistamiseen",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i17",
+      "amount": "1 tl",
+      "name": "sitruunamehua",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i18",
+      "amount": "0,8 dl",
+      "name": "maustamatonta kasvijogurttia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i19",
+      "amount": "0,6 dl",
+      "name": "vettä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i20",
+      "amount": "2 cm",
+      "name": "inkivääriä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i21",
+      "amount": "1",
+      "name": "tulinen vihreä chili",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Sekoita kaikki kuivat aineet isossa kulhossa.",
+    "Soseuta jogurtti, vesi, inkivääri ja chili. Lisää ne ja loput märistä aineista kulhoon ja sekoita taikinaksi. Lisää vettä teelusikallinen kerrallaan, jos taikina on kuivaa, tai vähän jauhoja, jos se on tahmeaa.",
+    "Kokoa taikina öljytyin käsin palloksi, sivele pintaan vähän öljyä ja anna levätä liinan alla 20–30 minuuttia.",
+    "Vaivaa taikinaa hetki ja jaa se noin kymmeneen palloon. Kauli jauhotetulla alustalla noin 18 cm:n ohuiksi levyiksi.",
+    "Paista levyjä kuumalla pannulla noin 30 sekuntia kummaltakin puolelta, sivele pintaan vähän öljyä ja paista vielä hetki kummaltakin puolelta, kunnes pintaan tulee kullanruskeita pilkkuja.",
+    "Pidä valmiit rieskat liinan alla lämpiminä."
+  ],
+  "notes": "Taikinasta tulee noin 10 rieskaa; annos on 2 rieskaa (yhdessä noin 6 g proteiinia). Sopii jogurtin, curryjen tai keittojen kanssa. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:04:12Z",
+  "updatedAt": "2026-12-10T19:04:12Z"
+}

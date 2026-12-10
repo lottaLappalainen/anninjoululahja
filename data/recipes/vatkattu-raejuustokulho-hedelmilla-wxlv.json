@@ -1,0 +1,100 @@
+{
+  "id": "vatkattu-raejuustokulho-hedelmilla-wxlv",
+  "title": "Vatkattu raejuustokulho marjoilla",
+  "source": {
+    "name": "Skinnytaste",
+    "url": "https://www.skinnytaste.com/high-protein-whipped-cottage-cheese-bowls/"
+  },
+  "image": null,
+  "mealTypes": [
+    "aamupala",
+    "iltapala"
+  ],
+  "tags": [
+    "nopea",
+    "välipala"
+  ],
+  "vegan": false,
+  "preWorkoutMin": null,
+  "totalTimeMin": 10,
+  "servings": 2,
+  "proteinPerServingG": 33,
+  "carbsPerServingG": 46,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "450 g",
+      "name": "kevyttä raejuustoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "½ tl",
+      "name": "vaniljatahnaa tai -uutetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "3 rkl",
+      "name": "makeutusainetta (tai sokeria, hunajaa tai vaahterasiirappia)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "2,4 dl",
+      "name": "mansikoita viipaleina",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "2,4 dl",
+      "name": "mustikoita tai vadelmia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "3 rkl",
+      "name": "mantelilastuja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Laita raejuusto, vanilja ja makeutusaine tehosekoittimeen.",
+    "Soseuta keskiteholla noin 30 sekuntia sileäksi. Kaavi reunoja tarvittaessa.",
+    "Jaa kahteen kulhoon ja lisää päälle marjat ja mantelilastut."
+  ],
+  "notes": "Hiilihydraatit lähteen mukaan; ne vaihtelevat makeutusaineen mukaan. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:04:12Z",
+  "updatedAt": "2026-12-10T19:04:12Z"
+}

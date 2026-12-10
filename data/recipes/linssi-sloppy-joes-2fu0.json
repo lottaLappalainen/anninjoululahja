@@ -1,0 +1,179 @@
+{
+  "id": "linssi-sloppy-joes-2fu0",
+  "title": "Linssi-sloppy joes",
+  "source": {
+    "name": "Minimalist Baker",
+    "url": "https://minimalistbaker.com/vegan-sloppy-joes/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [],
+  "vegan": true,
+  "preWorkoutMin": 60,
+  "totalTimeMin": 30,
+  "servings": 4,
+  "proteinPerServingG": 14,
+  "carbsPerServingG": 45,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "5 dl",
+      "name": "vettä tai kasvislientä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "2,4 dl",
+      "name": "vihreitä tai punaisia linssejä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "2 rkl",
+      "name": "öljyä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "½",
+      "name": "keltasipuli (+ lisää tarjoiluun)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "2",
+      "name": "valkosipulinkynttä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "½",
+      "name": "punainen tai vihreä paprika",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "",
+      "name": "suolaa ja mustapippuria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "1 tlk (400 g)",
+      "name": "tomaattipassataa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "1–2 rkl",
+      "name": "kookossokeria tai fariinisokeria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "1–2 rkl",
+      "name": "vegaanista worcestershirekastiketta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "1–2 tl",
+      "name": "chilijauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "1 tl",
+      "name": "juustokuminaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "ripaus",
+      "name": "savupaprikajauhetta (halutessa)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i14",
+      "amount": "4",
+      "name": "täysjyvähampurilaissämpylää",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Keitä huuhdotut linssit vedessä tai liemessä: vihreitä noin 20 minuuttia hiljaisella lämmöllä kannen alla, punaisia 7–10 minuuttia ilman kantta. Linssien pitää kypsyä, mutta ei hajota. Valuta.",
+    "Kuullota samaan aikaan hienonnettua sipulia, valkosipulia ja paprikaa öljyssä pannulla keskilämmöllä 4–5 minuuttia. Mausta suolalla ja pippurilla.",
+    "Lisää passata, sokeri, worcestershirekastike, chilijauhe, kumina ja halutessasi savupaprika ja sekoita.",
+    "Lisää linssit ja hauduta miedolla lämmöllä välillä sekoittaen 5–10 minuuttia, kunnes seos on paksua.",
+    "Tarkista maku ja tarjoa paahdettujen sämpylöiden välissä sipulirenkaiden kanssa."
+  ],
+  "notes": "Ravintoarvot ilman sämpylää. Tavallisessa worcestershirekastikkeessa on anjovista, joten valitse vegaaninen. Täyte säilyy jääkaapissa 4–5 päivää ja pakastimessa kuukauden. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:05:28Z",
+  "updatedAt": "2026-12-10T19:05:28Z"
+}

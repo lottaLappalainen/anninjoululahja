@@ -1,0 +1,101 @@
+{
+  "id": "yhden-annoksen-proteiinibrownie-bjd2",
+  "title": "Yhden annoksen jogurttibrownie",
+  "source": {
+    "name": "Sweet As Honey",
+    "url": "https://www.sweetashoney.co/single-serve-protein-brownie/"
+  },
+  "image": null,
+  "mealTypes": [
+    "jalkiruoka"
+  ],
+  "tags": [
+    "leivonnainen",
+    "gluteeniton"
+  ],
+  "vegan": false,
+  "preWorkoutMin": null,
+  "totalTimeMin": 25,
+  "servings": 1,
+  "proteinPerServingG": 20,
+  "carbsPerServingG": 15,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "0,8 dl",
+      "name": "kreikkalaista jogurttia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "1",
+      "name": "iso kananmuna",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "3 rkl",
+      "name": "kaakaojauhetta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1 rkl",
+      "name": "maapähkinävoita",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "1–2 rkl",
+      "name": "rakeista makeutusainetta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "",
+      "name": "öljyä vuokaan",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Kuumenna uuni 180 asteeseen. Vuoraa pieni uunivuoka (noin 23 × 9 cm) kevyesti öljytyllä leivinpaperilla.",
+    "Vatkaa jogurtti, kananmuna ja maapähkinävoi kulhossa tasaiseksi.",
+    "Vatkaa joukkoon kaakaojauhe ja makeutusaine, kunnes taikinassa ei ole kokkareita.",
+    "Kaada taikina vuokaan ja paista 15–18 minuuttia, kunnes keskelle pistetty tikku tulee puhtaana ulos.",
+    "Anna jäähtyä vuoassa 10 minuuttia ennen tarjoilua."
+  ],
+  "notes": "Paras rakenne tulee, kun brownie jäähtyy vielä tunnin ritilällä tai jääkaapissa. Voit paistaa sen myös ilmafriteerauskeittimessä 180 asteessa 12–15 minuuttia. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:04:43Z",
+  "updatedAt": "2026-12-10T19:04:43Z"
+}

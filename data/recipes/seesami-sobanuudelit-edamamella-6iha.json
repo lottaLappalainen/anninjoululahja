@@ -1,0 +1,181 @@
+{
+  "id": "seesami-sobanuudelit-edamamella-6iha",
+  "title": "Seesami-sobanuudelit edamamella",
+  "source": {
+    "name": "Love and Lemons",
+    "url": "https://www.loveandlemons.com/sesame-soba-noodles/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [
+    "nopea"
+  ],
+  "vegan": true,
+  "preWorkoutMin": 120,
+  "totalTimeMin": 20,
+  "servings": 2,
+  "proteinPerServingG": 19,
+  "carbsPerServingG": 70,
+  "nutritionEstimated": true,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "0,6 dl",
+      "name": "riisiviinietikkaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "2 rkl",
+      "name": "tamaria tai soijakastiketta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "½ tl",
+      "name": "paahdettua seesamiöljyä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1 tl",
+      "name": "tuoretta inkivääriä raastettuna",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "1",
+      "name": "valkosipulinkynsi",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "½ tl",
+      "name": "vaahterasiirappia",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "170 g",
+      "name": "sobanuudeleita",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "1",
+      "name": "sitruunanlohko",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "2",
+      "name": "avokadoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "5 dl",
+      "name": "sokeriherneitä (kiehautettuina)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "0,6 dl",
+      "name": "edamamepapuja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "2",
+      "name": "retiisiä ohuina viipaleina",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "0,6 dl",
+      "name": "tuoreita minttulehtiä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i14",
+      "amount": "",
+      "name": "seesaminsiemeniä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Sekoita kastikkeeksi etikka, tamari, seesamiöljy, raastettu inkivääri ja valkosipuli sekä vaahterasiirappi.",
+    "Keitä sobanuudelit suolaamattomassa vedessä pakkauksen ohjeen mukaan. Valuta ja huuhtele kylmällä vedellä, jotta ne eivät takerru.",
+    "Kääntele nuudelit kastikkeessa ja jaa kulhoihin.",
+    "Viipaloi avokadot ja purista päälle sitruunaa. Lisää kulhoihin avokado, sokeriherneet, edamame, retiisit ja minttu.",
+    "Ripottele pinnalle seesaminsiemeniä ja lisää halutessasi tamaria tai seesamiöljyä."
+  ],
+  "notes": "Lähteen mukaan annoksia on 2–4; ravintoarvot on laskettu kahdelle annokselle. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:05:28Z",
+  "updatedAt": "2026-12-10T19:05:28Z"
+}

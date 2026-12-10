@@ -1,0 +1,221 @@
+{
+  "id": "kultainen-tempeh-kulho-z9hg",
+  "title": "Kultainen tempehkulho",
+  "source": {
+    "name": "Pick Up Limes",
+    "url": "https://www.pickuplimes.com/recipe/golden-tempeh-nourish-bowl-54"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [],
+  "vegan": true,
+  "preWorkoutMin": 120,
+  "totalTimeMin": 45,
+  "servings": 4,
+  "proteinPerServingG": 24,
+  "carbsPerServingG": 82,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "3,5 dl",
+      "name": "appelsiinimehua",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "0,6 dl",
+      "name": "tahinia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "4",
+      "name": "valkosipulinkynttä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1 rkl",
+      "name": "vaaleaa misotahnaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "1 rkl",
+      "name": "sambal oelekia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "2 tl",
+      "name": "tuoretta inkivääriä raastettuna",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "2 tl",
+      "name": "kurkumaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "250 g",
+      "name": "tempeä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "2 rkl",
+      "name": "maissitärkkelystä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "1 rkl",
+      "name": "öljyä paistamiseen",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "3,5 dl",
+      "name": "punaista riisiä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "3,5 dl",
+      "name": "kasvislientä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "2 tl",
+      "name": "paahdettua seesamiöljyä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i14",
+      "amount": "2",
+      "name": "portobellosientä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i15",
+      "amount": "2",
+      "name": "porkkanaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i16",
+      "amount": "1 l",
+      "name": "lehtikaalta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i17",
+      "amount": "¼ tl",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i18",
+      "amount": "⅛ tl",
+      "name": "mustapippuria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Sekoita isossa kulhossa appelsiinimehu, tahini, valkosipuli, miso, sambal oelek, inkivääri ja kurkuma.",
+    "Paloittele tempe, kääntele kastikkeessa ja anna marinoitua sillä aikaa, kun valmistat muut osat.",
+    "Keitä riisi ja liemi kattilassa kansi raollaan hiljaisella lämmöllä noin 20 minuuttia. Nosta liedeltä ja anna hautua kannen alla 5 minuuttia.",
+    "Pilko sienet, porkkanat ja lehtikaali.",
+    "Nosta tempe marinadista; säästä marinadi kastikkeeksi. Pyöritä tempepalat maissitärkkelyksessä ja paista öljyssä kuumalla pannulla kullanruskeiksi.",
+    "Paista sieniä seesamiöljyssä toisella pannulla 3–4 minuuttia. Lisää porkkanat, lehtikaali, suola ja pippuri ja paista vielä 3–4 minuuttia.",
+    "Kokoa kulhot: riisiä, kasviksia ja tempeä. Lorauta päälle säästettyä kastiketta."
+  ],
+  "notes": "Tempe voi marinoitua jääkaapissa myös yön yli, jolloin maku voimistuu. Sambal oelekin tilalle käy muu chilitahna. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:05:28Z",
+  "updatedAt": "2026-12-10T19:05:28Z"
+}

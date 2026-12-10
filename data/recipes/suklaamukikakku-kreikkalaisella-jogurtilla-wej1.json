@@ -1,0 +1,139 @@
+{
+  "id": "suklaamukikakku-kreikkalaisella-jogurtilla-wej1",
+  "title": "Suklainen mukikakku jogurtilla",
+  "source": {
+    "name": "Well Plated",
+    "url": "https://www.wellplated.com/chocolate-mug-cake/"
+  },
+  "image": null,
+  "mealTypes": [
+    "jalkiruoka"
+  ],
+  "tags": [
+    "nopea"
+  ],
+  "vegan": false,
+  "preWorkoutMin": null,
+  "totalTimeMin": 5,
+  "servings": 1,
+  "proteinPerServingG": 11,
+  "carbsPerServingG": 59,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "2 rkl",
+      "name": "täysjyvävehnäjauhoja",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "2 rkl",
+      "name": "kaakaojauhetta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "¼ tl",
+      "name": "leivinjauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "ripaus",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "3 rkl",
+      "name": "maitoa (tai kasvimaitoa)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "2 rkl",
+      "name": "rasvatonta kreikkalaista jogurttia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "1,5 rkl",
+      "name": "vaahterasiirappia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "1 rkl",
+      "name": "maapähkinävoita",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "2 rkl",
+      "name": "tummaa suklaarouhetta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "",
+      "name": "vaniljajäätelöä tai -jogurttijäätelöä tarjoiluun (halutessa)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Sekoita jauhot, kaakao, leivinjauhe ja suola isossa (noin 3,5 dl) mikronkestävässä mukissa.",
+    "Lisää maito, jogurtti, vaahterasiirappi ja maapähkinävoi ja sekoita haarukalla tasaiseksi. Sekoita joukkoon suklaarouhe.",
+    "Kuumenna mikrossa täydellä teholla noin 90 sekuntia, kunnes reunat ovat kypsiä mutta keskusta vielä hieman juokseva.",
+    "Anna jäähtyä ainakin 3 minuuttia ja lisää halutessasi jäätelöä päälle."
+  ],
+  "notes": "Ravintoarvot ilman jäätelöä. Kypsennysaika riippuu mikron tehosta ja mukin muodosta. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:03:39Z",
+  "updatedAt": "2026-12-10T19:03:39Z"
+}

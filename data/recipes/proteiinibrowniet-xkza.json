@@ -1,0 +1,143 @@
+{
+  "id": "proteiinibrowniet-xkza",
+  "title": "Maapähkinävoi-proteiinibrowniet",
+  "source": {
+    "name": "Sweet As Honey",
+    "url": "https://www.sweetashoney.co/protein-brownies/"
+  },
+  "image": null,
+  "mealTypes": [
+    "iltapala",
+    "jalkiruoka"
+  ],
+  "tags": [
+    "leivonnainen",
+    "välipala"
+  ],
+  "vegan": false,
+  "preWorkoutMin": null,
+  "totalTimeMin": 35,
+  "servings": 9,
+  "proteinPerServingG": 14,
+  "carbsPerServingG": 28,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "2,4 dl",
+      "name": "maapähkinävoita",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "2",
+      "name": "isoa kananmunaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "0,6 dl",
+      "name": "kreikkalaista jogurttia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1,2 dl",
+      "name": "vaahterasiirappia (tai sokeritonta siirappia)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "1,2 dl",
+      "name": "suklaaproteiinijauhetta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "0,6 dl",
+      "name": "kaakaojauhetta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "1 tl",
+      "name": "leivinjauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "0,8 dl",
+      "name": "suklaarouhetta (halutessa)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "1 tl",
+      "name": "vaniljauutetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "",
+      "name": "öljyä vuokaan",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Kuumenna uuni 180 asteeseen. Vuoraa 20 × 20 cm:n vuoka leivinpaperilla ja öljyä kevyesti.",
+    "Vatkaa maapähkinävoi, kananmunat, siirappi, jogurtti ja vanilja kulhossa sekaisin.",
+    "Sekoita joukkoon kaakaojauhe, proteiinijauhe ja leivinjauhe. Taikina on paksua; jos se on liian kuivaa, lisää 2 rkl maitoa.",
+    "Kääntele joukkoon halutessasi suklaarouhe.",
+    "Levitä taikina vuokaan ja ripottele pinnalle vielä suklaarouhetta.",
+    "Paista 20–25 minuuttia, kunnes pinta halkeilee ja keskelle pistetty tikku tulee puhtaana ulos. Anna jäähtyä ritilällä ennen leikkaamista."
+  ],
+  "notes": "Annos on yksi pala (9 palaa). Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:04:43Z",
+  "updatedAt": "2026-12-10T19:04:43Z"
+}

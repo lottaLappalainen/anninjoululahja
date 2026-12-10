@@ -12,7 +12,7 @@
   ],
   "tags": [],
   "vegan": true,
-  "preWorkout": false,
+  "preWorkoutMin": 120,
   "totalTimeMin": 45,
   "servings": 4,
   "proteinPerServingG": 11,

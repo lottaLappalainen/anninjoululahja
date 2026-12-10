@@ -1,0 +1,88 @@
+{
+  "pinkki-proteiinismoothie-evdz": {
+    "stage": "full",
+    "issues": []
+  },
+  "kikhernesalaattivoileipa-e7bw": {
+    "stage": "full",
+    "issues": [
+      "Research estimate 13 g protein; ingredient sum with the baguette (chickpeas ~250 g, tahini, ~250 g baguette) gives ~17 g/serving. Recomputed protein 13 → 17, carbs 57 → 60."
+    ]
+  },
+  "kikherne-auringonkukansiemenleipa-c7e6": {
+    "stage": "full",
+    "issues": [
+      "Source serving size says 'without bread' but carbs fit a sandwich with bread; protein 18.6 g is plausible either way (filling ~16 g, with bread ~22 g). Kept source values."
+    ]
+  },
+  "kikherne-shawarmapita-pwsk": {
+    "stage": "full",
+    "issues": []
+  },
+  "kikherne-shawarmasalaatti-zxvt": {
+    "stage": "full",
+    "issues": []
+  },
+  "murskattu-kikherne-tacokulho-ojgu": {
+    "stage": "full",
+    "issues": []
+  },
+  "kikhernekulho-ja-vihrea-tahinikastike-l8f3": {
+    "stage": "full",
+    "issues": [
+      "Green tahini sauce and quinoa are linked/optional components without amounts in the source; listed without amounts."
+    ]
+  },
+  "valimeren-kulho-bbyp": {
+    "stage": "full",
+    "issues": [
+      "Falafel, hummus and sauces are linked sub-recipes; hummus/sauce/pita amounts not given in source. Kept source nutrition (18.5 g protein, assumes hummus portion)."
+    ]
+  },
+  "seesami-sobanuudelit-edamamella-6iha": {
+    "stage": "full",
+    "issues": [
+      "Source says 12 g protein but its yield is '2 to 4' and kcal fits ~3 servings; for the stored 2 servings the ingredient sum (170 g soba ~23 g, avocado, snap peas, edamame) gives ~19 g. Recomputed protein 12 → 19, carbs 49 → 70."
+    ]
+  },
+  "pastasalaatti-kikherneilla-ja-fetalla-fpw2": {
+    "stage": "full",
+    "issues": [
+      "No source nutrition; research estimate 15 g protein / 53 g carbs. Ingredient sum (~270 g dry fusilli, ~250 g chickpeas, ~150 g feta, pine nuts) gives ~14 g protein and ~43 g carbs per serving (6). Recomputed 15 → 14 protein, 53 → 43 carbs."
+    ]
+  },
+  "kultainen-tempeh-kulho-z9hg": {
+    "stage": "full",
+    "issues": []
+  },
+  "proteiinirieska-tofusta-b4kj": {
+    "stage": "full",
+    "issues": []
+  },
+  "linssikeitto-pnmp": {
+    "stage": "full",
+    "issues": [
+      "Optional parmesan garnish left out of the ingredient list (mentioned in notes) so the recipe stays vegan."
+    ]
+  },
+  "falafelit-y9ja": {
+    "stage": "full",
+    "issues": []
+  },
+  "tofukatsu-ja-chilikastike-vmtq": {
+    "stage": "full",
+    "issues": [
+      "Source yield is 24 pieces with per-piece nutrition (1.37 g protein); set 2 servings of 12 pieces → 16 g protein, 27 g carbs (research estimate was 15 / 30). Marinating time (1 h) moved to notes."
+    ]
+  },
+  "linssi-sloppy-joes-2fu0": {
+    "stage": "full",
+    "issues": []
+  },
+  "kikherne-shawarmadippi-w22k": {
+    "stage": "skipped",
+    "issues": [
+      "Source gives 9.6 g protein per 1/3-cup serving; ingredient check (chickpeas + ~510 g hummus over 6 servings) gives ~10 g, so it stays under the 10 g limit. Dropped by the protein rule."
+    ]
+  }
+}

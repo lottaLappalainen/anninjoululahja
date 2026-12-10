@@ -1,0 +1,92 @@
+{
+  "id": "suklaa-chia-proteiinivanukas-bvh1",
+  "title": "Suklaa-chia-proteiinivanukas",
+  "source": {
+    "name": "Running on Real Food",
+    "url": "https://runningonrealfood.com/chocolate-chia-protein-pudding/"
+  },
+  "image": null,
+  "mealTypes": [
+    "aamupala",
+    "iltapala",
+    "jalkiruoka"
+  ],
+  "tags": [
+    "nopea",
+    "välipala",
+    "gluteeniton"
+  ],
+  "vegan": true,
+  "preWorkoutMin": null,
+  "totalTimeMin": 5,
+  "servings": 1,
+  "proteinPerServingG": 28,
+  "carbsPerServingG": 23,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "1,8 dl",
+      "name": "mantelimaitoa (tai muuta kasvimaitoa)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "2 rkl (24 g)",
+      "name": "chiansiemeniä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "1 mitta (30–40 g)",
+      "name": "vegaanista suklaaproteiinijauhetta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "2 rkl (14 g)",
+      "name": "kaakaojauhetta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "",
+      "name": "steviaa tai 1 rkl vaahterasiirappia maun mukaan",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Kaada maito tehosekoittimeen, lisää chiansiemenet ja aja noin 30 sekuntia.",
+    "Lisää proteiinijauhe, kaakao ja makeutus ja aja sileäksi. Lisää tilkka maitoa, jos seos on liian paksua.",
+    "Kaada kulhoon tai rasiaan ja anna tekeytyä jääkaapissa vähintään tunti, halutessasi yön yli."
+  ],
+  "notes": "Vanukas tekeytyy jääkaapissa vähintään tunnin. Tarkista, että proteiinijauhe on vegaaninen. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:03:39Z",
+  "updatedAt": "2026-12-10T19:03:39Z"
+}

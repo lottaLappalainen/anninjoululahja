@@ -551,7 +551,9 @@
     "sourceFormat": "structured",
     "stage": "full",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Hiilihydraatit korjattu 41 -> 30 g/annos ainesosista laskettuna (linssit ~48 g, kesäkurpitsa ~12 g, valkosipuli, tofu, lime, lisukkeet; yht. ~89 g / 3). 2026-12-10."
+    ]
   },
   {
     "url": "https://www.k-ruoka.fi/reseptit/butter-tofu",
@@ -1650,9 +1652,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Source says 14.5 g protein/serving; 2 cans black beans + yogurt for 6 gives ~11 g. Recomputed."
+    ]
   },
   {
     "url": "https://www.connoisseurusveg.com/vegetable-vindaloo/",
@@ -1686,7 +1690,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -1758,7 +1762,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -1794,7 +1798,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -1806,9 +1810,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Research doubted the page's 64 g; ingredients (560 g tofu + 1 can chickpeas + couscous for 2) give ~60 g, so the page value is right."
+    ]
   },
   {
     "url": "https://thebigmansworld.com/mediterranean-bowl-recipe/",
@@ -1830,9 +1836,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Source says 25 g protein / 88 g carbs; ingredient list (1¼ cups cooked quinoa, ¾ cup edamame for 2) gives ~19 g / ~65 g. Recomputed."
+    ]
   },
   {
     "url": "https://www.k-ruoka.fi/reseptit/halloumi-bowl",
@@ -1928,7 +1936,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -1976,7 +1984,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -2024,9 +2032,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Source nutrition is per flatbread (6 g); serving set to 2 flatbreads as in the research (12 g)."
+    ]
   },
   {
     "url": "https://www.eatingbirdfood.com/cottage-cheese-ice-cream/",
@@ -2060,7 +2070,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -2314,7 +2324,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -2326,7 +2336,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -2338,7 +2348,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -2350,7 +2360,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -2362,9 +2372,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Source says 8 g protein per muffin; 6 eggs + 4 whites + feta over 12 gives ~5.6 g. Serving set to 2 muffins → 11 g (recomputed)."
+    ]
   },
   {
     "url": "https://www.loveandlemons.com/veggie-frittata-muffins/",
@@ -2374,7 +2386,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -2386,7 +2398,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -2434,7 +2446,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -2572,9 +2584,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Research estimate 13 g protein; ingredient sum with the baguette (chickpeas ~250 g, tahini, ~250 g baguette) gives ~17 g/serving. Recomputed protein 13 → 17, carbs 57 → 60."
+    ]
   },
   {
     "url": "https://minimalistbaker.com/chickpea-sunflower-sandwich/",
@@ -2584,9 +2598,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Source serving size says 'without bread' but carbs fit a sandwich with bread; protein 18.6 g is plausible either way (filling ~16 g, with bread ~22 g). Kept source values."
+    ]
   },
   {
     "url": "https://minimalistbaker.com/chickpea-shawarma-sandwich/",
@@ -2596,7 +2612,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -2608,7 +2624,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -2620,7 +2636,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -2632,9 +2648,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Green tahini sauce and quinoa are linked/optional components without amounts in the source; listed without amounts."
+    ]
   },
   {
     "url": "https://minimalistbaker.com/the-ultimate-mediterranean-bowl/",
@@ -2644,9 +2662,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Falafel, hummus and sauces are linked sub-recipes; hummus/sauce/pita amounts not given in source. Kept source nutrition (18.5 g protein, assumes hummus portion)."
+    ]
   },
   {
     "url": "https://minimalistbaker.com/chickpea-shawarma-dip/",
@@ -2656,9 +2676,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "skipped",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Source gives 9.6 g protein per 1/3-cup serving; ingredient check (chickpeas + ~510 g hummus over 6 servings) gives ~10 g, so it stays under the 10 g limit. Dropped by the protein rule."
+    ]
   },
   {
     "url": "https://fitfoodiefinds.com/homemade-egg-salad-sandwich/",
@@ -2704,9 +2726,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Source says 12 g protein but its yield is '2 to 4' and kcal fits ~3 servings; for the stored 2 servings the ingredient sum (170 g soba ~23 g, avocado, snap peas, edamame) gives ~19 g. Recomputed protein 12 → 19, carbs 49 → 70."
+    ]
   },
   {
     "url": "https://rainbowplantlife.com/vegan-sesame-cashew-soba-noodle-salad/",
@@ -2728,9 +2752,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "No source nutrition; research estimate 15 g protein / 53 g carbs. Ingredient sum (~270 g dry fusilli, ~250 g chickpeas, ~150 g feta, pine nuts) gives ~14 g protein and ~43 g carbs per serving (6). Recomputed 15 → 14 protein, 53 → 43 carbs."
+    ]
   },
   {
     "url": "https://www.acouplecooks.com/veggie-wrap/",
@@ -2764,7 +2790,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -2788,7 +2814,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -2812,9 +2838,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Optional parmesan garnish left out of the ingredient list (mentioned in notes) so the recipe stays vegan."
+    ]
   },
   {
     "url": "https://www.loveandlemons.com/falafel/",
@@ -2824,7 +2852,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -2860,9 +2888,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Source yield is 24 pieces with per-piece nutrition (1.37 g protein); set 2 servings of 12 pieces → 16 g protein, 27 g carbs (research estimate was 15 / 30). Marinating time (1 h) moved to notes."
+    ]
   },
   {
     "url": "https://itdoesnttastelikechicken.com/chili-crisp-silken-tofu/",
@@ -2932,7 +2962,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -2980,9 +3010,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Yield is 12 meatballs; stored as 3 servings of 4 (research serving 4 meatballs). Source 3.3 g protein/meatball → 13 g/serving; ingredient check ~12 g."
+    ]
   },
   {
     "url": "https://www.noracooks.com/the-best-vegan-enchiladas/",
@@ -3004,9 +3036,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "skipped",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Main filling ingredient is '1 recipe Vegan Cheese' from a separate recipe whose amounts aren't saved; without it the rest gives ~9 g protein/serving (research estimate 17 g relied on the cheese). Can't convert without inventing amounts."
+    ]
   },
   {
     "url": "https://www.loveandlemons.com/vegan-black-bean-meatball-sub/",
@@ -3016,9 +3050,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Source has no nutrition; research estimate 14 g protein / 64 g carbs. Recomputed from ingredients (6 buns ~70 g, beans, walnuts, rice, panko, marinara): ~15 g protein, ~71 g carbs."
+    ]
   },
   {
     "url": "https://www.budgetbytes.com/black-bean-avocado-enchiladas/",
@@ -3064,7 +3100,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -3224,9 +3260,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "skipped",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Under 10 g protein: 2 cups Greek yogurt (~480 g, ~43 g protein) over 24 pieces; the research serving of 4 pieces gives ~7–8 g (source 2.5 g/piece → 10 g assumed US nonfat Greek yogurt)."
+    ]
   },
   {
     "url": "https://ohsnapmacros.com/protein-frozen-yogurt-bark/",
@@ -3296,9 +3334,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "skipped",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Under 10 g protein: 900 g soft/silken tofu (~45 g) + 160 g cashew butter (~29 g) over 10 slices ≈ 7 g/slice (≈ 9 g with a crust); source 10.8 g is >30 % above the ingredient sum."
+    ]
   },
   {
     "url": "https://chocolatecoveredkatie.com/protein-cheesecake-recipe/",
@@ -3308,9 +3348,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Protein 16.7 g/slice kept (ingredient check ~16 g). Source carbs 3.4 g too low for 680 g cream cheese + 500 g yogurt; recomputed to ~7 g (sugar-free sweetener)."
+    ]
   },
   {
     "url": "https://chocolatecoveredkatie.com/protein-pudding-recipe/",
@@ -3320,9 +3362,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "skipped",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Under 10 g protein: source gives no protein; 340 g soft tofu (~18 g) + chocolate (~8 g) over 3 servings ≈ 9 g. Only the optional peanut butter would lift it over 10 g."
+    ]
   },
   {
     "url": "https://nutriciously.com/tofu-chocolate-mousse/",
@@ -3332,9 +3376,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "skipped",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Under 10 g protein: source 6 g/serving; ingredient check (250 g silken tofu + 140 g chocolate + dates over 4) ≈ 6 g."
+    ]
   },
   {
     "url": "https://nutriciously.com/vegan-chocolate-mousse-cake/",
@@ -3344,9 +3390,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "skipped",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Under 10 g protein: source 7 g/slice; ingredient check ≈ 6–7 g/slice over 12 slices."
+    ]
   },
   {
     "url": "https://plantyou.com/tofu-chocolate-mousse-vegan-high-protein/",
@@ -3356,9 +3404,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Agent recomputed 58 g assuming 30 g scoops; main agent restored the source 38 g (tofu alone gives ~25 g/serving, so the source scoops are smaller). Amount left as 3 mittaa."
+    ]
   },
   {
     "url": "https://plantyou.com/vegan-blondies/",
@@ -3368,9 +3418,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "skipped",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Under 10 g protein: source 7.8 g/serving; ingredient check (chickpeas + peanut butter + oats + chocolate over 8) ≈ 8 g."
+    ]
   },
   {
     "url": "https://plantyou.com/vegan-cookie-dough/",
@@ -3380,9 +3432,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Source 10.2 g protein kept; ingredient check ~9.7 g, so this recipe sits right at the 10 g limit."
+    ]
   },
   {
     "url": "https://choosingchia.com/vegan-double-chocolate-chia-mousse/",
@@ -3502,7 +3556,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -3514,9 +3568,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Source 28 g protein kept; ingredient check with 9 g/100 g Greek yogurt gives ~23 g (within 30 %)."
+    ]
   },
   {
     "url": "https://www.sweetashoney.co/single-serve-protein-brownie/",
@@ -3526,7 +3582,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -3538,7 +3594,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -3550,7 +3606,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -3562,9 +3618,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "skipped",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Under 10 g protein: source says 11.8 g/slice, but the ingredients (almond flour, 450 g light cream cheese, 3 eggs, 3.6 dl Greek yogurt over 16 slices) give ~8 g/slice. Dropped."
+    ]
   },
   {
     "url": "https://www.sweetashoney.co/cottage-cheese-cake/",
@@ -3574,9 +3632,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Carbs 4 g assume erythritol (source figure); with sugar ~17 g. Noted in notes."
+    ]
   },
   {
     "url": "https://chocolatecoveredkatie.com/protein-brownies/",
@@ -3586,9 +3646,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "skipped",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Under 10 g protein: source says 12.6 g/brownie, but the ingredients (almond flour 1 cup, 30 g protein powder, 2 eggs, optional chips over 9 brownies) give ~7 g. Dropped."
+    ]
   },
   {
     "url": "https://joytothefood.com/protein-tiramisu-recipe/",
@@ -3598,9 +3660,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Source 10 g protein kept; ingredient check ~10–12 g depending on biscuit amount and optional collagen (borderline)."
+    ]
   },
   {
     "url": "https://www.wellplated.com/chocolate-mug-cake/",
@@ -3610,7 +3674,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -3622,9 +3686,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "skipped",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Under 10 g protein: source says 9 g/slice (12 slices); ingredient check ~9–10 g. Dropped."
+    ]
   },
   {
     "url": "https://www.skinnytaste.com/apple-chia-pudding/",
@@ -3634,7 +3700,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -3646,7 +3712,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -3658,7 +3724,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -3670,7 +3736,7 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "full",
     "photo": "placeholder",
     "issues": []
   },
@@ -3682,9 +3748,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "skipped",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Under 10 g protein: source says 8 g/bar; ingredient check ~7 g. Dropped."
+    ]
   },
   {
     "url": "https://yhteishyva.fi/reseptit/sitrus-raejuustoherkku/recipe-1528",
@@ -3768,9 +3836,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "skipped",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Under 10 g protein: research ~3 g/brownie, ingredient check ~3.5 g. Dropped."
+    ]
   },
   {
     "url": "https://elavegan.com/vegan-black-bean-brownies/",
@@ -3780,9 +3850,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "skipped",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Under 10 g protein: source says 6.8 g/brownie; ingredient check ~7 g. Dropped."
+    ]
   },
   {
     "url": "https://minimalistbaker.com/one-bowl-vegan-chocolate-cake/",
@@ -3792,9 +3864,11 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "skipped",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Under 10 g protein: source says 4.8 g/slice. Dropped."
+    ]
   },
   {
     "url": "https://lovingitvegan.com/vegan-carrot-cake-lemon-buttercream-frosting/",
@@ -3804,8 +3878,10 @@
     "lang": "en",
     "readable": true,
     "sourceFormat": "structured",
-    "stage": "todo",
+    "stage": "skipped",
     "photo": "placeholder",
-    "issues": []
+    "issues": [
+      "Under 10 g protein: source says 5 g/slice. Dropped."
+    ]
   }
 ]

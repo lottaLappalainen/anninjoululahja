@@ -14,12 +14,12 @@
     "uuniruoka"
   ],
   "vegan": true,
-  "preWorkout": false,
+  "preWorkoutMin": 120,
   "totalTimeMin": 35,
   "servings": 3,
   "proteinPerServingG": 22,
-  "carbsPerServingG": 41,
-  "nutritionEstimated": false,
+  "carbsPerServingG": 30,
+  "nutritionEstimated": true,
   "ingredients": [
     {
       "id": "i1",

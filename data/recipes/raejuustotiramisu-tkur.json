@@ -1,0 +1,181 @@
+{
+  "id": "raejuustotiramisu-tkur",
+  "title": "Raejuustotiramisu",
+  "source": {
+    "name": "Joy to the Food",
+    "url": "https://joytothefood.com/protein-tiramisu-recipe/"
+  },
+  "image": null,
+  "mealTypes": [
+    "jalkiruoka"
+  ],
+  "tags": [],
+  "vegan": false,
+  "preWorkoutMin": null,
+  "totalTimeMin": 20,
+  "servings": 9,
+  "proteinPerServingG": 10,
+  "carbsPerServingG": 21,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "3,6 dl",
+      "name": "vahvaa kahvia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "3 rkl",
+      "name": "kahvilikööriä (halutessa)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "5,4 dl",
+      "name": "kuohukermaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "0,6 dl",
+      "name": "tomusokeria",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "2 tl",
+      "name": "jauhettua kahvia",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "0,6 dl",
+      "name": "kollageenijauhetta (maustamaton, halutessa)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "5",
+      "name": "kananmunan keltuaista",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "1,2 dl",
+      "name": "sokeria",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "450 g",
+      "name": "raejuustoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "⅛ tl",
+      "name": "manteliaromia",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "1 tl",
+      "name": "vaniljauutetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "¼ tl",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "1–2 pkt",
+      "name": "savoiardi-keksejä (naisensormia)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i14",
+      "amount": "2 rkl",
+      "name": "kaakaojauhetta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Keitä vahva kahvi, kaada se leveään kulhoon ja sekoita joukkoon kahvilikööri.",
+    "Vatkaa kerma kovaksi vaahdoksi ja sekoita joukkoon tomusokeri ja jauhettu kahvi. Ota neljännes vaahdosta sivuun jääkaappiin.",
+    "Soseuta keltuaiset, sokeri, raejuusto, manteliaromi, vanilja, suola ja halutessasi kollageeni tehosekoittimessa sileäksi.",
+    "Kääntele raejuustoseos varovasti loppuun kermavaahtoon niin, ettei vaahto lässähdä.",
+    "Kasta keksit nopeasti molemmin puolin kahviin ja latele ne yhdeksi kerrokseksi noin 23 x 33 cm:n vuokaan.",
+    "Levitä päälle puolet kreemistä, tee toinen kerros kahviin kastetuista kekseistä ja levitä loput kreemistä pinnalle.",
+    "Levitä tai pursota sivuun jätetty kermavaahto päällimmäiseksi ja siirrä peitettynä jääkaappiin.",
+    "Siivilöi kaakaojauhe pinnalle juuri ennen tarjoilua."
+  ],
+  "notes": "Tiramisu tekeytyy jääkaapissa vähintään 6 tuntia, mieluiten yön yli. Annos on yksi pala. Ohjeessa käytetään raakoja keltuaisia, joten käytä tuoreita kananmunia. Kollageeni on eläinperäinen; ilman sitä proteiinia on noin 2 g vähemmän annosta kohden. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:03:39Z",
+  "updatedAt": "2026-12-10T19:03:39Z"
+}

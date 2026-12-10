@@ -1,0 +1,213 @@
+{
+  "id": "pastasalaatti-kikherneilla-ja-fetalla-fpw2",
+  "title": "Pastasalaatti kikherneillä ja fetalla",
+  "source": {
+    "name": "Love and Lemons",
+    "url": "https://www.loveandlemons.com/pasta-salad/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [
+    "pasta",
+    "salaatti",
+    "meal prep"
+  ],
+  "vegan": false,
+  "preWorkoutMin": 60,
+  "totalTimeMin": 30,
+  "servings": 6,
+  "proteinPerServingG": 14,
+  "carbsPerServingG": 43,
+  "nutritionEstimated": true,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "7 dl",
+      "name": "fusillipastaa (kuivana)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "5 dl",
+      "name": "kirsikkatomaatteja puolitettuna",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "3,5 dl",
+      "name": "keitettyjä kikherneitä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "5 dl",
+      "name": "rucolaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "2,4 dl",
+      "name": "minikurkkua ohuina viipaleina",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "2,4 dl",
+      "name": "murennettua fetaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "2,4 dl",
+      "name": "tuoreita basilikanlehtiä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "1,2 dl",
+      "name": "tuoretta persiljaa hienonnettuna",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "1,2 dl",
+      "name": "tuoretta minttua hienonnettuna",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "0,6 dl",
+      "name": "paahdettuja pinjansiemeniä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "0,6 dl",
+      "name": "oliiviöljyä (+ lisää pinnalle)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "3 rkl",
+      "name": "sitruunan mehua",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "1 tl",
+      "name": "dijoninsinappia",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i14",
+      "amount": "3",
+      "name": "valkosipulinkynttä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i15",
+      "amount": "1 tl",
+      "name": "provencelaista yrttiseosta tai italialaista yrttimaustetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i16",
+      "amount": "¼ tl",
+      "name": "chilihiutaleita",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i17",
+      "amount": "¾ tl",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Keitä pasta runsaassa suolalla maustetussa vedessä hieman al dentea pehmeämmäksi.",
+    "Sekoita kastikkeeksi öljy, sitruunan mehu, sinappi, valkosipuli, yrttimauste, chilihiutaleet ja suola. Kastike on voimakasta, mutta mieto salaatissa.",
+    "Valuta pasta, sekoita siihen tilkka öljyä ja anna jäähtyä huoneenlämpöiseksi.",
+    "Yhdistä isossa kulhossa pasta, tomaatit, kikherneet, rucola, kurkku, feta, yrtit ja pinjansiemenet.",
+    "Kaada kastike päälle, sekoita ja tarkista maku sitruunalla, suolalla ja pippurilla."
+  ],
+  "notes": "Salaatti säilyy jääkaapissa muutaman päivän, joten se sopii eväiksi. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:05:28Z",
+  "updatedAt": "2026-12-10T19:05:28Z"
+}

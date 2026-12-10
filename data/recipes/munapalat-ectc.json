@@ -1,0 +1,123 @@
+{
+  "id": "munapalat-ectc",
+  "title": "Raejuusto-munapalat pinaatilla",
+  "source": {
+    "name": "Love and Lemons",
+    "url": "https://www.loveandlemons.com/egg-bites-recipe/"
+  },
+  "image": null,
+  "mealTypes": [
+    "aamupala",
+    "iltapala"
+  ],
+  "tags": [
+    "uuniruoka",
+    "meal prep",
+    "gluteeniton"
+  ],
+  "vegan": false,
+  "preWorkoutMin": null,
+  "totalTimeMin": 30,
+  "servings": 4,
+  "proteinPerServingG": 15,
+  "carbsPerServingG": 3,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "",
+      "name": "oliiviöljyä vuokiin",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "6",
+      "name": "isoa kananmunaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "1,8 dl",
+      "name": "täysmaitoraejuustoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "¼ tl",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "",
+      "name": "mustapippuria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "85 g",
+      "name": "tuoretta pinaattia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "1,2 dl",
+      "name": "grillattua punaista paprikaa kuutioina",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "1,2 dl",
+      "name": "kevätsipulia hienonnettuna",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Kuumenna uuni 175 asteeseen ja voitele muffinivuoka.",
+    "Soseuta kananmunat, raejuusto, suola ja pippuri tehosekoittimessa sileäksi.",
+    "Höyrytä pinaattia noin minuutti, purista nesteet pois ja hienonna. Sekoita joukkoon paprika ja kevätsipuli ja ota 0,6 dl seosta sivuun.",
+    "Jaa loput kasvikset koloihin ja kaada päälle munaseos. Ripottele pinnalle sivuun otetut kasvikset.",
+    "Paista 18–22 minuuttia, kunnes palat ovat hyytyneet. Anna jäähtyä 5 minuuttia ennen irrottamista."
+  ],
+  "notes": "Tästä tulee 12 palaa; annos on 3 palaa (lähteen mukaan noin 5 g proteiinia palassa). Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:04:12Z",
+  "updatedAt": "2026-12-10T19:04:12Z"
+}

@@ -1,0 +1,201 @@
+{
+  "id": "vegaaninen-kvinoakulho-ja-uunikasvikset-b3wh",
+  "title": "Kvinoakulho uunikasviksilla ja edamamella",
+  "source": {
+    "name": "Skinnytaste",
+    "url": "https://www.skinnytaste.com/vegan-quinoa-bowl/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [
+    "uuniruoka"
+  ],
+  "vegan": true,
+  "preWorkoutMin": 60,
+  "totalTimeMin": 45,
+  "servings": 2,
+  "proteinPerServingG": 19,
+  "carbsPerServingG": 65,
+  "nutritionEstimated": true,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "1 rkl",
+      "name": "ravintohiivahiutaleita",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "½ tl",
+      "name": "valkosipulijauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "1 tl",
+      "name": "sipulijauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "½ tl",
+      "name": "savupaprikajauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "1½ tl",
+      "name": "suolaa (jaettuna)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "2,4 dl",
+      "name": "kirsikkatomaatteja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "115 g",
+      "name": "siitakesieniä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "5 dl",
+      "name": "bataattia pieninä paloina",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "5 dl",
+      "name": "parsakaalin kukintoja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "2",
+      "name": "pientä salottisipulia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "3 dl",
+      "name": "keitettyä kvinoaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "2",
+      "name": "sitruunaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "3 tl",
+      "name": "punaviinietikkaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i14",
+      "amount": "1,8 dl",
+      "name": "edamamepapuja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i15",
+      "amount": "1 rkl",
+      "name": "oliiviöljyä (tai öljysuihketta)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i16",
+      "amount": "5 dl",
+      "name": "rucolaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Kuumenna uuni 200 asteeseen.",
+    "Sekoita ravintohiiva, valkosipuli- ja sipulijauhe, savupaprika ja 1¼ tl suolaa.",
+    "Levitä tomaatit, sienet, bataatti, parsakaali ja 1½ viipaloitua salottisipulia pellille, suihkuta tai valuta päälle öljyä, lisää mausteseos ja sekoita. Paahda 25 minuuttia, kunnes kasvikset ovat kypsiä.",
+    "Sekoita kvinoaan hienonnettu puolikas salottisipuli, kahden sitruunan mehu, yhden sitruunan kuori, etikka, edamamet ja ¼ tl suolaa.",
+    "Jaa rucola kahteen kulhoon, lisää kvinoa ja nosta päälle paahdetut kasvikset."
+  ],
+  "notes": "Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:04:12Z",
+  "updatedAt": "2026-12-10T19:04:12Z"
+}

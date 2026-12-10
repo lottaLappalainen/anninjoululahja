@@ -1,0 +1,233 @@
+{
+  "id": "kikherne-shawarmasalaatti-zxvt",
+  "title": "Kikherne-shawarmasalaatti",
+  "source": {
+    "name": "Minimalist Baker",
+    "url": "https://minimalistbaker.com/chickpea-shawarma-salad/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [
+    "salaatti",
+    "uuniruoka"
+  ],
+  "vegan": true,
+  "preWorkoutMin": 120,
+  "totalTimeMin": 30,
+  "servings": 2,
+  "proteinPerServingG": 19,
+  "carbsPerServingG": 53,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "1 tlk (400 g)",
+      "name": "kikherneitä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "1 rkl",
+      "name": "oliiviöljyä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "1 kukkurainen tl",
+      "name": "juustokuminaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "½ tl",
+      "name": "savupaprikajauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "½ tl",
+      "name": "kurkumaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "½ tl",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "½ tl",
+      "name": "kanelia",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "¼ tl",
+      "name": "jauhettua inkivääriä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "ripaus",
+      "name": "mustapippuria, jauhettua korianteria ja kardemummaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "140 g",
+      "name": "salaattisekoitusta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "10",
+      "name": "kirsikkatomaattia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "0,6 dl",
+      "name": "punasipulia ohuina viipaleina",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "1,8 dl",
+      "name": "tuoretta persiljaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i14",
+      "amount": "20",
+      "name": "pitasipsiä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i15",
+      "amount": "1,2 dl",
+      "name": "hummusta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i16",
+      "amount": "3",
+      "name": "valkosipulinkynttä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i17",
+      "amount": "1 tl",
+      "name": "kuivattua tilliä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i18",
+      "amount": "1",
+      "name": "sitruunan mehu",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i19",
+      "amount": "",
+      "name": "vettä ohentamiseen",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Kuumenna uuni 200 °C:seen.",
+    "Kuivaa huuhdellut kikherneet pyyhkeellä. Sekoita ne öljyn ja mausteiden kanssa ja murskaa noin puolet haarukalla.",
+    "Levitä kikherneet pellille yhdeksi kerrokseksi ja paahda 20–22 minuuttia rapeiksi.",
+    "Pilko salaatti, tomaatit, punasipuli ja persilja kulhoon.",
+    "Sekoita kastikkeeksi hummus, valkosipuli, tilli ja sitruunan mehu ja ohenna lämpimällä vedellä valuvaksi.",
+    "Lisää salaattiin kikherneet, murskatut pitasipsit ja puolet kastikkeesta ja sekoita. Tarjoa loput kastikkeesta erikseen."
+  ],
+  "notes": "Gluteenittomaan versioon pitasipsit voi korvata gluteenittomilla näkkileivillä tai keitetyllä kvinoalla. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:05:28Z",
+  "updatedAt": "2026-12-10T19:05:28Z"
+}

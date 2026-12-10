@@ -1,0 +1,191 @@
+{
+  "id": "kikherne-auringonkukansiemenleipa-c7e6",
+  "title": "Kikherne-auringonkukansiemenleipä",
+  "source": {
+    "name": "Minimalist Baker",
+    "url": "https://minimalistbaker.com/chickpea-sunflower-sandwich/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "iltapala"
+  ],
+  "tags": [
+    "välipala"
+  ],
+  "vegan": true,
+  "preWorkoutMin": 60,
+  "totalTimeMin": 30,
+  "servings": 2,
+  "proteinPerServingG": 19,
+  "carbsPerServingG": 62,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "1 tlk (400 g)",
+      "name": "kikherneitä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "0,6 dl",
+      "name": "paahdettuja suolaamattomia auringonkukansiemeniä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "3 rkl",
+      "name": "vegaanista majoneesia (tai tahinia)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "½ tl",
+      "name": "dijoninsinappia",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "1 rkl",
+      "name": "vaahterasiirappia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "0,6 dl",
+      "name": "punasipulia hienonnettuna",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "2 rkl",
+      "name": "tuoretta tilliä hienonnettuna",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "ripaus",
+      "name": "suolaa ja mustapippuria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "4 viipaletta",
+      "name": "maalaisleipää",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "",
+      "name": "avokadoa, tomaattia, sipulia tai salaattia tarjoiluun",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "0,6 dl",
+      "name": "hummusta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "½",
+      "name": "sitruunan mehu",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "¾–1 tl",
+      "name": "kuivattua tilliä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i14",
+      "amount": "2",
+      "name": "valkosipulinkynttä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i15",
+      "amount": "",
+      "name": "vettä tai kasvimaitoa ohentamiseen",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Tee kastike: sekoita hummus, sitruunan mehu, kuivattu tilli ja murskattu valkosipuli. Ohenna vedellä valuvaksi.",
+    "Valuta ja huuhtele kikherneet ja murskaa ne kulhossa haarukalla karkeiksi.",
+    "Sekoita joukkoon auringonkukansiemenet, majoneesi, sinappi, vaahterasiirappi, punasipuli, tilli, suola ja pippuri. Tarkista maku.",
+    "Paahda leivät halutessasi ja valmistele täytteet.",
+    "Nosta täyte kahdelle leivälle, lisää täytteet ja kastike ja peitä lopuilla leivillä."
+  ],
+  "notes": "Täyte säilyy jääkaapissa muutaman päivän, joten sen voi tehdä valmiiksi. Lähde ilmoittaa ravintoarvot \"ilman leipää\", mutta hiilihydraattimäärä viittaa siihen, että leipä on mukana. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:05:28Z",
+  "updatedAt": "2026-12-10T19:05:28Z"
+}

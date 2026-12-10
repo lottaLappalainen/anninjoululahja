@@ -1,0 +1,119 @@
+{
+  "id": "suolainen-raejuustokulho-laec",
+  "title": "Suolainen raejuustokulho",
+  "source": {
+    "name": "Skinnytaste",
+    "url": "https://www.skinnytaste.com/savory-cottage-cheese-bowl/"
+  },
+  "image": null,
+  "mealTypes": [
+    "aamupala",
+    "lounas"
+  ],
+  "tags": [
+    "nopea"
+  ],
+  "vegan": false,
+  "preWorkoutMin": null,
+  "totalTimeMin": 5,
+  "servings": 1,
+  "proteinPerServingG": 25,
+  "carbsPerServingG": 19,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "1,8 dl",
+      "name": "kevyttä raejuustoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "2 rkl",
+      "name": "ruohosipulia tai kevätsipulin vartta hienonnettuna (jaettuna)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "",
+      "name": "mustapippuria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1,2 dl",
+      "name": "kurkkuviipaleita",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "½",
+      "name": "paprika",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "10",
+      "name": "kirsikkatomaattia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "1 rkl",
+      "name": "paahdettuja pistaasipähkinöitä hienonnettuna",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "ripaus",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Sekoita raejuusto, puolet ruohosipulista ja pippuria pieneen kulhoon.",
+    "Lisää päälle kurkku, kuutioitu paprika ja puolitetut tomaatit.",
+    "Ripottele pinnalle loput ruohosipulista, pistaasit, suola ja pippuri."
+  ],
+  "notes": "Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:04:12Z",
+  "updatedAt": "2026-12-10T19:04:12Z"
+}

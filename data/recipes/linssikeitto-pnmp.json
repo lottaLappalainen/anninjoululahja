@@ -1,0 +1,203 @@
+{
+  "id": "linssikeitto-pnmp",
+  "title": "Linssi-lehtikaalikeitto",
+  "source": {
+    "name": "Love and Lemons",
+    "url": "https://www.loveandlemons.com/lentil-soup/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [
+    "keitto",
+    "meal prep",
+    "gluteeniton"
+  ],
+  "vegan": true,
+  "preWorkoutMin": 60,
+  "totalTimeMin": 60,
+  "servings": 4,
+  "proteinPerServingG": 12,
+  "carbsPerServingG": 38,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "2 rkl",
+      "name": "oliiviöljyä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "1",
+      "name": "keltasipuli",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "4",
+      "name": "porkkanaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "2",
+      "name": "varsisellerin vartta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "3 isoa (tai 6 pientä)",
+      "name": "lehtikaalin lehteä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "½ tl",
+      "name": "juustokuminaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "1 ½ tl",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "",
+      "name": "mustapippuria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "4",
+      "name": "valkosipulinkynttä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "1 tlk (400 g)",
+      "name": "tomaattimurskaa (grillattu)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "1,8 dl",
+      "name": "vihreitä linssejä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "2 rkl",
+      "name": "valkoviinietikkaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "12",
+      "name": "tuoreen timjamin oksaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i14",
+      "amount": "1,4 l",
+      "name": "kasvislientä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i15",
+      "amount": "1,2 dl",
+      "name": "tuoretta persiljaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i16",
+      "amount": "",
+      "name": "chilihiutaleita",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Kuumenna öljy isossa kattilassa keskilämmöllä. Lisää pilkottu sipuli, porkkanat, selleri ja hienonnetut lehtikaalin varret sekä kumina, suola ja pippuri. Kuullota välillä sekoittaen noin 8 minuuttia.",
+    "Lisää raastettu valkosipuli, tomaatit, huuhdotut linssit, etikka, nipuksi sidottu timjami ja liemi.",
+    "Keitä kannen alla hiljalleen 25–30 minuuttia, kunnes linssit ovat pehmeitä.",
+    "Lisää revityt lehtikaalinlehdet ja keitä vielä 5 minuuttia.",
+    "Poista timjaminippu ja tarkista maku. Viimeistele persiljalla ja chilihiutaleilla."
+  ],
+  "notes": "Alkuperäisessä ohjeessa pinnalle voi halutessa raastaa parmesaania, jolloin keitto ei ole vegaaninen. Parmesaanissa on eläinperäistä juoksetetta; kasvisversioon sopii kasvijuoksetteella tehty kovajuusto. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:05:28Z",
+  "updatedAt": "2026-12-10T19:05:28Z"
+}

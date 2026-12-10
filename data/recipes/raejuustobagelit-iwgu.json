@@ -1,0 +1,114 @@
+{
+  "id": "raejuustobagelit-iwgu",
+  "title": "Täysjyväraejuustobagelit airfryerissä",
+  "source": {
+    "name": "Well Plated",
+    "url": "https://www.wellplated.com/cottage-cheese-bagels/"
+  },
+  "image": null,
+  "mealTypes": [
+    "aamupala",
+    "iltapala"
+  ],
+  "tags": [
+    "leivonnainen",
+    "välipala",
+    "nopea"
+  ],
+  "vegan": false,
+  "preWorkoutMin": 30,
+  "totalTimeMin": 25,
+  "servings": 4,
+  "proteinPerServingG": 11,
+  "carbsPerServingG": 25,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "2,4 dl",
+      "name": "täysrasvaista raejuustoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "1,2 dl",
+      "name": "vehnäjauhoja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "1,2 dl",
+      "name": "täysjyvävehnäjauhoja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1 tl",
+      "name": "leivinjauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "¼ tl",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "1",
+      "name": "kananmuna + 1 rkl vettä voiteluun",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "",
+      "name": "päälle esim. bagelmaustetta, seesaminsiemeniä tai juustoraastetta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Soseuta raejuusto tehosekoittimessa sileäksi.",
+    "Sekoita jauhot, leivinjauhe ja suola kulhossa, tee keskelle kuoppa ja lisää raejuusto. Sekoita karkeaksi taikinaksi.",
+    "Vaivaa taikinaa jauhotetulla alustalla 1–2 minuuttia sileäksi.",
+    "Jaa taikina neljään osaan ja pyöritä jokaisesta noin 20 cm pitkä pötkö. Yhdistä päät renkaaksi.",
+    "Voitele bagelit munalla ja ripottele päälle haluamasi täytteet.",
+    "Paista airfryerissä 175 asteessa 8–10 minuuttia kullanruskeiksi, tarvittaessa erissä niin, etteivät bagelit kosketa toisiaan."
+  ],
+  "notes": "Annos on yksi bageli. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:04:12Z",
+  "updatedAt": "2026-12-10T19:04:12Z"
+}

@@ -15,7 +15,7 @@
     "uuniruoka"
   ],
   "vegan": false,
-  "preWorkout": false,
+  "preWorkoutMin": 120,
   "totalTimeMin": 45,
   "servings": 4,
   "proteinPerServingG": 35,

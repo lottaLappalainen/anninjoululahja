@@ -54,6 +54,37 @@ Names are written as they appear after an amount (usually partitive), lowercase.
 | vegetable broth | kasvislientä | cube → kasvisliemikuutio (staple) |
 | red pepper flakes | chilihiutaleita | |
 | smoked paprika | savupaprikajauhetta | |
+| shallot | salottisipulia | |
+| butter beans | voipapuja | |
+| cannellini beans | valkoisia papuja (cannellini) | |
+| pinto beans | pintopapuja tai borlottipapuja | |
+| butternut squash | myskikurpitsaa | |
+| bok choy / pak choi | paksoita | |
+| broccolini | varsiparsakaalia | |
+| snap peas | sokeriherneitä | |
+| shiitake | siitakesieniä | |
+| arugula | rucolaa | |
+| celery stalk | varsisellerin vartta | |
+| chickpea flour | kikhernejauhoja | |
+| almond flour | mantelijauhoja | |
+| vital wheat gluten | vehnägluteenijauhoa | |
+| liquid smoke | nestesavua | staple |
+| dried fenugreek leaves | kuivattuja sarviapilan lehtiä | staple |
+| chipotle in adobo | chipotlechiliä adobokastikkeessa | |
+| sambal oelek | sambal oelekia | staple |
+| gochujang / gochugaru | gochujangia / gochugarua | |
+| miso (white/mellow) | vaaleaa / mietoa misoa | |
+| vegan Worcestershire sauce | vegaanista worcestershirekastiketta | |
+| marinara / passata | tomaattista pastakastiketta / tomaattipyreetä (passata) | |
+| panko | pankojauhoja | |
+| aquafaba | kikherneiden liemivettä (aquafabaa) | |
+| egg whites | kananmunanvalkuaisia | |
+| cream cheese | tuorejuustoa | |
+| monk fruit / erythritol | makeutusainetta (esim. erytritolia) | carbs differ from sugar; say so in notes |
+| ladyfingers | savoiardi-keksejä | |
+| medjool dates | medjool-taateleita | |
+| vanilla extract | vaniljauutetta | staple |
+| air fryer | airfryer | |
 
 ## Units
 

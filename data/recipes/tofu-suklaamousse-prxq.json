@@ -1,0 +1,109 @@
+{
+  "id": "tofu-suklaamousse-prxq",
+  "title": "Tofu-suklaamousse proteiinijauheella",
+  "source": {
+    "name": "PlantYou",
+    "url": "https://plantyou.com/tofu-chocolate-mousse-vegan-high-protein/"
+  },
+  "image": null,
+  "mealTypes": [
+    "jalkiruoka"
+  ],
+  "tags": [
+    "nopea"
+  ],
+  "vegan": true,
+  "preWorkoutMin": null,
+  "totalTimeMin": 5,
+  "servings": 2,
+  "proteinPerServingG": 38,
+  "carbsPerServingG": 28,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "340 g",
+      "name": "maustamatonta tofua",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "3 rkl",
+      "name": "vaahterasiirappia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "1 tl",
+      "name": "vaniljauutetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "2 rkl",
+      "name": "kaakaojauhetta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "3 mittaa",
+      "name": "vegaanista suklaaproteiinijauhetta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "0,8 dl",
+      "name": "kookosmaitoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "ripaus",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Valuta tofu ja paloittele se tehosekoittimeen.",
+    "Lisää muut ainekset ja soseuta tasaiseksi vaahdoksi.",
+    "Jos vaahto on liian paksua, lisää tilkka kookosmaitoa tai vettä.",
+    "Tarjoa heti tai jäähdytä jääkaapissa."
+  ],
+  "notes": "Säilyy kannellisessa rasiassa jääkaapissa 4 päivää. Alkuperäinen ohje on englanniksi. Proteiinimäärä lähteen mukaan; se vaihtelee proteiinijauheen mitan koon mukaan.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:04:43Z",
+  "updatedAt": "2026-12-10T19:04:43Z"
+}

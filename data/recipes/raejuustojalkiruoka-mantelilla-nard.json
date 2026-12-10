@@ -13,7 +13,7 @@
     "nopea"
   ],
   "vegan": false,
-  "preWorkout": false,
+  "preWorkoutMin": null,
   "totalTimeMin": 10,
   "servings": 4,
   "proteinPerServingG": 14,

@@ -1,0 +1,73 @@
+{
+  "id": "raejuusto-suklaamousse-rbgz",
+  "title": "Raejuusto-suklaamousse",
+  "source": {
+    "name": "Sweet As Honey",
+    "url": "https://www.sweetashoney.co/cottage-cheese-mousse/"
+  },
+  "image": null,
+  "mealTypes": [
+    "iltapala",
+    "jalkiruoka"
+  ],
+  "tags": [
+    "nopea",
+    "välipala",
+    "gluteeniton"
+  ],
+  "vegan": false,
+  "preWorkoutMin": null,
+  "totalTimeMin": 10,
+  "servings": 1,
+  "proteinPerServingG": 26,
+  "carbsPerServingG": 18,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "2,4 dl (n. 225 g)",
+      "name": "raejuustoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "2,5 rkl",
+      "name": "kaakaojauhetta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "2–3 rkl",
+      "name": "vaahterasiirappia (tai sokeritonta siirappia)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Laita kaikki ainekset monitoimikoneeseen tai tehosekoittimeen.",
+    "Soseuta täysillä, kunnes raejuuston rakeita ei enää näy. Kaavi reunoja välillä.",
+    "Jos mousse on liian paksua, lisää ruokalusikallinen mantelimaitoa.",
+    "Maista ja lisää siirappia tarvittaessa. Halutessasi lisää ½ tl vaniljaa tai ripaus suolaa.",
+    "Tarjoa esimerkiksi mansikoiden tai jogurtin kanssa."
+  ],
+  "notes": "Ravintoarvot sokerittomalla siirapilla; tavallisella vaahterasiirapilla hiilihydraatteja tulee noin 45 g. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:04:43Z",
+  "updatedAt": "2026-12-10T19:04:43Z"
+}

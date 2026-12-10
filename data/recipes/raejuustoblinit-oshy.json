@@ -1,0 +1,213 @@
+{
+  "id": "raejuustoblinit-oshy",
+  "title": "Raejuustotäytteiset blintsit",
+  "source": {
+    "name": "Skinnytaste",
+    "url": "https://www.skinnytaste.com/blintz/"
+  },
+  "image": null,
+  "mealTypes": [
+    "aamupala",
+    "iltapala"
+  ],
+  "tags": [
+    "välipala"
+  ],
+  "vegan": false,
+  "preWorkoutMin": 60,
+  "totalTimeMin": 55,
+  "servings": 5,
+  "proteinPerServingG": 18,
+  "carbsPerServingG": 33,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "3 dl",
+      "name": "rasvatonta maitoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "2,4 dl",
+      "name": "vehnäjauhoja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "2–3 rkl",
+      "name": "kylmää vettä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "3",
+      "name": "isoa kananmunaa (taikinaan)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "1 tl",
+      "name": "öljyä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "2 tl",
+      "name": "makeutusainetta tai sokeria (taikinaan)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "¼ tl",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "½ tl",
+      "name": "vaniljauutetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "",
+      "name": "öljysuihketta paistamiseen",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "3,6 dl",
+      "name": "kevyttä raejuustoa hyvin valutettuna",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "1,2 dl",
+      "name": "tuorejuustoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "1",
+      "name": "iso kananmuna (täytteeseen)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "3 rkl",
+      "name": "makeutusainetta tai sokeria (täytteeseen)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i14",
+      "amount": "1",
+      "name": "sitruunan kuori raastettuna",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i15",
+      "amount": "ripaus",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i16",
+      "amount": "1 rkl",
+      "name": "tomusokeria",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i17",
+      "amount": "",
+      "name": "marjakastiketta tarjoiluun (halutessa)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Soseuta maito, jauhot, vesi, kananmunat, öljy, makeutusaine, suola ja vanilja tehosekoittimessa sileäksi ja anna levätä.",
+    "Vatkaa täyte: raejuusto, tuorejuusto, kananmuna, makeutusaine, sitruunankuori ja suola. Pidä jääkaapissa.",
+    "Paista taikinasta ohuita lettuja voidellulla pannulla keskilämmöllä: noin 0,7 dl taikinaa, levitä pohjalle, paista 30–60 sekuntia, käännä ja paista vielä noin 30 sekuntia.",
+    "Kuumenna uuni 160 asteeseen ja voitele uunivuoka.",
+    "Nosta jokaiselle letulle noin 3 rkl täytettä, taita reuna täytteen päälle, käännä sivut sisään ja kääri pieneksi nyytiksi.",
+    "Ruskista nyytit voidellulla pannulla erissä noin minuutti kummaltakin puolelta ja siirrä vuokaan.",
+    "Paista uunissa 10–12 minuuttia, anna jäähtyä 5 minuuttia ja siivilöi pinnalle tomusokeria."
+  ],
+  "notes": "Annos on 2 blintsiä. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:04:12Z",
+  "updatedAt": "2026-12-10T19:04:12Z"
+}

@@ -1,0 +1,86 @@
+{
+  "raejuusto-cookie-dough-qofr": {
+    "stage": "full",
+    "issues": []
+  },
+  "raejuustokakku-nssr": {
+    "stage": "full",
+    "issues": [
+      "Carbs 4 g assume erythritol (source figure); with sugar ~17 g. Noted in notes."
+    ]
+  },
+  "raejuustotiramisu-tkur": {
+    "stage": "full",
+    "issues": [
+      "Source 10 g protein kept; ingredient check ~10–12 g depending on biscuit amount and optional collagen (borderline)."
+    ]
+  },
+  "suklaamukikakku-kreikkalaisella-jogurtilla-wej1": {
+    "stage": "full",
+    "issues": []
+  },
+  "omena-chiavanukas-maapahkinavoilla-oj75": {
+    "stage": "full",
+    "issues": []
+  },
+  "vegaaninen-suklaa-proteiinivanukas-rvcu": {
+    "stage": "full",
+    "issues": []
+  },
+  "suklaa-chia-proteiinivanukas-bvh1": {
+    "stage": "full",
+    "issues": []
+  },
+  "vegaaniset-proteiinikeksit-pkcg": {
+    "stage": "full",
+    "issues": []
+  },
+  "kevyt-juustokakku-2wkm": {
+    "stage": "skipped",
+    "issues": [
+      "Under 10 g protein: source says 11.8 g/slice, but the ingredients (almond flour, 450 g light cream cheese, 3 eggs, 3.6 dl Greek yogurt over 16 slices) give ~8 g/slice. Dropped."
+    ]
+  },
+  "proteiinibrowniet-hjno": {
+    "stage": "skipped",
+    "issues": [
+      "Under 10 g protein: source says 12.6 g/brownie, but the ingredients (almond flour 1 cup, 30 g protein powder, 2 eggs, optional chips over 9 brownies) give ~7 g. Dropped."
+    ]
+  },
+  "kreikkalaisen-jogurtin-juustokakku-a67y": {
+    "stage": "skipped",
+    "issues": [
+      "Under 10 g protein: source says 9 g/slice (12 slices); ingredient check ~9–10 g. Dropped."
+    ]
+  },
+  "vegaaniset-magic-bars-yvcc": {
+    "stage": "skipped",
+    "issues": [
+      "Under 10 g protein: source says 8 g/bar; ingredient check ~7 g. Dropped."
+    ]
+  },
+  "mustapapubrowniet-ilman-jauhoja-w0fe": {
+    "stage": "skipped",
+    "issues": [
+      "Under 10 g protein: research ~3 g/brownie, ingredient check ~3.5 g. Dropped."
+    ]
+  },
+  "vegaaniset-mustapapubrowniet-5ors": {
+    "stage": "skipped",
+    "issues": [
+      "Under 10 g protein: source says 6.8 g/brownie; ingredient check ~7 g. Dropped."
+    ]
+  },
+  "yhden-kulhon-vegaaninen-suklaakakku-55we": {
+    "stage": "skipped",
+    "issues": [
+      "Under 10 g protein: source says 4.8 g/slice. Dropped."
+    ]
+  },
+  "vegaaninen-porkkanakakku-n9lx": {
+    "stage": "skipped",
+    "issues": [
+      "Under 10 g protein: source says 5 g/slice. Dropped."
+    ]
+  }
+}

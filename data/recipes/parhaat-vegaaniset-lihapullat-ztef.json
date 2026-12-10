@@ -1,0 +1,194 @@
+{
+  "id": "parhaat-vegaaniset-lihapullat-ztef",
+  "title": "Mustapapu-kvinoapyörykät",
+  "source": {
+    "name": "Minimalist Baker",
+    "url": "https://minimalistbaker.com/the-best-vegan-meatballs/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [
+    "uuniruoka"
+  ],
+  "vegan": true,
+  "preWorkoutMin": 120,
+  "totalTimeMin": 75,
+  "servings": 3,
+  "proteinPerServingG": 13,
+  "carbsPerServingG": 40,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "2,4 dl",
+      "name": "keitettyä ja jäähdytettyä kvinoaa (0,8 dl kuivana)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "1 tlk (400 g)",
+      "name": "mustapapuja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "2 rkl",
+      "name": "vettä tai öljyä",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "3",
+      "name": "valkosipulinkynttä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "1,2 dl",
+      "name": "salottisipulia hienonnettuna",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "¼ tl",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "2,5 tl",
+      "name": "tuoretta oreganoa (tai 1 tl kuivattua)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "½ tl",
+      "name": "chilihiutaleita",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "½ tl",
+      "name": "fenkolinsiemeniä (halutessa)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "1,2 dl",
+      "name": "vegaanista parmesaanin korviketta (raaste)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "2 rkl",
+      "name": "tomaattipyreetä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "3 rkl",
+      "name": "tuoretta basilikaa tai persiljaa hienonnettuna",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "1–2 rkl",
+      "name": "vegaanista worcestershirekastiketta (halutessa)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i14",
+      "amount": "",
+      "name": "öljyä paistamiseen",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i15",
+      "amount": "",
+      "name": "tomaattikastiketta (marinara) tarjoiluun",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Keitä kvinoa valmiiksi ja anna sen jäähtyä kokonaan.",
+    "Kuumenna uuni 175 asteeseen. Huuhtele, valuta ja kuivaa pavut, levitä ne leivinpaperilla vuoratulle pellille ja paahda 15 minuuttia, kunnes ne halkeilevat ja tuntuvat kuivilta. Nosta uunin lämpö 190 asteeseen.",
+    "Kuullota valkosipulia ja salottisipulia tilkassa vettä tai öljyä pannulla 2–3 minuuttia.",
+    "Jauha pavut, sipulit, suola ja mausteet monitoimikoneessa karkeaksi muruksi. Lisää kvinoa, vegaaninen parmesaani, tomaattipyree, yrtit ja halutessasi worcestershirekastike ja sykäytä tahmeaksi taikinaksi, ei soseeksi.",
+    "Tarkista maku. Jos taikina on liian märkää, lisää vegaanista parmesaania.",
+    "Pyöritä taikinasta 12 pyörykkää ja jäähdytä niitä jääkaapissa 15 minuuttia.",
+    "Ruskista pyöryköitä uuninkestävässä pannussa tilkassa öljyä muutama minuutti, sitten paista uunissa 20–30 minuuttia, kunnes reunat ovat kullanruskeita.",
+    "Halutessasi kaada pannuun tomaattikastiketta ja kuumenna 5 minuuttia. Tarjoa sellaisenaan tai pastan kanssa."
+  ],
+  "notes": "Annos on 4 pyörykkää. Aikaan ei sisälly kvinoan keittäminen. Ravintoarvot ilman tomaattikastiketta ja pastaa. Pyörykät säilyvät jääkaapissa 4–5 päivää ja pakastimessa kuukauden. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:04:43Z",
+  "updatedAt": "2026-12-10T19:04:43Z"
+}

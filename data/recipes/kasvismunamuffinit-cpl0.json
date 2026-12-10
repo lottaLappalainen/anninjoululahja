@@ -1,0 +1,153 @@
+{
+  "id": "kasvismunamuffinit-cpl0",
+  "title": "Kasvismunamuffinit fetalla",
+  "source": {
+    "name": "Well Plated",
+    "url": "https://www.wellplated.com/healthy-breakfast-egg-muffins/"
+  },
+  "image": null,
+  "mealTypes": [
+    "aamupala",
+    "iltapala"
+  ],
+  "tags": [
+    "uuniruoka",
+    "meal prep",
+    "gluteeniton"
+  ],
+  "vegan": false,
+  "preWorkoutMin": null,
+  "totalTimeMin": 40,
+  "servings": 6,
+  "proteinPerServingG": 11,
+  "carbsPerServingG": 3,
+  "nutritionEstimated": true,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "2,4 dl",
+      "name": "babypinaattia hienonnettuna",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "1,8 dl",
+      "name": "punaista paprikaa pieninä kuutioina",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "1,8 dl",
+      "name": "vihreää paprikaa pieninä kuutioina",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1,8 dl",
+      "name": "kirsikkatomaatteja neljänneksinä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "6",
+      "name": "isoa kananmunaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "4",
+      "name": "kananmunan valkuaista",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "¼ tl",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "¼ tl",
+      "name": "kuivattua basilikaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "¼ tl",
+      "name": "kuivattua oreganoa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "ripaus",
+      "name": "mustapippuria tai cayennepippuria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "0,6 dl",
+      "name": "murennettua fetaa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Kuumenna uuni 175 asteeseen ja voitele 12-paikkainen muffinivuoka.",
+    "Jaa pinaatti, paprikat ja tomaatit koloihin, noin kahteen kolmasosaan korkeudesta.",
+    "Vatkaa kananmunat, valkuaiset, suola, basilika, oregano ja pippuri hyvin sekaisin.",
+    "Kaada munaseos koloihin noin ¾ korkeuteen ja ripottele pinnalle feta.",
+    "Paista 24–28 minuuttia, kunnes muffinit ovat hyytyneet. Irrota reunat veitsellä ja nosta pois vuoasta."
+  ],
+  "notes": "Tästä tulee 12 muffinia; annos on 2 muffinia. Säilyy jääkaapissa tai pakastimessa. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:04:12Z",
+  "updatedAt": "2026-12-10T19:04:12Z"
+}

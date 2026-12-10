@@ -1,0 +1,100 @@
+{
+  "id": "suklaajogurtti-proteiinijauheella-nfuo",
+  "title": "Suklaajogurtti proteiinijauheella",
+  "source": {
+    "name": "Sweet As Honey",
+    "url": "https://www.sweetashoney.co/chocolate-yogurt/"
+  },
+  "image": null,
+  "mealTypes": [
+    "iltapala",
+    "jalkiruoka"
+  ],
+  "tags": [
+    "nopea",
+    "välipala"
+  ],
+  "vegan": false,
+  "preWorkoutMin": null,
+  "totalTimeMin": 5,
+  "servings": 2,
+  "proteinPerServingG": 28,
+  "carbsPerServingG": 8,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "2,4 dl",
+      "name": "kreikkalaista jogurttia (maustamaton)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "2 rkl",
+      "name": "kaakaojauhetta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "1–2 rkl",
+      "name": "makeutusainetta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1 mitta (30 g)",
+      "name": "suklaaproteiinijauhetta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "½ tl",
+      "name": "vaniljauutetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "1–2 tippaa",
+      "name": "steviaa (halutessa)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Soseuta kaikki ainekset tehosekoittimessa tasaiseksi ja kermaiseksi.",
+    "Maista ja lisää makeutusta tarvittaessa.",
+    "Tarjoa heti, halutessasi jogurttinokareen ja raastetun tumman suklaan kanssa."
+  ],
+  "notes": "Ravintoarvot sokerittomalla makeutusaineella. Säilyy jääkaapissa kannellisessa rasiassa. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:04:43Z",
+  "updatedAt": "2026-12-10T19:04:43Z"
+}

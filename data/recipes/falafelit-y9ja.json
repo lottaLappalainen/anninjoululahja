@@ -1,0 +1,222 @@
+{
+  "id": "falafelit-y9ja",
+  "title": "Uunifalafelit",
+  "source": {
+    "name": "Love and Lemons",
+    "url": "https://www.loveandlemons.com/falafel/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [
+    "uuniruoka"
+  ],
+  "vegan": true,
+  "preWorkoutMin": 120,
+  "totalTimeMin": 40,
+  "servings": 4,
+  "proteinPerServingG": 11,
+  "carbsPerServingG": 38,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "2,4 dl",
+      "name": "kuivattuja kikherneitä (liotettuina)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "1,2 dl",
+      "name": "salottisipulia tai keltasipulia hienonnettuna",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "3",
+      "name": "valkosipulinkynttä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1 tl",
+      "name": "sitruunan kuorta raastettuna",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "1 tl",
+      "name": "juustokuminaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "1 tl",
+      "name": "jauhettua korianteria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "¾ tl",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "¼ tl",
+      "name": "cayennepippuria",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "¼ tl",
+      "name": "leivinjauhetta",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "2,4 dl",
+      "name": "tuoretta korianteria varsineen",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "2,4 dl",
+      "name": "tuoretta persiljaa varsineen",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i12",
+      "amount": "1 rkl",
+      "name": "oliiviöljyä (+ lisää pinnalle)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i13",
+      "amount": "",
+      "name": "pitaleipää tarjoiluun",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i14",
+      "amount": "",
+      "name": "hummusta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i15",
+      "amount": "",
+      "name": "tomaattia ja kurkkua kuutioina",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i16",
+      "amount": "",
+      "name": "tuoreita yrttejä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i17",
+      "amount": "",
+      "name": "pikkelöityä punasipulia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i18",
+      "amount": "",
+      "name": "tahinikastiketta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Liota kuivattuja kikherneitä vedessä vuorokausi. Valuta, huuhtele ja kuivaa ne hyvin.",
+    "Kuumenna uuni 200 °C:seen ja vuoraa pelti leivinpaperilla.",
+    "Laita kaikki liotetut kikherneet, sipuli, valkosipuli, sitruunan kuori, mausteet, leivinjauhe, kuivaksi taputellut yrtit ja öljy monitoimikoneeseen. Sykäytä tasaiseksi mutta ei soseeksi.",
+    "Muotoile seoksesta 12–15 paksua pyöryköitä kevyesti puristaen. Jos ne hajoavat, sykäytä seosta vielä hetki.",
+    "Nosta pellille ja valuta reilusti öljyä pinnalle. Paista 14 minuuttia, käännä ja paista vielä 10–12 minuuttia rapeiksi. Lämmitä pitat foliossa uunissa viimeisinä minuutteina.",
+    "Täytä pitat hummuksella, kasviksilla, falafeleilla, yrteillä, punasipulilla ja tahinikastikkeella."
+  ],
+  "notes": "Kikherneiden liotus vie vuorokauden; sitä ei ole laskettu aikaan. Älä käytä keitettyjä tai säilykekikherneitä, sillä falafelit hajoavat. Annos on 3–4 falafelia; ravintoarvot ilman pitaa ja täytteitä. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:05:28Z",
+  "updatedAt": "2026-12-10T19:05:28Z"
+}

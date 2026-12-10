@@ -1,0 +1,112 @@
+{
+  "id": "raejuusto-cookie-dough-qofr",
+  "title": "Raejuusto-keksitaikina suklaalla",
+  "source": {
+    "name": "Sweet As Honey",
+    "url": "https://www.sweetashoney.co/cottage-cheese-cookie-dough/"
+  },
+  "image": null,
+  "mealTypes": [
+    "iltapala",
+    "jalkiruoka"
+  ],
+  "tags": [
+    "nopea",
+    "välipala",
+    "gluteeniton"
+  ],
+  "vegan": false,
+  "preWorkoutMin": null,
+  "totalTimeMin": 5,
+  "servings": 4,
+  "proteinPerServingG": 12,
+  "carbsPerServingG": 10,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "1,8 dl (n. 170 g)",
+      "name": "raejuustoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "1 rkl (n. 8 g)",
+      "name": "vaniljaproteiinijauhetta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "2 rkl",
+      "name": "maapähkinävoijauhetta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1,8 dl",
+      "name": "mantelijauhoja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "2 rkl",
+      "name": "sokeritonta siirappia (tai vaahterasiirappia)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "1–2 rkl",
+      "name": "mantelimaitoa (makeuttamaton)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "0,8 dl",
+      "name": "tummaa suklaarouhetta (sokeriton)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Laita raejuusto, proteiinijauhe, maapähkinävoijauhe, mantelijauhot ja siirappi monitoimikoneeseen.",
+    "Aja paksuksi ja sileäksi tahnaksi. Jos seos on liian jäykkää, lisää lusikallinen tai kaksi mantelimaitoa.",
+    "Lisää suklaarouhe ja sekoita muutamalla lyhyellä sykäyksellä tasaisesti joukkoon.",
+    "Siirrä kulhoon ja syö sellaisenaan tai dippaa mansikoita, omenaviipaleita tai keksejä."
+  ],
+  "notes": "Annos on noin 0,8 dl. Säilyy jääkaapissa kannellisessa rasiassa pari päivää. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:03:39Z",
+  "updatedAt": "2026-12-10T19:03:39Z"
+}

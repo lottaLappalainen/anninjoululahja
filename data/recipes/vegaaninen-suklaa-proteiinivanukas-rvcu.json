@@ -1,0 +1,132 @@
+{
+  "id": "vegaaninen-suklaa-proteiinivanukas-rvcu",
+  "title": "Cashew-suklaavanukas",
+  "source": {
+    "name": "Minimalist Baker",
+    "url": "https://minimalistbaker.com/vegan-chocolate-protein-pudding-two-ways/"
+  },
+  "image": null,
+  "mealTypes": [
+    "iltapala",
+    "jalkiruoka"
+  ],
+  "tags": [
+    "välipala",
+    "gluteeniton"
+  ],
+  "vegan": true,
+  "preWorkoutMin": null,
+  "totalTimeMin": 15,
+  "servings": 2,
+  "proteinPerServingG": 14,
+  "carbsPerServingG": 49,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "2,2 dl (n. 130 g)",
+      "name": "cashewpähkinöitä (suolaamattomia)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "3–4 rkl",
+      "name": "mantelimaitoa tai kevyttä kookosmaitoa",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "0,6 dl",
+      "name": "kaakaojauhetta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "1–2 rkl",
+      "name": "vaahterasiirappia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "2",
+      "name": "medjool-taatelia (kivettömiä)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "ripaus",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "1 tl",
+      "name": "vaniljauutetta (halutessa)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "1 rkl",
+      "name": "sulatettua kookosöljyä (halutessa)",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "",
+      "name": "tarjoiluun kookoskermavaahtoa, mansikoita, banaania tai maapähkinävoita",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Peitä cashewpähkinät kiehuvalla vedellä ja anna liota tunti. Huuhtele ja valuta hyvin.",
+    "Aja pähkinät ja loput aineet tehosekoittimessa sileäksi, kaavi reunoja välillä. Lisää maitoa vain sen verran kuin on pakko, jotta vanukas pysyy paksuna.",
+    "Maista ja lisää tarvittaessa siirappia tai taatelia.",
+    "Jaa annoskulhoihin, peitä ja anna jähmettyä jääkaapissa 2–3 tuntia.",
+    "Tarjoa sellaisenaan tai kookoskermavaahdon, marjojen, banaanin tai maapähkinävoin kanssa."
+  ],
+  "notes": "Pähkinät liotetaan tunti ja vanukas jähmettyy jääkaapissa 2–3 tuntia. Ravintoarvot ilman lisukkeita. Cashewpähkinät voi korvata 185 g:lla keitettyjä mustapapuja (huuhdo hyvin), jolloin proteiinia on noin 10 g annosta kohden. Säilyy jääkaapissa 3–4 päivää. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:03:39Z",
+  "updatedAt": "2026-12-10T19:03:39Z"
+}

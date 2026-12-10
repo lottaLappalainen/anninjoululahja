@@ -1,0 +1,80 @@
+{
+  "mustapapuchili-ja-maustettu-jogurtti-8kzf": {
+    "stage": "full",
+    "issues": [
+      "Source says 14.5 g protein/serving; 2 cans black beans + yogurt for 6 gives ~11 g. Recomputed."
+    ]
+  },
+  "proteiinikeitto-slfa": {
+    "stage": "full",
+    "issues": []
+  },
+  "tiivis-papusalaatti-sitruunajogurttikastikkeella-amht": {
+    "stage": "full",
+    "issues": []
+  },
+  "proteiinipitoinen-kikhernesalaatti-tahinikastikkeella-pgy7": {
+    "stage": "full",
+    "issues": []
+  },
+  "proteiinikuskus-a9ri": {
+    "stage": "full",
+    "issues": [
+      "Research doubted the page's 64 g; ingredients (560 g tofu + 1 can chickpeas + couscous for 2) give ~60 g, so the page value is right."
+    ]
+  },
+  "vegaaninen-kvinoakulho-ja-uunikasvikset-b3wh": {
+    "stage": "full",
+    "issues": [
+      "Source says 25 g protein / 88 g carbs; ingredient list (1¼ cups cooked quinoa, ¾ cup edamame for 2) gives ~19 g / ~65 g. Recomputed."
+    ]
+  },
+  "ratatouille-lasagne-ilman-pastalevyja-dezd": {
+    "stage": "full",
+    "issues": []
+  },
+  "raejuustobagelit-iwgu": {
+    "stage": "full",
+    "issues": []
+  },
+  "methi-thepla-uwea": {
+    "stage": "full",
+    "issues": [
+      "Source nutrition is per flatbread (6 g); serving set to 2 flatbreads as in the research (12 g)."
+    ]
+  },
+  "proteiinijaatelo-nvd7": {
+    "stage": "full",
+    "issues": []
+  },
+  "vatkattu-raejuustokulho-hedelmilla-wxlv": {
+    "stage": "full",
+    "issues": []
+  },
+  "suolainen-raejuustokulho-laec": {
+    "stage": "full",
+    "issues": []
+  },
+  "raejuustoblinit-oshy": {
+    "stage": "full",
+    "issues": []
+  },
+  "parsakaali-juustomunamuffinit-5xal": {
+    "stage": "full",
+    "issues": []
+  },
+  "kasvismunamuffinit-cpl0": {
+    "stage": "full",
+    "issues": [
+      "Source says 8 g protein per muffin; 6 eggs + 4 whites + feta over 12 gives ~5.6 g. Serving set to 2 muffins → 11 g (recomputed)."
+    ]
+  },
+  "mini-frittatamuffinit-dbls": {
+    "stage": "full",
+    "issues": []
+  },
+  "munapalat-ectc": {
+    "stage": "full",
+    "issues": []
+  }
+}

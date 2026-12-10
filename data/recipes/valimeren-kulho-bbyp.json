@@ -1,0 +1,148 @@
+{
+  "id": "valimeren-kulho-bbyp",
+  "title": "Välimeren falafelkulho",
+  "source": {
+    "name": "Minimalist Baker",
+    "url": "https://minimalistbaker.com/the-ultimate-mediterranean-bowl/"
+  },
+  "image": null,
+  "mealTypes": [
+    "lounas",
+    "paivallinen"
+  ],
+  "tags": [],
+  "vegan": true,
+  "preWorkoutMin": 120,
+  "totalTimeMin": 30,
+  "servings": 2,
+  "proteinPerServingG": 19,
+  "carbsPerServingG": 60,
+  "nutritionEstimated": false,
+  "ingredients": [
+    {
+      "id": "i1",
+      "amount": "10",
+      "name": "falafelia",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i2",
+      "amount": "5 dl",
+      "name": "tuoretta persiljaa hienonnettuna",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i3",
+      "amount": "1,2 dl",
+      "name": "tomaattia kuutioituna",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i4",
+      "amount": "0,6 dl",
+      "name": "punasipulia kuutioituna",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i5",
+      "amount": "2 rkl",
+      "name": "sitruunan mehua",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i6",
+      "amount": "ripaus",
+      "name": "suolaa",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i7",
+      "amount": "1 rkl",
+      "name": "oliiviöljyä (halutessa)",
+      "staple": true,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i8",
+      "amount": "",
+      "name": "hummusta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i9",
+      "amount": "",
+      "name": "kalamata- tai vihreitä oliiveja",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i10",
+      "amount": "",
+      "name": "tahinikastiketta, chili-valkosipulikastiketta tai valkosipuli-tillikastiketta",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    },
+    {
+      "id": "i11",
+      "amount": "",
+      "name": "pitaleipää tai pitasipsejä",
+      "staple": false,
+      "products": {
+        "K": null,
+        "S": null
+      }
+    }
+  ],
+  "priceOverrideEur": {
+    "K": null,
+    "S": null
+  },
+  "steps": [
+    "Valmista tai paista falafelit ohjeen mukaan; tarvitset noin 10 kappaletta.",
+    "Tee persiljasalaatti: sekoita persilja, tomaatti, punasipuli, sitruunan mehu, suola ja halutessasi öljy.",
+    "Jaa salaatti kulhoihin ja lisää päälle hummusta, oliiveja ja 4–5 falafelia annosta kohden.",
+    "Tarjoa haluamasi kastikkeen, sitruunan ja pitaleivän kanssa."
+  ],
+  "notes": "Falafelit voi tehdä esimerkiksi Uunifalafelit-reseptin mukaan tai käyttää valmiita; pakastetut raa'at falafelit sopivat arkeen. Lähde ei anna hummukselle ja kastikkeille määriä. Alkuperäinen ohje on englanniksi.",
+  "cooked": false,
+  "rating": null,
+  "createdAt": "2026-12-10T19:05:28Z",
+  "updatedAt": "2026-12-10T19:05:28Z"
+}

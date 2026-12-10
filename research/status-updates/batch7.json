@@ -1,0 +1,96 @@
+{
+  "parhaat-vegaaniset-lihapullat-ztef": {
+    "stage": "full",
+    "issues": [
+      "Yield is 12 meatballs; stored as 3 servings of 4 (research serving 4 meatballs). Source 3.3 g protein/meatball → 13 g/serving; ingredient check ~12 g."
+    ]
+  },
+  "mustapapulihapullasub-zvjs": {
+    "stage": "full",
+    "issues": [
+      "Source has no nutrition; research estimate 14 g protein / 64 g carbs. Recomputed from ingredients (6 buns ~70 g, beans, walnuts, rice, panko, marinara): ~15 g protein, ~71 g carbs."
+    ]
+  },
+  "linssipasta-hny4": {
+    "stage": "full",
+    "issues": []
+  },
+  "proteiinijuustokakku-677l": {
+    "stage": "full",
+    "issues": [
+      "Protein 16.7 g/slice kept (ingredient check ~16 g). Source carbs 3.4 g too low for 680 g cream cheese + 500 g yogurt; recomputed to ~7 g (sugar-free sweetener)."
+    ]
+  },
+  "tofu-suklaamousse-prxq": {
+    "stage": "full",
+    "issues": [
+      "Agent recomputed 58 g assuming 30 g scoops; main agent restored the source 38 g (tofu alone gives ~25 g/serving, so the source scoops are smaller). Amount left as 3 mittaa."
+    ]
+  },
+  "kikherne-cookie-dough-h6fg": {
+    "stage": "full",
+    "issues": [
+      "Source 10.2 g protein kept; ingredient check ~9.7 g, so this recipe sits right at the 10 g limit."
+    ]
+  },
+  "raejuusto-suklaamousse-rbgz": {
+    "stage": "full",
+    "issues": []
+  },
+  "suklaajogurtti-proteiinijauheella-nfuo": {
+    "stage": "full",
+    "issues": [
+      "Source 28 g protein kept; ingredient check with 9 g/100 g Greek yogurt gives ~23 g (within 30 %)."
+    ]
+  },
+  "yhden-annoksen-proteiinibrownie-bjd2": {
+    "stage": "full",
+    "issues": []
+  },
+  "proteiinibrowniet-xkza": {
+    "stage": "full",
+    "issues": []
+  },
+  "vegaaniset-enchiladat-mv9w": {
+    "stage": "skipped",
+    "issues": [
+      "Main filling ingredient is '1 recipe Vegan Cheese' from a separate recipe whose amounts aren't saved; without it the rest gives ~9 g protein/serving (research estimate 17 g relied on the cheese). Can't convert without inventing amounts."
+    ]
+  },
+  "pakastettu-jogurttilevy-kj4f": {
+    "stage": "skipped",
+    "issues": [
+      "Under 10 g protein: 2 cups Greek yogurt (~480 g, ~43 g protein) over 24 pieces; the research serving of 4 pieces gives ~7–8 g (source 2.5 g/piece → 10 g assumed US nonfat Greek yogurt)."
+    ]
+  },
+  "tofujuustokakku-i5al": {
+    "stage": "skipped",
+    "issues": [
+      "Under 10 g protein: 900 g soft/silken tofu (~45 g) + 160 g cashew butter (~29 g) over 10 slices ≈ 7 g/slice (≈ 9 g with a crust); source 10.8 g is >30 % above the ingredient sum."
+    ]
+  },
+  "proteiinivanukas-bk5i": {
+    "stage": "skipped",
+    "issues": [
+      "Under 10 g protein: source gives no protein; 340 g soft tofu (~18 g) + chocolate (~8 g) over 3 servings ≈ 9 g. Only the optional peanut butter would lift it over 10 g."
+    ]
+  },
+  "silkkitofu-suklaamousse-afnh": {
+    "stage": "skipped",
+    "issues": [
+      "Under 10 g protein: source 6 g/serving; ingredient check (250 g silken tofu + 140 g chocolate + dates over 4) ≈ 6 g."
+    ]
+  },
+  "vegaaninen-suklaamoussekakku-ypeq": {
+    "stage": "skipped",
+    "issues": [
+      "Under 10 g protein: source 7 g/slice; ingredient check ≈ 6–7 g/slice over 12 slices."
+    ]
+  },
+  "vegaaniset-proteiiniblondiet-zlcx": {
+    "stage": "skipped",
+    "issues": [
+      "Under 10 g protein: source 7.8 g/serving; ingredient check (chickpeas + peanut butter + oats + chocolate over 8) ≈ 8 g."
+    ]
+  }
+}

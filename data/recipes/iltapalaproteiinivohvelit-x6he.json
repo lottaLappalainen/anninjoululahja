@@ -14,7 +14,7 @@
     "välipala"
   ],
   "vegan": false,
-  "preWorkout": false,
+  "preWorkoutMin": 60,
   "totalTimeMin": 65,
   "servings": 7,
   "proteinPerServingG": 20,
