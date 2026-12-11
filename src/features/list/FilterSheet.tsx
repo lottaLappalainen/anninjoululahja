@@ -82,6 +82,7 @@ export function FilterSheet({
         <Group title="Treeni">
           {WORKOUT_CHOICES.map((choice) => (
             <Chip
+              tone="blue"
               key={choice.value}
               icon="bolt"
               pressed={state.workout === choice.value}

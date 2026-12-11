@@ -2,6 +2,7 @@
 
 import * as Menu from "@radix-ui/react-dropdown-menu";
 import { useRef } from "react";
+import type { Tone } from "./Chip";
 import { cn } from "./cn";
 import { Icon, type IconName } from "./Icon";
 
@@ -21,6 +22,8 @@ type DropdownProps<T extends string> = {
    * plain: a quiet text button, e.g. for the sort order.
    */
   variant?: "chip" | "plain";
+  /** Colour of the chip while something is chosen. */
+  tone?: Tone;
   align?: "start" | "end";
   className?: string;
 };
@@ -40,6 +43,7 @@ export function Dropdown<T extends string>({
   clearLabel,
   icon,
   variant = "chip",
+  tone = "pink",
   align = "start",
   className,
 }: DropdownProps<T>) {
@@ -63,7 +67,12 @@ export function Dropdown<T extends string>({
           variant === "plain" && "-mr-2 px-2 text-soft hover:text-ink",
           variant === "chip" &&
             (active
-              ? "border border-transparent bg-main text-on-main"
+              ? cn(
+                  "border border-transparent",
+                  tone === "blue"
+                    ? "bg-sea2 text-sea2-ink"
+                    : "bg-main text-on-main",
+                )
               : "text-ink frosted hover:bg-white/90"),
           className,
         )}

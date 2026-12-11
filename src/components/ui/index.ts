@@ -3,6 +3,7 @@ export { useToastOffset } from "./useToastOffset";
 export type { ButtonSize, ButtonVariant } from "./Button";
 export { Card } from "./Card";
 export { Chip, Tag } from "./Chip";
+export type { Tone } from "./Chip";
 export { ConfirmDialog } from "./ConfirmDialog";
 export { Dropdown } from "./Dropdown";
 export type { DropdownOption } from "./Dropdown";

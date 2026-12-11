@@ -41,13 +41,13 @@ export function RecipeCard({
           item.cooked) && (
           <div className="mt-1.5 flex flex-wrap items-center gap-1.5">
             {item.preWorkoutMin !== null && (
-              <Tag>
+              <Tag tone="blue">
                 <Icon name="bolt" size={12} />
                 {WORKOUT_LABELS[`${item.preWorkoutMin}`]}
               </Tag>
             )}
             {item.postWorkout && (
-              <Tag>
+              <Tag tone="blue">
                 <Icon name="bolt" size={12} />
                 {WORKOUT_LABELS.post}
               </Tag>

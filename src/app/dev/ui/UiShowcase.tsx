@@ -31,7 +31,7 @@ const swatches = [
   ["top", "#ffd3e8", "bg-top"],
   ["sea2", "#b9c8ff", "bg-sea2"],
   ["sea2-soft", "#e6ecff", "bg-sea2-soft"],
-  ["sea2-ink", "#4a55a8", "bg-sea2-ink"],
+  ["sea2-ink", "#3a4494", "bg-sea2-ink"],
   ["ink / on-main", "#5c2134", "bg-ink"],
   ["soft", "#8f4c64", "bg-soft"],
   ["acc", "#ad2d6c", "bg-acc"],
@@ -229,7 +229,7 @@ export function UiShowcase() {
               Päivällinen · 20 min · 38 g proteiinia
             </p>
             <div className="mt-1.5 flex flex-wrap items-center gap-1.5">
-              <Tag>Treeniä ennen</Tag>
+              <Tag tone="blue">Treeniä ennen</Tag>
               <StarsDisplay value={5} size={14} />
             </div>
           </div>

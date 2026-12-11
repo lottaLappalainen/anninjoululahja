@@ -1,10 +1,12 @@
 import Image from "next/image";
 
-/** Soft pink and peach pairs for recipes without a photo. */
+/** Soft pink, peach and periwinkle pairs for recipes without a photo. */
 const PALETTES = [
   ["#fff0f7", "#ffc6e3"],
+  ["#eef1ff", "#c3cfff"],
   ["#fff6e6", "#ffd2e2"],
   ["#ffeef3", "#ffb9d8"],
+  ["#fdf0fb", "#d9cffc"],
   ["#fff3ea", "#ffc9d6"],
   ["#fff7fb", "#ffd9ec"],
 ] as const;

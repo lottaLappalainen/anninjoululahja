@@ -28,8 +28,8 @@
   /* Second colour: light periwinkle, used as an accent (fish, back wave, glow) */
   --color-sea2: #b9c8ff;
   --color-sea2-soft: #e6ecff;
-  /* Periwinkle for text and small marks (passes 4.5:1 on the cards) */
-  --color-sea2-ink: #4a55a8;
+  /* Periwinkle for text and small marks: 5:1 on sea2, 7:1 on sea2-soft */
+  --color-sea2-ink: #3a4494;
 
   /* Surfaces: a soft pink tint, not pure white */
   --color-card: rgb(255 244 250 / 0.8);

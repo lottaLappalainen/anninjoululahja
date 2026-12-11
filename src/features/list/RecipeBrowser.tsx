@@ -193,6 +193,7 @@ export function RecipeBrowser({
         <Dropdown
           label="Treeni"
           icon="bolt"
+          tone="blue"
           clearLabel="Kaikki"
           options={WORKOUT_CHOICES}
           value={filters.workout}

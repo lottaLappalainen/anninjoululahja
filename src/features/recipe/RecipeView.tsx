@@ -139,7 +139,7 @@ function Tags({ recipe }: { recipe: Recipe }) {
       ))}
       {recipe.preWorkoutMin !== null && (
         <li>
-          <Tag>
+          <Tag tone="blue">
             <Icon name="bolt" size={12} />
             {PRE_WORKOUT_TAGS[recipe.preWorkoutMin]}
           </Tag>
@@ -147,7 +147,7 @@ function Tags({ recipe }: { recipe: Recipe }) {
       )}
       {post && (
         <li>
-          <Tag>
+          <Tag tone="blue">
             <Icon name="bolt" size={12} />
             {WORKOUT_LABELS.post}
           </Tag>

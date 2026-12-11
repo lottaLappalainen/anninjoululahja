@@ -45,7 +45,9 @@ export function Steps({ steps }: { steps: string[] }) {
                   aria-hidden="true"
                   className={cn(
                     "mt-0.5 grid size-8 place-items-center rounded-full text-[15px] font-extrabold transition-colors duration-150",
-                    isDone ? "bg-main-soft text-acc" : "bg-main text-on-main",
+                    isDone
+                      ? "bg-sea2-soft text-sea2-ink"
+                      : "bg-main text-on-main",
                   )}
                 >
                   {isDone ? "✓" : i + 1}
