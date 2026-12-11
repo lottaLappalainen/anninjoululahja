@@ -1,4 +1,4 @@
-import { priceEstimate } from "./derive";
+import { pricePerServing } from "./derive";
 import { MEAL_LABELS } from "./labels";
 import {
   isPostWorkout,
@@ -27,7 +27,7 @@ export type RecipeListItem = {
   cooked: boolean;
   rating: number | null;
   createdAt: string;
-  /** The S-kaupat price estimate (see priceEstimate), for "Edullisimmat". */
+  /** The S-kaupat price estimate per serving (see pricePerServing), for "Edullisimmat". */
   priceEur: number | null;
   /** Pre-normalised text for search. */
   searchText: string;
@@ -48,7 +48,7 @@ export function toListItem(recipe: Recipe): RecipeListItem {
     cooked: recipe.cooked,
     rating: recipe.rating,
     createdAt: recipe.createdAt,
-    priceEur: priceEstimate(recipe),
+    priceEur: pricePerServing(recipe),
     searchText: buildSearchText([
       recipe.title,
       ...recipe.ingredients.map((i) => i.name),

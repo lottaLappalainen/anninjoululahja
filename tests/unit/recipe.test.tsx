@@ -81,14 +81,14 @@ describe("facts row", () => {
 
 describe("price fact", () => {
   it("shows only the estimate", () => {
-    render(<PriceFact estimate={6} />);
+    render(<PriceFact perServing={1.73} />);
     expect(
       screen.getByText(/Hinta-arvio/).textContent?.replace(/\s+/g, " "),
-    ).toBe("Hinta-arvio n. 6 €");
+    ).toBe("Hinta-arvio n. 1,70 € / annos");
   });
 
   it("shows nothing without an estimate", () => {
-    const { container } = render(<PriceFact estimate={null} />);
+    const { container } = render(<PriceFact perServing={null} />);
     expect(container.textContent).toBe("");
   });
 });

@@ -37,9 +37,9 @@ import {
 } from "@/components/ui";
 import { openedFromList } from "@/features/recipe/BackButton";
 import { takeEditOrigin } from "@/features/recipe/editOrigin";
-import { priceEstimate } from "@/lib/derive";
+import { pricePerServing } from "@/lib/derive";
 import { newRecipeId } from "@/lib/ids";
-import { formatApproxEur, formatDate } from "@/lib/format";
+import { formatApproxCents, formatDate } from "@/lib/format";
 import { MEAL_LABELS, PRE_WORKOUT_HELP } from "@/lib/labels";
 import {
   formIngredients,
@@ -608,23 +608,28 @@ function NumberInput({
 }
 
 function PriceEstimate() {
-  const ingredients = useWatch<RecipeFormValues, "ingredients">({
-    name: "ingredients",
-  });
-  const fromProducts = priceEstimate({
+  const [ingredients, servings, total] = useWatch<
+    RecipeFormValues,
+    ["ingredients", "servings", "priceOverrideEur.S"]
+  >({ name: ["ingredients", "servings", "priceOverrideEur.S"] });
+  const perServing = pricePerServing({
     ingredients: formIngredients({ ingredients }),
-    priceOverrideEur: { K: null, S: null },
+    priceOverrideEur: {
+      K: null,
+      S: total !== null && Number.isFinite(total) ? total : null,
+    },
+    servings: servings !== null && servings > 0 ? servings : null,
   });
   return (
     <NumberInput
       name="priceOverrideEur.S"
-      label="Hinta-arvio"
+      label="Hinta-arvio, koko resepti"
       unit="€"
       decimal
       hint={
-        fromProducts === null
-          ? "Koko reseptin hinta S-kaupassa, suunnilleen."
-          : `Koko reseptin hinta S-kaupassa. Tuotteista ${formatApproxEur(fromProducts)}.`
+        perServing === null
+          ? "Koko reseptin hinta S-kaupan hinnoilla, suunnilleen. Reseptissä näytetään hinta annosta kohden."
+          : `Annos ${formatApproxCents(perServing)}.`
       }
     />
   );

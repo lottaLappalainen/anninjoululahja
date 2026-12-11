@@ -287,11 +287,11 @@ describe("list items", () => {
     }
   });
 
-  test("the price is the S estimate; K is ignored", () => {
+  test("the price is the S estimate per serving; K is ignored", () => {
     const item = toListItem(
       makeRecipe({ priceOverrideEur: { K: 4, S: 11.6 } }),
     );
-    expect(item.priceEur).toBe(12);
+    expect(item.priceEur).toBeCloseTo(5.8); // 11.6 € / 2 servings
     expect(
       toListItem(makeRecipe({ priceOverrideEur: { K: 4, S: null } })).priceEur,
     ).toBeNull();
@@ -304,6 +304,6 @@ describe("list items", () => {
         priceOverrideEur: { K: null, S: 9 },
       }),
     );
-    expect(item.priceEur).toBe(9);
+    expect(item.priceEur).toBe(4.5);
   });
 });

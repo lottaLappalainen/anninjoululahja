@@ -1,0 +1,356 @@
+{
+  "version": 1,
+  "store": "S-kaupat.fi, Prisma Kaari Kannelmäki",
+  "pricesCheckedAt": "2026-12-11",
+  "method": "Amount used × the product’s shelf price per kg/l (see claude/S-KAUPPA-TUOTTEET.md); pantry staples left out. totalEur is the whole recipe.",
+  "recipes": {
+    "alfredo-pastavuoka-raejuustolla-1gry": {
+      "totalEur": 12.55,
+      "perServingEur": 2.09
+    },
+    "btlt-bbq-tempeh-salaatti-tomaattileipa-2wrs": {
+      "totalEur": 10.56,
+      "perServingEur": 3.52
+    },
+    "chana-masala-u6rj": {
+      "totalEur": 5.1,
+      "perServingEur": 1.28
+    },
+    "chipotle-vatkattu-tofu-rapeat-linssit-ja-kesakurpitsa-yjkh": {
+      "totalEur": 9.68,
+      "perServingEur": 3.23
+    },
+    "fenkolissa-haudutetut-voipavut-i8bh": {
+      "totalEur": 11.95,
+      "perServingEur": 2.99
+    },
+    "general-tso-s-tofuwokki-kq94": {
+      "totalEur": 7.9,
+      "perServingEur": 3.95
+    },
+    "gratinoitu-harkisvuoka-odsb": {
+      "totalEur": 7.98,
+      "perServingEur": 2
+    },
+    "helppo-palak-paneer-rvqn": {
+      "totalEur": 12.95,
+      "perServingEur": 3.24
+    },
+    "helppo-raejuustomunakas-mtit": {
+      "totalEur": 3.04,
+      "perServingEur": 3.04
+    },
+    "helppo-tofukiusaus-xkmg": {
+      "totalEur": 4.76,
+      "perServingEur": 1.59
+    },
+    "iltapalaproteiinivohvelit-x6he": {
+      "totalEur": 4.65,
+      "perServingEur": 0.66
+    },
+    "italialainen-yrtti-tofupelti-vsog": {
+      "totalEur": 6.98,
+      "perServingEur": 1.75
+    },
+    "kasvischili-lf1y": {
+      "totalEur": 6.44,
+      "perServingEur": 1.61
+    },
+    "kasvisvoimailijan-nyhtokaura-sienipasta-7rny": {
+      "totalEur": 7.03,
+      "perServingEur": 1.76
+    },
+    "kasviswokki-rapealla-tofulla-pizz": {
+      "totalEur": 6.54,
+      "perServingEur": 1.63
+    },
+    "kaura-banaani-proteiinipannukakut-eyjz": {
+      "totalEur": 2.38,
+      "perServingEur": 1.19
+    },
+    "kaurainen-raejuustoherkku-mlmf": {
+      "totalEur": 1.71,
+      "perServingEur": 0.85
+    },
+    "kermaiset-pestokikherneet-8rsc": {
+      "totalEur": 10.09,
+      "perServingEur": 2.52
+    },
+    "kikherne-linssi-kvinoa-pinaattipata-qi2g": {
+      "totalEur": 4.92,
+      "perServingEur": 1.64
+    },
+    "kotitekoinen-seitan-liha-b4ox": {
+      "totalEur": 2.94,
+      "perServingEur": 0.74
+    },
+    "lammittava-tomaatti-soijarouhekeitto-tm7v": {
+      "totalEur": 5.02,
+      "perServingEur": 1.26
+    },
+    "lehtikaali-linssipata-bvln": {
+      "totalEur": 8.53,
+      "perServingEur": 2.13
+    },
+    "linssi-kikhernepyorykat-slwc": {
+      "totalEur": 3.16,
+      "perServingEur": 0.79
+    },
+    "linssi-papukastike-3dm0": {
+      "totalEur": 2.13,
+      "perServingEur": 0.53
+    },
+    "linssi-polkupyorasekoitus-xneo": {
+      "totalEur": 3.35,
+      "perServingEur": 0.56
+    },
+    "linssi-saksanpahkina-tacot-akzy": {
+      "totalEur": 10.51,
+      "perServingEur": 2.63
+    },
+    "linssicurry-kaurakermalla-ja-pinaatilla-hmph": {
+      "totalEur": 3.36,
+      "perServingEur": 0.84
+    },
+    "linssikulho-mkpn": {
+      "totalEur": 6.79,
+      "perServingEur": 3.4
+    },
+    "maapahkina-sobanuudelit-tofulla-ybkr": {
+      "totalEur": 6.46,
+      "perServingEur": 2.15
+    },
+    "maapahkinavoinuudelit-ja-hoisin-tofu-sbee": {
+      "totalEur": 7.21,
+      "perServingEur": 3.61
+    },
+    "marjainen-raejuustorahka-vvdw": {
+      "totalEur": 3.41,
+      "perServingEur": 0.68
+    },
+    "marjaraejuusto-pcwq": {
+      "totalEur": 2.67,
+      "perServingEur": 1.34
+    },
+    "marry-me-kikherneet-b3rn": {
+      "totalEur": 9.84,
+      "perServingEur": 2.46
+    },
+    "mustaherukka-proteiinismoothie-abyb": {
+      "totalEur": 1.26,
+      "perServingEur": 0.63
+    },
+    "nopea-misoramen-tofulla-tznr": {
+      "totalEur": 18.81,
+      "perServingEur": 4.7
+    },
+    "nopeat-proteiini-porkkanasampylat-mebo": {
+      "totalEur": 2.27,
+      "perServingEur": 0.38
+    },
+    "nyhtokaura-wrapit-vghc": {
+      "totalEur": 15.71,
+      "perServingEur": 3.93
+    },
+    "nyhtokaurabolognese-tnqb": {
+      "totalEur": 12.78,
+      "perServingEur": 3.19
+    },
+    "nyhtokaurakaristys-5s80": {
+      "totalEur": 5.51,
+      "perServingEur": 1.38
+    },
+    "nyhtokaurakastike-8j0p": {
+      "totalEur": 7.71,
+      "perServingEur": 1.93
+    },
+    "omenaiset-proteiinipannarit-pannulla-zqnt": {
+      "totalEur": 2.73,
+      "perServingEur": 0.68
+    },
+    "paahdettu-kikhernepasta-vutq": {
+      "totalEur": 5.6,
+      "perServingEur": 1.4
+    },
+    "paneer-tikka-masala-nppv": {
+      "totalEur": 8.57,
+      "perServingEur": 2.14
+    },
+    "pannulla-paistetut-tofukulhot-vk1u": {
+      "totalEur": 4.58,
+      "perServingEur": 2.29
+    },
+    "peruna-kikherne-tofusalaatti-239i": {
+      "totalEur": 8.47,
+      "perServingEur": 1.69
+    },
+    "pina-colada-proteiinismoothie-hplt": {
+      "totalEur": 3.16,
+      "perServingEur": 1.58
+    },
+    "proteiinibrownie-mpti": {
+      "totalEur": 0.81,
+      "perServingEur": 0.81
+    },
+    "proteiinipaahtoleipa-tofu-raejuustolla-ja-marjoilla-z6zj": {
+      "totalEur": 5.9,
+      "perServingEur": 2.95
+    },
+    "proteiinipannarit-cmnr": {
+      "totalEur": 2.28,
+      "perServingEur": 1.14
+    },
+    "proteiinipatukat-cqto": {
+      "totalEur": 3.56,
+      "perServingEur": 0.89
+    },
+    "proteiinipitoinen-alfredo-pasta-ff4i": {
+      "totalEur": 9.92,
+      "perServingEur": 2.48
+    },
+    "proteiinipitoinen-yon-yli-kaurapuuro-nsty": {
+      "totalEur": 1.71,
+      "perServingEur": 1.71
+    },
+    "proteiinipitoiset-salaattikaareet-maapahkinakastikkeella-siyx": {
+      "totalEur": 8.52,
+      "perServingEur": 2.13
+    },
+    "proteiinipitoiset-vegaaniset-pannukakut-trrx": {
+      "totalEur": 9.36,
+      "perServingEur": 2.34
+    },
+    "proteiinirahka-gqxg": {
+      "totalEur": 2.82,
+      "perServingEur": 2.82
+    },
+    "proteiinismoothie-cu3s": {
+      "totalEur": 2.13,
+      "perServingEur": 2.13
+    },
+    "punainen-linssikeitto-xrzp": {
+      "totalEur": 4.5,
+      "perServingEur": 1.13
+    },
+    "raejuusto-banaaniletut-ttjr": {
+      "totalEur": 4.2,
+      "perServingEur": 1.05
+    },
+    "raejuustobagelit-5vjq": {
+      "totalEur": 2.73,
+      "perServingEur": 0.68
+    },
+    "raejuustojalkiruoka-mantelilla-nard": {
+      "totalEur": 4.16,
+      "perServingEur": 1.04
+    },
+    "raejuustolla-taytetyt-pastakuoret-dw8m": {
+      "totalEur": 11.45,
+      "perServingEur": 2.29
+    },
+    "raejuustopaistos-kdtd": {
+      "totalEur": 4.44,
+      "perServingEur": 0.74
+    },
+    "raejuustopannari-5cjy": {
+      "totalEur": 2.74,
+      "perServingEur": 0.69
+    },
+    "raejuustovanukas-ja-hedelmasalaatti-6f5s": {
+      "totalEur": 5.95,
+      "perServingEur": 0.99
+    },
+    "rahkapannari-9edv": {
+      "totalEur": 5.86,
+      "perServingEur": 0.98
+    },
+    "revitty-bbq-tofu-wrap-bhx8": {
+      "totalEur": 6.03,
+      "perServingEur": 1.51
+    },
+    "shakshuka-jrep": {
+      "totalEur": 7.04,
+      "perServingEur": 1.76
+    },
+    "sitrus-raejuustoherkku-udbr": {
+      "totalEur": 3.48,
+      "perServingEur": 0.87
+    },
+    "sitruunapippuri-voipavut-pannulla-delf": {
+      "totalEur": 10.77,
+      "perServingEur": 2.69
+    },
+    "soba-nuudelikulho-bbq-tempehilla-mjig": {
+      "totalEur": 14.75,
+      "perServingEur": 3.69
+    },
+    "soijabolognese-wxj4": {
+      "totalEur": 1.82,
+      "perServingEur": 0.46
+    },
+    "soijarouhepyorykat-eual": {
+      "totalEur": 3.49,
+      "perServingEur": 0.87
+    },
+    "sticky-tofu-ud3q": {
+      "totalEur": 4.32,
+      "perServingEur": 2.16
+    },
+    "tacomaustettu-harkisrisotto-uunissa-76e3": {
+      "totalEur": 7.48,
+      "perServingEur": 1.87
+    },
+    "tandoori-tofu-uunipellilla-bysn": {
+      "totalEur": 5.57,
+      "perServingEur": 2.79
+    },
+    "tempeh-tacot-ja-cashew-limekerma-pbbo": {
+      "totalEur": 11.38,
+      "perServingEur": 3.79
+    },
+    "tofu-kasvisburgeri-zlba": {
+      "totalEur": 6.3,
+      "perServingEur": 1.57
+    },
+    "tofu-kasviscurry-wjhf": {
+      "totalEur": 5.08,
+      "perServingEur": 1.27
+    },
+    "tofu-kikhernekiusaus-ml18": {
+      "totalEur": 5.86,
+      "perServingEur": 1.47
+    },
+    "tofu-rosti-zcsh": {
+      "totalEur": 10.76,
+      "perServingEur": 2.69
+    },
+    "tomaattinen-cashew-tofupasta-tygg": {
+      "totalEur": 8.58,
+      "perServingEur": 2.15
+    },
+    "totaalinen-chili-pnmb": {
+      "totalEur": 13.72,
+      "perServingEur": 3.43
+    },
+    "tulinen-appelsiinitofu-egwh": {
+      "totalEur": 6.71,
+      "perServingEur": 3.35
+    },
+    "varikas-edamamesalaatti-jxaz": {
+      "totalEur": 13.25,
+      "perServingEur": 2.21
+    },
+    "vegaaninen-butter-chicken-uunitofulla-vhx8": {
+      "totalEur": 7.84,
+      "perServingEur": 1.96
+    },
+    "yhden-kattilan-soijarouhepasta-tfxm": {
+      "totalEur": 6.01,
+      "perServingEur": 1
+    },
+    "yhden-pellin-ruoka-zmt6": {
+      "totalEur": 11.49,
+      "perServingEur": 2.87
+    }
+  }
+}

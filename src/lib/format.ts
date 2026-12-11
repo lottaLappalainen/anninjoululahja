@@ -12,6 +12,11 @@ export function formatApproxEur(value: number): string {
   return `n. ${wholeNumber.format(Math.round(value))} €`;
 }
 
+/** 1.73 → "n. 1,70 €": a small estimate, rounded to 10 cents. */
+export function formatApproxCents(value: number): string {
+  return `n. ${eur.format(Math.round(value * 10) / 10)}`;
+}
+
 /** "2026-12-04" or an ISO time → "4.12.2026". A plain date is read as a calendar date, not shifted by time zone. */
 export function formatDate(value: string): string {
   const plain = /^(\d{4})-(\d{2})-(\d{2})$/.exec(value);

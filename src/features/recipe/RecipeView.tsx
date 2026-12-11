@@ -3,7 +3,7 @@ import { CalmMode } from "@/components/ocean";
 import { buttonClasses, Icon, Tag } from "@/components/ui";
 import { BowlArt, paletteFor } from "@/features/list/RecipeThumb";
 import { cookStateOf } from "@/lib/cookLog";
-import { priceEstimate } from "@/lib/derive";
+import { pricePerServing } from "@/lib/derive";
 import { MEAL_LABELS, PRE_WORKOUT_TAGS, WORKOUT_LABELS } from "@/lib/labels";
 import { recipeFacts } from "@/lib/recipeView";
 import { isPostWorkout, type Recipe } from "@/lib/schema";
@@ -18,7 +18,7 @@ import { WakeLockToggle } from "./WakeLockToggle";
 /** The whole recipe page: photo, facts, ingredients, steps and notes. */
 export function RecipeView({ recipe }: { recipe: Recipe }) {
   const facts = recipeFacts(recipe);
-  const estimate = priceEstimate(recipe);
+  const perServing = pricePerServing(recipe);
   const noInstructions =
     recipe.ingredients.length === 0 && recipe.steps.length === 0;
 
@@ -44,7 +44,7 @@ export function RecipeView({ recipe }: { recipe: Recipe }) {
 
           <Tags recipe={recipe} />
 
-          {(facts.length > 0 || estimate !== null) && (
+          {(facts.length > 0 || perServing !== null) && (
             <p className="mt-3 flex flex-wrap gap-x-4 gap-y-1.5 text-[15px] font-semibold text-soft">
               {facts.map((f) => (
                 <span key={f.value + f.label}>
@@ -54,7 +54,7 @@ export function RecipeView({ recipe }: { recipe: Recipe }) {
                   {f.label && ` ${f.label}`}
                 </span>
               ))}
-              <PriceFact estimate={estimate} />
+              <PriceFact perServing={perServing} />
             </p>
           )}
 
