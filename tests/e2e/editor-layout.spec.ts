@@ -26,7 +26,7 @@ for (const width of [320, 375, 1280]) {
     const card = await box(page, 'section[aria-label="Ainekset"]');
     const amount = await box(page, '[aria-label="Määrä, rivi 1"]');
     const name = await box(page, '[aria-label="Aines, rivi 1"]');
-    const more = await box(page, '[aria-label^="Tuotteet ja muut valinnat"]');
+    const more = await box(page, '[aria-label^="Valinnat"]');
 
     expect(amount.width).toBeLessThan(100);
     expect(name.width).toBeGreaterThan(50);
@@ -44,7 +44,7 @@ for (const width of [320, 375, 1280]) {
 test("ingredient panel is centred on a wide screen", async ({ page }) => {
   await openEditor(page, 1280, 900);
   await page
-    .getByRole("button", { name: /Tuotteet ja muut valinnat/ })
+    .getByRole("button", { name: /Valinnat/ })
     .first()
     .click();
   const dialog = page.getByRole("dialog");
@@ -59,7 +59,7 @@ test("ingredient panel is centred on a wide screen", async ({ page }) => {
 test("ingredient panel is a bottom sheet on a phone", async ({ page }) => {
   await openEditor(page, 375, 800);
   await page
-    .getByRole("button", { name: /Tuotteet ja muut valinnat/ })
+    .getByRole("button", { name: /Valinnat/ })
     .first()
     .click();
   const dialog = page.getByRole("dialog");

@@ -9,17 +9,11 @@ import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { ToastProvider } from "@/components/ui";
 import { PriceFact } from "@/features/recipe/PriceFact";
 import { NoInstructions, Source } from "@/features/recipe/RecipeView";
-import { ShoppingList } from "@/features/recipe/ShoppingList";
+import { IngredientList } from "@/features/recipe/IngredientList";
 import { Steps } from "@/features/recipe/Steps";
-import {
-  formatMinutes,
-  hasStoreData,
-  productText,
-  recipeFacts,
-  shoppingView,
-} from "@/lib/recipeView";
+import { formatMinutes, recipeFacts } from "@/lib/recipeView";
 import type { Ingredient } from "@/lib/schema";
-import { loadSeed, makeRecipe, product } from "./fixtures";
+import { makeRecipe, product } from "./fixtures";
 
 const ingredient = (
   id: string,
@@ -85,155 +79,34 @@ describe("facts row", () => {
   });
 });
 
-describe("shopping view", () => {
-  it("splits staples, sums the store's products and counts what is missing", () => {
-    const k = shoppingView(recipe, "K");
-    expect(k.rows.map((r) => r.product?.name ?? null)).toEqual([
-      "K tofua",
-      "K riisiä",
-    ]);
-    expect(k.staples.map((r) => r.name)).toEqual(["suolaa"]);
-    expect(k).toMatchObject({
-      estimate: 4,
-      overridden: false,
-      missing: 0,
-      checkedAt: "2026-12-04",
-    });
-
-    const s = shoppingView(recipe, "S");
-    expect(s.rows.map((r) => r.product?.name ?? null)).toEqual([
-      "S tofua",
-      null,
-    ]);
-    expect(s).toMatchObject({
-      estimate: 2,
-      missing: 1,
-      checkedAt: "2026-11-20",
-    });
-  });
-
-  it("uses the manual override", () => {
-    const view = shoppingView(
-      { ...recipe, priceOverrideEur: { K: 14.4, S: null } },
-      "K",
-    );
-    expect(view).toMatchObject({ estimate: 14, overridden: true });
-  });
-
-  it("knows when a recipe has no store data at all", () => {
-    expect(hasStoreData(recipe)).toBe(true);
-    expect(
-      hasStoreData(
-        makeRecipe({ ingredients: [ingredient("a", "a", null, null)] }),
-      ),
-    ).toBe(false);
-    expect(
-      hasStoreData(
-        makeRecipe({ ingredients: [], priceOverrideEur: { K: null, S: 5 } }),
-      ),
-    ).toBe(true);
-  });
-
-  it("does not repeat the package size already in the product name", () => {
-    expect(
-      productText({
-        name: "Pirkka täysjyväspagetti 500 g",
-        packageSize: "500 g",
-      }),
-    ).toBe("Pirkka täysjyväspagetti 500 g");
-    expect(
-      productText({ name: "Pirkka kaurahiutaleet", packageSize: "1 kg" }),
-    ).toBe("Pirkka kaurahiutaleet · 1 kg");
-    expect(productText({ name: "Tofu", packageSize: "" })).toBe("Tofu");
-  });
-
-  it("every seed recipe gives a consistent view for both stores", () => {
-    for (const r of loadSeed().recipes) {
-      for (const store of ["K", "S"] as const) {
-        const view = shoppingView(r, store);
-        expect(view.rows.length + view.staples.length).toBe(
-          r.ingredients.length,
-        );
-        expect(view.missing).toBe(
-          view.rows.filter((row) => row.product === null).length,
-        );
-      }
-    }
-  });
-});
-
 describe("price fact", () => {
-  it("says when the price is only part of the cost", () => {
-    render(
-      <PriceFact
-        estimates={{ K: 3, S: null }}
-        partial={{ K: true, S: false }}
-      />,
-    );
-    expect(screen.getByText(/kaupassa/).textContent?.replace(/\s+/g, " ")).toBe(
-      "yli 3 € K-kaupassa (osa tuotteista puuttuu)",
-    );
+  it("shows only the estimate", () => {
+    render(<PriceFact estimate={6} />);
+    expect(
+      screen.getByText(/Hinta-arvio/).textContent?.replace(/\s+/g, " "),
+    ).toBe("Hinta-arvio n. 6 €");
+  });
+
+  it("shows nothing without an estimate", () => {
+    const { container } = render(<PriceFact estimate={null} />);
+    expect(container.textContent).toBe("");
   });
 });
 
-describe("shopping list", () => {
-  it("switches store, updates prices and the price fact, and remembers the choice", () => {
-    render(
-      <>
-        <PriceFact estimates={{ K: 4, S: 2 }} />
-        <ShoppingList recipe={recipe} />
-      </>,
-    );
-    expect(screen.getByText("K tofua · 1 kpl")).toBeDefined();
-    const priceFact = () =>
-      screen.getByText(/kaupassa/).textContent?.replace(/\s+/g, " ");
-    expect(priceFact()).toBe("n. 4 € K-kaupassa");
+describe("ingredient list", () => {
+  it("lists ingredients and staples without stores, products or prices", () => {
+    render(<IngredientList ingredients={recipe.ingredients} />);
+    expect(screen.getByText("1 pkt tofua")).toBeDefined();
     expect(screen.getByText("Perustarvikkeet")).toBeDefined();
-    expect(
-      screen.getByRole("link", { name: /K tofua/ }).getAttribute("target"),
-    ).toBe("_blank");
-
-    fireEvent.click(screen.getByRole("radio", { name: "S-kauppa" }));
-    expect(screen.getByText("S tofua · 1 kpl")).toBeDefined();
-    expect(screen.getByText("Ei tuotetta valittu")).toBeDefined();
-    expect(screen.getByText("Arviosta puuttuu 1 ainesosa.")).toBeDefined();
-    expect(priceFact()).toBe("n. 2 € S-kaupassa");
-    expect(localStorage.getItem("reseptit:kauppa")).toBe("S");
-  });
-
-  it("starts from the saved store", () => {
-    localStorage.setItem("reseptit:kauppa", "S");
-    render(<ShoppingList recipe={recipe} />);
-    expect(
-      screen
-        .getByRole("radio", { name: "S-kauppa" })
-        .getAttribute("aria-checked"),
-    ).toBe("true");
-  });
-
-  it("shows a plain list without a store switch when there is no store data", () => {
-    render(
-      <ShoppingList
-        recipe={makeRecipe({
-          ingredients: [ingredient("kaura", "kaurahiutaleita", null, null)],
-        })}
-      />,
-    );
-    expect(screen.getByText("1 pkt kaurahiutaleita")).toBeDefined();
+    expect(screen.getByText("1 pkt suolaa")).toBeDefined();
     expect(screen.queryByRole("radiogroup")).toBeNull();
-    expect(screen.queryByText("Ei tuotetta valittu")).toBeNull();
-    expect(screen.queryByText(/Arvio/)).toBeNull();
+    expect(screen.queryByRole("link")).toBeNull();
+    expect(screen.queryByText(/tofua ·|€/)).toBeNull();
   });
 
-  it("explains a missing estimate instead of showing an empty total", () => {
-    const onlyS = makeRecipe({
-      ingredients: [ingredient("a", "chiaa", null, 3)],
-    });
-    render(<ShoppingList recipe={onlyS} />);
-    expect(
-      screen.getByText(/K-kaupan tuotteita ei ole vielä valittu/),
-    ).toBeDefined();
-    expect(screen.queryByText("Arvio yhteensä")).toBeNull();
+  it("renders nothing for a recipe without ingredients", () => {
+    const { container } = render(<IngredientList ingredients={[]} />);
+    expect(container.textContent).toBe("");
   });
 });
 

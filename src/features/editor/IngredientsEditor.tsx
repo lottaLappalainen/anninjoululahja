@@ -9,14 +9,12 @@ import {
   type FieldErrors,
 } from "react-hook-form";
 import { Button, cn, Icon } from "@/components/ui";
-import { formatEur } from "@/lib/format";
 import {
   emptyIngredient,
-  isProductEmpty,
   type IngredientFormValues,
   type RecipeFormValues,
 } from "@/lib/recipeForm";
-import { LIMITS, STORE_KEYS } from "@/lib/schema";
+import { LIMITS } from "@/lib/schema";
 import { textControl } from "./controls";
 import { IngredientSheet } from "./IngredientSheet";
 
@@ -39,7 +37,7 @@ export function findMove(
     : { from: first, to: last };
 }
 
-/** "Ainekset": rows of amount + ingredient; the ⋯ button opens products and more. */
+/** "Ainekset": rows of amount + ingredient; the ⋯ button opens more options. */
 export function IngredientsEditor() {
   const { control } = useFormContext<RecipeFormValues>();
   const { fields, append, remove, move } = useFieldArray({
@@ -135,7 +133,6 @@ function IngredientRow({
   const row = useWatch({ control, name: `ingredients.${index}` });
   const drag = useDragControls();
   const errors = formState.errors.ingredients?.[index];
-  const productError = Boolean(errors?.products);
   const label = row?.name.trim() || `Aines ${index + 1}`;
 
   const onNameKeyDown = (e: KeyboardEvent<HTMLInputElement>) => {
@@ -185,14 +182,10 @@ function IngredientRow({
         </div>
         <button
           type="button"
-          aria-label={`Tuotteet ja muut valinnat: ${label}`}
+          aria-label={`Valinnat: ${label}`}
           aria-haspopup="dialog"
-          data-invalid={productError || undefined}
           onClick={onOpen}
-          className={cn(
-            "grid size-12 flex-none place-items-center rounded-field text-ink frosted",
-            productError && "border-danger text-danger",
-          )}
+          className="grid size-12 flex-none place-items-center rounded-field text-ink frosted"
         >
           <Dots />
         </button>
@@ -210,29 +203,14 @@ function RowSummary({
   errors: FieldErrors<IngredientFormValues> | undefined;
 }) {
   if (!row) return null;
-  const parts: string[] = [];
-  if (row.staple) parts.push("Perustarvike");
-  else {
-    for (const store of STORE_KEYS) {
-      const p = row.products[store];
-      if (isProductEmpty(p)) continue;
-      parts.push(
-        `${store}: ${p.name.trim() || "tuote"}${p.priceEur !== null && Number.isFinite(p.priceEur) ? ` ${formatEur(p.priceEur)}` : ""}`,
-      );
-    }
-  }
   const nameError = errors?.name?.message;
-  const productError = errors?.products
-    ? "Tarkista tuotteen tiedot (⋯)."
-    : null;
-  if (parts.length === 0 && !nameError && !productError) return null;
+  if (!row.staple && !nameError) return null;
   return (
     <div className="flex flex-col gap-0.5 px-3 pb-2 pl-10 text-sm">
-      {parts.length > 0 && (
-        <p className="truncate font-semibold text-soft">{parts.join(" · ")}</p>
+      {row.staple && (
+        <p className="truncate font-semibold text-soft">Perustarvike</p>
       )}
       {nameError && <p className="font-bold text-danger">{nameError}</p>}
-      {productError && <p className="font-bold text-danger">{productError}</p>}
     </div>
   );
 }

@@ -1,7 +1,7 @@
-import { expect, test, type Page } from "@playwright/test";
+import { expect, test } from "@playwright/test";
 
 /*
- * Phase 9 "done when": a full recipe with products can be created and edited on an
+ * Phase 9 "done when": a full recipe with a price estimate can be created and edited on an
  * iPhone-sized screen, drafts survive a reload, delete works. Changes data: run the dev
  * server with LOCAL_DATA_DIR pointing at a copy (see claude/PROGRESS.md, phase 8).
  */
@@ -10,22 +10,7 @@ test.describe.configure({ mode: "serial" });
 
 const TITLE = `Testikeitto ${Date.now().toString(36)}`;
 
-async function fillProduct(
-  page: Page,
-  row: number,
-  store: "K-kauppa" | "S-kauppa",
-  p: { name: string; url: string; size: string; price: string },
-) {
-  const sheet = page.getByRole("dialog");
-  await sheet.getByRole("radio", { name: store }).click();
-  await sheet.getByLabel("Tuotteen nimi").fill(p.name);
-  await sheet.getByLabel("Linkki").fill(p.url);
-  await sheet.getByLabel("Pakkauskoko").fill(p.size);
-  await sheet.getByLabel("Hinta", { exact: true }).fill(p.price);
-  void row;
-}
-
-test("create a full recipe with products", async ({ page }) => {
+test("create a full recipe with a price estimate", async ({ page }) => {
   await page.goto("/");
   await page.waitForLoadState("networkidle");
   await page.getByRole("link", { name: "Lisää resepti" }).first().click();
@@ -56,31 +41,10 @@ test("create a full recipe with products", async ({ page }) => {
   await page.getByLabel("Määrä, rivi 2").fill("1 rkl");
   await page.getByLabel("Aines, rivi 2").fill("öljyä");
 
-  await page
-    .getByRole("button", { name: "Tuotteet ja muut valinnat: tofua" })
-    .click();
-  await fillProduct(page, 1, "K-kauppa", {
-    name: "Pirkka luomu tofu",
-    url: "https://www.k-ruoka.fi/kauppa/tuote/tofu",
-    size: "270 g",
-    price: "2,49",
-  });
-  await fillProduct(page, 1, "S-kauppa", {
-    name: "Kotimaista tofu",
-    url: "https://www.s-kaupat.fi/tuote/tofu",
-    size: "250 g",
-    price: "2,19",
-  });
-  await expect(page.getByText(/Hinta tarkistettu/)).toBeVisible();
-  await page.getByRole("button", { name: "Valmis" }).click();
-  await expect(page.getByText("K: Pirkka luomu tofu 2,49 €")).toBeVisible();
-
-  await page
-    .getByRole("button", { name: "Tuotteet ja muut valinnat: öljyä" })
-    .click();
+  await page.getByRole("button", { name: "Valinnat: öljyä" }).click();
   await page.getByRole("switch", { name: "Perustarvike" }).click();
   await page.getByRole("button", { name: "Valmis" }).click();
-  await expect(page.getByText("Tuotteista n. 2 €").first()).toBeVisible();
+  await page.getByRole("textbox", { name: "Hinta-arvio" }).fill("6,40");
 
   await page.getByLabel("Vaihe 1", { exact: true }).fill("Paista tofu.");
   await page.getByRole("button", { name: "Lisää vaihe" }).click();
@@ -97,9 +61,7 @@ test("create a full recipe with products", async ({ page }) => {
   await expect(
     page.getByRole("heading", { level: 1, name: TITLE }),
   ).toBeVisible();
-  await expect(
-    page.getByRole("link", { name: /Pirkka luomu tofu · 270 g/ }),
-  ).toBeVisible();
+  await expect(page.getByText("Hinta-arvio n. 6 €")).toBeVisible();
   await expect(page.getByText("Paista tofu.")).toBeVisible();
   await expect(page.getByText("öljyä")).toBeVisible();
 
@@ -130,9 +92,7 @@ test("edit, keep a draft over a reload, and save", async ({ page }) => {
   await expect(page.getByLabel("Nimi", { exact: true })).toHaveValue(TITLE);
 
   // Move "öljyä" above "tofua" with the sheet's buttons.
-  await page
-    .getByRole("button", { name: "Tuotteet ja muut valinnat: öljyä" })
-    .click();
+  await page.getByRole("button", { name: "Valinnat: öljyä" }).click();
   await page.getByRole("button", { name: "Ylös" }).click();
   await page.getByRole("button", { name: "Valmis" }).click();
   await expect(page.getByLabel("Aines, rivi 1")).toHaveValue("öljyä");

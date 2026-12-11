@@ -13,12 +13,12 @@ import { toListItem, type RecipeListItem } from "@/lib/listItem";
 import { buildSearchText, matchesSearch, normalizeSearch } from "@/lib/search";
 import { loadSeed, makeRecipe, product } from "./fixtures";
 
-const ingredient = (name: string, priceK?: number) => ({
+const ingredient = (name: string, priceS?: number) => ({
   id: name.slice(0, 8),
   amount: "1",
   name,
   staple: false,
-  products: { K: priceK === undefined ? null : product(priceK), S: null },
+  products: { K: null, S: priceS === undefined ? null : product(priceS) },
 });
 
 const items: RecipeListItem[] = [
@@ -186,20 +186,20 @@ describe("sorting", () => {
     ]);
   });
 
-  test("cheapest puts partial prices (missing products) after complete ones", () => {
+  test("cheapest treats a recipe with only some products priced as unpriced", () => {
     const partial = toListItem(
       makeRecipe({
         id: "osittain-dddd",
-        // 1 € linked, but the second ingredient has no product: really more than 1 €.
+        // 1 € linked, but the second ingredient has no product: a partial sum is no estimate.
         ingredients: [ingredient("tofua", 1), ingredient("riisiä")],
       }),
     );
-    expect(partial).toMatchObject({ cheapestEur: 1, priceComplete: false });
+    expect(partial.priceEur).toBeNull();
     expect(ids(sortItems([partial, ...items], "cheapest"))).toEqual([
       "puuro-aaaa",
       "kanapasta-bbbb",
-      "osittain-dddd",
       "kakku-cccc",
+      "osittain-dddd",
     ]);
   });
 
@@ -287,21 +287,23 @@ describe("list items", () => {
     }
   });
 
-  test("cheapest price is the lower of K and S", () => {
+  test("the price is the S estimate; K is ignored", () => {
     const item = toListItem(
-      makeRecipe({ priceOverrideEur: { K: 14, S: 11.6 } }),
+      makeRecipe({ priceOverrideEur: { K: 4, S: 11.6 } }),
     );
-    expect(item.cheapestEur).toBe(12);
-    expect(item.priceComplete).toBe(true);
+    expect(item.priceEur).toBe(12);
+    expect(
+      toListItem(makeRecipe({ priceOverrideEur: { K: 4, S: null } })).priceEur,
+    ).toBeNull();
   });
 
-  test("a complete price wins over a lower partial one", () => {
+  test("the saved S estimate wins over the product sum", () => {
     const item = toListItem(
       makeRecipe({
-        ingredients: [ingredient("tofua", 2), ingredient("riisiä")],
+        ingredients: [ingredient("tofua", 2)],
         priceOverrideEur: { K: null, S: 9 },
       }),
     );
-    expect(item).toMatchObject({ cheapestEur: 9, priceComplete: true });
+    expect(item.priceEur).toBe(9);
   });
 });

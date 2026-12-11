@@ -37,7 +37,7 @@ import {
 } from "@/components/ui";
 import { openedFromList } from "@/features/recipe/BackButton";
 import { takeEditOrigin } from "@/features/recipe/editOrigin";
-import { estimatePrice, missingProducts } from "@/lib/derive";
+import { priceEstimate } from "@/lib/derive";
 import { newRecipeId } from "@/lib/ids";
 import { formatApproxEur, formatDate } from "@/lib/format";
 import { MEAL_LABELS, PRE_WORKOUT_HELP } from "@/lib/labels";
@@ -53,7 +53,6 @@ import {
   isPostWorkout,
   MEAL_TYPES,
   POST_WORKOUT_PROTEIN_G,
-  STORE_KEYS,
   type Recipe,
 } from "@/lib/schema";
 import { IngredientsEditor } from "./IngredientsEditor";
@@ -575,7 +574,6 @@ type NumberName =
   | "servings"
   | "proteinPerServingG"
   | "carbsPerServingG"
-  | "priceOverrideEur.K"
   | "priceOverrideEur.S";
 
 function NumberInput({
@@ -613,39 +611,21 @@ function PriceEstimate() {
   const ingredients = useWatch<RecipeFormValues, "ingredients">({
     name: "ingredients",
   });
-  const computed = formIngredients({ ingredients });
+  const fromProducts = priceEstimate({
+    ingredients: formIngredients({ ingredients }),
+    priceOverrideEur: { K: null, S: null },
+  });
   return (
-    <div className="flex flex-col gap-4">
-      <p className="text-[15px] text-soft">
-        Lasketaan valittujen tuotteiden hinnoista. Voit myös kirjoittaa oman
-        arvion.
-      </p>
-      <div className="grid grid-cols-2 gap-3">
-        {STORE_KEYS.map((store) => {
-          const estimate = estimatePrice(
-            { ingredients: computed, priceOverrideEur: { K: null, S: null } },
-            store,
-          );
-          const missing = missingProducts(
-            { ingredients: computed },
-            store,
-          ).length;
-          return (
-            <NumberInput
-              key={store}
-              name={`priceOverrideEur.${store}`}
-              label={`Oma arvio, ${store}-kauppa`}
-              unit="€"
-              decimal
-              hint={
-                estimate === null
-                  ? "Ei tuotteita"
-                  : `Tuotteista ${formatApproxEur(estimate)}${missing > 0 ? ` (${missing} puuttuu)` : ""}`
-              }
-            />
-          );
-        })}
-      </div>
-    </div>
+    <NumberInput
+      name="priceOverrideEur.S"
+      label="Hinta-arvio"
+      unit="€"
+      decimal
+      hint={
+        fromProducts === null
+          ? "Koko reseptin hinta S-kaupassa, suunnilleen."
+          : `Koko reseptin hinta S-kaupassa. Tuotteista ${formatApproxEur(fromProducts)}.`
+      }
+    />
   );
 }

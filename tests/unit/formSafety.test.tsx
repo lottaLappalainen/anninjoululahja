@@ -107,23 +107,6 @@ describe("retry after a failed save", () => {
   });
 });
 
-describe("Enter in the ingredient sheet", () => {
-  it("moves to the sheet's next field, not to the form behind it", async () => {
-    render(
-      <ToastProvider>
-        <RecipeForm recipe={null} />
-      </ToastProvider>,
-    );
-    fireEvent.click(
-      screen.getByRole("button", { name: /Tuotteet ja muut valinnat/ }),
-    );
-    const name = await screen.findByLabelText("Tuotteen nimi");
-    name.focus();
-    expect(fireEvent.keyDown(name, { key: "Enter" })).toBe(false);
-    expect(document.activeElement).toBe(screen.getByLabelText(/^Linkki/));
-  });
-});
-
 describe("a new recipe's id in the draft", () => {
   it("is stored as the save goes out, and reused after a reload", async () => {
     mocks.saveRecipe.mockRejectedValue(new TypeError("Failed to fetch"));

@@ -3,29 +3,22 @@ import { CalmMode } from "@/components/ocean";
 import { buttonClasses, Icon, Tag } from "@/components/ui";
 import { BowlArt, paletteFor } from "@/features/list/RecipeThumb";
 import { cookStateOf } from "@/lib/cookLog";
-import { estimatePrice, priceIsComplete } from "@/lib/derive";
+import { priceEstimate } from "@/lib/derive";
 import { MEAL_LABELS, PRE_WORKOUT_TAGS, WORKOUT_LABELS } from "@/lib/labels";
 import { recipeFacts } from "@/lib/recipeView";
 import { isPostWorkout, type Recipe } from "@/lib/schema";
 import { BackButton } from "./BackButton";
 import { CookedPanel } from "./CookedPanel";
 import { EditLink } from "./EditLink";
+import { IngredientList } from "./IngredientList";
 import { PriceFact } from "./PriceFact";
-import { ShoppingList } from "./ShoppingList";
 import { Steps } from "./Steps";
 import { WakeLockToggle } from "./WakeLockToggle";
 
-/** The whole recipe page: photo, facts, shopping list for K or S, steps and notes. */
+/** The whole recipe page: photo, facts, ingredients, steps and notes. */
 export function RecipeView({ recipe }: { recipe: Recipe }) {
   const facts = recipeFacts(recipe);
-  const estimates = {
-    K: estimatePrice(recipe, "K"),
-    S: estimatePrice(recipe, "S"),
-  };
-  const partial = {
-    K: !priceIsComplete(recipe, "K"),
-    S: !priceIsComplete(recipe, "S"),
-  };
+  const estimate = priceEstimate(recipe);
   const noInstructions =
     recipe.ingredients.length === 0 && recipe.steps.length === 0;
 
@@ -51,9 +44,7 @@ export function RecipeView({ recipe }: { recipe: Recipe }) {
 
           <Tags recipe={recipe} />
 
-          {(facts.length > 0 ||
-            estimates.K !== null ||
-            estimates.S !== null) && (
+          {(facts.length > 0 || estimate !== null) && (
             <p className="mt-3 flex flex-wrap gap-x-4 gap-y-1.5 text-[15px] font-semibold text-soft">
               {facts.map((f) => (
                 <span key={f.value + f.label}>
@@ -63,7 +54,7 @@ export function RecipeView({ recipe }: { recipe: Recipe }) {
                   {f.label && ` ${f.label}`}
                 </span>
               ))}
-              <PriceFact estimates={estimates} partial={partial} />
+              <PriceFact estimate={estimate} />
             </p>
           )}
 
@@ -73,12 +64,7 @@ export function RecipeView({ recipe }: { recipe: Recipe }) {
             initial={cookStateOf(recipe)}
           />
 
-          <ShoppingList
-            recipe={{
-              ingredients: recipe.ingredients,
-              priceOverrideEur: recipe.priceOverrideEur,
-            }}
-          />
+          <IngredientList ingredients={recipe.ingredients} />
 
           {noInstructions && <NoInstructions source={recipe.source} />}
 

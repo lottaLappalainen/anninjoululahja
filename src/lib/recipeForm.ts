@@ -166,7 +166,10 @@ export function today(now = new Date()): string {
 }
 
 function productFromForm(p: ProductFormValues, now: string): Product | null {
-  if (isProductEmpty(p)) return null;
+  // Products are no longer edited in the form. A half-typed one (e.g. from an old
+  // draft) is dropped rather than blocking the save with an error she can't fix.
+  if (isProductEmpty(p) || blank(p.name) || !Number.isFinite(p.priceEur))
+    return null;
   return {
     name: p.name.trim(),
     url: orNull(p.url),
@@ -244,7 +247,7 @@ const httpUrlOrEmpty = z
   .max(LIMITS.urlMax, tooLong(LIMITS.urlMax))
   .refine((s) => blank(s) || /^https?:\/\/\S+$/.test(s.trim()), urlMessage);
 
-/** The shape of one store's product fields, without any rules (see ProductForm). */
+/** One store's product as stored with the ingredient. Not edited in the form (no rules), only kept. */
 const ProductShape = z.object({
   name: z.string(),
   url: z.string(),
@@ -253,37 +256,6 @@ const ProductShape = z.object({
   priceEur: z.number().or(z.nan()).nullable(),
   priceCheckedAt: z.string().nullable(),
 });
-
-/** The rules for one store's product, checked only for ingredients that aren't staples. */
-const ProductForm = z
-  .object({
-    name: z.string().max(LIMITS.productNameMax, tooLong(LIMITS.productNameMax)),
-    url: httpUrlOrEmpty,
-    packageSize: z
-      .string()
-      .max(LIMITS.packageSizeMax, tooLong(LIMITS.packageSizeMax)),
-    priceEur: z
-      .number({ error: "Tarkista hinta." })
-      .min(0, "Hinta ei voi olla negatiivinen.")
-      .max(LIMITS.priceMax, `Enintään ${LIMITS.priceMax} €.`)
-      .nullable(),
-    priceCheckedAt: z.string().nullable(),
-  })
-  .superRefine((p, ctx) => {
-    if (isProductEmpty(p)) return;
-    if (blank(p.name))
-      ctx.addIssue({
-        code: "custom",
-        path: ["name"],
-        message: "Kirjoita tuotteen nimi.",
-      });
-    if (p.priceEur === null)
-      ctx.addIssue({
-        code: "custom",
-        path: ["priceEur"],
-        message: "Kirjoita hinta.",
-      });
-  });
 
 const IngredientForm = z
   .object({
@@ -302,20 +274,6 @@ const IngredientForm = z
         path: ["name"],
         message: "Kirjoita aines.",
       });
-    // A staple's products are dropped on save and its product fields are hidden, so a
-    // half-typed product there must not block saving with an error she can't see.
-    if (i.staple) return;
-    for (const store of STORE_KEYS) {
-      const result = ProductForm.safeParse(i.products[store]);
-      if (result.success) continue;
-      for (const issue of result.error.issues) {
-        ctx.addIssue({
-          code: "custom",
-          path: ["products", store, ...issue.path.map(String)],
-          message: issue.message,
-        });
-      }
-    }
   });
 
 const optionalNumber = (min: number, max: number, int: boolean) => {
@@ -373,7 +331,7 @@ export const RecipeFormSchema = z.object({
   sourceUrl: httpUrlOrEmpty,
 }) satisfies z.ZodType<RecipeFormValues>;
 
-/** Price estimate shown live in the form; same rules as the recipe page. */
+/** The ingredients as they would be saved, for the live price hint in the form. */
 export function formIngredients(values: Pick<RecipeFormValues, "ingredients">) {
   const now = today();
   return values.ingredients
