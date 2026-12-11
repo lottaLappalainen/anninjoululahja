@@ -136,6 +136,15 @@ export function RecipeForm({ recipe }: { recipe: Recipe | null }) {
     setSaving(false);
   };
 
+  /** "Peruuta": back to where the form was opened from, without stacking a new page. */
+  const cancel = () =>
+    guard.request(backHref, () => {
+      // Opened from the recipe page: step back to it, so its back button still
+      // leads to the list instead of to this form.
+      if (recipe && takeEditOrigin(recipe.id)) router.back();
+      else router.replace(backHref);
+    });
+
   const onValid = async (values: RecipeFormValues) => {
     setSaving(true);
     try {
@@ -360,7 +369,7 @@ export function RecipeForm({ recipe }: { recipe: Recipe | null }) {
             size="lg"
             fullWidth
             disabled={saving}
-            onClick={() => guard.request(backHref)}
+            onClick={cancel}
           >
             Peruuta
           </Button>

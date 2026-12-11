@@ -34,6 +34,7 @@ vi.mock("next/navigation", () => ({ useRouter: () => mocks.router }));
 const { findMove } = await import("@/features/editor/IngredientsEditor");
 const { addTags, splitTags } = await import("@/features/editor/TagsInput");
 const { RecipeForm } = await import("@/features/editor/RecipeForm");
+const { markEditFromRecipe } = await import("@/features/recipe/editOrigin");
 
 const NOW = "2026-12-06";
 
@@ -344,7 +345,7 @@ describe("RecipeForm", () => {
   it("asks before leaving with unsaved changes", async () => {
     renderForm(makeRecipe());
     fireEvent.click(screen.getByRole("button", { name: "Peruuta" }));
-    expect(mocks.router.push).toHaveBeenCalledWith(
+    expect(mocks.router.replace).toHaveBeenCalledWith(
       "/resepti/testiresepti-ab12",
     );
 
@@ -354,7 +355,17 @@ describe("RecipeForm", () => {
     fireEvent.click(screen.getByRole("button", { name: "Peruuta" }));
     expect(await screen.findByText("Hylätäänkö muutokset?")).toBeTruthy();
     fireEvent.click(screen.getByRole("button", { name: "Hylkää" }));
-    expect(mocks.router.push).toHaveBeenCalledTimes(2);
+    expect(mocks.router.replace).toHaveBeenCalledTimes(2);
+    expect(mocks.router.push).not.toHaveBeenCalled();
+  });
+
+  it("cancel steps back to the recipe page it was opened from", () => {
+    markEditFromRecipe("testiresepti-ab12");
+    renderForm(makeRecipe());
+    fireEvent.click(screen.getByRole("button", { name: "Peruuta" }));
+    expect(mocks.router.back).toHaveBeenCalledTimes(1);
+    expect(mocks.router.push).not.toHaveBeenCalled();
+    expect(mocks.router.replace).not.toHaveBeenCalled();
   });
 
   it("deletes after confirming", async () => {

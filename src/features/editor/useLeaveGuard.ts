@@ -12,6 +12,14 @@ export function useLeaveGuard(dirty: boolean) {
   const router = useRouter();
   const [pendingHref, setPendingHref] = useState<string | null>(null);
   const active = useRef(dirty);
+  // Custom way to leave for the pending request; null means router.push(pendingHref).
+  const pendingNavigate = useRef<(() => void) | null>(null);
+  const go = (href: string) => {
+    const navigate = pendingNavigate.current;
+    pendingNavigate.current = null;
+    if (navigate) navigate();
+    else router.push(href);
+  };
   useEffect(() => {
     active.current = dirty;
   }, [dirty]);
@@ -34,6 +42,7 @@ export function useLeaveGuard(dirty: boolean) {
       if (url.origin !== location.origin) return;
       e.preventDefault();
       e.stopPropagation();
+      pendingNavigate.current = null;
       setPendingHref(url.pathname + url.search + url.hash);
     };
     window.addEventListener("beforeunload", onBeforeUnload);
@@ -46,18 +55,23 @@ export function useLeaveGuard(dirty: boolean) {
 
   return {
     pendingHref,
-    /** Ask before going to `href` (used by "Peruuta"). Goes at once when nothing changed. */
-    request(href: string) {
+    /**
+     * Ask before going to `href` (used by "Peruuta"). Goes at once when nothing changed.
+     * `navigate` replaces the default `router.push(href)`, e.g. to step back in history.
+     */
+    request(href: string, navigate?: () => void) {
+      pendingNavigate.current = navigate ?? null;
       if (active.current) setPendingHref(href);
-      else router.push(href);
+      else go(href);
     },
     leave() {
       const href = pendingHref;
       active.current = false;
       setPendingHref(null);
-      if (href) router.push(href);
+      if (href) go(href);
     },
     stay() {
+      pendingNavigate.current = null;
       setPendingHref(null);
     },
     /** Turns the guard off, e.g. right before navigating away after a save. */
