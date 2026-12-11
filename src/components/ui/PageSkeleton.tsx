@@ -1,16 +1,15 @@
 import { CalmMode } from "@/components/ocean";
+import { FishLoader } from "./FishLoader";
 
 /**
- * Shown for a moment while a page's data loads: the page title (when known) and a few
- * soft placeholder cards. `calm` slows the ocean like the page it stands in for.
+ * Shown for a moment while a page's data loads: the page title (when known) and the
+ * swimming-fish loader. `calm` slows the ocean like the page it stands in for.
  */
 export function PageSkeleton({
   title,
-  blocks = [260, 180, 220],
   calm = false,
 }: {
   title?: string;
-  blocks?: number[];
   calm?: boolean;
 }) {
   return (
@@ -24,14 +23,8 @@ export function PageSkeleton({
       ) : (
         <div className="h-[68px]" />
       )}
-      <div className="flex flex-col gap-4" aria-hidden="true">
-        {blocks.map((h, i) => (
-          <div
-            key={i}
-            className="rounded-card frosted motion-safe:animate-pulse"
-            style={{ height: h }}
-          />
-        ))}
+      <div className="flex justify-center pt-[12vh]">
+        <FishLoader />
       </div>
     </main>
   );

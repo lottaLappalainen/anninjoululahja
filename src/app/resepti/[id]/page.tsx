@@ -28,7 +28,7 @@ async function Recipe({ params }: Pick<PageProps<"/resepti/[id]">, "params">) {
 
 export default function RecipePage({ params }: PageProps<"/resepti/[id]">) {
   return (
-    <Suspense fallback={<PageSkeleton calm blocks={[56, 420, 260]} />}>
+    <Suspense fallback={<PageSkeleton calm />}>
       <Recipe params={params} />
     </Suspense>
   );

@@ -35,10 +35,10 @@ describe("wavePath", () => {
     expect((WAVE_VIEWBOX_WIDTH / 2) % WAVE_PERIOD).toBe(0);
   });
 
-  test("never uses a colour darker than the main pink", () => {
+  test("uses only the main pink and the light periwinkle", () => {
     for (const layer of WAVE_LAYERS) {
       expect(layer.color).toMatch(
-        /^(#ffaad3|rgba\(255, 170, 211, 0?\.\d+\))$/i,
+        /^(#ffaad3|rgba\((255, 170, 211|185, 200, 255), 0?\.\d+\))$/i,
       );
     }
   });
@@ -81,6 +81,7 @@ describe("OceanBackground", () => {
     expect(ocean.getAttribute("aria-hidden")).toBe("true");
     expect(screen.getAllByTestId("bubble")).toHaveLength(BUBBLE_COUNT);
     expect(screen.getAllByTestId("jellyfish")).toHaveLength(2);
+    expect(screen.getAllByTestId("fish")).toHaveLength(2);
     expect(ocean.querySelectorAll("[data-ocean-wave]")).toHaveLength(
       WAVE_LAYERS.length,
     );

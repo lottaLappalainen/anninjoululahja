@@ -1,6 +1,7 @@
 import type { CSSProperties } from "react";
 import { createBubbles } from "./bubbles";
 import { JELLY_GRADIENT_ID, Jellyfish } from "./Jellyfish";
+import { SwimmingFish } from "./SwimmingFish";
 import { OceanController } from "./OceanController";
 import styles from "./Ocean.module.css";
 import {
@@ -30,8 +31,29 @@ const jellies = [
 ];
 
 /**
+ * Periwinkle fish crossing sideways, at different heights and speeds. Delays start both
+ * mid-swim on first paint (the right-to-left one plays its loop in reverse).
+ */
+const fishes = [
+  {
+    top: "30vh",
+    width: "clamp(52px, 13vw, 84px)",
+    durationS: 46,
+    delayS: -32,
+    towardsLeft: true,
+  },
+  {
+    top: "58vh",
+    width: "clamp(40px, 10vw, 62px)",
+    durationS: 60,
+    delayS: -15,
+    towardsLeft: false,
+  },
+];
+
+/**
  * The animated pink ocean behind every page: gradient, drifting light, rising bubbles,
- * two jellyfish and three sliding waves. Rendered once in the root layout.
+ * two jellyfish, two periwinkle fish and three sliding waves. Rendered once in the root layout.
  * Server-rendered markup with CSS animations; only OceanController runs in the browser.
  */
 export function OceanBackground() {
@@ -74,6 +96,10 @@ export function OceanBackground() {
 
       {jellies.map((jelly, index) => (
         <Jellyfish key={index} {...jelly} />
+      ))}
+
+      {fishes.map((fish, index) => (
+        <SwimmingFish key={index} {...fish} />
       ))}
 
       <div className={styles.waves}>

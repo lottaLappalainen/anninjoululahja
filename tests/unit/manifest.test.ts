@@ -22,8 +22,8 @@ describe("web app manifest", () => {
       display: "standalone",
       start_url: "/",
       lang: "fi",
-      background_color: "#ffdcec",
-      theme_color: "#ffdcec",
+      background_color: "#ffd3e8",
+      theme_color: "#ffd3e8",
     });
   });
 

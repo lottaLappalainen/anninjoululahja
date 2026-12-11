@@ -1,0 +1,30 @@
+/* Shared fish drawing: the tail wiggles and the side fin paddles. Transform only. */
+.tail {
+  transform-box: fill-box;
+  transform-origin: 100% 50%;
+  animation: wiggle 0.45s ease-in-out infinite alternate;
+}
+
+.fin {
+  transform-box: fill-box;
+  transform-origin: 100% 0;
+  animation: paddle 0.9s ease-in-out infinite alternate;
+}
+
+@keyframes wiggle {
+  from {
+    transform: rotate(-14deg);
+  }
+  to {
+    transform: rotate(14deg);
+  }
+}
+
+@keyframes paddle {
+  from {
+    transform: rotate(-10deg);
+  }
+  to {
+    transform: rotate(12deg);
+  }
+}

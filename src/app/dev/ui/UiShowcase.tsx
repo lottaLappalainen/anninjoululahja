@@ -8,6 +8,7 @@ import {
   ConfirmDialog,
   Dropdown,
   EmptyState,
+  FishLoader,
   ICON_NAMES,
   Icon,
   IconButton,
@@ -27,12 +28,15 @@ import {
 const swatches = [
   ["main", "#ffaad3", "bg-main"],
   ["main-soft", "#ffd9ec", "bg-main-soft"],
-  ["top", "#ffdcec", "bg-top"],
+  ["top", "#ffd3e8", "bg-top"],
+  ["sea2", "#b9c8ff", "bg-sea2"],
+  ["sea2-soft", "#e6ecff", "bg-sea2-soft"],
+  ["sea2-ink", "#4a55a8", "bg-sea2-ink"],
   ["ink / on-main", "#5c2134", "bg-ink"],
   ["soft", "#8f4c64", "bg-soft"],
   ["acc", "#ad2d6c", "bg-acc"],
   ["danger", "#b82a45", "bg-danger"],
-  ["card", "valkoinen 80 %", "bg-card"],
+  ["card", "vaaleanpunainen 80 %", "bg-card"],
 ] as const;
 
 function Section({ title, children }: { title: string; children: ReactNode }) {
@@ -346,6 +350,12 @@ export function UiShowcase() {
             </div>
           ))}
         </Card>
+      </Section>
+
+      <Section title="Lataus">
+        <div className="flex justify-center py-4">
+          <FishLoader />
+        </div>
       </Section>
 
       <Section title="Tyhjä tila">

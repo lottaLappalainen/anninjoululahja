@@ -1,0 +1,150 @@
+/*
+ * Two fish ride a rotating ring, so each always faces the way it swims (clockwise:
+ * the fish at the top faces right, the one at the bottom faces left).
+ * Transform and opacity only.
+ */
+.loader {
+  --porthole: 148px;
+  /* Distance from the porthole edge to the swim path. */
+  --path-inset: 22px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  animation: appear 400ms ease-out 150ms backwards;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: scale(0.94);
+  }
+}
+
+.porthole {
+  position: relative;
+  width: var(--porthole);
+  height: var(--porthole);
+  border-radius: 50%;
+  border: 1px solid var(--color-line);
+  background:
+    radial-gradient(
+      circle at 50% 38%,
+      rgb(255 255 255 / 0.55),
+      transparent 60%
+    ),
+    linear-gradient(180deg, rgb(255 244 250 / 0.85), rgb(230 236 255 / 0.8));
+  box-shadow:
+    inset 0 2px 10px rgb(255 170 211 / 0.35),
+    0 6px 20px rgb(255 140 195 / 0.18);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+
+/* The faint dashed circle the fish follow. */
+.track {
+  position: absolute;
+  inset: var(--path-inset);
+  border-radius: 50%;
+  border: 2px dashed rgb(185 200 255 / 0.75);
+}
+
+.orbit {
+  position: absolute;
+  inset: 0;
+  animation: spin 3.2s linear infinite;
+}
+
+.rider {
+  position: absolute;
+  inset: 0;
+}
+
+.riderBack {
+  transform: rotate(180deg);
+}
+
+/* Each fish sits on the path at the top of its rider and bobs gently. */
+.fish {
+  position: absolute;
+  left: 50%;
+  top: var(--path-inset);
+  width: 46px;
+  height: auto;
+  margin-left: -23px;
+  margin-top: -16px;
+  overflow: visible;
+  animation: bob 0.8s ease-in-out infinite alternate;
+}
+
+.riderBack .fish {
+  animation-delay: -0.4s;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes bob {
+  from {
+    transform: translateY(-2px) rotate(-4deg);
+  }
+  to {
+    transform: translateY(2px) rotate(4deg);
+  }
+}
+
+/* Small bubbles rising from the middle of the porthole. */
+.bubble {
+  position: absolute;
+  left: calc(50% - 4px + (var(--b) - 1) * 9px);
+  top: 58%;
+  width: calc(6px + var(--b) * 2px);
+  height: calc(6px + var(--b) * 2px);
+  border-radius: 50%;
+  border: 1.5px solid rgb(150 170 245 / 0.8);
+  background: rgb(255 255 255 / 0.6);
+  opacity: 0;
+  animation: rise 2.4s ease-out infinite;
+  animation-delay: calc(var(--b) * 0.8s);
+}
+
+@keyframes rise {
+  0% {
+    opacity: 0;
+    transform: translateY(0) scale(0.6);
+  }
+  25% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-36px) scale(1);
+  }
+}
+
+.label {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 17px;
+  color: var(--color-soft);
+}
+
+/* Reduce Motion: still fish, one quiet bubble. */
+@media (prefers-reduced-motion: reduce) {
+  .loader,
+  .orbit,
+  .fish,
+  .bubble,
+  .loader :global(svg *) {
+    animation: none !important;
+  }
+
+  .bubble:first-of-type {
+    opacity: 1;
+    transform: translateY(-14px);
+  }
+}

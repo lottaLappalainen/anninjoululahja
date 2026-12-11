@@ -25,9 +25,7 @@ async function RecipeList() {
 
 export default function Home() {
   return (
-    <Suspense
-      fallback={<PageSkeleton title="Reseptit" blocks={[56, 120, 120, 120]} />}
-    >
+    <Suspense fallback={<PageSkeleton title="Reseptit" />}>
       <RecipeList />
     </Suspense>
   );

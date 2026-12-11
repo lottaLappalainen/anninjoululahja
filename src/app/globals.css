@@ -2,7 +2,8 @@
 
 /*
  * Design tokens: "Pinkki meri" (claude/PROJECT.md, Design direction).
- * Everything is drawn from the main colour #FFAAD3. Light only, no purple or lilac.
+ * Everything is drawn from the main colour #FFAAD3, with a light periwinkle (sea2) as a
+ * cool second colour in the ocean and the loader. Light only, never dark purple or plum.
  * Reference: claude/design/pink-ocean-preview.html
  */
 @theme {
@@ -21,13 +22,19 @@
   --color-acc: #ad2d6c;
 
   /* Sea */
-  --color-top: #ffdcec;
+  --color-top: #ffd3e8;
   --color-end: #ffaad3;
 
-  /* Surfaces */
-  --color-card: rgb(255 255 255 / 0.8);
-  --color-card-solid: #fffafc;
-  --color-chip: rgb(255 255 255 / 0.75);
+  /* Second colour: light periwinkle, used as an accent (fish, back wave, glow) */
+  --color-sea2: #b9c8ff;
+  --color-sea2-soft: #e6ecff;
+  /* Periwinkle for text and small marks (passes 4.5:1 on the cards) */
+  --color-sea2-ink: #4a55a8;
+
+  /* Surfaces: a soft pink tint, not pure white */
+  --color-card: rgb(255 244 250 / 0.8);
+  --color-card-solid: #fff1f8;
+  --color-chip: rgb(255 244 250 / 0.74);
   --color-line: rgb(255 170 211 / 0.55);
   --color-line-strong: #f08cbd;
 

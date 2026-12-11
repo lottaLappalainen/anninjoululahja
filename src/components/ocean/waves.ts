@@ -18,10 +18,13 @@ export type WaveLayer = {
   heightShare: number;
 };
 
-/** Back to front. All colours come from the main colour #FFAAD3; nothing is darker than it. */
+/**
+ * Back to front. The back wave is the light periwinkle second colour (#B9C8FF); the
+ * others come from the main colour #FFAAD3. Nothing is darker than #FFAAD3.
+ */
 export const WAVE_LAYERS: readonly WaveLayer[] = [
   {
-    color: "rgba(255, 170, 211, 0.5)",
+    color: "rgba(185, 200, 255, 0.6)",
     baseline: 70,
     amplitude: 26,
     durationS: 18,
