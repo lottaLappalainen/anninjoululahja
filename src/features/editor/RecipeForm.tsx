@@ -555,10 +555,10 @@ function WorkoutTiming() {
             />
             <p className="text-sm text-soft" aria-live="polite">
               {field.value !== null
-                ? `${PRE_WORKOUT_HELP[field.value]}. Pitkäkestoisia hiilihydraatteja energiaksi.`
+                ? `${PRE_WORKOUT_HELP[field.value]}. Good amount of dem carbsss for energy.`
                 : carbs !== null && carbs >= PRE_WORKOUT_CARBS_G
-                  ? "Paljon hiilihydraatteja – sopisiko treeniä ennen?"
-                  : "Pitkäkestoisia hiilihydraatteja energiaksi treeniin."}
+                  ? "A lot of carbsss vois olla ennen reeniä"
+                  : null}
             </p>
           </>
         )}
@@ -571,8 +571,8 @@ function WorkoutTiming() {
       >
         <Icon name={post ? "check" : "bolt"} size={16} />
         {post
-          ? `Sopii treenin jälkeen (vähintään ${POST_WORKOUT_PROTEIN_G} g proteiinia / annos)`
-          : `Treenin jälkeen: tarvitaan vähintään ${POST_WORKOUT_PROTEIN_G} g proteiinia / annos`}
+          ? `Sopii treenin jälkeen (vähintään ${POST_WORKOUT_PROTEIN_G} g proteiinia per annos)`
+          : `Treenin jälkeen: tarvitaan vittuna proteiinia per annos (20g)!!!!`}
       </p>
     </div>
   );
@@ -637,7 +637,7 @@ function PriceEstimate() {
       decimal
       hint={
         perServing === null
-          ? "Koko reseptin hinta S-kaupan hinnoilla, suunnilleen. Reseptissä näytetään hinta annosta kohden."
+          ? "Koko reseptin hinta abouttt. Reseptissä näytetään hinta annosta kohden."
           : `Annos ${formatApproxCents(perServing)}.`
       }
     />

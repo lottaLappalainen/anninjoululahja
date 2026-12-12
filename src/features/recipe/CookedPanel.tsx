@@ -108,7 +108,7 @@ export function CookedPanel({
           aria-pressed={shown.cooked}
           onClick={onCookedTap}
         >
-          {shown.cooked ? "Kokattu" : "Merkitse kokatuksi"}
+          {shown.cooked ? "Testattu" : "Merkitse testatuksi"}
         </Button>
         {shown.cooked && (
           <StarRating
